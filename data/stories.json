@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-11-29T01:40:16+00:00",
+ "fetched_at": "2026-11-29T02:10:02+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 42,
- "items_read": 608,
+ "items_read": 597,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -17,12 +17,12 @@
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 45,
+   "items": 21,
    "errors": []
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 32,
+   "items": 31,
    "errors": []
   },
   "Caixin Global": {
@@ -47,17 +47,17 @@
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 17,
+   "items": 13,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 10,
+   "items": 9,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 23,
+   "items": 21,
    "errors": []
   },
   "DigiTimes": {
@@ -67,7 +67,7 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 23,
+   "items": 24,
    "errors": []
   },
   "Financial Times": {
@@ -102,7 +102,7 @@
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 27,
+   "items": 28,
    "errors": []
   },
   "Times of Israel": {
@@ -194,7 +194,7 @@
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 10,
+   "items": 11,
    "errors": []
   },
   "The Indian Express": {
@@ -206,7 +206,7 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 18,
+   "items": 19,
    "errors": []
   },
   "The Jakarta Post": {
@@ -226,7 +226,7 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 28,
+   "items": 27,
    "errors": []
   },
   "Rio Times": {
@@ -242,26 +242,93 @@
  },
  "clusters": [
   {
+   "independent_outlets": 5,
+   "same_headline_groups": [],
+   "outlets": [
+    "Associated Press",
+    "Reuters",
+    "Times of Israel",
+    "Al Arabiya",
+    "ABC News (Australia)"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-11-28T21:14+00:00",
+   "earliest": "2026-11-28T06:20+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news",
+     "url": "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-houthis-november-28-2026-088cd858cd7def5c2c2296882e6e5be4",
+     "via": "",
+     "published": "2026-11-28T21:14+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
+     "url": "https://www.reuters.com/world/middle-east/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says-2026-11-28/",
+     "via": "",
+     "published": "2026-11-28T17:02+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "IDF says Gaza strike killed two terror operatives working for Doctors Without Borders",
+     "url": "https://www.timesofisrael.com/idf-says-gaza-strike-killed-two-terror-operatives-working-for-doctors-without-borders/",
+     "via": "",
+     "published": "2026-11-28T08:52+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Israeli strike kills two MSF staff in Gaza",
+     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/28/israeli-strike-kills-two-msf-staff-in-gaza",
+     "via": "",
+     "published": "2026-11-28T07:40+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Israeli air strike on Doctors Without Borders Gaza office kills two",
+     "url": "https://www.abc.net.au/news/2026-11-28/two-killed-israeli-air-strike-gaza-msf/107438266",
+     "via": "",
+     "published": "2026-11-28T06:20+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 1
+  },
+  {
    "independent_outlets": 4,
    "same_headline_groups": [
     [
-     "Reuters",
-     "gCaptain"
+     "gCaptain",
+     "Reuters"
     ]
    ],
    "outlets": [
     "Associated Press",
-    "Reuters",
     "Deutsche Welle",
     "gCaptain",
-    "Euronews"
+    "Euronews",
+    "Reuters"
    ],
    "regions": [
     "Europe",
     "North America"
    ],
    "latest": "2026-11-28T23:43+00:00",
-   "earliest": "2026-11-28T14:23+00:00",
+   "earliest": "2026-11-28T12:23+00:00",
    "items": [
     {
      "outlet": "Associated Press",
@@ -270,15 +337,6 @@
      "url": "https://apnews.com/article/britain-argentina-falklands-drilling-oil-0ebac77a05fb8933c371b7c898e80155",
      "via": "",
      "published": "2026-11-28T23:43+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
-     "url": "https://www.reuters.com/business/energy/international-court-rejects-argentinas-request-stop-uk-oil-activity-near-2026-11-28/",
-     "via": "",
-     "published": "2026-11-28T20:53+00:00",
      "summary": ""
     },
     {
@@ -307,55 +365,64 @@
      "via": "",
      "published": "2026-11-28T14:23+00:00",
      "summary": "An international maritime tribunal has rejected Argentina’s request to suspend a major offshore oil project, reigniting a decades-long dispute with the United Kingdom over the Falkland Islands."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
+     "url": "https://www.reuters.com/business/energy/international-court-rejects-argentinas-request-stop-uk-oil-activity-near-2026-11-28/",
+     "via": "",
+     "published": "2026-11-28T12:23+00:00",
+     "summary": ""
     }
    ],
-   "id": 1
+   "id": 2
   },
   {
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
+    "Australian Financial Review",
     "Reuters",
-    "Al Arabiya"
+    "Times of Israel"
    ],
    "regions": [
     "Europe",
     "Middle East",
-    "North America"
+    "Oceania"
    ],
-   "latest": "2026-11-28T21:14+00:00",
-   "earliest": "2026-11-28T07:40+00:00",
+   "latest": "2026-11-29T01:00+00:00",
+   "earliest": "2026-11-28T22:40+00:00",
    "items": [
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news",
-     "url": "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-houthis-november-28-2026-088cd858cd7def5c2c2296882e6e5be4",
+     "outlet": "Australian Financial Review",
+     "region": "Oceania",
+     "title": "Elon Musk enraged as Iran used his Starlink satellites to wage attacks",
+     "url": "https://www.afr.com/world/north-america/elon-musk-enraged-as-iran-used-his-starlink-satellites-to-wage-attacks-20261129-p61i5q?ref=rss&utm_medium=rss&utm_source=rss_feed",
      "via": "",
-     "published": "2026-11-28T21:14+00:00",
-     "summary": ""
+     "published": "2026-11-29T01:00+00:00",
+     "summary": "The billionaire was upset to learn of violations of his satellite internet service not only by Tehran and Moscow – but also by the Pentagon at a cheaper rate."
     },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
-     "url": "https://www.reuters.com/world/middle-east/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says-2026-11-28/",
+     "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
+     "url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
      "via": "",
-     "published": "2026-11-28T17:02+00:00",
+     "published": "2026-11-28T23:27+00:00",
      "summary": ""
     },
     {
-     "outlet": "Al Arabiya",
+     "outlet": "Times of Israel",
      "region": "Middle East",
-     "title": "Israeli strike kills two MSF staff in Gaza",
-     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/28/israeli-strike-kills-two-msf-staff-in-gaza",
+     "title": "Iran reportedly used Musk’s Starlink system in attacks on US forces",
+     "url": "https://www.timesofisrael.com/liveblog_entry/iran-reportedly-used-musks-starlink-system-in-attacks-on-us-forces/",
      "via": "",
-     "published": "2026-11-28T07:40+00:00",
+     "published": "2026-11-28T22:40+00:00",
      "summary": ""
     }
    ],
-   "id": 2
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -399,52 +466,6 @@
      "via": "",
      "published": "2026-11-28T08:07+00:00",
      "summary": ""
-    }
-   ],
-   "id": 3
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Nikkei Asia",
-    "The Straits Times",
-    "Euronews"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-11-28T10:52+00:00",
-   "earliest": "2026-11-28T10:05+00:00",
-   "items": [
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Conservatives wipe out Labor in Australian state election",
-     "url": "https://asia.nikkei.com/politics/conservatives-wipe-out-labor-in-australian-state-election",
-     "via": "",
-     "published": "2026-11-28T10:52+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Australia's conservatives oust Labor, see off One Nation in Victoria state",
-     "url": "https://www.straitstimes.com/asia/conservatives-set-to-win-government-in-australias-second-most-populous-state",
-     "via": "",
-     "published": "2026-11-28T10:47+00:00",
-     "summary": "SYDNEY, Nov 28 - Conservatives won a closely watched election in Australia's Victoria on Saturday, denying a breakthrough by the anti-immigration One Nation party and ousting a Labor government in a state long regarded as one of the centre-left party's bastions."
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Australia's conservatives hope for victory in trendsetting state",
-     "url": "https://www.euronews.com/2026/11/28/australias-conservatives-hope-for-victory-in-trendsetting-state",
-     "via": "",
-     "published": "2026-11-28T10:05+00:00",
-     "summary": "Victoria's state election could deal a blow to the Prime Minister's Labor party that has been ruling the region for 12 years, in favour of the country's conservatives."
     }
    ],
    "id": 4
@@ -685,41 +706,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Australian Financial Review",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East",
-    "Oceania"
-   ],
-   "latest": "2026-11-29T01:00+00:00",
-   "earliest": "2026-11-28T22:40+00:00",
-   "items": [
-    {
-     "outlet": "Australian Financial Review",
-     "region": "Oceania",
-     "title": "Elon Musk enraged as Iran used his Starlink satellites to wage attacks",
-     "url": "https://www.afr.com/world/north-america/elon-musk-enraged-as-iran-used-his-starlink-satellites-to-wage-attacks-20261129-p61i5q?ref=rss&utm_medium=rss&utm_source=rss_feed",
-     "via": "",
-     "published": "2026-11-29T01:00+00:00",
-     "summary": "The billionaire was upset to learn of violations of his satellite internet service not only by Tehran and Moscow – but also by the Pentagon at a cheaper rate."
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Iran reportedly used Musk’s Starlink system in attacks on US forces",
-     "url": "https://www.timesofisrael.com/liveblog_entry/iran-reportedly-used-musks-starlink-system-in-attacks-on-us-forces/",
-     "via": "",
-     "published": "2026-11-28T22:40+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "The Straits Times",
     "Deutsche Welle"
    ],
@@ -749,7 +735,7 @@
      "summary": "An explosion near a school in eastern Afghanistan has killed at least 10 students and injured 110 people. Officials say explosives at a nearby mining depot ignited due to negligence. An investigation is ongoing."
     }
    ],
-   "id": 11
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -784,7 +770,7 @@
      "summary": "Israel’s prime minister has presented Gadi Eisenkot with a potential compromise as he attempts to cling to power after inconclusive election results."
     }
    ],
-   "id": 12
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -819,7 +805,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -854,7 +840,7 @@
      "summary": "Videos show bloodied victims taken away for treatment after the strike in a village in Moe Bye."
     }
    ],
-   "id": 14
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -889,42 +875,7 @@
      "summary": ""
     }
    ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Business Standard",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia"
-   ],
-   "latest": "2026-11-27T18:37+00:00",
-   "earliest": "2026-11-27T06:02+00:00",
-   "items": [
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "US urged Venezuela, Iraq to consider leaving OPEC amid oil output push",
-     "url": "https://www.business-standard.com/world-news/us-urged-venezuela-iraq-to-consider-leaving-opec-amid-oil-output-push-126112800002_1.html",
-     "via": "",
-     "published": "2026-11-27T18:37+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "EXCLUSIVE: US pushed Venezuela, Iraq to consider leaving OPEC, sources say",
-     "url": "https://www.reuters.com/business/energy/us-pushed-venezuela-iraq-consider-leaving-opec-sources-say-2026-11-27/",
-     "via": "",
-     "published": "2026-11-27T06:02+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 16
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -974,7 +925,7 @@
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -1009,7 +960,7 @@
      "summary": "Planet One estimates the three deposits hold up to 600 million tonnes of iron ore."
     }
    ],
-   "id": 18
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1044,7 +995,7 @@
      "summary": "Federal prosecutors say they have ordered the arrest of two members of a pro-Iranian group on suspicion of planning an attack on a synagogue. They were detained in the cities of Heidelberg and Cologne."
     }
    ],
-   "id": 19
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1079,7 +1030,7 @@
      "summary": "Nvidia has told its manufacturing partners to stop shipping servers to four Southeast Asian countries."
     }
    ],
-   "id": 20
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1114,7 +1065,7 @@
      "summary": "Authorities rescued 17 crew members but one later died in hospital after a diesel tanker capsized off the Spanish island of Ibiza. A contingency plan against possible pollution damage is now in place."
     }
    ],
-   "id": 21
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1149,41 +1100,7 @@
      "summary": ""
     }
    ],
-   "id": 22
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-11-27T07:38+00:00",
-   "earliest": "2026-11-27T06:00+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Australia sanctions alleged Iranian agents suspected of directing antisemitic attacks",
-     "url": "https://english.alarabiya.net/amp/News/world/2026/11/27/australia-sanctions-alleged-iranian-agents-suspected-of-directing-antisemitic-attacks",
-     "via": "",
-     "published": "2026-11-27T07:38+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Australia sanctions two people over antisemitic arson attacks it says were linked to Iran",
-     "url": "https://www.timesofisrael.com/liveblog_entry/australia-sanctions-two-people-over-antisemitic-attacks-it-says-were-linked-to-iran/",
-     "via": "",
-     "published": "2026-11-27T06:00+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 23
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1217,7 +1134,7 @@
      "summary": "President Trump called for an investigation into the government's economic statistics on Thursday, alleging without evidence that growth figures released before the midterm elections were deliberately understated. Why it matters: Revisions to GDP are routine and reflect more complete information that becomes available after the initial estimates are published. The allegations could renew concerns "
     }
    ],
-   "id": 24
+   "id": 21
   }
  ]
 }
