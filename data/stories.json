@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-11-28T21:22:39+00:00",
+ "fetched_at": "2026-11-29T00:49:34+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 42,
- "items_read": 614,
+ "items_read": 611,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,12 +12,14 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 2,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 23,
+   "items": 20,
    "errors": []
   },
   "Ecofin Agency": {
@@ -32,7 +34,7 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 33,
+   "items": 31,
    "errors": []
   },
   "Yicai Global": {
@@ -42,22 +44,22 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 13,
+   "items": 28,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 15,
+   "items": 13,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 8,
+   "items": 7,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 25,
+   "items": 24,
    "errors": []
   },
   "DigiTimes": {
@@ -67,7 +69,7 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 25,
+   "items": 24,
    "errors": []
   },
   "Financial Times": {
@@ -92,22 +94,22 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 13,
+   "items": 12,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 8,
+   "items": 5,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 28,
+   "items": 27,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 22,
+   "items": 23,
    "errors": []
   },
   "Amwaj.media": {
@@ -122,12 +124,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 19,
+   "items": 18,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 13,
+   "items": 10,
    "errors": []
   },
   "Axios": {
@@ -154,22 +156,22 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 18,
+   "items": 19,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 5,
+   "items": 6,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 8,
+   "items": 10,
    "errors": []
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Interfax": {
@@ -199,14 +201,12 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 3,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 17,
+   "items": 19,
    "errors": []
   },
   "The Jakarta Post": {
@@ -226,12 +226,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 32,
+   "items": 30,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 5,
+   "items": 1,
    "errors": []
   },
   "Newsroom Panama": {
@@ -284,7 +284,7 @@
      "title": "IDF says Gaza strike killed two terror operatives working for Doctors Without Borders",
      "url": "https://www.timesofisrael.com/idf-says-gaza-strike-killed-two-terror-operatives-working-for-doctors-without-borders/",
      "via": "",
-     "published": "2026-11-28T09:14+00:00",
+     "published": "2026-11-28T08:52+00:00",
      "summary": ""
     },
     {
@@ -310,59 +310,128 @@
   },
   {
    "independent_outlets": 4,
-   "same_headline_groups": [],
+   "same_headline_groups": [
+    [
+     "Reuters",
+     "gCaptain"
+    ]
+   ],
    "outlets": [
-    "Al Jazeera",
-    "Livemint / Economic Times",
+    "Associated Press",
+    "Reuters",
     "Deutsche Welle",
-    "Reuters"
+    "gCaptain",
+    "Euronews"
    ],
    "regions": [
     "Europe",
-    "Middle East",
-    "South Asia"
+    "North America"
    ],
-   "latest": "2026-11-28T12:56+00:00",
-   "earliest": "2026-11-27T07:39+00:00",
+   "latest": "2026-11-28T23:43+00:00",
+   "earliest": "2026-11-28T14:23+00:00",
    "items": [
     {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-     "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands",
+     "url": "https://apnews.com/article/britain-argentina-falklands-drilling-oil-0ebac77a05fb8933c371b7c898e80155",
      "via": "",
-     "published": "2026-11-28T12:56+00:00",
-     "summary": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis."
-    },
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Norse Atlantic Airways: Another European airline goes bankrupt amid Iran war, rising fuel costs: All you need to know",
-     "url": "https://www.livemint.com/news/world/norse-atlantic-airways-another-european-airline-goes-bankrupt-amid-iran-war-rising-fuel-costs-all-you-need-to-know-11795833764321.html",
-     "via": "",
-     "published": "2026-11-28T02:55+00:00",
-     "summary": "Norse Atlantic’s Norwegian operating subsidiary filed for bankruptcy after failing to secure funds and withstand mounting financial pressure, including rising aviation fuel costs.&nbsp;"
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
-     "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-11-27T14:20+00:00",
-     "summary": "The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's Norse Atlantic into bankruptcy."
+     "published": "2026-11-28T23:43+00:00",
+     "summary": ""
     },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs",
-     "url": "https://www.reuters.com/business/aerospace-defense/norse-atlantic-says-lessors-terminate-aircraft-agreements-2026-11-27/",
+     "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
+     "url": "https://www.reuters.com/business/energy/international-court-rejects-argentinas-request-stop-uk-oil-activity-near-2026-11-28/",
      "via": "",
-     "published": "2026-11-27T07:39+00:00",
+     "published": "2026-11-28T20:53+00:00",
      "summary": ""
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Argentina loses bid to stop Falklands oil project, vows to continue",
+     "url": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-11-28T17:28+00:00",
+     "summary": "Argentina vowed to continue its efforts to stop the British-Israeli oil project off the coast of the Falkland Islands after an international court rejected its request for a temporary block."
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Argentina’s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
+     "url": "https://gcaptain.com/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/",
+     "via": "",
+     "published": "2026-11-28T14:58+00:00",
+     "summary": "By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) – Argentina’s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback..."
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Argentina loses bid to halt oil drilling off Falkland Islands",
+     "url": "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands",
+     "via": "",
+     "published": "2026-11-28T14:23+00:00",
+     "summary": "An international maritime tribunal has rejected Argentina’s request to suspend a major offshore oil project, reigniting a decades-long dispute with the United Kingdom over the Falkland Islands."
     }
    ],
    "id": 2
+  },
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
+    "Times of Israel",
+    "Al Arabiya",
+    "Reuters",
+    "Financial Times"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-11-28T11:11+00:00",
+   "earliest": "2026-11-28T05:00+00:00",
+   "items": [
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Report: US military repelled drones at UK airbase this month; Iran suspected",
+     "url": "https://www.timesofisrael.com/report-us-military-repelled-drones-at-uk-airbase-this-month-iran-suspected/",
+     "via": "",
+     "published": "2026-11-28T11:11+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "US military repelled drones at UK airbase this month: Report",
+     "url": "https://english.alarabiya.net/News/world/2026/11/28/us-military-repelled-drones-at-uk-airbase-this-month-report",
+     "via": "",
+     "published": "2026-11-28T07:26+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "US military repelled drones at UK airbase this month, FT reports",
+     "url": "https://www.reuters.com/world/us-military-repelled-drones-raf-base-ft-reports-2026-11-28/",
+     "via": "",
+     "published": "2026-11-28T05:18+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "US military repelled drones at RAF base",
+     "url": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
+     "via": "",
+     "published": "2026-11-28T05:00+00:00",
+     "summary": "New details emerge about incident at RAF Lakenheath in Suffolk earlier this month"
+    }
+   ],
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -405,52 +474,6 @@
      "url": "https://english.alarabiya.net/News/middle-east/2026/11/28/armed-group-boards-cargo-ship-off-yemen-and-takes-control-ukmto-says",
      "via": "",
      "published": "2026-11-28T08:07+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 3
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Africanews",
-    "Associated Press",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Africa",
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-11-27T14:08+00:00",
-   "earliest": "2026-11-26T09:52+00:00",
-   "items": [
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Egypt arrests driver accused of causing deadly Cairo fuel tanker crash",
-     "url": "http://www.africanews.com/2026/11/27/egypt-arrests-driver-accused-of-causing-deadly-cairo-fuel-tanker-crash/",
-     "via": "",
-     "published": "2026-11-27T14:08+00:00",
-     "summary": "Egyptian authorities have arrested a driver accused of causing a fuel tanker to overturn.The accident on Wednesday on a busy ring road surrounding Cairo caused the death of 31 people and injured 26 others."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Egypt detains a driver suspected of causing Cairo tanker crash that killed 31",
-     "url": "https://apnews.com/article/cairo-egypt-highway-fire-tanker-fuel-traffic-db772346ece6e997a17c9aa3559bcee6",
-     "via": "",
-     "published": "2026-11-26T18:29+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Egypt arrests driver over fuel truck crash, fire that killed 31 in Giza",
-     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/26/egypt-arrests-driver-over-fuel-truck-crash-fire-that-killed-31-in-giza",
-     "via": "",
-     "published": "2026-11-26T09:52+00:00",
      "summary": ""
     }
    ],
@@ -505,42 +528,42 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Times of Israel",
-    "Al Arabiya",
+    "Livemint / Economic Times",
+    "Deutsche Welle",
     "Reuters"
    ],
    "regions": [
     "Europe",
-    "Middle East"
+    "South Asia"
    ],
-   "latest": "2026-11-28T11:20+00:00",
-   "earliest": "2026-11-28T05:18+00:00",
+   "latest": "2026-11-28T02:55+00:00",
+   "earliest": "2026-11-27T07:39+00:00",
    "items": [
     {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Report: US military repelled drones at UK airbase this month; Iran suspected",
-     "url": "https://www.timesofisrael.com/report-us-military-repelled-drones-at-uk-airbase-this-month-iran-suspected/",
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Norse Atlantic Airways: Another European airline goes bankrupt amid Iran war, rising fuel costs: All you need to know",
+     "url": "https://www.livemint.com/news/world/norse-atlantic-airways-another-european-airline-goes-bankrupt-amid-iran-war-rising-fuel-costs-all-you-need-to-know-11795833764321.html",
      "via": "",
-     "published": "2026-11-28T11:20+00:00",
-     "summary": ""
+     "published": "2026-11-28T02:55+00:00",
+     "summary": "Norse Atlantic’s Norwegian operating subsidiary filed for bankruptcy after failing to secure funds and withstand mounting financial pressure, including rising aviation fuel costs.&nbsp;"
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "US military repelled drones at UK airbase this month: Report",
-     "url": "https://english.alarabiya.net/amp/News/world/2026/11/28/us-military-repelled-drones-at-uk-airbase-this-month-report",
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
+     "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-11-28T07:26+00:00",
-     "summary": ""
+     "published": "2026-11-27T14:20+00:00",
+     "summary": "The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's Norse Atlantic into bankruptcy."
     },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "US military repelled drones at UK airbase this month, FT reports",
-     "url": "https://www.reuters.com/world/us-military-repelled-drones-raf-base-ft-reports-2026-11-28/",
+     "title": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs",
+     "url": "https://www.reuters.com/business/aerospace-defense/norse-atlantic-says-lessors-terminate-aircraft-agreements-2026-11-27/",
      "via": "",
-     "published": "2026-11-28T05:18+00:00",
+     "published": "2026-11-27T07:39+00:00",
      "summary": ""
     }
    ],
@@ -550,33 +573,33 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Australian Financial Review",
-    "Financial Times"
+    "The Straits Times",
+    "Deutsche Welle"
    ],
    "regions": [
     "Europe",
-    "Oceania"
+    "Southeast Asia"
    ],
-   "latest": "2026-11-28T21:02+00:00",
-   "earliest": "2026-11-28T18:05+00:00",
+   "latest": "2026-11-29T00:15+00:00",
+   "earliest": "2026-11-28T17:35+00:00",
    "items": [
     {
-     "outlet": "Australian Financial Review",
-     "region": "Oceania",
-     "title": "Netanyahu offers to step aside in deal with Israeli rival",
-     "url": "https://www.afr.com/world/middle-east/netanyahu-offers-to-step-aside-in-deal-with-israeli-rival-20261129-p61i5b?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Blast near Afghan school kills 10 pupils, injures dozens",
+     "url": "https://www.straitstimes.com/asia/blast-near-afghan-school-kills-10-pupils-injures-dozens",
      "via": "",
-     "published": "2026-11-28T21:02+00:00",
-     "summary": "Israel’s prime minister has presented Gadi Eisenkot with a potential compromise as he attempts to cling to power after inconclusive election results."
+     "published": "2026-11-29T00:15+00:00",
+     "summary": "Preliminary findings showed the blast occurred at an explosives depot belonging to a mining company near the school."
     },
     {
-     "outlet": "Financial Times",
+     "outlet": "Deutsche Welle",
      "region": "Europe",
-     "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
-     "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+     "title": "Afghanistan: Several killed in blast near middle school",
+     "url": "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-11-28T18:05+00:00",
-     "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results"
+     "published": "2026-11-28T17:35+00:00",
+     "summary": "An explosion near a school in eastern Afghanistan has killed at least 10 students and injured 110 people. Officials say explosives at a nearby mining depot ignited due to negligence. An investigation is ongoing."
     }
    ],
    "id": 7
@@ -585,16 +608,95 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Al Arabiya",
-    "Reuters"
+    "The Straits Times",
+    "ABC News (Australia)"
+   ],
+   "regions": [
+    "Oceania",
+    "Southeast Asia"
+   ],
+   "latest": "2026-11-28T23:37+00:00",
+   "earliest": "2026-11-28T19:18+00:00",
+   "items": [
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
+     "url": "https://www.straitstimes.com/asia/australianz/bondi-beach-attack-hero-receives-australias-highest-bravery-award",
+     "via": "",
+     "published": "2026-11-28T23:37+00:00",
+     "summary": "Ahmed al Ahmed had intervened when two men opened fire on a Jewish celebration at the famous beach in December 2025."
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Bondi terror attack hero Ahmed Al Ahmed awarded top bravery honour",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRURRWVEtejVDZExiOTB4aGZWSFlidTByTldGMWFnYm1KR21KT2k5YnpHV0J3RWVRSmZLa1FvbDBRUzE2anZSOUJEVUxXa2pVdnpFQkRBdVdqaGlyQjZpS1pucGIydXZBdXFYUmpMN3dNdXNzMTFEVzhNczdIVHNOSlV3UXF2TW5JX3FJbnZ3aVdUcmxEVndVQ1cySjZZUDdIRG93b1JNZkxOS3VJMGc?oc=5",
+     "via": "Google News",
+     "published": "2026-11-28T19:18+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 8
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Financial Times",
+    "Australian Financial Review"
+   ],
+   "regions": [
+    "Europe",
+    "Oceania"
+   ],
+   "latest": "2026-11-28T21:17+00:00",
+   "earliest": "2026-11-28T21:02+00:00",
+   "items": [
+    {
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+     "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+     "via": "",
+     "published": "2026-11-28T21:17+00:00",
+     "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results"
+    },
+    {
+     "outlet": "Australian Financial Review",
+     "region": "Oceania",
+     "title": "Netanyahu offers to step aside in deal with Israeli rival",
+     "url": "https://www.afr.com/world/middle-east/netanyahu-offers-to-step-aside-in-deal-with-israeli-rival-20261129-p61i5b?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "via": "",
+     "published": "2026-11-28T21:02+00:00",
+     "summary": "Israel’s prime minister has presented Gadi Eisenkot with a potential compromise as he attempts to cling to power after inconclusive election results."
+    }
+   ],
+   "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Al Arabiya"
    ],
    "regions": [
     "Europe",
     "Middle East"
    ],
-   "latest": "2026-11-28T17:34+00:00",
-   "earliest": "2026-11-28T17:03+00:00",
+   "latest": "2026-11-28T19:34+00:00",
+   "earliest": "2026-11-28T17:34+00:00",
    "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+     "url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/",
+     "via": "",
+     "published": "2026-11-28T19:34+00:00",
+     "summary": ""
+    },
     {
      "outlet": "Al Arabiya",
      "region": "Middle East",
@@ -603,18 +705,9 @@
      "via": "",
      "published": "2026-11-28T17:34+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
-     "url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/",
-     "via": "",
-     "published": "2026-11-28T17:03+00:00",
-     "summary": ""
     }
    ],
-   "id": 8
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -647,76 +740,6 @@
      "via": "",
      "published": "2026-11-28T12:03+00:00",
      "summary": "Videos show bloodied victims taken away for treatment after the strike in a village in Moe Bye."
-    }
-   ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Euronews",
-    "Al Jazeera"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-11-28T14:23+00:00",
-   "earliest": "2026-11-28T13:24+00:00",
-   "items": [
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Argentina loses bid to halt oil drilling off Falkland Islands",
-     "url": "https://www.euronews.com/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-falkland-islands",
-     "via": "",
-     "published": "2026-11-28T14:23+00:00",
-     "summary": "An international maritime tribunal has rejected Argentina’s request to suspend a major offshore oil project, reigniting a decades-long dispute with the United Kingdom over the Falkland Islands."
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-     "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-     "via": "",
-     "published": "2026-11-28T13:24+00:00",
-     "summary": "An international tribunal refuses Buenos Aires's application, giving the green light to the project off the disputed region."
-    }
-   ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Euronews"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-11-28T13:32+00:00",
-   "earliest": "2026-11-28T08:40+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Putin unveils new nuclear submarine",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
-     "via": "",
-     "published": "2026-11-28T13:32+00:00",
-     "summary": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia."
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Putin unveils Russia's newest nuclear-powered submarine",
-     "url": "https://www.euronews.com/video/2026/11/28/putin-unveils-russias-newest-nuclear-powered-submarine",
-     "via": "",
-     "published": "2026-11-28T08:40+00:00",
-     "summary": "Russian President Vladimir Putin attends a flag-raising ceremony for the nuclear-powered submarine Perm, as Russia plans to expand its submarine fleet."
     }
    ],
    "id": 11
@@ -755,6 +778,41 @@
     }
    ],
    "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Business Standard",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "South Asia"
+   ],
+   "latest": "2026-11-27T18:37+00:00",
+   "earliest": "2026-11-27T06:02+00:00",
+   "items": [
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "US urged Venezuela, Iraq to consider leaving OPEC amid oil output push",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWkZzdGJqTFdnZHBBSHVtV2JQdEd3QkRSbDFtS1VDUVFpdFJoZF9HbGlOTzZYVmNQZEMxUmlqWVptY1Q2YlZsUlVKd0drRHNCaEJ3Tk8wY2xTRF9ZQ1RWdUdFa25VU25JcG9tXzhlZGk3dzFZQnhQVmhObnBUdVU3WlNzaXZFYVdiN2hwUzJGUDAyN2xTVy1UVF9RZEh0cnhCcy1tdzdzc3JIc1dLVFQ1SEhON2xVYzBjS0FRT3hLNGhiMkVNMTNpa3QyNS1rWWfSAdQBQVVfeXFMTUZ1SWlSUGtuR201WU9kck1FbzVtbUJhUmRtSmpUeFRxdzF6Wk43VXJhUEpmRUg0QVZYbXI0akNMY0RwN3JZaEV1SFJ2V25GS0k4QjZ3ZGtQdU84Nk9kY2RnTFVabFl6ZGJUdHE5WkR1ZW45SmxjeUtaWExObWpGUzV1dGtMZG9SeWdESUJUZjJobnlOZnVuRmEyWXdvQ0hsdUtOZWNzdjhEaVlmSWJBOFhZRmFqVXdYVkY4WFpqWlJUWWV0UTQtVWFhQ3BJOEhWQzkyT1c?oc=5",
+     "via": "Google News",
+     "published": "2026-11-27T18:37+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "EXCLUSIVE: US pushed Venezuela, Iraq to consider leaving OPEC, sources say",
+     "url": "https://www.reuters.com/business/energy/us-pushed-venezuela-iraq-consider-leaving-opec-sources-say-2026-11-27/",
+     "via": "",
+     "published": "2026-11-27T06:02+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -804,7 +862,42 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 14
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Africanews",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Africa",
+    "Middle East"
+   ],
+   "latest": "2026-11-27T14:08+00:00",
+   "earliest": "2026-11-26T09:52+00:00",
+   "items": [
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Egypt arrests driver accused of causing deadly Cairo fuel tanker crash",
+     "url": "http://www.africanews.com/2026/11/27/egypt-arrests-driver-accused-of-causing-deadly-cairo-fuel-tanker-crash/",
+     "via": "",
+     "published": "2026-11-27T14:08+00:00",
+     "summary": "Egyptian authorities have arrested a driver accused of causing a fuel tanker to overturn.The accident on Wednesday on a busy ring road surrounding Cairo caused the death of 31 people and injured 26 others."
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Egypt arrests driver over fuel truck crash, fire that killed 31 in Giza",
+     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/26/egypt-arrests-driver-over-fuel-truck-crash-fire-that-killed-31-in-giza",
+     "via": "",
+     "published": "2026-11-26T09:52+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -839,42 +932,7 @@
      "summary": "Planet One estimates the three deposits hold up to 600 million tonnes of iron ore."
     }
    ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-11-27T06:50+00:00",
-   "earliest": "2026-11-27T06:02+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "US pushed Venezuela, Iraq to consider leaving OPEC, sources tell Reuters",
-     "url": "https://www.timesofisrael.com/liveblog_entry/us-pushed-venezuela-iraq-to-consider-leaving-opec-sources-tell-reuters/",
-     "via": "",
-     "published": "2026-11-27T06:50+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "EXCLUSIVE: US pushed Venezuela, Iraq to consider leaving OPEC, sources say",
-     "url": "https://www.reuters.com/business/energy/us-pushed-venezuela-iraq-consider-leaving-opec-sources-say-2026-11-27/",
-     "via": "",
-     "published": "2026-11-27T06:02+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -909,7 +967,7 @@
      "summary": "Federal prosecutors say they have ordered the arrest of two members of a pro-Iranian group on suspicion of planning an attack on a synagogue. They were detained in the cities of Heidelberg and Cologne."
     }
    ],
-   "id": 16
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -944,7 +1002,7 @@
      "summary": "Nvidia has told its manufacturing partners to stop shipping servers to four Southeast Asian countries."
     }
    ],
-   "id": 17
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -979,7 +1037,7 @@
      "summary": "Authorities rescued 17 crew members but one later died in hospital after a diesel tanker capsized off the Spanish island of Ibiza. A contingency plan against possible pollution damage is now in place."
     }
    ],
-   "id": 18
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1014,7 +1072,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1048,20 +1106,54 @@
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 21
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Times of Israel",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East"
+   ],
+   "latest": "2026-11-27T17:45+00:00",
+   "earliest": "2026-11-26T15:35+00:00",
+   "items": [
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "UN chief condemns deadly drone attack in Kuwait, calls on ‘all parties to exercise restraint’",
+     "url": "https://www.timesofisrael.com/liveblog_entry/un-chief-condemns-deadly-drone-attack-in-kuwait-calls-on-all-parties-to-exercise-restraint/",
+     "via": "",
+     "published": "2026-11-27T17:45+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Saudi Arabia condemns Iranian attack on Kuwait",
+     "url": "https://english.alarabiya.net/amp/News/saudi-arabia/2026/11/26/saudi-arabia-condemns-iranian-attack-on-kuwait",
+     "via": "",
+     "published": "2026-11-26T15:35+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 22
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
     "The Hindu",
-    "Business Standard"
+    "The Indian Express"
    ],
    "regions": [
     "South Asia"
    ],
    "latest": "2026-11-27T15:18+00:00",
-   "earliest": "2026-11-27T08:41+00:00",
+   "earliest": "2026-11-27T08:05+00:00",
    "items": [
     {
      "outlet": "The Hindu",
@@ -1073,16 +1165,16 @@
      "summary": "The Commerce and Industry Minister said the “process and pathway” for finalising the pact is now taking shape, after a USTR report proposed 25% tariffs on Indian imports, capped at 17% if a deal is agreed"
     },
     {
-     "outlet": "Business Standard",
+     "outlet": "The Indian Express",
      "region": "South Asia",
-     "title": "India-US trade pact nears finish as pathway takes shape: Piyush Goyal",
-     "url": "https://www.business-standard.com/economy/news/india-us-trade-deal-close-to-culmination-piyush-goyal-ustr-tariff-126112700570_1.html",
+     "title": "US trade deal close, final path emerging: Piyush Goyal after new US tariff plan",
+     "url": "https://indianexpress.com/article/business/us-trade-deal-path-piyush-goyal-us-tariff-10980874/",
      "via": "",
-     "published": "2026-11-27T08:41+00:00",
+     "published": "2026-11-27T08:05+00:00",
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1116,7 +1208,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1150,7 +1242,7 @@
      "summary": "President Trump called for an investigation into the government's economic statistics on Thursday, alleging without evidence that growth figures released before the midterm elections were deliberately understated. Why it matters: Revisions to GDP are routine and reflect more complete information that becomes available after the initial estimates are published. The allegations could renew concerns "
     }
    ],
-   "id": 23
+   "id": 25
   }
  ]
 }
