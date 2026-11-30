@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-11-30T01:38:07+00:00",
+ "fetched_at": "2026-11-30T02:13:04+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 42,
- "items_read": 501,
+ "items_read": 506,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -17,7 +17,7 @@
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "Ecofin Agency": {
@@ -32,7 +32,7 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 28,
+   "items": 27,
    "errors": []
   },
   "Yicai Global": {
@@ -42,32 +42,32 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 26,
+   "items": 33,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 17,
+   "items": 12,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 2,
+   "items": 3,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 22,
+   "items": 21,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 21,
+   "items": 23,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 25,
+   "items": 27,
    "errors": []
   },
   "Financial Times": {
@@ -92,12 +92,12 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 5,
+   "items": 6,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "Al Arabiya": {
@@ -122,7 +122,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 18,
+   "items": 20,
    "errors": []
   },
   "Bloomberg": {
@@ -137,7 +137,7 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 7,
+   "items": 6,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
@@ -189,12 +189,12 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 26,
+   "items": 20,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 14,
+   "items": 13,
    "errors": []
   },
   "The Indian Express": {
@@ -211,7 +211,7 @@
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 2,
+   "items": 3,
    "errors": []
   },
   "VnExpress International": {
@@ -221,12 +221,12 @@
   },
   "MercoPress": {
    "region": "Latin America",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 16,
+   "items": 17,
    "errors": []
   },
   "Rio Times": {
@@ -241,6 +241,98 @@
   }
  },
  "clusters": [
+  {
+   "independent_outlets": 6,
+   "same_headline_groups": [
+    [
+     "Nikkei Asia",
+     "Reuters"
+    ]
+   ],
+   "outlets": [
+    "Financial Times",
+    "Associated Press",
+    "Nikkei Asia",
+    "Al Jazeera",
+    "Deutsche Welle",
+    "Euronews",
+    "Reuters"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-11-30T00:47+00:00",
+   "earliest": "2026-11-29T00:05+00:00",
+   "items": [
+    {
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "Spain’s far right wins chance to govern as Sánchez defeated",
+     "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+     "via": "",
+     "published": "2026-11-30T00:47+00:00",
+     "summary": "Populist Vox and conservative People’s Party secure parliamentary majority in election that ends eight years of Socialist rule"
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
+     "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c",
+     "via": "",
+     "published": "2026-11-30T00:45+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Spain's conservatives win election, expected to rule with far right",
+     "url": "https://asia.nikkei.com/politics/spain-s-conservatives-win-election-expected-to-rule-with-far-right",
+     "via": "",
+     "published": "2026-11-30T00:03+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Spain’s conservative People’s Party celebrates election victory",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+     "via": "",
+     "published": "2026-11-29T23:19+00:00",
+     "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory."
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Spain's conservatives and far-right win general election",
+     "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-11-29T23:16+00:00",
+     "summary": "Spain's mainstream conservative People's Party and the far-right Vox have secured a combined majority in the country's general election. The results mark an end to Pedro Sanchez's leftist leadership."
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Spain's Popular Party wins election, secures majority with far-right Vox",
+     "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
+     "via": "",
+     "published": "2026-11-29T22:30+00:00",
+     "summary": "Vox's growth offsets the slight decline of the People’s Party and gives Alberto Núñez Feijóo the presidency. The PSOE loses around ten seats and, even with Frente Amplio (10), cannot govern. The nationalist left regroups, while PNV and Junts lose ground."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Spain's conservatives win election, expected to rule with far right",
+     "url": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
+     "via": "",
+     "published": "2026-11-29T00:05+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 1
+  },
   {
    "independent_outlets": 6,
    "same_headline_groups": [
@@ -329,72 +421,6 @@
      "via": "",
      "published": "2026-11-28T12:23+00:00",
      "summary": ""
-    }
-   ],
-   "id": 1
-  },
-  {
-   "independent_outlets": 5,
-   "same_headline_groups": [],
-   "outlets": [
-    "Financial Times",
-    "Associated Press",
-    "Al Jazeera",
-    "Deutsche Welle",
-    "Euronews"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-11-30T00:47+00:00",
-   "earliest": "2026-11-29T22:30+00:00",
-   "items": [
-    {
-     "outlet": "Financial Times",
-     "region": "Europe",
-     "title": "Spain’s far right wins chance to govern as Sánchez defeated",
-     "url": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
-     "via": "",
-     "published": "2026-11-30T00:47+00:00",
-     "summary": "Populist Vox and conservative People’s Party secure parliamentary majority in election that ends eight years of Socialist rule"
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
-     "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c",
-     "via": "",
-     "published": "2026-11-30T00:45+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Spain’s conservative People’s Party celebrates election victory",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
-     "via": "",
-     "published": "2026-11-29T23:19+00:00",
-     "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory."
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Spain's conservatives and far-right win general election",
-     "url": "https://www.dw.com/en/spain-s-conservatives-and-far-right-win-general-election/live-80088854?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-11-29T23:16+00:00",
-     "summary": "Spain's mainstream conservative People's Party and the far-right Vox have secured a combined majority in the country's general election. The results mark an end to Pedro Sanchez's leftist leadership."
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Spain's Popular Party wins election, secures majority with far-right Vox",
-     "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox",
-     "via": "",
-     "published": "2026-11-29T22:30+00:00",
-     "summary": "Vox's growth offsets the slight decline of the People’s Party and gives Alberto Núñez Feijóo the presidency. The PSOE loses around ten seats and, even with Frente Amplio (10), cannot govern. The nationalist left regroups, while PNV and Junts lose ground."
     }
    ],
    "id": 2
@@ -832,6 +858,41 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
+    "Kyodo News",
+    "Bloomberg"
+   ],
+   "regions": [
+    "East Asia",
+    "North America"
+   ],
+   "latest": "2026-11-30T01:39+00:00",
+   "earliest": "2026-11-30T01:20+00:00",
+   "items": [
+    {
+     "outlet": "Kyodo News",
+     "region": "East Asia",
+     "title": "Bank of Japan to consider rate hike at every meeting, including next one: governor",
+     "url": "https://english.kyodonews.net/articles/-/92961",
+     "via": "",
+     "published": "2026-11-30T01:39+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "BOJ’s Ueda Gives Speech That Reinforces December Rate Hike View",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/ueda-says-boj-to-mull-rate-hike-at-every-meeting-including-next",
+     "via": "",
+     "published": "2026-11-30T01:20+00:00",
+     "summary": "Bank of Japan Governor Kazuo Ueda said the central bank will decide on interest rates at every policy meeting, including the next one, effectively reinforcing expectations of another rate hike next month."
+    }
+   ],
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
     "Livemint / Economic Times",
     "Reuters"
    ],
@@ -861,7 +922,7 @@
      "summary": ""
     }
    ],
-   "id": 11
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -896,7 +957,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -931,7 +992,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -966,7 +1027,7 @@
      "summary": ""
     }
    ],
-   "id": 14
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -1001,7 +1062,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1048,56 +1109,6 @@
      "url": "https://www.reuters.com/world/china/philippines-challenges-chinese-vessel-over-illegal-survey-off-northern-province-2026-11-29/",
      "via": "",
      "published": "2026-11-29T05:18+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "gCaptain",
-     "Al Arabiya"
-    ]
-   ],
-   "outlets": [
-    "gCaptain",
-    "Associated Press",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-11-29T01:16+00:00",
-   "earliest": "2026-11-27T17:48+00:00",
-   "items": [
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
-     "url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
-     "via": "",
-     "published": "2026-11-29T01:16+00:00",
-     "summary": "DUBAI, Nov 28 (Reuters) – The US military said on Friday it disabled a commercial ship that attempted to run the US blockade of Iran, while an adviser to Iran’s supreme leader said Tehran would keep..."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "US military says it has disabled another ship trying to breach its blockade, and other Mideast news",
-     "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535",
-     "via": "",
-     "published": "2026-11-27T21:26+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
-     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/27/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade",
-     "via": "",
-     "published": "2026-11-27T17:48+00:00",
      "summary": ""
     }
    ],
@@ -1297,41 +1308,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
-    "Business Standard"
-   ],
-   "regions": [
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-11-27T15:22+00:00",
-   "earliest": "2026-11-27T02:40+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Deadlocked final result in New Zealand’s election leaves a centrist newcomer as the decider",
-     "url": "https://apnews.com/article/new-zealand-election-results-a19a838d8256a0762703ff0572aca3e6",
-     "via": "",
-     "published": "2026-11-27T15:22+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "New Zealand election ends in deadlock as both blocs fall short of majority",
-     "url": "https://www.business-standard.com/world-news/new-zealand-election-ends-in-deadlock-as-both-blocs-fall-short-of-majority-126112700095_1.html",
-     "via": "",
-     "published": "2026-11-27T02:40+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 23
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Al Arabiya",
     "Africanews"
    ],
@@ -1361,7 +1337,7 @@
      "summary": "Iran’s foreign minister has denied his country was responsible for the deaths of two Italians nationals killed in a strike on Kuwait."
     }
    ],
-   "id": 24
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1395,7 +1371,7 @@
      "summary": "Record turnout expected in pivotal Spanish elections amid deep political polarisation."
     }
    ],
-   "id": 25
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1429,7 +1405,7 @@
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1463,7 +1439,7 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1497,7 +1473,7 @@
      "summary": "The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's Norse Atlantic into bankruptcy."
     }
    ],
-   "id": 28
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1531,7 +1507,7 @@
      "summary": ""
     }
    ],
-   "id": 29
+   "id": 28
   }
  ]
 }
