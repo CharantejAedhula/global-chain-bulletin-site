@@ -1,19 +1,21 @@
 {
- "fetched_at": "2026-11-30T08:24:21+00:00",
+ "fetched_at": "2026-12-01T04:14:54+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 44,
- "items_read": 571,
+ "outlets_read": 42,
+ "items_read": 609,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 14,
+   "items": 6,
    "errors": []
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 2,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -22,17 +24,17 @@
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 22,
+   "items": 20,
    "errors": []
   },
   "Caixin Global": {
    "region": "China",
-   "items": 5,
+   "items": 8,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 24,
+   "items": 30,
    "errors": []
   },
   "Yicai Global": {
@@ -42,37 +44,37 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 46,
+   "items": 40,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 17,
+   "items": 19,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 8,
+   "items": 17,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 28,
+   "items": 22,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 36,
+   "items": 33,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 6,
+   "items": 3,
    "errors": []
   },
   "Deutsche Welle": {
@@ -82,7 +84,7 @@
   },
   "Euronews": {
    "region": "Europe",
-   "items": 18,
+   "items": 22,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -92,131 +94,135 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 6,
+   "items": 8,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 10,
+   "items": 6,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 26,
+   "items": 43,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 27,
+   "items": 31,
    "errors": []
   },
   "Amwaj.media": {
    "region": "Middle East",
-   "items": 1,
+   "items": 2,
    "errors": []
   },
   "MEED": {
    "region": "Middle East",
-   "items": 1,
+   "items": 4,
    "errors": []
   },
   "Associated Press": {
    "region": "North America",
-   "items": 16,
+   "items": 15,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 20,
+   "items": 25,
    "errors": []
   },
   "Axios": {
    "region": "North America",
-   "items": 2,
+   "items": 6,
    "errors": []
   },
   "CBC News": {
    "region": "North America",
-   "items": 10,
+   "items": 11,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 9,
+   "items": 13,
    "errors": []
   },
   "gCaptain": {
    "region": "North America",
-   "items": 8,
+   "items": 10,
    "errors": []
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 17,
+   "items": 24,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 13,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Amining.com.au%20when%3A3d&hl=en-US&g: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 1,
+   "items": 3,
    "errors": []
   },
   "Interfax": {
    "region": "Russia",
-   "items": 7,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ainterfax.com%20when%3A3d&hl=en-US&gl: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "PortNews": {
    "region": "Russia",
    "items": 0,
-   "errors": []
+   "errors": [
+    "https://en.portnews.ru/news/rss/: URLError: <urlopen error timed out>"
+   ]
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 17,
+   "items": 21,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 25,
+   "items": 22,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 14,
+   "items": 10,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 5,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 23,
+   "items": 22,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 1,
+   "items": 3,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 7,
+   "items": 5,
    "errors": []
   },
   "MercoPress": {
@@ -226,88 +232,72 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 20,
+   "items": 28,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 2,
+   "items": 7,
    "errors": []
   },
   "Newsroom Panama": {
    "region": "Latin America",
-   "items": 9,
+   "items": 10,
    "errors": []
   }
  },
  "clusters": [
   {
    "independent_outlets": 4,
-   "same_headline_groups": [
-    [
-     "The Straits Times",
-     "Nikkei Asia"
-    ]
-   ],
+   "same_headline_groups": [],
    "outlets": [
-    "The Straits Times",
-    "Nikkei Asia",
-    "Reuters",
-    "Bloomberg",
-    "Kyodo News"
+    "BNamericas",
+    "MINING.COM",
+    "Ecofin Agency",
+    "Mining Weekly"
    ],
    "regions": [
-    "East Asia",
-    "Europe",
-    "North America",
-    "Southeast Asia"
+    "Africa",
+    "Latin America",
+    "North America"
    ],
-   "latest": "2026-11-30T03:55+00:00",
-   "earliest": "2026-11-30T01:14+00:00",
+   "latest": "2026-11-30T15:38+00:00",
+   "earliest": "2026-11-30T10:47+00:00",
    "items": [
     {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Bank of Japan chief signals strong chance of December rate hike",
-     "url": "https://www.straitstimes.com/business/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Anglo American exits steelmaking coal, leaving Chilean and Peruvian copper at the core of its business",
+     "url": "https://www.bnamericas.com/en/analysis/anglo-american-exits-steelmaking-coal-leaving-chilean-and-peruvian-copper-at-the-core-of-its-business",
      "via": "",
-     "published": "2026-11-30T03:55+00:00",
-     "summary": "The central bank must focus on keeping inflation from overshooting the 2% level, said Kazuo Ueda."
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Bank of Japan chief signals strong chance of December rate hike",
-     "url": "https://asia.nikkei.com/economy/bank-of-japan/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
-     "via": "",
-     "published": "2026-11-30T03:20+00:00",
+     "published": "2026-11-30T15:38+00:00",
      "summary": ""
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "BOJ chief signals strong chance of December rate hike",
-     "url": "https://www.reuters.com/markets/us/boj-will-make-appropriate-rate-decision-including-next-meeting-ueda-says-2026-11-30/",
-     "via": "",
-     "published": "2026-11-30T01:26+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Bloomberg",
+     "outlet": "MINING.COM",
      "region": "North America",
-     "title": "BOJ’s Ueda Speech Reinforces December Rate Hike Bets",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-30/ueda-says-boj-to-mull-rate-hike-at-every-meeting-including-next",
+     "title": "Anglo American completes $3.9 billion deal for steelmaking coal business in Australia",
+     "url": "https://www.mining.com/anglo-american-completes-3-9-billion-deal-for-steelmaking-coal-business-in-australia/",
      "via": "",
-     "published": "2026-11-30T01:20+00:00",
-     "summary": "Bank of Japan Governor Kazuo Ueda said the central bank will decide on interest rates at every policy meeting, including the next one, effectively reinforcing expectations of another rate hike next month."
+     "published": "2026-11-30T12:49+00:00",
+     "summary": "The divestment comes as Anglo American reshapes its portfolio ahead of its merger with Teck Resources."
     },
     {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "BREAKING NEWS: BOJ to consider rate hike at every meeting, including next one: Ueda",
-     "url": "https://english.kyodonews.net/articles/-/92956",
+     "outlet": "Ecofin Agency",
+     "region": "Africa",
+     "title": "Anglo American Completes Coal Exit for Up to $3.9 Billion; Nickel, Diamond Sales Pending",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcUdaYnM4WXp5dHBkYmFIbXRJQktWdE0yUDFGZE02YXBLUmpFblR3Zm1ha29WTjA2YWozYVcxaW1pMF9ORkxKcklEYzc2T1pCcWc2bENtVkl5RGl4anlHb0ZJN2dmZzYyUTdKME0xbFJNMVRHZlRGY1JHR1Jwdjlxc0ItX0dyVnNSWTBBeTdyYkxKVXJZaURzaGNpSU1aS3VycE1FTHJoeWc5WFU4Z016a0ZIVWs3WXlEWXdGLTAxVFRqX2tqQ2c3YnZJWThIdV96NDFlUzJn?oc=5",
+     "via": "Google News",
+     "published": "2026-11-30T11:33+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Anglo completes exit from steelmaking coal in Australia",
+     "url": "https://www.miningweekly.com/article/anglo-completes-exit-from-steelmaking-coal-in-australia-2026-11-30",
      "via": "",
-     "published": "2026-11-30T01:14+00:00",
+     "published": "2026-11-30T10:47+00:00",
      "summary": ""
     }
    ],
@@ -317,19 +307,249 @@
    "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
+    "Livemint / Economic Times",
+    "The Indian Express",
+    "Business Standard",
+    "The Hindu"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-11-30T18:00+00:00",
+   "earliest": "2026-11-29T05:43+00:00",
+   "items": [
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "US trade team in India for talks: Are Trump’s fresh tariffs raising pressure on New Delhi to seal a deal? Explained",
+     "url": "https://www.livemint.com/news/us-trade-team-in-india-for-talks-are-trump-s-fresh-tariffs-raising-pressure-on-new-delhi-to-seal-a-deal-explained-11796059689716.html",
+     "via": "",
+     "published": "2026-11-30T18:00+00:00",
+     "summary": "India, US officials began two to three days of trade negotiations on Monday after Washington proposed a 25% tariff on Indian imports, potentially capped at 17% under a trade deal.&nbsp;"
+    },
+    {
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "Top Indian trade delegation to visit Canada this week; deal talks at ‘advanced stage’",
+     "url": "https://indianexpress.com/article/business/india-canada-trade-deal-talks-delegation-visit-10984739/",
+     "via": "",
+     "published": "2026-11-30T09:10+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "USTR team in Delhi to hold talks amid 25% tariff proposal on Indian goods",
+     "url": "https://www.business-standard.com/economy/news/ustr-team-delhi-talks-25-per-cent-tariff-proposal-indian-goods-126113000390_1.html",
+     "via": "",
+     "published": "2026-11-30T06:54+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
+     "url": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece",
+     "via": "",
+     "published": "2026-11-29T05:43+00:00",
+     "summary": "The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away"
+    }
+   ],
+   "id": 2
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [
+    [
+     "The Straits Times",
+     "Reuters"
+    ]
+   ],
+   "outlets": [
+    "Bloomberg",
+    "The Straits Times",
     "Reuters",
-    "Times of Israel",
+    "The Indian Express"
+   ],
+   "regions": [
+    "Europe",
+    "North America",
+    "South Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-11-30T13:30+00:00",
+   "earliest": "2026-11-30T10:42+00:00",
+   "items": [
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Canada Economy Beats Forecast, Reinforcing Rate Hike Bets",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/canada-economy-grew-2-2-in-third-quarter-beating-expectations",
+     "via": "",
+     "published": "2026-11-30T13:30+00:00",
+     "summary": "The Canadian economy grew at an annualized rate of 2.2% in the third quarter, exceeding economists’ forecasts and all but cementing expectations of an interest rate hike next month."
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "India’s GDP growth beats forecasts as consumers keep spending",
+     "url": "https://www.straitstimes.com/business/economy/indias-gdp-growth-beats-forecasts-as-consumers-keep-spending",
+     "via": "",
+     "published": "2026-11-30T12:50+00:00",
+     "summary": "Growth was higher than the median forecast of 7.6% in a Reuters poll and followed a 7.8% expansion in the previous quarter."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "India's GDP growth beats forecasts as consumers keep spending",
+     "url": "https://www.reuters.com/world/india/indias-gdp-grows-79-july-september-2026-11-30/",
+     "via": "",
+     "published": "2026-11-30T12:14+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "GDP growth beats RBI forecast again but interest rate hike looms on Friday",
+     "url": "https://indianexpress.com/article/business/economy/gdp-growth-rate-indian-economy-grows-7-9-in-july-september-quarter-beats-rbi-forecast-10984906/",
+     "via": "",
+     "published": "2026-11-30T10:42+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 3
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Livemint / Economic Times",
+    "Reuters",
     "Al Arabiya"
    ],
    "regions": [
     "Europe",
     "Middle East",
+    "South Asia"
+   ],
+   "latest": "2026-12-01T01:32+00:00",
+   "earliest": "2026-11-30T20:17+00:00",
+   "items": [
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Saudi minister says OPEC not ‘breaking up’ amid report Iraq plans to leave or suspend OPEC membership: Baghdad clarifies",
+     "url": "https://www.livemint.com/news/world/saudi-minister-says-opec-not-breaking-up-amid-report-iraq-plans-to-leave-or-suspend-opec-membership-baghdad-clarifies-11796087964354.html",
+     "via": "",
+     "published": "2026-12-01T01:32+00:00",
+     "summary": "Saudi Arabia's energy minister has dismissed speculation about OPEC's possible breakup amid reports of Iraq considering an exit over disagreements on oil production quotas. Baghdad has denied plans to leave the group or a rift with Riyadh."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
+     "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/",
+     "via": "",
+     "published": "2026-11-30T23:06+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Iraq denies intention to suspend OPEC membership",
+     "url": "https://english.alarabiya.net/business/energy/2026/12/01/iraq-denies-intention-to-suspend-opec-membership",
+     "via": "",
+     "published": "2026-11-30T20:17+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 4
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [
+    [
+     "Al Arabiya",
+     "Reuters"
+    ]
+   ],
+   "outlets": [
+    "DigiTimes",
+    "Al Arabiya",
+    "Times of Israel",
+    "Reuters"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-01T01:29+00:00",
+   "earliest": "2026-11-30T17:01+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Nvidia, four partners to deploy more than 200,000 GPUs in Israel by 2030",
+     "url": "https://www.digitimes.com/news/a20261201VL203/nvidia-israel-2030-rubin-infrastructure.html",
+     "via": "",
+     "published": "2026-12-01T01:29+00:00",
+     "summary": "Nvidia said on November 30 that it is working with Crusoe, Highrise AI, Nebius, and SDS AI on an AI infrastructure buildout in Israel that will deploy more than 200,000 Nvidia GPUs across AI factories coming online in phases through 2030. The announcement was made at Nvidia's AI Ecosystem Reception in Tel Aviv."
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030",
+     "url": "https://english.alarabiya.net/amp/business/2026/12/01/nvidia-says-more-than-200000-gpus-to-be-deployed-at-ai-sites-in-israel-by-2030",
+     "via": "",
+     "published": "2026-11-30T21:11+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Nvidia and partners to deploy over 200,000 AI chips at data centers in Israel by 2030",
+     "url": "https://www.timesofisrael.com/nvidia-and-partners-to-deploy-over-200000-ai-chips-at-data-centers-in-israel-by-2030/",
+     "via": "",
+     "published": "2026-11-30T19:03+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030",
+     "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+     "via": "",
+     "published": "2026-11-30T17:01+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 5
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Arabiya",
+    "Associated Press",
+    "Times of Israel"
+   ],
+   "regions": [
+    "Middle East",
     "North America"
    ],
-   "latest": "2026-11-28T21:14+00:00",
-   "earliest": "2026-11-28T07:40+00:00",
+   "latest": "2026-11-30T17:39+00:00",
+   "earliest": "2026-11-28T08:52+00:00",
    "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Gaza authorities say Israeli strikes kill three including girl",
+     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/30/gaza-authorities-say-israeli-strikes-kill-three-including-girl",
+     "via": "",
+     "published": "2026-11-30T17:39+00:00",
+     "summary": ""
+    },
     {
      "outlet": "Associated Press",
      "region": "North America",
@@ -340,15 +560,6 @@
      "summary": ""
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
-     "url": "https://www.reuters.com/world/middle-east/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says-2026-11-28/",
-     "via": "",
-     "published": "2026-11-28T17:02+00:00",
-     "summary": ""
-    },
-    {
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "IDF says Gaza strike killed two terror operatives working for Doctors Without Borders",
@@ -356,406 +567,9 @@
      "via": "",
      "published": "2026-11-28T08:52+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Gaza strike kills two MSF staff Israel links to Hamas",
-     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/28/israeli-strike-kills-two-msf-staff-in-gaza",
-     "via": "",
-     "published": "2026-11-28T07:40+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 2
-  },
-  {
-   "independent_outlets": 4,
-   "same_headline_groups": [],
-   "outlets": [
-    "Deutsche Welle",
-    "Al Arabiya",
-    "Times of Israel",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-11-29T20:33+00:00",
-   "earliest": "2026-11-28T23:27+00:00",
-   "items": [
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
-     "url": "https://www.dw.com/en/musk-s-spacex-denies-report-iran-used-starlink-against-us-forces/a-80093027?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-11-29T20:33+00:00",
-     "summary": "The Washington Post had reported that the Iranian military had used Starlink to coordinate attacks on US forces. Elon Musk and his SpaceX deny the reports."
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "SpaceX says WaPo report on Iran using Starlink to attack US is false",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2gyOHpSekVTLWt4TG9fUmhucTdiUlRQbk1zeUMtb2t6UXB3TXJOS2lPLXZWaWRFdkpZZ2J2QWNyT0xDVWdZLXVwZHJPSVZnamhXTmYtcmV6am1JdFRvS29wOEVHN01ROXR5ejh1TFZ4cV9teXdtaENFc0loek5QZUZwUC15d1JjXzlLZ09iQ0RLTERyY0gwS1pQVGNYN1hoa1RGS2tBZnlqMllab0hMMnFjTEJPN082bG82VdIBwgFBVV95cUxNZUtaS2w5cEoxd0h4Vm9DRV9vOGFHeHdmNzZkZV93ZHY1Q1A0NjRsTFpFNFg0T1plMjVpNGFpRDBCbWkyZG90OU0wYjZ6eXdXQkQwSXpxbTVNUTlSSnlySXRlT3RBR2ZDRlU5OHRrSjFyazkzYkswdi1Tb1dLbUhtaHNEM3VYcGRSWWlfcHIxOW5GR0lqZGpiaHlndUxtTEQ4aW9kLURjZllBMm1hMG5kVGdLNmZaN3gyR0JzdWgySFQ2UQ?oc=5",
-     "via": "Google News",
-     "published": "2026-11-29T17:27+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Iran reportedly used Elon Musk’s Starlink system in attacks on US forces",
-     "url": "https://www.timesofisrael.com/iran-reportedly-used-elon-musks-starlink-system-in-attacks-on-us-forces/",
-     "via": "",
-     "published": "2026-11-29T04:25+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
-     "url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
-     "via": "",
-     "published": "2026-11-28T23:27+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 3
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [
-    [
-     "Mining Weekly",
-     "gCaptain"
-    ]
-   ],
-   "outlets": [
-    "Mining Weekly",
-    "Associated Press",
-    "gCaptain",
-    "MercoPress"
-   ],
-   "regions": [
-    "Africa",
-    "Latin America",
-    "North America"
-   ],
-   "latest": "2026-11-30T06:31+00:00",
-   "earliest": "2026-11-28T13:20+00:00",
-   "items": [
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
-     "url": "https://www.miningweekly.com/article/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court-2026-11-30",
-     "via": "",
-     "published": "2026-11-30T06:31+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands",
-     "url": "https://apnews.com/article/britain-argentina-falklands-drilling-oil-0ebac77a05fb8933c371b7c898e80155",
-     "via": "",
-     "published": "2026-11-28T23:43+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Argentina’s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
-     "url": "https://gcaptain.com/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/",
-     "via": "",
-     "published": "2026-11-28T14:58+00:00",
-     "summary": "By Sam Tobin and Leila Miller LONDON/BUENOS AIRES, Nov 28 (Reuters) – Argentina’s push to stop British-authorized oil drilling near the Falkland Islands was rejected by an international court on Saturday, in a setback..."
-    },
-    {
-     "outlet": "MercoPress",
-     "region": "Latin America",
-     "title": "Law of the sea tribunal rejects Argentina's bid to halt Sea Lion, citing lack of jurisdiction over sovereignty",
-     "url": "https://en.mercopress.com/2026/11/28/law-of-the-sea-tribunal-rejects-argentina-s-bid-to-halt-sea-lion-citing-lack-of-jurisdiction-over-sovereignty?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "via": "",
-     "published": "2026-11-28T13:20+00:00",
-     "summary": "The International Tribunal for the Law of the Sea on Saturday rejected, by 18 votes to 3, Argentina's request for provisional measures to halt the Sea Lion oil project north of the Falklands, concluding that it lacked prima facie jurisdiction because Argentina's claims would require determining which state holds sovereignty over the islands, a question outside the United Nations Convention on the "
-    }
-   ],
-   "id": 4
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Nikkei Asia",
-    "Euronews",
-    "Associated Press"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-11-29T23:11+00:00",
-   "earliest": "2026-11-29T06:32+00:00",
-   "items": [
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Rodrigo Duterte's trial to begin at ICC over drug war killings",
-     "url": "https://asia.nikkei.com/politics/rodrigo-duterte-s-trial-to-begin-at-icc-over-drug-war-killings",
-     "via": "",
-     "published": "2026-11-29T23:11+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Duterte on ICC trial over Philippines drug war killings",
-     "url": "https://www.euronews.com/2026/11/29/duterte-on-icc-trial-over-philippines-drug-war-killings",
-     "via": "",
-     "published": "2026-11-29T19:40+00:00",
-     "summary": "Rodrigo Duterte goes on trial at the International Criminal Court on Monday, accused of overseeing a campaign of extrajudicial executions in his anti-drug crackdown, which prosecutors say amount to crimes against humanity."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Ex-Philippine President Duterte faces ICC trial over drug war killings as families seek justice",
-     "url": "https://apnews.com/article/duterte-icc-trial-drug-war-killings-philippines-86803ee7840063326621e63be5ef78bf",
-     "via": "",
-     "published": "2026-11-29T06:32+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Deutsche Welle",
-    "Times of Israel",
-    "ABC News (Australia)"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East",
-    "Oceania"
-   ],
-   "latest": "2026-11-29T04:00+00:00",
-   "earliest": "2026-11-28T19:18+00:00",
-   "items": [
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Bondi beach attack hero receives Australia's civilian bravery award",
-     "url": "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-11-29T04:00+00:00",
-     "summary": "Ahmed Al-Amed has received the Cross of Valor for saving lives during the Bondi Beach attack in December 2025. He is just the sixth recipient of the honor."
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "4 Bondi Beach attack heroes awarded Australia’s highest honors for civilian bravery",
-     "url": "https://www.timesofisrael.com/4-bondi-beach-attack-heroes-awarded-australias-highest-honors-for-civilian-bravery/",
-     "via": "",
-     "published": "2026-11-29T00:26+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Bondi terror attack hero Ahmed Al Ahmed awarded top bravery honour",
-     "url": "https://www.abc.net.au/news/2026-11-29/nsw-bondi-beach-terror-attack-bravery-recognised-with-awards/107437660",
-     "via": "",
-     "published": "2026-11-28T19:18+00:00",
-     "summary": ""
     }
    ],
    "id": 6
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Business Standard",
-    "DigiTimes",
-    "Livemint / Economic Times"
-   ],
-   "regions": [
-    "East Asia",
-    "South Asia"
-   ],
-   "latest": "2026-11-30T04:26+00:00",
-   "earliest": "2026-11-30T02:25+00:00",
-   "items": [
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "US lawmakers to question Nvidia's Huang over China espionage fears",
-     "url": "https://www.business-standard.com/world-news/us-lawmakers-to-question-nvidia-s-huang-over-chip-sales-to-china-spying-126113000192_1.html",
-     "via": "",
-     "published": "2026-11-30T04:26+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Nvidia's Jensen Huang removed from GTC speaker list as he faces US lawmakers' questions",
-     "url": "https://www.digitimes.com/news/a20261130VL210/nvidia-gtc-ceo-jensen-huang-chips.html",
-     "via": "",
-     "published": "2026-11-30T04:11+00:00",
-     "summary": "Nvidia CEO Jensen Huang is unlikely to appear at the company's GTC developer conference in Washington, DC this week due to scheduled meetings with Congressional lawmakers also taking place on the same days. The company will host sessions explaining AI industry trends and announcing new products while its top executive faces questioning over an alleged spy scandal just a few miles away."
-    },
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "US lawmaker Ro Khanna to question Nvidia CEO Jensen Huang over 'chip smuggling' to China: What are the allegations?",
-     "url": "https://www.livemint.com/news/us-news/us-lawmaker-ro-khanna-to-question-nvidia-ceo-jensen-huang-over-chip-smuggling-to-china-what-are-the-allegations-11796004878865.html",
-     "via": "",
-     "published": "2026-11-30T02:25+00:00",
-     "summary": "US lawmakers will question Nvidia CEO Jensen Huang this week over allegations that advanced AI chips were smuggled into China, with concerns mounting over his knowledge of the alleged operation and its national security implications."
-    }
-   ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Livemint / Economic Times",
-    "The Hindu",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia"
-   ],
-   "latest": "2026-11-30T03:04+00:00",
-   "earliest": "2026-11-29T17:01+00:00",
-   "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Tata Steel shares gain, up for 2nd day on board meet to review shareholder feedback on APL Apollo deal",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-steel-shares-in-focus-on-board-meet-to-review-shareholder-feedback-on-apl-apollo-deal/articleshow/136280042.cms",
-     "via": "",
-     "published": "2026-11-30T03:04+00:00",
-     "summary": "Tata Steel will review stakeholder feedback on its proposed transactions with APL Apollo Tubes on December 1 and evaluate changes amid growing scrutiny from minority shareholders and Sebi."
-    },
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Tata Steel Board to weigh feedback on APL Apollo offer",
-     "url": "https://www.thehindu.com/business/Industry/tata-steel-board-to-weigh-feedback-on-apl-apollo-offer/article71758641.ece",
-     "via": "",
-     "published": "2026-11-29T18:46+00:00",
-     "summary": "The purchase triggers ​a mandatory open offer for up to an additional 26% holding, ⁠allowing public shareholders to sell their stakes to Tata Steel"
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Tata Steel, APL Apollo boards to weigh investor concerns over $3.47 billion deal",
-     "url": "https://www.reuters.com/legal/transactional/tata-steel-board-weigh-feedback-apl-apollo-offer-2026-11-29/",
-     "via": "",
-     "published": "2026-11-29T17:01+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-11-29T17:39+00:00",
-   "earliest": "2026-11-29T14:53+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack",
-     "url": "https://www.reuters.com/world/middle-east/jordans-court-cassation-upholds-death-sentences-perpetrators-deadly-church-2026-11-29/",
-     "via": "",
-     "published": "2026-11-29T17:39+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Jordanian court upholds death sentences for perpetrators of deadly church attack",
-     "url": "https://www.timesofisrael.com/liveblog_entry/jordanian-court-upholds-death-sentences-for-perpetrators-of-deadly-church-attack/",
-     "via": "",
-     "published": "2026-11-29T15:41+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Jordan’s Court of Cassation upholds death sentences for perpetrators of church attack",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/11/29/jordan-s-court-of-cassation-upholds-death-sentences-for-perpetrators-of-deadly-church-atta",
-     "via": "",
-     "published": "2026-11-29T14:53+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Euronews",
-    "Associated Press",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-11-29T13:11+00:00",
-   "earliest": "2026-11-29T12:06+00:00",
-   "items": [
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Swiss voters set to ease arms export rules in tightly contested referendum, polling forecast says",
-     "url": "https://www.euronews.com/2026/11/29/swiss-voters-set-to-ease-arms-export-rules-in-tightly-contested-referendum-polling-forecas",
-     "via": "",
-     "published": "2026-11-29T13:11+00:00",
-     "summary": "Initial projections show that 54% of Swiss voters agreed to facilitate weapons export in a referendum following several previous decisions loosening arms regulations."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Swiss voters approve easing arms export rules for Western partners",
-     "url": "https://apnews.com/article/switzerland-referendum-weapons-exports-b8922fa3c149e88220398332bcce50e0",
-     "via": "",
-     "published": "2026-11-29T12:15+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Swiss voters likely to accept looser rules on arms exports",
-     "url": "https://www.reuters.com/world/swiss-voters-likely-accept-looser-rules-arms-exports-2026-11-29/",
-     "via": "",
-     "published": "2026-11-29T12:06+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 10
   },
   {
    "independent_outlets": 3,
@@ -800,38 +614,178 @@
      "summary": "The news comes as Houthi-run media in Yemen said at least 15 people were injured in Saudi airstrikes on a residential area of Sanaa."
     }
    ],
+   "id": 7
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "DigiTimes",
+    "Reuters"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe"
+   ],
+   "latest": "2026-12-01T03:59+00:00",
+   "earliest": "2026-11-30T22:32+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "SpaceX plans 4.3GW of Bloom Energy fuel cells for US$24 billion Starbase compute site",
+     "url": "https://www.digitimes.com/news/a20261201VL207/spacex-fuel-texas-data-center-bloomberg.html",
+     "via": "",
+     "published": "2026-12-01T03:59+00:00",
+     "summary": "SpaceX plans to power a US$24 billion supercompute facility at its Starbase hub in Texas with Bloom Energy fuel cells totaling about 4.3GW, according to an air quality permit request the company filed with the Texas Commission on Environmental Quality on November 13. Bloomberg obtained the filing through a public records request and reported it on November 30."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports",
+     "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/",
+     "via": "",
+     "published": "2026-11-30T22:32+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 8
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "DigiTimes",
+    "Reuters"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe"
+   ],
+   "latest": "2026-12-01T01:47+00:00",
+   "earliest": "2026-11-30T23:04+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Nvidia expands export compliance, puts new compliance chief under Huang",
+     "url": "https://www.digitimes.com/news/a20261201VL202/nvidia-security-ceo-governance-chips.html",
+     "via": "",
+     "published": "2026-12-01T01:47+00:00",
+     "summary": "Nvidia's latest attempt to reassure Washington over chip smuggling has raised a new governance question: whether a compliance chief who reports to Jensen Huang can credibly police him. On November 30, the chipmaker announced expanded national security and export control programs, including mandatory chip-tracking for some overseas cloud customers and three senior roles, one day before Huang was sc"
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+     "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+     "via": "",
+     "published": "2026-11-30T23:04+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Associated Press",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-01T01:20+00:00",
+   "earliest": "2026-11-30T13:54+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Lebanon arrests former Assad aide over 2013 chemical attack that killed hundreds",
+     "url": "https://apnews.com/article/lebanon-syria-france-bassam-alhassan-general-2013-chemical-attack-damascus-6c714f7fe67654126f98e37133c58603",
+     "via": "",
+     "published": "2026-12-01T01:20+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Al-Assad adviser wanted over 2013 chemical attacks arrested in Beirut, sources say",
+     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/30/alassad-adviser-wanted-over-2013-chemical-attacks-arrested-in-beirut-sources-say",
+     "via": "",
+     "published": "2026-11-30T13:54+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 10
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Hellenic Shipping News",
+    "gCaptain"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-11-30T22:00+00:00",
+   "earliest": "2026-11-30T15:02+00:00",
+   "items": [
+    {
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "IMO Urged To Lock Down Agreement on Arctic Area Covered by Forthcoming Polar Fuels Shipping Rules",
+     "url": "https://www.hellenicshippingnews.com/imo-urged-to-lock-down-agreement-on-arctic-area-covered-by-forthcoming-polar-fuels-shipping-rules/",
+     "via": "",
+     "published": "2026-11-30T22:00+00:00",
+     "summary": "As a meeting of the International Maritime Organization’s Marine Environment Protection Committee opens (MEPC 85, Nov 30 – Dec 4), the Clean Arctic Alliance calls on member states to agree this week to putting discussion of the geographic scope for a proposed polar fuel regulation on the agenda at January’s PPR 14. Co-sponsored by Denmark, ..."
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "IMO Faces Pivotal Week on Global Shipping Carbon Rules",
+     "url": "https://gcaptain.com/imo-faces-pivotal-week-on-global-shipping-carbon-rules/",
+     "via": "",
+     "published": "2026-11-30T15:02+00:00",
+     "summary": "Governments gathered at the International Maritime Organization (IMO) in London on Monday for a pivotal week of negotiations over the future of global shipping emissions regulations, with the fate of..."
+    }
+   ],
    "id": 11
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Seatrade Maritime",
-    "Times of Israel"
+    "Reuters",
+    "Al Arabiya"
    ],
    "regions": [
     "Europe",
     "Middle East"
    ],
-   "latest": "2026-11-30T08:00+00:00",
-   "earliest": "2026-11-30T03:01+00:00",
+   "latest": "2026-11-30T20:20+00:00",
+   "earliest": "2026-11-30T19:21+00:00",
    "items": [
     {
-     "outlet": "Seatrade Maritime",
+     "outlet": "Reuters",
      "region": "Europe",
-     "title": "US forces strike Iranian uncrewed vessel laying mines in Hormuz",
-     "url": "https://www.seatrade-maritime.com/security/us-forces-strike-iranian-uncrewed-vessel-laying-mines-in-hormuz",
+     "title": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say",
+     "url": "https://www.reuters.com/world/europe/russian-cargo-ship-possibly-sank-off-egypts-coast-three-sources-say-2026-11-30/",
      "via": "",
-     "published": "2026-11-30T08:00+00:00",
-     "summary": "Iran using sea drones to attempt to lay mines in the Strait of Hormuz says US Central Command"
+     "published": "2026-11-30T20:20+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Times of Israel",
+     "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "US forces strike Iranian drone attempting to drop sea mines in Strait of Hormuz",
-     "url": "https://www.timesofisrael.com/liveblog_entry/us-forces-strike-iranian-drone-attempting-to-drop-sea-mines-in-strait-of-hormuz/",
+     "title": "Russian cargo ship possibly sank off Egypt’s coast, three sources say",
+     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/30/russian-cargo-ship-possibly-sank-off-egypt-s-coast-three-sources-say",
      "via": "",
-     "published": "2026-11-30T03:01+00:00",
+     "published": "2026-11-30T19:21+00:00",
      "summary": ""
     }
    ],
@@ -841,33 +795,33 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Euronews",
-    "Al Jazeera"
+    "Africanews",
+    "Deutsche Welle"
    ],
    "regions": [
-    "Europe",
-    "Middle East"
+    "Africa",
+    "Europe"
    ],
-   "latest": "2026-11-30T07:44+00:00",
-   "earliest": "2026-11-29T22:59+00:00",
+   "latest": "2026-11-30T19:46+00:00",
+   "earliest": "2026-11-30T15:07+00:00",
    "items": [
     {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "\"He deserves to lose\": Trump welcomes Sánchez's defeat in Spain",
-     "url": "https://www.euronews.com/video/2026/11/30/he-deserves-to-lose-trump-welcomes-sanchezs-defeat-in-spain",
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "French court upholds Sarkozy jail term over Libya financing",
+     "url": "http://www.africanews.com/2026/11/30/french-court-upholds-sarkozy-jail-term-over-libya-financing/",
      "via": "",
-     "published": "2026-11-30T07:44+00:00",
-     "summary": "US President Donald Trump welcomed the election setback for Spanish Prime Minister Pedro Sánchez, calling it \"great news\"."
+     "published": "2026-11-30T19:46+00:00",
+     "summary": "A French appeals court on Monday upheld former president Nicolas Sarkozy's conviction and five-year prison sentence for criminal conspiracy over seeking illegal financing from late Libyan leader Muammar Gaddafi for his 2007 election campaign"
     },
     {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
+     "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-11-29T22:59+00:00",
-     "summary": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez."
+     "published": "2026-11-30T15:07+00:00",
+     "summary": "Former President Nicolas Sarkozy has lost an appeal against a 2025 conviction. The case relates to the funding for his 2007 election campaign, some of which was illegally sought from Libya under Moammar Gadhafi."
     }
    ],
    "id": 13
@@ -876,33 +830,33 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Ecofin Agency",
-    "Hellenic Shipping News"
+    "BNamericas",
+    "Kyodo News"
    ],
    "regions": [
-    "Africa",
-    "Europe"
+    "East Asia",
+    "Latin America"
    ],
-   "latest": "2026-11-30T06:54+00:00",
-   "earliest": "2026-11-29T22:00+00:00",
+   "latest": "2026-11-30T19:33+00:00",
+   "earliest": "2026-11-30T00:53+00:00",
    "items": [
     {
-     "outlet": "Ecofin Agency",
-     "region": "Africa",
-     "title": "China Takes 56% of Africa's Iron Ore, but Europe and Asia Still Matter",
-     "url": "https://www.ecofinagency.com/news-industry/3011-61291-china-takes-56-of-africas-iron-ore-but-europe-and-asia-still-matter",
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Lo Aguirre - Peralillo Transmission System and Energy Storage System (BESS)",
+     "url": "https://www.bnamericas.com/en/project-profile/lo-aguirre---peralillo-transmission-system-and-energy-storage-system-bess",
      "via": "",
-     "published": "2026-11-30T06:54+00:00",
+     "published": "2026-11-30T19:33+00:00",
      "summary": ""
     },
     {
-     "outlet": "Hellenic Shipping News",
-     "region": "Europe",
-     "title": "Simandou iron ore heads to Europe for the first time",
-     "url": "https://www.hellenicshippingnews.com/simandou-iron-ore-heads-to-europe-for-the-first-time/",
+     "outlet": "Kyodo News",
+     "region": "East Asia",
+     "title": "StarCharge Connects 1 GW/4 GWh LFP Battery Energy Storage System (BESS) to Grid in Inner Mongolia",
+     "url": "https://english.kyodonews.net/articles/-/92971",
      "via": "",
-     "published": "2026-11-29T22:00+00:00",
-     "summary": "Every Simandou cargo in its first year went to China. Now Europe is on the map. Two cargoes totalling 255kt are heading for Dunkerque and Gijón, home to two ArcelorMittal steelworks. Market sources say a third European shipment is being booked. The timing lines up neatly with ArcelorMittal’s cut to its 2026 Liberia shipment guidance, ..."
+     "published": "2026-11-30T00:53+00:00",
+     "summary": ""
     }
    ],
    "id": 14
@@ -911,33 +865,33 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Livemint / Economic Times",
-    "Al Jazeera"
+    "Ecofin Agency",
+    "MEED"
    ],
    "regions": [
-    "Middle East",
-    "South Asia"
+    "Africa",
+    "Middle East"
    ],
-   "latest": "2026-11-30T04:21+00:00",
-   "earliest": "2026-11-29T23:19+00:00",
+   "latest": "2026-11-30T18:29+00:00",
+   "earliest": "2026-11-30T13:53+00:00",
    "items": [
     {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Spain elections results: Pedro Sanchez's govt suffers blow as conservative, far-right secures victory; Trump reacts",
-     "url": "https://www.livemint.com/news/world/spain-elections-results-pedro-sanchezs-govt-suffers-blow-as-conservative-far-right-secures-victory-trump-reacts-11796011844828.html",
+     "outlet": "Ecofin Agency",
+     "region": "Africa",
+     "title": "OPEC+ Delays 2027 Output Decision Over Capacity Review",
+     "url": "https://www.ecofinagency.com/news-industry/3011-61324-opec-delays-2027-output-decision-over-capacity-review",
      "via": "",
-     "published": "2026-11-30T04:21+00:00",
-     "summary": "Spain's snap election has dealt a major blow to Pedro Sánchez's Socialists, with the conservative PP and far-right Vox securing a combined majority. As Sánchez concedes defeat, world leaders react to the result and the prospect of a new coalition government."
+     "published": "2026-11-30T18:29+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Al Jazeera",
+     "outlet": "MEED",
      "region": "Middle East",
-     "title": "Spain’s conservative People’s Party celebrates election victory",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+     "title": "Opec+ falls short of reaching deal on 2027 output quotas",
+     "url": "https://www.meed.com/opec-falls-short-of-reaching-deal-on-2027-output-quotas",
      "via": "",
-     "published": "2026-11-29T23:19+00:00",
-     "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory."
+     "published": "2026-11-30T13:53+00:00",
+     "summary": ""
     }
    ],
    "id": 15
@@ -946,33 +900,33 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Nikkei Asia",
-    "Reuters"
+    "Al Jazeera",
+    "Euronews"
    ],
    "regions": [
-    "East Asia",
-    "Europe"
+    "Europe",
+    "Middle East"
    ],
-   "latest": "2026-11-30T02:30+00:00",
-   "earliest": "2026-11-30T01:38+00:00",
+   "latest": "2026-11-30T18:19+00:00",
+   "earliest": "2026-11-30T11:50+00:00",
    "items": [
     {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "China's factory sector stays in reverse, contracts for 4th time in 5 months",
-     "url": "https://asia.nikkei.com/economy/china-s-factory-sector-stays-in-reverse-contracts-for-4th-time-in-5-months",
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+     "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
      "via": "",
-     "published": "2026-11-30T02:30+00:00",
-     "summary": ""
+     "published": "2026-11-30T18:19+00:00",
+     "summary": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel."
     },
     {
-     "outlet": "Reuters",
+     "outlet": "Euronews",
      "region": "Europe",
-     "title": "China's factory sector stays in reverse, contracts for fourth time in five months",
-     "url": "https://www.reuters.com/markets/asia/chinas-factory-activity-remains-contraction-november-2026-11-30/",
+     "title": "French MEP Rima Hassan handed six month suspended sentence for glorifying terrorism",
+     "url": "https://www.euronews.com/2026/11/30/french-mep-rima-hassan-handed-six-month-suspended-sentence-for-glorifying-terrorism",
      "via": "",
-     "published": "2026-11-30T01:38+00:00",
-     "summary": ""
+     "published": "2026-11-30T11:50+00:00",
+     "summary": "Hassan's trial related to a deleted X post, which featured a photograph and statement attributed to Kōzō Okamoto, the sole surviving member of a terrorist attack that killed 26 people at Tel Aviv airport in 1972."
     }
    ],
    "id": 16
@@ -981,33 +935,33 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Straits Times",
-    "Bloomberg"
+    "gCaptain",
+    "Seatrade Maritime"
    ],
    "regions": [
-    "North America",
-    "Southeast Asia"
+    "Europe",
+    "North America"
    ],
-   "latest": "2026-11-30T02:16+00:00",
-   "earliest": "2026-11-29T23:59+00:00",
+   "latest": "2026-11-30T16:42+00:00",
+   "earliest": "2026-11-30T08:00+00:00",
    "items": [
     {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Japan’s October factory output unexpectedly dips after inventory build-up",
-     "url": "https://www.straitstimes.com/business/japans-october-factory-output-unexpectedly-dips-after-inventory-buildup",
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
+     "url": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/",
      "via": "",
-     "published": "2026-11-30T02:16+00:00",
-     "summary": "Economists had expected a 2.1% increase; output slipped 1.1% from a year earlier."
+     "published": "2026-11-30T16:42+00:00",
+     "summary": "U.S. forces destroyed an Iranian unmanned surface vessel attempting to lay naval mines in the Strait of Hormuz on Sunday, offering fresh evidence that Tehran continues to actively seek to..."
     },
     {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Japan’s Factory Output Unexpectedly Dips After Inventory Buildup",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-29/japan-s-factory-output-unexpectedly-falls-in-october",
+     "outlet": "Seatrade Maritime",
+     "region": "Europe",
+     "title": "US forces strike Iranian uncrewed vessel laying mines in Hormuz",
+     "url": "https://www.seatrade-maritime.com/security/us-forces-strike-iranian-uncrewed-vessel-laying-mines-in-hormuz",
      "via": "",
-     "published": "2026-11-29T23:59+00:00",
-     "summary": "Japan’s factory production unexpectedly fell following a build up in inventory in the previous month, and a decline in the output of volatile items."
+     "published": "2026-11-30T08:00+00:00",
+     "summary": "Iran using sea drones to attempt to lay mines in the Strait of Hormuz says US Central Command"
     }
    ],
    "id": 17
@@ -1016,32 +970,32 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Times of Israel"
+    "Africanews",
+    "Reuters"
    ],
    "regions": [
-    "Europe",
-    "Middle East"
+    "Africa",
+    "Europe"
    ],
-   "latest": "2026-11-29T19:00+00:00",
-   "earliest": "2026-11-29T11:02+00:00",
+   "latest": "2026-11-30T16:09+00:00",
+   "earliest": "2026-11-30T06:45+00:00",
    "items": [
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Nigeria's Dangote says $2 billion raised in Africa's biggest IPO",
+     "url": "http://www.africanews.com/2026/11/30/nigerias-dangote-says-2-billion-raised-in-africas-biggest-ipo/",
+     "via": "",
+     "published": "2026-11-30T16:09+00:00",
+     "summary": "A massive Nigerian oil refinery owned by Africa's richest man, Aliko Dangote, said Monday that it had raised $2 billion in the continent's biggest initial public share offering"
+    },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
-     "url": "https://www.reuters.com/world/middle-east/yemen-war-can-end-tomorrow-if-houthis-come-table-saudi-led-coalition-official-2026-11-29/",
+     "title": "Nigeria's Dangote oil refinery raises $2 billion in Africa's biggest IPO",
+     "url": "https://www.reuters.com/business/energy/nigerias-dangote-oil-refinery-says-ipo-gets-272-subscription-rate-2026-11-30/",
      "via": "",
-     "published": "2026-11-29T19:00+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Saudi coalition official: Yemen war can end ‘tomorrow’ if Houthis come to the table",
-     "url": "https://www.timesofisrael.com/liveblog_entry/saudi-coalition-official-yemen-war-can-end-tomorrow-if-houthis-come-to-the-table/",
-     "via": "",
-     "published": "2026-11-29T11:02+00:00",
+     "published": "2026-11-30T06:45+00:00",
      "summary": ""
     }
    ],
@@ -1051,32 +1005,32 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "gCaptain",
-    "Times of Israel"
+    "Africanews",
+    "Associated Press"
    ],
    "regions": [
-    "Middle East",
+    "Africa",
     "North America"
    ],
-   "latest": "2026-11-29T15:08+00:00",
-   "earliest": "2026-11-28T09:45+00:00",
+   "latest": "2026-11-30T15:31+00:00",
+   "earliest": "2026-11-29T06:18+00:00",
    "items": [
     {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’",
-     "url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/",
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Five baobab trees saved from export replanted in nature reserve",
+     "url": "http://www.africanews.com/2026/11/30/five-baobab-trees-saved-from-export-replanted-in-nature-reserve/",
      "via": "",
-     "published": "2026-11-29T15:08+00:00",
-     "summary": "By Eman Abouhassira and Ahmed Tolba Nov 29 (Reuters) – Yemen’s Iran-aligned Houthis threatened on Sunday to strike Saudi Arabia’s Red Sea ports, including Jeddah, in retaliation for what they said was a..."
+     "published": "2026-11-30T15:31+00:00",
+     "summary": "Five Baobab trees dug up for export before being intercepted at the border have gone to a new home. The trees were saved by Baobab Foundation that supports the conservation of baobab trees and the lives of the communities who live among them."
     },
     {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Houthis report airstrikes in Yemen’s Sanaa, Red Sea port city Mokha",
-     "url": "https://www.timesofisrael.com/liveblog_entry/houthis-report-airstrikes-in-yemens-sanaa-red-sea-port-city-mokha/",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "South Africa makes a last-ditch effort to save centuries-old baobab trees dug up for export",
+     "url": "https://apnews.com/article/south-africa-conservation-environment-baobab-03354a984377ffa91e6c2bab78bd6e72",
      "via": "",
-     "published": "2026-11-28T09:45+00:00",
+     "published": "2026-11-29T06:18+00:00",
      "summary": ""
     }
    ],
@@ -1086,32 +1040,32 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
+    "Axios",
     "Al Arabiya"
    ],
    "regions": [
-    "Europe",
-    "Middle East"
+    "Middle East",
+    "North America"
    ],
-   "latest": "2026-11-28T19:34+00:00",
-   "earliest": "2026-11-28T17:34+00:00",
+   "latest": "2026-11-30T11:58+00:00",
+   "earliest": "2026-11-30T11:28+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
-     "url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/",
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
+     "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government",
      "via": "",
-     "published": "2026-11-28T19:34+00:00",
-     "summary": ""
+     "published": "2026-11-30T11:58+00:00",
+     "summary": "President Trump told Axios on Sunday evening that he doesn't think Israel should launch new strikes against Iran until it has a stable government with a clear mandate — a potential blow to Benjamin Netanyahu's last-gasp bid to hold on to power. Why it matters: The Israeli prime minister, who is heading a caretaker government and could be ousted within days, has been pressing again in recent days t"
     },
     {
      "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "Iran rial falls to near three million to US dollar as sanctions, blockade weigh",
-     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/28/iran-rial-falls-to-near-three-million-to-us-dollar-as-sanctions-blockade-weigh",
+     "title": "Eisenkot’s party endorses Trump’s call on Israel to hold off Iran strike until govt formed",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/11/30/eisenkot-s-party-endorses-trump-s-call-on-israel-to-hold-off-iran-strike-until-govt-formed",
      "via": "",
-     "published": "2026-11-28T17:34+00:00",
+     "published": "2026-11-30T11:28+00:00",
      "summary": ""
     }
    ],
@@ -1121,32 +1075,32 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "gCaptain",
-    "Al Arabiya"
+    "MINING.COM",
+    "Mining Weekly"
    ],
    "regions": [
-    "Middle East",
+    "Africa",
     "North America"
    ],
-   "latest": "2026-11-28T15:12+00:00",
-   "earliest": "2026-11-28T08:07+00:00",
+   "latest": "2026-11-30T09:55+00:00",
+   "earliest": "2026-11-30T08:22+00:00",
    "items": [
     {
-     "outlet": "gCaptain",
+     "outlet": "MINING.COM",
      "region": "North America",
-     "title": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
-     "url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/",
+     "title": "Gunnison, Guardian to jointly target US defence supply chains",
+     "url": "https://www.mining.com/gunnison-guardian-to-jointly-target-us-defence-supply-chains/",
      "via": "",
-     "published": "2026-11-28T15:12+00:00",
-     "summary": "Nov 28 (Reuters) – Armed individuals who boarded and took over a cargo ship off Yemen vacated the vessel and its crew are safe, a UK maritime monitoring agency said on Saturday. ..."
+     "published": "2026-11-30T09:55+00:00",
+     "summary": "Arizona copper and Nevada tungsten could become specialty feedstocks for 3D printing as Washington prioritizes US supply."
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Armed group boards cargo ship off Yemen and takes control, UKMTO says",
-     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/28/armed-group-boards-cargo-ship-off-yemen-and-takes-control-ukmto-says",
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Gunnison, Guardian to test copper-tungsten alloys for 3D printing",
+     "url": "https://www.miningweekly.com/article/gunnison-guardian-to-test-copper-tungsten-alloys-for-3d-printing-2026-11-30",
      "via": "",
-     "published": "2026-11-28T08:07+00:00",
+     "published": "2026-11-30T08:22+00:00",
      "summary": ""
     }
    ],
@@ -1156,33 +1110,33 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Al Arabiya",
-    "Africanews"
+    "Deutsche Welle",
+    "Nikkei Asia"
    ],
    "regions": [
-    "Africa",
-    "Middle East"
+    "East Asia",
+    "Europe"
    ],
-   "latest": "2026-11-27T13:31+00:00",
-   "earliest": "2026-11-27T13:21+00:00",
+   "latest": "2026-11-30T08:47+00:00",
+   "earliest": "2026-11-29T23:11+00:00",
    "items": [
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Iran denies Kuwait drone attack that killed two people",
-     "url": "https://english.alarabiya.net/webtv/programs/w-news/2026/11/27/iran-denies-kuwait-drone-attack-that-killed-two-people",
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Former Philippine President Duterte pleads not guilty at his ICC trial over killings during his war on drugs",
+     "url": "https://www.dw.com/en/former-philippine-president-duterte-pleads-not-guilty-at-his-icc-trial-over-killings-during-his-war-on-drugs/a-80094935?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-11-27T13:31+00:00",
-     "summary": ""
+     "published": "2026-11-30T08:47+00:00",
+     "summary": "Victims' families sought justice over a crackdown that killed thousands in the Philippines. While prosecutors accuse Rodrigo Duterte of crimes against humanity, his lawyers dispute the case and his fitness for trial."
     },
     {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Iran denies involvement in Kuwait strike that killed two Italians",
-     "url": "http://www.africanews.com/2026/11/27/iran-denies-involvement-in-kuwait-strike-that-killed-two-italians/",
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Rodrigo Duterte's trial to begin at ICC over drug war killings",
+     "url": "https://asia.nikkei.com/politics/rodrigo-duterte-s-trial-to-begin-at-icc-over-drug-war-killings",
      "via": "",
-     "published": "2026-11-27T13:21+00:00",
-     "summary": "Iran’s foreign minister has denied his country was responsible for the deaths of two Italians nationals killed in a strike on Kuwait."
+     "published": "2026-11-29T23:11+00:00",
+     "summary": ""
     }
    ],
    "id": 22
@@ -1191,32 +1145,33 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Seatrade Maritime",
-    "Hellenic Shipping News"
+    "ABC News (Australia)",
+    "The Straits Times"
    ],
    "regions": [
-    "Europe"
+    "Oceania",
+    "Southeast Asia"
    ],
-   "latest": "2026-11-30T07:02+00:00",
-   "earliest": "2026-11-29T22:00+00:00",
+   "latest": "2026-11-30T06:34+00:00",
+   "earliest": "2026-11-30T06:27+00:00",
    "items": [
     {
-     "outlet": "Seatrade Maritime",
-     "region": "Europe",
-     "title": "Guangzhou Port and APM Terminals launch Nansha joint venture",
-     "url": "https://www.seatrade-maritime.com/ports-logistics/guangzhou-port-and-apm-terminals-launch-nansha-joint-venture",
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Why WA Labor should pay attention to Victoria's election wipeout",
+     "url": "https://www.abc.net.au/news/2026-11-30/listening-to-people-will-be-main-theme-for-wa-labor-in-2029/107442648",
      "via": "",
-     "published": "2026-11-30T07:02+00:00",
-     "summary": "New partnership to boost Nansha’s role as a Greater Bay Area shipping and logistics hub"
+     "published": "2026-11-30T06:34+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Hellenic Shipping News",
-     "region": "Europe",
-     "title": "APM Terminals to enter joint venture in Nansha International General Terminal",
-     "url": "https://www.hellenicshippingnews.com/apm-terminals-to-enter-joint-venture-in-nansha-international-general-terminal/",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "In Australia, a state Labor wipeout sounds the alarm for federal election",
+     "url": "https://www.straitstimes.com/asia/australianz/in-australia-a-state-labor-wipeout-sounds-the-alarm-for-federal-election",
      "via": "",
-     "published": "2026-11-29T22:00+00:00",
-     "summary": "Guangzhou Port Group and A. P. Moller – Maersk Group have reached a joint venture agreement for the Nansha International General Terminal project in Guangzhou, China. Under the agreement, APM Terminals plans to acquire a 40% stake in Guangzhou Nansha International General Terminal Co., Ltd. The partners will jointly invest in, develop and operate the ..."
+     "published": "2026-11-30T06:27+00:00",
+     "summary": "Newly sworn-in leader Jess Wilson said voters were no longer loyal to political parties."
     }
    ],
    "id": 23
@@ -1225,35 +1180,172 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Euronews"
+    "Times of Israel",
+    "Associated Press"
    ],
    "regions": [
-    "Europe"
+    "Middle East",
+    "North America"
    ],
-   "latest": "2026-11-29T17:13+00:00",
-   "earliest": "2026-11-29T15:34+00:00",
+   "latest": "2026-11-28T18:40+00:00",
+   "earliest": "2026-11-28T16:42+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election",
-     "url": "https://www.reuters.com/world/europe/spanish-voter-turnout-68-6-pm-higher-than-2023-election-2026-11-29/",
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "In reported first, Somali pirates hijack UAE ship from Yemen, security officials say",
+     "url": "https://www.timesofisrael.com/in-reported-first-somali-pirates-hijack-uae-ship-from-yemen-security-officials-say/",
      "via": "",
-     "published": "2026-11-29T17:13+00:00",
+     "published": "2026-11-28T18:40+00:00",
      "summary": ""
     },
     {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Spain's election sees voter turnout surge to 68%, up 15 percentage points from 2023",
-     "url": "https://www.euronews.com/2026/11/29/spanish-election-turnout-hits-4574-by-2-pm-highest-on-record-at-this-hour",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Armed men hijack UAE-owned cargo ship off Somali coast heightening diplomatic tensions",
+     "url": "https://apnews.com/article/somalia-piracy-uae-19eb404b1863bb84773a81a64eb307d1",
      "via": "",
-     "published": "2026-11-29T15:34+00:00",
-     "summary": "Record turnout expected in pivotal Spanish elections amid deep political polarisation."
+     "published": "2026-11-28T16:42+00:00",
+     "summary": ""
     }
    ],
    "id": 24
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "MercoPress",
+    "Rio Times"
+   ],
+   "regions": [
+    "Latin America"
+   ],
+   "latest": "2026-12-01T04:06+00:00",
+   "earliest": "2026-12-01T02:55+00:00",
+   "items": [
+    {
+     "outlet": "MercoPress",
+     "region": "Latin America",
+     "title": "Argentina says Falklands government aircraft violated its airspace on Punta Arenas flight",
+     "url": "https://en.mercopress.com/2026/12/01/argentina-says-falklands-government-aircraft-violated-its-airspace-on-punta-arenas-flight?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "via": "",
+     "published": "2026-12-01T04:06+00:00",
+     "summary": "The Argentine government has said a flight between the Chilean city of Punta Arenas and the Falklands violated its airspace by operating without an accepted flight plan or authorisation and without communicating with Argentine air traffic control, and announced sanctions and a criminal complaint. The aircraft's registration, VP-FTS, matches that of the new aircraft the islands' government air serv"
+    },
+    {
+     "outlet": "Rio Times",
+     "region": "Latin America",
+     "title": "Argentina Says Falklands Flight Broke Rules",
+     "url": "https://www.riotimesonline.com/argentina-falklands-flight-punta-arenas-complaint/",
+     "via": "",
+     "published": "2026-12-01T02:55+00:00",
+     "summary": "Argentina says an aircraft flew from Punta Arenas to the Falklands without notice and beyond radar contact. It promises sanctions and a criminal complaint. The post Argentina Says Falklands Flight Broke Rules appeared first on The Rio Times ."
+    }
+   ],
+   "id": 25
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Livemint / Economic Times",
+    "The Hindu"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-01T01:01+00:00",
+   "earliest": "2026-11-30T16:25+00:00",
+   "items": [
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Record FPI inflows fuel November rally as Sensex, Nifty post best gains since 2020",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sensex-nifty-log-best-monthly-gains-since-april-2020-as-fpis-return/articleshow/136310705.cms",
+     "via": "",
+     "published": "2026-12-01T01:01+00:00",
+     "summary": "In November, Indian equities saw a significant recovery as major indices surged notably. Sensex and Nifty recorded gains of 14.2% and 13.4%, respectively, marking their best performances since April 2020. In contrast, domestic mid and small-cap indices also performed well, gaining 9.5% and 7%. Foreign Portfolio Investors (FPIs) invested a record Rs 1.58 lakh crore during this period."
+    },
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Nifty reclaims 26,000, erases 2026 losses as record FPI inflows fuel November rally",
+     "url": "https://www.thehindu.com/business/nifty-reclaims-26000-erases-2026-losses-as-record-fpi-inflows-fuel-november-rally/article71761198.ece",
+     "via": "",
+     "published": "2026-11-30T16:25+00:00",
+     "summary": "The rally was broad-based, with all sectoral indices except Media ending in the green."
+    }
+   ],
+   "id": 26
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Times of Israel",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East"
+   ],
+   "latest": "2026-11-30T19:50+00:00",
+   "earliest": "2026-11-29T06:24+00:00",
+   "items": [
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Iran reportedly used Elon Musk’s Starlink system in attacks on US forces",
+     "url": "https://www.timesofisrael.com/iran-reportedly-used-elon-musks-starlink-system-in-attacks-on-us-forces/",
+     "via": "",
+     "published": "2026-11-30T19:50+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Iran used Starlink in attacks on US forces: Report",
+     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/29/iran-used-starlink-in-attacks-on-us-forces-report",
+     "via": "",
+     "published": "2026-11-29T06:24+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 27
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Business Standard",
+    "The Hindu"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-11-30T09:39+00:00",
+   "earliest": "2026-11-29T18:46+00:00",
+   "items": [
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Retail traders chase leveraged bets on APL Apollo, Tata Steel amid selloff",
+     "url": "https://www.business-standard.com/markets/news/retail-traders-chase-leveraged-bets-on-apl-apollo-tata-steel-amid-selloff-126113000623_1.html",
+     "via": "",
+     "published": "2026-11-30T09:39+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Tata Steel Board to weigh feedback on APL Apollo offer",
+     "url": "https://www.thehindu.com/business/Industry/tata-steel-board-to-weigh-feedback-on-apl-apollo-offer/article71758641.ece",
+     "via": "",
+     "published": "2026-11-29T18:46+00:00",
+     "summary": "The purchase triggers ​a mandatory open offer for up to an additional 26% holding, ⁠allowing public shareholders to sell their stakes to Tata Steel"
+    }
+   ],
+   "id": 28
   },
   {
    "independent_outlets": 2,
@@ -1287,75 +1379,7 @@
      "summary": ""
     }
    ],
-   "id": 25
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Deutsche Welle",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "latest": "2026-11-29T09:32+00:00",
-   "earliest": "2026-11-29T06:01+00:00",
-   "items": [
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Neutral Switzerland narrowly votes to ease weapons export rules",
-     "url": "https://www.dw.com/en/neutral-switzerland-narrowly-votes-to-ease-weapons-export-rules/a-80089598?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-11-29T09:32+00:00",
-     "summary": "Amendments to weapons export legislation passed by 54% in a referendum, seen as a test of Switzerland's tradition of neutrality. Critics fear the possibility of Swiss-made weapons being sent to conflict zones."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Neutral Switzerland votes to ease weapons exports",
-     "url": "https://www.reuters.com/business/aerospace-defense/swiss-vote-easing-weapons-exports-test-neutrality-2026-11-29/",
-     "via": "",
-     "published": "2026-11-29T06:01+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 26
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "gCaptain",
-    "Associated Press"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "latest": "2026-11-29T01:16+00:00",
-   "earliest": "2026-11-27T21:26+00:00",
-   "items": [
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
-     "url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/",
-     "via": "",
-     "published": "2026-11-29T01:16+00:00",
-     "summary": "DUBAI, Nov 28 (Reuters) – The US military said on Friday it disabled a commercial ship that attempted to run the US blockade of Iran, while an adviser to Iran’s supreme leader said Tehran would keep..."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "US military says it has disabled another ship trying to breach its blockade, and other Mideast news",
-     "url": "https://apnews.com/article/saudi-iran-yemen-israel-november-27-2026-dbb2c950f5cd991a52f3a065b6325535",
-     "via": "",
-     "published": "2026-11-27T21:26+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 27
+   "id": 29
   },
   {
    "independent_outlets": 2,
@@ -1383,115 +1407,13 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "US military repelled drones at UK airbase this month: Report",
-     "url": "https://english.alarabiya.net/News/world/2026/11/28/us-military-repelled-drones-at-uk-airbase-this-month-report",
+     "url": "https://english.alarabiya.net/amp/News/world/2026/11/28/us-military-repelled-drones-at-uk-airbase-this-month-report",
      "via": "",
      "published": "2026-11-28T07:26+00:00",
      "summary": ""
     }
    ],
-   "id": 28
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Deutsche Welle"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "latest": "2026-11-27T19:28+00:00",
-   "earliest": "2026-11-27T14:20+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs",
-     "url": "https://www.reuters.com/business/aerospace-defense/norse-atlantic-says-lessors-terminate-aircraft-agreements-2026-11-27/",
-     "via": "",
-     "published": "2026-11-27T19:28+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
-     "url": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-11-27T14:20+00:00",
-     "summary": "The low-cost airline was only founded a few years ago and had been struggling to turn a profit. The spike in aviation fuel prices caused by the war in Iran has now driven Norway's Norse Atlantic into bankruptcy."
-    }
-   ],
-   "id": 29
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "gCaptain",
-    "MINING.COM"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "latest": "2026-11-27T15:32+00:00",
-   "earliest": "2026-11-27T11:03+00:00",
-   "items": [
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Rio Tinto Ships First Ore From Giant Simandou Mine to Europe",
-     "url": "https://gcaptain.com/rio-tinto-ships-first-ore-from-giant-simandou-mine-to-europe/",
-     "via": "",
-     "published": "2026-11-27T15:32+00:00",
-     "summary": "Guinea’s giant Simandou iron ore project, which began stepping up production this year, has exported its first cargo to a European customer, according to Kpler."
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Rio Tinto ships first Simandou iron ore cargo to Europe",
-     "url": "https://www.mining.com/rio-tinto-ships-first-simandou-iron-ore-cargo-to-europe/",
-     "via": "",
-     "published": "2026-11-27T11:03+00:00",
-     "summary": "A ship with 79,081 tonnes of iron ore fines left Simandou and will arrive in Dunkirk, France, in early December."
-    }
-   ],
    "id": 30
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-11-27T14:32+00:00",
-   "earliest": "2026-11-27T11:40+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Son of Hamas chief survives Israeli strike, Hamas says",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/11/27/son-of-hamas-chief-survives-israeli-strike-hamas-says",
-     "via": "",
-     "published": "2026-11-27T14:32+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Hamas chief’s son said to survive Israeli strike targeting his family in Gaza City",
-     "url": "https://www.timesofisrael.com/idf-four-oct-7-perpetrators-among-10-terror-operatives-killed-in-gaza-strikes/",
-     "via": "",
-     "published": "2026-11-27T11:40+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 31
   }
  ]
 }
