@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-01T09:05:30+00:00",
+ "fetched_at": "2026-12-01T09:35:59+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 44,
- "items_read": 642,
+ "outlets_read": 43,
+ "items_read": 624,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 8,
+   "items": 7,
    "errors": []
   },
   "The Africa Report": {
@@ -17,12 +17,12 @@
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 22,
+   "items": 12,
    "errors": []
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 24,
+   "items": 25,
    "errors": []
   },
   "Caixin Global": {
@@ -42,7 +42,7 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 44,
+   "items": 48,
    "errors": []
   },
   "Nikkei Asia": {
@@ -67,7 +67,7 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 34,
+   "items": 38,
    "errors": []
   },
   "Financial Times": {
@@ -82,7 +82,7 @@
   },
   "Euronews": {
    "region": "Europe",
-   "items": 17,
+   "items": 19,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -102,13 +102,15 @@
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 30,
+   "items": 31,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 30,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Atimesofisrael.com%20when%3A3d&hl=en-: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Amwaj.media": {
    "region": "Middle East",
@@ -117,7 +119,7 @@
   },
   "MEED": {
    "region": "Middle East",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "Associated Press": {
@@ -154,12 +156,12 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 26,
+   "items": 25,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 6,
+   "items": 5,
    "errors": []
   },
   "Mining.com.au": {
@@ -189,7 +191,7 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 22,
+   "items": 24,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -211,7 +213,7 @@
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "VnExpress International": {
@@ -231,7 +233,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 2,
+   "items": 5,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,56 +244,62 @@
  },
  "clusters": [
   {
-   "independent_outlets": 4,
-   "same_headline_groups": [],
+   "independent_outlets": 3,
+   "same_headline_groups": [
+    [
+     "The Straits Times",
+     "Nikkei Asia"
+    ]
+   ],
    "outlets": [
-    "gCaptain",
-    "Seatrade Maritime",
-    "Al Arabiya",
-    "Times of Israel"
+    "Bloomberg",
+    "The Straits Times",
+    "Nikkei Asia",
+    "Reuters"
    ],
    "regions": [
+    "East Asia",
     "Europe",
-    "Middle East",
-    "North America"
+    "North America",
+    "Southeast Asia"
    ],
-   "latest": "2026-11-30T16:42+00:00",
-   "earliest": "2026-11-30T02:59+00:00",
+   "latest": "2026-12-01T07:45+00:00",
+   "earliest": "2026-11-30T01:26+00:00",
    "items": [
     {
-     "outlet": "gCaptain",
+     "outlet": "Bloomberg",
      "region": "North America",
-     "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
-     "url": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/",
+     "title": "BOJ Officials Are Said to See High Chance of December Hike",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/boj-officials-are-said-to-see-high-chance-of-december-rate-hike",
      "via": "",
-     "published": "2026-11-30T16:42+00:00",
-     "summary": "U.S. forces destroyed an Iranian unmanned surface vessel attempting to lay naval mines in the Strait of Hormuz on Sunday, offering fresh evidence that Tehran continues to actively seek to..."
+     "published": "2026-12-01T07:45+00:00",
+     "summary": "Bank of Japan officials see a high probability of the board increasing the benchmark rate when it gathers later this month, as authorities aim to keep inflation from overshooting the central bank’s 2% price target, according to people familiar with the matter."
     },
     {
-     "outlet": "Seatrade Maritime",
-     "region": "Europe",
-     "title": "US forces strike Iranian uncrewed vessel laying mines in Hormuz",
-     "url": "https://www.seatrade-maritime.com/security/us-forces-strike-iranian-uncrewed-vessel-laying-mines-in-hormuz",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Bank of Japan chief signals strong chance of December rate hike",
+     "url": "https://www.straitstimes.com/business/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
      "via": "",
-     "published": "2026-11-30T08:00+00:00",
-     "summary": "Iran using sea drones to attempt to lay mines in the Strait of Hormuz says US Central Command"
+     "published": "2026-11-30T03:55+00:00",
+     "summary": "The central bank must focus on keeping inflation from overshooting the 2% level, said Kazuo Ueda."
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "US says struck Iranian vessel laying sea mines in Strait of Hormuz",
-     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/30/us-says-struck-iranian-vessel-laying-sea-mines-in-strait-of-hormuz",
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Bank of Japan chief signals strong chance of December rate hike",
+     "url": "https://asia.nikkei.com/economy/bank-of-japan/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
      "via": "",
-     "published": "2026-11-30T07:45+00:00",
+     "published": "2026-11-30T03:20+00:00",
      "summary": ""
     },
     {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "US forces strike Iranian drone attempting to drop sea mines in Strait of Hormuz",
-     "url": "https://www.timesofisrael.com/liveblog_entry/us-forces-strike-iranian-drone-attempting-to-drop-sea-mines-in-strait-of-hormuz/",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "BOJ chief signals strong chance of December rate hike",
+     "url": "https://www.reuters.com/markets/us/boj-will-make-appropriate-rate-decision-including-next-meeting-ueda-says-2026-11-30/",
      "via": "",
-     "published": "2026-11-30T02:59+00:00",
+     "published": "2026-11-30T01:26+00:00",
      "summary": ""
     }
    ],
@@ -301,43 +309,43 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Livemint / Economic Times",
-    "DigiTimes",
+    "Africanews",
+    "Al Arabiya",
     "Reuters"
    ],
    "regions": [
-    "East Asia",
+    "Africa",
     "Europe",
-    "South Asia"
+    "Middle East"
    ],
-   "latest": "2026-12-01T04:43+00:00",
-   "earliest": "2026-11-30T22:32+00:00",
+   "latest": "2026-12-01T08:39+00:00",
+   "earliest": "2026-11-28T23:30+00:00",
    "items": [
     {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "MTAR Technologies shares jump 19% on reports of SpaceX-Bloom Energy deal for AI data center",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/mtar-technologies-shares-jump-19-on-reports-of-spacex-bloom-energy-deal-for-ai-data-center/articleshow/136314117.cms",
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Iran calls seized Starlink equipment 'legitimate spoils' of war",
+     "url": "http://www.africanews.com/2026/12/01/iran-calls-seized-starlink-equipment-legitimate-spoils-of-war/",
      "via": "",
-     "published": "2026-12-01T04:43+00:00",
-     "summary": "MTAR Technologies shares surged over 19% following reports that SpaceX plans to deploy Bloom Energy fuel cells to power a 4.3 GW AI data centre in Texas. The development boosted investor interest in MTAR, a strategic Bloom Energy supplier, highlighting potential opportunities from growing AI infrastructure investments."
+     "published": "2026-12-01T08:39+00:00",
+     "summary": "Tehran did not confirm or deny reports in US media that it has used the internet service in drone operations against US bases in the region."
     },
     {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "SpaceX plans 4.3GW of Bloom Energy fuel cells for US$24 billion Starbase compute site",
-     "url": "https://www.digitimes.com/news/a20261201VL207/spacex-fuel-texas-data-center-bloomberg.html",
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "SpaceX says WaPo report on Iran using Starlink to attack US is false",
+     "url": "https://english.alarabiya.net/News/world/2026/11/29/spacex-says-wapo-report-on-iran-using-starlink-to-attack-us-is-false",
      "via": "",
-     "published": "2026-12-01T03:59+00:00",
-     "summary": "SpaceX plans to power a US$24 billion supercompute facility at its Starbase hub in Texas with Bloom Energy fuel cells totaling about 4.3GW, according to an air quality permit request the company filed with the Texas Commission on Environmental Quality on November 13. Bloomberg obtained the filing through a public records request and reported it on November 30."
+     "published": "2026-11-29T17:27+00:00",
+     "summary": ""
     },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports",
-     "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/",
+     "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
+     "url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
      "via": "",
-     "published": "2026-11-30T22:32+00:00",
+     "published": "2026-11-28T23:30+00:00",
      "summary": ""
     }
    ],
@@ -372,8 +380,8 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "EXCLUSIVE: Iraq denies intention to suspend OPEC membership, dispute with Saudi Arabia",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTM1aFdnS3VUSk9pZGFlczNnbm9vM3hRTnJaTWF4R0pETlo4R1FuVUJhZjA3dFZhd1Y1UVliRzQ5ZnN6U3JLTXJXTFYtNmlfQXFkb2FmR05xckJfSEJWX0JJaFlFcFB6cjZmLTQ5S3BMT0dfMmFnYzN6VHA0OWJpclNsTnIzZERCbDNuZWtRTmp6TWFaR2ZpZ0xJcXd0YlRYa1VMRjdSOFhoMDVaSWdQVTFBOVdDSDRrS1VRb3E1RXIweTQ?oc=5",
-     "via": "Google News",
+     "url": "https://www.reuters.com/business/energy/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say-2026-11-30/",
+     "via": "",
      "published": "2026-11-30T23:06+00:00",
      "summary": ""
     },
@@ -391,60 +399,45 @@
   },
   {
    "independent_outlets": 3,
-   "same_headline_groups": [
-    [
-     "Al Arabiya",
-     "Reuters"
-    ]
-   ],
+   "same_headline_groups": [],
    "outlets": [
-    "DigiTimes",
-    "Al Arabiya",
-    "Times of Israel",
-    "Reuters"
+    "gCaptain",
+    "Seatrade Maritime",
+    "Al Arabiya"
    ],
    "regions": [
-    "East Asia",
     "Europe",
-    "Middle East"
+    "Middle East",
+    "North America"
    ],
-   "latest": "2026-12-01T01:29+00:00",
-   "earliest": "2026-11-30T17:01+00:00",
+   "latest": "2026-11-30T16:42+00:00",
+   "earliest": "2026-11-30T07:45+00:00",
    "items": [
     {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Nvidia, four partners to deploy more than 200,000 GPUs in Israel by 2030",
-     "url": "https://www.digitimes.com/news/a20261201VL203/nvidia-israel-2030-rubin-infrastructure.html",
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "U.S. Strike Reveals Iran Is Still Trying to Mine Strait of Hormuz",
+     "url": "https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/",
      "via": "",
-     "published": "2026-12-01T01:29+00:00",
-     "summary": "Nvidia said on November 30 that it is working with Crusoe, Highrise AI, Nebius, and SDS AI on an AI infrastructure buildout in Israel that will deploy more than 200,000 Nvidia GPUs across AI factories coming online in phases through 2030. The announcement was made at Nvidia's AI Ecosystem Reception in Tel Aviv."
+     "published": "2026-11-30T16:42+00:00",
+     "summary": "U.S. forces destroyed an Iranian unmanned surface vessel attempting to lay naval mines in the Strait of Hormuz on Sunday, offering fresh evidence that Tehran continues to actively seek to..."
+    },
+    {
+     "outlet": "Seatrade Maritime",
+     "region": "Europe",
+     "title": "US forces strike Iranian uncrewed vessel laying mines in Hormuz",
+     "url": "https://www.seatrade-maritime.com/security/us-forces-strike-iranian-uncrewed-vessel-laying-mines-in-hormuz",
+     "via": "",
+     "published": "2026-11-30T08:00+00:00",
+     "summary": "Iran using sea drones to attempt to lay mines in the Strait of Hormuz says US Central Command"
     },
     {
      "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030",
-     "url": "https://english.alarabiya.net/amp/business/2026/12/01/nvidia-says-more-than-200000-gpus-to-be-deployed-at-ai-sites-in-israel-by-2030",
-     "via": "",
-     "published": "2026-11-30T21:11+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Nvidia and partners to deploy over 200,000 AI chips at data centers in Israel by 2030",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTjZqaTNXV1ljd2pvLUlBNnFfRXcxdVI4Qm8wQ2xjbERsd0xaUDl0eHNzMjRmaDNyNzhNNmtjMG1KbFAyVkxXdnlMZ1k5RTF1TV9VT1h5QU5mcktmMF8xZXBVVlNXUnBfV0dHSlVpRlZLZHBPNjhIMkxmNXdfVlRXVVFlUHNiWU5iemZZV0ZnZ1dwOUl6Z3BxSHA5eWM0LTdkc0xpMnZQclhSNXR4dnNUbVJtNGpUd9IBuwFBVV95cUxPMFphWDBTZ3hTdTJ2ZHZBUnVzaE55QjFkM1RrazlsbHpSRVUyVFl1RnlYZTdsSzhLWkhLcjNRQWRiZ2wzeGNSMFVEQzFpcVlzN2tONHQ3RUlYdERHTHEtYUI2OHl1azFIZmxDMG9pV0JSVEZWQWt1bnExXzdUcG85UENScWR5UW94RE9iXzJuSF9meWhjUEduT0E0TXA1TGRuVnpFSXl6TVpkX3JJQW4wVkVma1RLRF9hMG40?oc=5",
+     "title": "US says struck Iranian vessel laying sea mines in Strait of Hormuz",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTnJJWlJuSkZRRkNmTndYZGMxS1RmNE9Hd0Z3TnpSMHZTRl9JcGNzVTRranZqZ3dKeW5EdTFWWTFoTG5kUVNtUWR3NEl6Z3Jnc3RiaTUtRlJ3Y1ZiaURLMUhra3VncklUd1dzdW1zYy1tNXV5dEtwX3BIM1Z6Ym9SemtsRzF0TGM4NjU0eF9VcDVUbERxQ2hHaWJ5QnltNHFZblU2NHhmbEJwenJ4cnVET0lDY0gxZ2pSc2JkeS1DbTNPaXlrUzRn0gHHAUFVX3lxTFBOcklaUm5KRlFGQ2ZOd1hkYzFLVGY0T0d3RndOelIwdlNGX0lwY3NVNGtqdmpnd0p5bkR1MVZZMWhMbmRRU21RZHc0SXpncmdzdGJpNS1GUndjVmJpREsxSGtrdWdySVR3V3N1bXNjLW01dXl0S3BfcEgzVnpib1J6a2xHMXRMYzg2NTR4X1VwNVRsRHFDaEdpYnlCeW00cVluVTY0eGZsQnB6cnhydURPSUNjSDFnalJzYmR5LUNtM09peWtTNGc?oc=5",
      "via": "Google News",
-     "published": "2026-11-30T19:03+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030",
-     "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
-     "via": "",
-     "published": "2026-11-30T17:01+00:00",
+     "published": "2026-11-30T07:45+00:00",
      "summary": ""
     }
    ],
@@ -500,91 +493,46 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Africanews",
-    "Times of Israel",
-    "Al Arabiya"
+    "Euronews",
+    "Associated Press",
+    "Axios"
    ],
    "regions": [
-    "Africa",
-    "Middle East"
+    "Europe",
+    "North America"
    ],
-   "latest": "2026-12-01T07:12+00:00",
-   "earliest": "2026-11-29T06:24+00:00",
+   "latest": "2026-12-01T09:21+00:00",
+   "earliest": "2026-11-30T10:15+00:00",
    "items": [
     {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Iran calls seized Starlink equipment 'legitimate spoils' of war",
-     "url": "http://www.africanews.com/2026/12/01/iran-calls-seized-starlink-equipment-legitimate-spoils-of-war/",
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Nvidia's Jensen Huang to face questions on Capitol Hill over national security risks",
+     "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-to-face-questions-on-capitol-hill-over-national-security-risks",
      "via": "",
-     "published": "2026-12-01T07:12+00:00",
-     "summary": "Tehran did not confirm or deny reports in US media that it has used the internet service in drone operations against US bases in the region."
+     "published": "2026-12-01T09:21+00:00",
+     "summary": "Nvidia's reinstated chief executive Jensen Huang is expected on Capitol Hill on Tuesday for the first of two appearances this week as lawmakers probe the potential national security risks of his affair with a woman US officials suspect was spying for China."
     },
     {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Iran reportedly used Elon Musk’s Starlink system in attacks on US forces",
-     "url": "https://www.timesofisrael.com/iran-reportedly-used-elon-musks-starlink-system-in-attacks-on-us-forces/",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Nvidia’s Jensen Huang to appear for questioning on Capitol Hill as probes begin",
+     "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
      "via": "",
-     "published": "2026-11-30T19:50+00:00",
+     "published": "2026-12-01T06:13+00:00",
      "summary": ""
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Iran used Starlink in attacks on US forces: Report",
-     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/11/29/iran-used-starlink-in-attacks-on-us-forces-report",
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Jensen Huang got his CEO job back. Now he has to survive Capitol Hill.",
+     "url": "https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill",
      "via": "",
-     "published": "2026-11-29T06:24+00:00",
-     "summary": ""
+     "published": "2026-11-30T10:15+00:00",
+     "summary": "Jensen Huang managed to bounce back as Nvidia's CEO, but his problems in Washington are just getting started. Why it matters: The embattled CEO and his company's top lawyer will face congressional scrutiny this week over how the hardware at the center of the AI race ended up in the hands of America's top geopolitical rival. Driving the news: Huang, after repeated requests, agreed to a closed-door,"
     }
    ],
    "id": 6
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Africanews",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Africa",
-    "Middle East"
-   ],
-   "latest": "2026-11-29T05:48+00:00",
-   "earliest": "2026-11-28T10:10+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Saudi-led coalition intercepts ballistic missile launched by Houthis toward Riyadh",
-     "url": "https://english.alarabiya.net/amp/News/saudi-arabia/2026/11/29/saudiled-coalition-intercepts-ballistic-missile-launched-by-houthis-toward-riyadh",
-     "via": "",
-     "published": "2026-11-29T05:48+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Saudi coalition shoots down Houthi cruise missile fired toward Riyadh",
-     "url": "http://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/",
-     "via": "",
-     "published": "2026-11-28T14:32+00:00",
-     "summary": "The news comes as Houthi-run media in Yemen said at least 15 people were injured in Saudi airstrikes on a residential area of Sanaa."
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Saudi Arabia says air defenses intercepted, destroyed Houthi cruise missile targeting Riyadh",
-     "url": "https://www.timesofisrael.com/liveblog_entry/saudi-arabia-says-air-defenses-intercepted-destroyed-houthi-cruise-missile-targeting-riyadh/",
-     "via": "",
-     "published": "2026-11-28T10:10+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 7
   },
   {
    "independent_outlets": 3,
@@ -628,93 +576,42 @@
      "summary": "The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away"
     }
    ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "The Straits Times",
-     "Nikkei Asia"
-    ]
-   ],
-   "outlets": [
-    "Bloomberg",
-    "The Straits Times",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia",
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-01T07:45+00:00",
-   "earliest": "2026-11-30T03:20+00:00",
-   "items": [
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "BOJ Officials Are Said to See High Chance of December Hike",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-01/boj-officials-are-said-to-see-high-chance-of-december-rate-hike",
-     "via": "",
-     "published": "2026-12-01T07:45+00:00",
-     "summary": "Bank of Japan officials see a high probability of the board increasing the benchmark rate when it gathers later this month, as authorities aim to keep inflation from overshooting the central bank’s 2% price target, according to people familiar with the matter."
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Bank of Japan chief signals strong chance of December rate hike",
-     "url": "https://www.straitstimes.com/business/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
-     "via": "",
-     "published": "2026-11-30T03:55+00:00",
-     "summary": "The central bank must focus on keeping inflation from overshooting the 2% level, said Kazuo Ueda."
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Bank of Japan chief signals strong chance of December rate hike",
-     "url": "https://asia.nikkei.com/economy/bank-of-japan/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
-     "via": "",
-     "published": "2026-11-30T03:20+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 9
+   "id": 7
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Straits Times",
-    "Reuters"
+    "Africanews",
+    "Deutsche Welle"
    ],
    "regions": [
-    "Europe",
-    "Southeast Asia"
+    "Africa",
+    "Europe"
    ],
-   "latest": "2026-12-01T08:50+00:00",
-   "earliest": "2026-12-01T08:30+00:00",
+   "latest": "2026-12-01T08:52+00:00",
+   "earliest": "2026-11-30T15:07+00:00",
    "items": [
     {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Megaspeed records reveal $17.2 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
-     "url": "https://www.straitstimes.com/business/megaspeed-records-reveal-us13-billion-in-nvidia-deals-with-alibaba-unit-inspur-linked-supplier",
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "French court upholds Sarkozy jail term over Libya financing",
+     "url": "http://www.africanews.com/2026/11/30/french-court-upholds-sarkozy-jail-term-over-libya-financing/",
      "via": "",
-     "published": "2026-12-01T08:50+00:00",
-     "summary": "Some of Megaspeed’s largest recorded transactions involve a Singapore subsidiary of Alibaba."
+     "published": "2026-12-01T08:52+00:00",
+     "summary": "A French appeals court on Monday upheld former president Nicolas Sarkozy's conviction and five-year prison sentence for criminal conspiracy over seeking illegal financing from late Libyan leader Muammar Gaddafi for his 2007 election campaign."
     },
     {
-     "outlet": "Reuters",
+     "outlet": "Deutsche Welle",
      "region": "Europe",
-     "title": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
-     "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+     "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
+     "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-12-01T08:30+00:00",
-     "summary": ""
+     "published": "2026-11-30T15:07+00:00",
+     "summary": "Former President Nicolas Sarkozy has lost an appeal against a 2025 conviction. The case relates to the funding for his 2007 election campaign, some of which was illegally sought from Libya under Moammar Gadhafi."
     }
    ],
-   "id": 10
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -749,42 +646,7 @@
      "summary": ""
     }
    ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-01T07:53+00:00",
-   "earliest": "2026-12-01T00:29+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-01T07:53+00:00",
-     "summary": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "US strikes vessel in Caribbean, killing six",
-     "url": "https://www.reuters.com/world/us-strikes-vessel-caribbean-killing-six-2026-12-01/",
-     "via": "",
-     "published": "2026-12-01T00:29+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 12
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -819,7 +681,7 @@
      "summary": "The company plans to use the new licence to investigate ground east of the Sarfartoq carbonatite complex."
     }
    ],
-   "id": 13
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -854,42 +716,7 @@
      "summary": "Glomar’s subsidiary, UK Seabed Resources, holds two International Seabed Authority exploration contracts in the Pacific’s Clarion-Clipperton Zone."
     }
    ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Ecofin Agency",
-    "Bloomberg"
-   ],
-   "regions": [
-    "Africa",
-    "North America"
-   ],
-   "latest": "2026-12-01T06:43+00:00",
-   "earliest": "2026-11-30T09:37+00:00",
-   "items": [
-    {
-     "outlet": "Ecofin Agency",
-     "region": "Africa",
-     "title": "Afreximbank Signs $1.45 Billion Financing Deal for Angola’s First Major Fertilizer Plant",
-     "url": "https://www.ecofinagency.com/news-agriculture/0112-61329-afreximbank-signs-1-45-billion-financing-deal-for-angola-s-first-major-fertilizer-plant",
-     "via": "",
-     "published": "2026-12-01T06:43+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Large-Scale Angolan Fertilizer Plant Gets $1.45 Billion Loan",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-30/large-scale-angolan-fertilizer-plant-secures-1-45-billion-loan",
-     "via": "",
-     "published": "2026-11-30T09:37+00:00",
-     "summary": "Angola’s first large-scale fertilizer plant secured $1.45 billion in financing from a group of lenders led by the African Export-Import Bank, as the continent seeks to reduce its reliance on imports after the Iran war triggered global supply shortages."
-    }
-   ],
-   "id": 15
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -924,42 +751,42 @@
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 12
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Straits Times",
-    "Reuters"
+    "DigiTimes",
+    "Al Arabiya"
    ],
    "regions": [
-    "Europe",
-    "Southeast Asia"
+    "East Asia",
+    "Middle East"
    ],
-   "latest": "2026-11-30T23:52+00:00",
-   "earliest": "2026-11-30T23:48+00:00",
+   "latest": "2026-12-01T01:29+00:00",
+   "earliest": "2026-11-30T21:11+00:00",
    "items": [
     {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "China hosts Taiwan opposition KMT after election setback, repeats call for ‘reunification’",
-     "url": "https://www.straitstimes.com/asia/east-asia/china-hosts-taiwan-opposition-after-election-setback-repeats-call-for-reunification",
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Nvidia, four partners to deploy more than 200,000 GPUs in Israel by 2030",
+     "url": "https://www.digitimes.com/news/a20261201VL203/nvidia-israel-2030-rubin-infrastructure.html",
      "via": "",
-     "published": "2026-11-30T23:52+00:00",
-     "summary": "Song Tao, head of China’s Taiwan Affairs Office, met the delegation, headed by KMT vice-chairman Chang Jung-kung, in Beijing."
+     "published": "2026-12-01T01:29+00:00",
+     "summary": "Nvidia said on November 30 that it is working with Crusoe, Highrise AI, Nebius, and SDS AI on an AI infrastructure buildout in Israel that will deploy more than 200,000 Nvidia GPUs across AI factories coming online in phases through 2030. The announcement was made at Nvidia's AI Ecosystem Reception in Tel Aviv."
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "China hosts Taiwan opposition after election setback, repeats call for 'reunification'",
-     "url": "https://www.reuters.com/world/china/china-hosts-taiwan-opposition-after-election-setback-repeats-call-reunification-2026-11-30/",
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Nvidia says more than 200,000 GPUs to be deployed at AI sites in Israel by 2030",
+     "url": "https://english.alarabiya.net/amp/business/2026/12/01/nvidia-says-more-than-200000-gpus-to-be-deployed-at-ai-sites-in-israel-by-2030",
      "via": "",
-     "published": "2026-11-30T23:48+00:00",
+     "published": "2026-11-30T21:11+00:00",
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -994,77 +821,7 @@
      "summary": "Governments gathered at the International Maritime Organization (IMO) in London on Monday for a pivotal week of negotiations over the future of global shipping emissions regulations, with the fate of..."
     }
    ],
-   "id": 18
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-11-30T21:27+00:00",
-   "earliest": "2026-11-30T19:25+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Saudi-led coalition says Yemen's Houthis attacked gas facility",
-     "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-attacked-gas-facility-2026-11-30/",
-     "via": "",
-     "published": "2026-11-30T21:27+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Saudi-led coalition says gas facility attacked by Yemen’s Houthis, no impact on operations",
-     "url": "https://english.alarabiya.net/News/saudi-arabia/2026/11/30/saudiled-coalition-says-gas-facility-attacked-by-yemen-s-houthis-no-impact-on-operations",
-     "via": "",
-     "published": "2026-11-30T19:25+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Africanews",
-    "Deutsche Welle"
-   ],
-   "regions": [
-    "Africa",
-    "Europe"
-   ],
-   "latest": "2026-11-30T19:46+00:00",
-   "earliest": "2026-11-30T15:07+00:00",
-   "items": [
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "French court upholds Sarkozy jail term over Libya financing",
-     "url": "http://www.africanews.com/2026/11/30/french-court-upholds-sarkozy-jail-term-over-libya-financing/",
-     "via": "",
-     "published": "2026-11-30T19:46+00:00",
-     "summary": "A French appeals court on Monday upheld former president Nicolas Sarkozy's conviction and five-year prison sentence for criminal conspiracy over seeking illegal financing from late Libyan leader Muammar Gaddafi for his 2007 election campaign"
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
-     "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-11-30T15:07+00:00",
-     "summary": "Former President Nicolas Sarkozy has lost an appeal against a 2025 conviction. The case relates to the funding for his 2007 election campaign, some of which was illegally sought from Libya under Moammar Gadhafi."
-    }
-   ],
-   "id": 20
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -1099,7 +856,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -1134,7 +891,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1169,7 +926,7 @@
      "summary": "Spain's caretaker Prime Minister Pedro Sánchez announced on Monday his resignation as secretary general of the Spanish Socialist Workers' Party (PSOE), a day after the People's Party and Vox won an absolute majority in the general election. Sánchez will also step down as president of the Socialist International and will not take up his seat in the new Congress."
     }
    ],
-   "id": 23
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1204,42 +961,42 @@
      "summary": ""
     }
    ],
-   "id": 24
+   "id": 18
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Nikkei Asia",
+    "Al Arabiya",
     "Business Standard"
    ],
    "regions": [
-    "East Asia",
+    "Middle East",
     "South Asia"
    ],
-   "latest": "2026-11-30T12:13+00:00",
-   "earliest": "2026-11-30T10:35+00:00",
+   "latest": "2026-11-30T13:49+00:00",
+   "earliest": "2026-11-30T04:02+00:00",
    "items": [
     {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "India beats GDP estimates again with 7.9% growth",
-     "url": "https://asia.nikkei.com/economy/india-beats-gdp-estimates-again-with-7.9-growth",
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Magnitude 6.8 earthquake strikes Mexico’s Chiapas Region",
+     "url": "https://english.alarabiya.net/News/world/2026/11/30/magnitude-68-quake-hits-southern-mexico-triggering-seismic-alarm-in-capital",
      "via": "",
-     "published": "2026-11-30T12:13+00:00",
+     "published": "2026-11-30T13:49+00:00",
      "summary": ""
     },
     {
      "outlet": "Business Standard",
      "region": "South Asia",
-     "title": "Industry, exports power 7.9% GDP growth in Q2, beating expectations again",
-     "url": "https://www.business-standard.com/economy/news/india-gdp-gross-domestic-product-q2-fy27-rate-economy-growth-west-asia-crisis-126113000710_1.html",
+     "title": "Earthquake of magnitude 7.5 strikes near Alaska, tsunami warning issued",
+     "url": "https://www.business-standard.com/world-news/earthquake-of-magnitude-7-5-strikes-near-alaska-tsunami-warning-issued-126113000165_1.html",
      "via": "",
-     "published": "2026-11-30T10:35+00:00",
+     "published": "2026-11-30T04:02+00:00",
      "summary": ""
     }
    ],
-   "id": 25
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1274,7 +1031,7 @@
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1309,7 +1066,7 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1344,7 +1101,42 @@
      "summary": ""
     }
    ],
-   "id": 28
+   "id": 22
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Nikkei Asia",
+    "Reuters"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe"
+   ],
+   "latest": "2026-11-30T02:30+00:00",
+   "earliest": "2026-11-30T01:38+00:00",
+   "items": [
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "China's factory sector stays in reverse, contracts for 4th time in 5 months",
+     "url": "https://asia.nikkei.com/economy/china-s-factory-sector-stays-in-reverse-contracts-for-4th-time-in-5-months",
+     "via": "",
+     "published": "2026-11-30T02:30+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "China's factory sector stays in reverse, contracts for fourth time in five months",
+     "url": "https://www.reuters.com/markets/asia/chinas-factory-activity-remains-contraction-november-2026-11-30/",
+     "via": "",
+     "published": "2026-11-30T01:38+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1379,76 +1171,111 @@
      "summary": ""
     }
    ],
-   "id": 29
+   "id": 24
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Times of Israel",
-    "Associated Press"
+    "Al Arabiya",
+    "Africanews"
    ],
    "regions": [
-    "Middle East",
-    "North America"
+    "Africa",
+    "Middle East"
    ],
-   "latest": "2026-11-28T18:40+00:00",
-   "earliest": "2026-11-28T16:42+00:00",
+   "latest": "2026-11-29T05:48+00:00",
+   "earliest": "2026-11-28T14:32+00:00",
    "items": [
     {
-     "outlet": "Times of Israel",
+     "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "In reported first, Somali pirates hijack UAE ship from Yemen, security officials say",
-     "url": "https://www.timesofisrael.com/in-reported-first-somali-pirates-hijack-uae-ship-from-yemen-security-officials-say/",
+     "title": "Saudi-led coalition intercepts ballistic missile launched by Houthis toward Riyadh",
+     "url": "https://english.alarabiya.net/amp/News/saudi-arabia/2026/11/29/saudiled-coalition-intercepts-ballistic-missile-launched-by-houthis-toward-riyadh",
      "via": "",
-     "published": "2026-11-28T18:40+00:00",
+     "published": "2026-11-29T05:48+00:00",
      "summary": ""
     },
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Armed men hijack UAE-owned cargo ship off Somali coast heightening diplomatic tensions",
-     "url": "https://apnews.com/article/somalia-piracy-uae-19eb404b1863bb84773a81a64eb307d1",
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Saudi coalition shoots down Houthi cruise missile fired toward Riyadh",
+     "url": "http://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/",
      "via": "",
-     "published": "2026-11-28T16:42+00:00",
-     "summary": ""
+     "published": "2026-11-28T14:32+00:00",
+     "summary": "The news comes as Houthi-run media in Yemen said at least 15 people were injured in Saudi airstrikes on a residential area of Sanaa."
     }
    ],
-   "id": 30
+   "id": 25
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
-    "Axios"
+    "Reuters",
+    "Al Arabiya"
    ],
    "regions": [
-    "North America"
+    "Europe",
+    "Middle East"
    ],
-   "latest": "2026-12-01T05:01+00:00",
-   "earliest": "2026-11-30T10:15+00:00",
+   "latest": "2026-11-28T19:34+00:00",
+   "earliest": "2026-11-28T17:34+00:00",
    "items": [
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Nvidia’s Jensen Huang to appear for questioning on Capitol Hill as probes begin",
-     "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+     "url": "https://www.reuters.com/world/middle-east/iran-rial-falls-near-3-million-us-dollar-sanctions-blockade-weigh-2026-11-28/",
      "via": "",
-     "published": "2026-12-01T05:01+00:00",
+     "published": "2026-11-28T19:34+00:00",
      "summary": ""
     },
     {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "Jensen Huang got his CEO job back. Now he has to survive Capitol Hill.",
-     "url": "https://www.axios.com/2026/11/30/inside-this-weeks-jensen-palooza-on-the-hill",
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Iran rial falls to near three million to US dollar as sanctions, blockade weigh",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/11/28/iran-rial-falls-to-near-three-million-to-us-dollar-as-sanctions-blockade-weigh",
      "via": "",
-     "published": "2026-11-30T10:15+00:00",
-     "summary": "Jensen Huang managed to bounce back as Nvidia's CEO, but his problems in Washington are just getting started. Why it matters: The embattled CEO and his company's top lawyer will face congressional scrutiny this week over how the hardware at the center of the AI race ended up in the hands of America's top geopolitical rival. Driving the news: Huang, after repeated requests, agreed to a closed-door,"
+     "published": "2026-11-28T17:34+00:00",
+     "summary": ""
     }
    ],
-   "id": 31
+   "id": 26
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Arabiya",
+    "Al Jazeera"
+   ],
+   "regions": [
+    "Middle East"
+   ],
+   "latest": "2026-12-01T09:13+00:00",
+   "earliest": "2026-12-01T07:53+00:00",
+   "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "US military says six killed in Caribbean boat strike",
+     "url": "https://english.alarabiya.net/News/united-states/2026/12/01/us-military-says-six-killed-in-caribbean-boat-strike",
+     "via": "",
+     "published": "2026-12-01T09:13+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "US kills six people in strike on suspected ‘narco-vessel’ in Caribbean",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/us-kills-six-people-in-strike-on-suspected-narco-vessel-in-caribbean?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-01T07:53+00:00",
+     "summary": "The US military says it killed six people in a strike on a suspected drug trafficking boat in the Caribbean Sea."
+    }
+   ],
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1482,7 +1309,7 @@
      "summary": ""
     }
    ],
-   "id": 32
+   "id": 28
   },
   {
    "independent_outlets": 2,
@@ -1516,7 +1343,41 @@
      "summary": ""
     }
    ],
-   "id": 33
+   "id": 29
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Hindu",
+    "Business Standard"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-11-30T17:47+00:00",
+   "earliest": "2026-11-28T11:37+00:00",
+   "items": [
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "BPCL’s ₹1.27-lakh cr. Andhra refinery to produce 5.4 MT of fuels, 3.4 MT of petrochemicals",
+     "url": "https://www.thehindu.com/business/Industry/bpcls-127-lakh-cr-andhra-refinery-to-produce-54-mt-of-fuels-34-mt-of-petrochemicals/article71762385.ece",
+     "via": "",
+     "published": "2026-11-30T17:47+00:00",
+     "summary": "BPCL Chairman and Managing Director Sanjay Khanna said four to five companies had expressed interest in partnering with the company in the Andhra Pradesh project."
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "BPCL approves ₹1.27 trillion refinery-petrochemical complex in Andhra",
+     "url": "https://www.business-standard.com/companies/news/bpcl-approves-1-27-trillion-refinery-petrochemical-complex-in-andhra-126112800562_1.html",
+     "via": "",
+     "published": "2026-11-28T11:37+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1550,75 +1411,7 @@
      "summary": "The purchase triggers ​a mandatory open offer for up to an additional 26% holding, ⁠allowing public shareholders to sell their stakes to Tata Steel"
     }
    ],
-   "id": 34
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-11-29T15:41+00:00",
-   "earliest": "2026-11-29T14:53+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Jordanian court upholds death sentences for perpetrators of deadly church attack",
-     "url": "https://www.timesofisrael.com/liveblog_entry/jordanian-court-upholds-death-sentences-for-perpetrators-of-deadly-church-attack/",
-     "via": "",
-     "published": "2026-11-29T15:41+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Jordan’s Court of Cassation upholds death sentences for perpetrators of church attack",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/11/29/jordan-s-court-of-cassation-upholds-death-sentences-for-perpetrators-of-deadly-church-atta",
-     "via": "",
-     "published": "2026-11-29T14:53+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 35
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-11-29T13:16+00:00",
-   "earliest": "2026-11-29T12:36+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Iran says UN watchdog cannot demand inspections without condemning strikes on nuclear sites",
-     "url": "https://www.timesofisrael.com/liveblog_entry/iran-says-un-watchdog-cannot-demand-inspections-without-condemning-strikes-on-nuclear-sites/",
-     "via": "",
-     "published": "2026-11-29T13:16+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Iran says UN nuclear watchdog must condemn strikes before inspections",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/11/29/iran-says-un-nuclear-watchdog-must-condemn-strikes-before-inspections",
-     "via": "",
-     "published": "2026-11-29T12:36+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 36
+   "id": 31
   }
  ]
 }
