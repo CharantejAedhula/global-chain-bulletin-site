@@ -1,35 +1,33 @@
 {
- "fetched_at": "2026-12-03T20:18:39+00:00",
+ "fetched_at": "2026-12-03T20:44:37+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 44,
- "items_read": 714,
+ "items_read": 686,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 10,
+   "items": 11,
    "errors": []
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 0,
-   "errors": [
-    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 4,
+   "errors": []
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 26,
+   "items": 25,
    "errors": []
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 43,
+   "items": 42,
    "errors": []
   },
   "Caixin Global": {
    "region": "China",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "South China Morning Post": {
@@ -44,22 +42,22 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 36,
+   "items": 32,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 26,
+   "items": 24,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 14,
+   "items": 3,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 27,
+   "items": 26,
    "errors": []
   },
   "DigiTimes": {
@@ -69,7 +67,7 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 26,
+   "items": 25,
    "errors": []
   },
   "Financial Times": {
@@ -99,7 +97,7 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 10,
+   "items": 8,
    "errors": []
   },
   "Al Arabiya": {
@@ -109,7 +107,7 @@
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 26,
+   "items": 25,
    "errors": []
   },
   "Amwaj.media": {
@@ -139,14 +137,14 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 10,
+   "items": 9,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 24,
+   "items": 25,
    "errors": []
   },
   "gCaptain": {
@@ -156,7 +154,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 24,
+   "items": 25,
    "errors": []
   },
   "Australian Financial Review": {
@@ -191,18 +189,20 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 28,
+   "items": 26,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   "The Straits Times": {
    "region": "Southeast Asia",
@@ -226,7 +226,7 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 42,
+   "items": 38,
    "errors": []
   },
   "Rio Times": {
@@ -241,63 +241,6 @@
   }
  },
  "clusters": [
-  {
-   "independent_outlets": 4,
-   "same_headline_groups": [],
-   "outlets": [
-    "Business Standard",
-    "South China Morning Post",
-    "Associated Press",
-    "Kyodo News"
-   ],
-   "regions": [
-    "China",
-    "East Asia",
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-03T05:50+00:00",
-   "earliest": "2026-12-02T04:26+00:00",
-   "items": [
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill",
-     "url": "https://www.business-standard.com/world-news/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill-126120300268_1.html",
-     "via": "",
-     "published": "2026-12-03T05:50+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill",
-     "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
-     "via": "",
-     "published": "2026-12-02T20:09+00:00",
-     "summary": "Scrutiny of Jensen Huang and Nvidia continued for a second day on Wednesday, with the company’s general counsel facing US House lawmakers as Huang returned to Capitol Hill. A day after Huang’s marathon interview, Nvidia general counsel Tim Teter sat for a similar closed-door, transcribed interview with the House Foreign Affairs Committee and the Select Committee on China. Reporters crowded around "
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Warren Buffett dies at 96, Nvidia’s Jensen Huang wraps 12-hour interview on Capitol Hill",
-     "url": "https://apnews.com/newsletter/morning-wire/december-2-2026",
-     "via": "",
-     "published": "2026-12-02T12:20+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "Nvidia's Jensen Huang wraps marathon 12-hour interview, but leaves lawmakers frustrated",
-     "url": "https://english.kyodonews.net/articles/-/93260",
-     "via": "",
-     "published": "2026-12-02T04:26+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 1
-  },
   {
    "independent_outlets": 4,
    "same_headline_groups": [],
@@ -352,7 +295,7 @@
      "summary": ""
     }
    ],
-   "id": 2
+   "id": 1
   },
   {
    "independent_outlets": 3,
@@ -414,7 +357,7 @@
      "summary": "North Korean leader Kim Jong-un wound up his first state visit to China in the port city of Tianjin on Wednesday, after talks in Beijing during which he called building ties with China his country’s “primary strategic task”. Kim was believed to have boarded his train for home in Tianjin late on Wednesday, South Korea’s Yonhap News Agency reported, citing multiple sources. He was expected to pass t"
     }
    ],
-   "id": 3
+   "id": 2
   },
   {
    "independent_outlets": 3,
@@ -474,6 +417,52 @@
      "via": "",
      "published": "2026-12-03T05:10+00:00",
      "summary": "Jakarta is a major exporter of minerals such as nickel and copper, but only a minor producer of rare earths as a by-product."
+    }
+   ],
+   "id": 3
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Business Standard",
+    "South China Morning Post",
+    "Associated Press"
+   ],
+   "regions": [
+    "China",
+    "North America",
+    "South Asia"
+   ],
+   "latest": "2026-12-03T05:50+00:00",
+   "earliest": "2026-12-02T12:20+00:00",
+   "items": [
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill",
+     "url": "https://www.business-standard.com/world-news/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill-126120300268_1.html",
+     "via": "",
+     "published": "2026-12-03T05:50+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
+     "via": "",
+     "published": "2026-12-02T20:09+00:00",
+     "summary": "Scrutiny of Jensen Huang and Nvidia continued for a second day on Wednesday, with the company’s general counsel facing US House lawmakers as Huang returned to Capitol Hill. A day after Huang’s marathon interview, Nvidia general counsel Tim Teter sat for a similar closed-door, transcribed interview with the House Foreign Affairs Committee and the Select Committee on China. Reporters crowded around "
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Warren Buffett dies at 96, Nvidia’s Jensen Huang wraps 12-hour interview on Capitol Hill",
+     "url": "https://apnews.com/newsletter/morning-wire/december-2-2026",
+     "via": "",
+     "published": "2026-12-02T12:20+00:00",
+     "summary": ""
     }
    ],
    "id": 4
@@ -616,120 +605,6 @@
    "id": 7
   },
   {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "DigiTimes",
-    "Kyodo News",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia"
-   ],
-   "latest": "2026-12-03T08:35+00:00",
-   "earliest": "2026-12-02T22:48+00:00",
-   "items": [
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Japan's Rapidus splits 2nm production; AI chips pushed to FY28 onwards",
-     "url": "https://www.digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html",
-     "via": "",
-     "published": "2026-12-03T08:35+00:00",
-     "summary": "Japan's Rapidus will begin advanced semiconductor mass production in two stages, with standard 2nm chips scheduled to enter production in the second half of fiscal year 2027 (October 2027 to March 2028), while high-performance 2nm products for AI chips have been pushed to fiscal year 2028 or later, Nikkei reported."
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "Japan's state-backed Rapidus delays high-end chip output to FY2028 or later",
-     "url": "https://english.kyodonews.net/articles/-/93404",
-     "via": "",
-     "published": "2026-12-03T07:17+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Japan's Rapidus to postpone mass production of high-end AI chips",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-to-postpone-mass-production-of-high-end-ai-chips",
-     "via": "",
-     "published": "2026-12-02T22:48+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Kyodo News"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe"
-   ],
-   "latest": "2026-12-03T20:03+00:00",
-   "earliest": "2026-12-01T15:13+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
-     "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
-     "via": "",
-     "published": "2026-12-03T20:03+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "BREAKING NEWS: Yen drops to 160 vs. dollar amid speculation of Fed rate hike",
-     "url": "https://english.kyodonews.net/articles/-/93195",
-     "via": "",
-     "published": "2026-12-01T15:13+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Business Standard",
-    "BNamericas"
-   ],
-   "regions": [
-    "Latin America",
-    "South Asia"
-   ],
-   "latest": "2026-12-03T18:30+00:00",
-   "earliest": "2026-12-02T17:07+00:00",
-   "items": [
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "India's AI-driven Data Centre Growth Requires Integrated Water and Energy Planning, Finds TERI-Grundfos White Paper",
-     "url": "https://www.business-standard.com/content/press-releases-ani/india-s-ai-driven-data-centre-growth-requires-integrated-water-and-energy-planning-finds-teri-grundfos-white-paper-126120400001_1.html",
-     "via": "",
-     "published": "2026-12-03T18:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "OLACDE presents mining development, energy planning white paper",
-     "url": "https://www.bnamericas.com/en/news/olacde-presents-mining-development-energy-planning-white-paper",
-     "via": "",
-     "published": "2026-12-02T17:07+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 10
-  },
-  {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
@@ -762,7 +637,7 @@
      "summary": "Gold surged as a rout in cryptocurrencies spurred a rush to the yellow metal as a haven, even as US Treasuries reversed earlier gains."
     }
    ],
-   "id": 11
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -797,7 +672,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -832,7 +707,7 @@
      "summary": "Nvidia chief executive Jensen Huang told Congress on Tuesday he did not believe he had given secrets away during an affair with a suspected Chinese spy, in a scandal roiling one of the world's most valuable companies and raising questions about U.S. national security."
     }
    ],
-   "id": 13
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -867,7 +742,7 @@
      "summary": ""
     }
    ],
-   "id": 14
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -902,7 +777,7 @@
      "summary": "Semafor reported that White House directed Howard Lutnick not to appear before a Senate panel regarding Nvidia chips. The White House rejected the claim, saying it had issued no guidance preventing Lutnick from appearing before Congress."
     }
    ],
-   "id": 15
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -937,7 +812,7 @@
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -972,7 +847,7 @@
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -1007,7 +882,7 @@
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -1042,7 +917,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1077,7 +952,7 @@
      "summary": "A 2 million-ounce gold find boosts resources by 39%, potentially increasing production and extending Sabodala-Massawa's mine life."
     }
    ],
-   "id": 20
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1112,7 +987,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1147,7 +1022,77 @@
      "summary": "India’s central bank will likely raise interest rates for a second straight meeting on Friday to contain broadening price pressures, with investors watching whether a larger increase could bring its tightening cycle to an early end."
     }
    ],
-   "id": 22
+   "id": 19
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Associated Press",
+    "Times of Israel"
+   ],
+   "regions": [
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-03T02:51+00:00",
+   "earliest": "2026-12-02T06:37+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says",
+     "url": "https://apnews.com/article/iran-war-port-shuaiba-attack-soldiers-08057c4d0fdfc445a58ecf3ba923d4bd",
+     "via": "",
+     "published": "2026-12-03T02:51+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "US Army probe finds Iranian drone that killed 6 soldiers in Kuwait eluded defenses",
+     "url": "https://www.timesofisrael.com/us-army-probe-finds-iranian-drone-that-killed-6-soldiers-in-kuwait-eluded-defenses/",
+     "via": "",
+     "published": "2026-12-02T06:37+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 20
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "ABC News (Australia)",
+    "South China Morning Post"
+   ],
+   "regions": [
+    "China",
+    "Oceania"
+   ],
+   "latest": "2026-12-02T21:32+00:00",
+   "earliest": "2026-12-01T15:48+00:00",
+   "items": [
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Nvidia CEO Jensen Huang concedes AI chips being smuggled to China",
+     "url": "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714",
+     "via": "",
+     "published": "2026-12-02T21:32+00:00",
+     "summary": "US officials who have grilled Nvidia CEO Jensen Huang in an 11-hour marathon of congressional hearings say he has conceded advanced AI computer chips are being smuggled to China."
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "US lawmakers grill Nvidia CEO Jensen Huang in marathon hearing over chip exports",
+     "url": "https://www.scmp.com/news/us/economy-trade-business/article/3376482/jensen-huang-faces-congress-over-suspected-chinese-spy-ties-nvidia-chip-exports",
+     "via": "",
+     "published": "2026-12-01T15:48+00:00",
+     "summary": "After resigning amid a scandal and then rejoining US chipmaker Nvidia just 11 days later, founder Jensen Huang faced questions from US Congress on Tuesday. Huang sat for a closed-door interview with leaders of the House Foreign Affairs Committee and the Select Committee on China, but lawmakers seemed to be less than convinced by his testimony. Huang arrived at Rayburn House Office Building at abou"
+    }
+   ],
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1182,42 +1127,7 @@
      "summary": ""
     }
    ],
-   "id": 23
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "BNamericas",
-    "MINING.COM"
-   ],
-   "regions": [
-    "Latin America",
-    "North America"
-   ],
-   "latest": "2026-12-01T16:25+00:00",
-   "earliest": "2026-12-01T10:33+00:00",
-   "items": [
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Pan American Silver sells Argentina, Peru royalties and assets for US$300mn",
-     "url": "https://www.bnamericas.com/en/features/pan-american-silver-sells-argentina-peru-royalties-and-assets-for-us300mn",
-     "via": "",
-     "published": "2026-12-01T16:25+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Pan American Silver targets $300 million from non-core sales",
-     "url": "https://www.mining.com/pan-american-silver-targets-300-million-from-non-core-sales/",
-     "via": "",
-     "published": "2026-12-01T10:33+00:00",
-     "summary": "Miner is streamlining its portfolio by divesting assets to free up capital for its strategic growth projects."
-    }
-   ],
-   "id": 24
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1252,77 +1162,7 @@
      "summary": ""
     }
    ],
-   "id": 25
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "VnExpress International",
-    "Caixin Global"
-   ],
-   "regions": [
-    "China",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-01T11:00+00:00",
-   "earliest": "2026-11-30T20:35+00:00",
-   "items": [
-    {
-     "outlet": "VnExpress International",
-     "region": "Southeast Asia",
-     "title": "Long Thanh emerges as potential hyperscale data center hub amid AI boom",
-     "url": "https://e.vnexpress.net/news/business/long-thanh-emerges-as-potential-hyperscale-data-center-hub-amid-ai-boom-5151117.html",
-     "via": "",
-     "published": "2026-12-01T11:00+00:00",
-     "summary": "Long Thanh is emerging as a potential destination in Vietnam as AI is driving demand for data centers across Southeast Asia, making reliable power, cooling, connectivity and industrial land key investment factors."
-    },
-    {
-     "outlet": "Caixin Global",
-     "region": "China",
-     "title": "In Depth: U.S. AI Chip Controls Disrupt Southeast Asia’s Data Center Boom",
-     "url": "https://www.caixinglobal.com/2026-12-01/in-depth-us-ai-chip-controls-disrupt-southeast-asias-data-center-boom-102510239.html",
-     "via": "",
-     "published": "2026-11-30T20:35+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 26
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Caixin Global",
-    "Kyodo News"
-   ],
-   "regions": [
-    "China",
-    "East Asia"
-   ],
-   "latest": "2026-12-01T08:13+00:00",
-   "earliest": "2026-12-01T07:00+00:00",
-   "items": [
-    {
-     "outlet": "Caixin Global",
-     "region": "China",
-     "title": "China Imposes Export Controls on Legged Robots",
-     "url": "https://www.caixinglobal.com/2026-12-01/china-imposes-export-controls-on-legged-robots-102510488.html",
-     "via": "",
-     "published": "2026-12-01T08:13+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "China imposes export controls on certain robots and related technology",
-     "url": "https://english.kyodonews.net/articles/-/93131",
-     "via": "",
-     "published": "2026-12-01T07:00+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 27
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1356,7 +1196,41 @@
      "summary": ""
     }
    ],
-   "id": 28
+   "id": 24
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "DigiTimes",
+    "Nikkei Asia"
+   ],
+   "regions": [
+    "East Asia"
+   ],
+   "latest": "2026-12-03T08:35+00:00",
+   "earliest": "2026-12-02T22:48+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Japan's Rapidus splits 2nm production; AI chips pushed to FY28 onwards",
+     "url": "https://www.digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html",
+     "via": "",
+     "published": "2026-12-03T08:35+00:00",
+     "summary": "Japan's Rapidus will begin advanced semiconductor mass production in two stages, with standard 2nm chips scheduled to enter production in the second half of fiscal year 2027 (October 2027 to March 2028), while high-performance 2nm products for AI chips have been pushed to fiscal year 2028 or later, Nikkei reported."
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Japan's Rapidus to postpone mass production of high-end AI chips",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-to-postpone-mass-production-of-high-end-ai-chips",
+     "via": "",
+     "published": "2026-12-02T22:48+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1390,7 +1264,7 @@
      "summary": "A delegation from the Office of the United States Trade Representative (USTR), headed by Brendan Lynch, was in India from November 30 to December 2, to take forward the discussions on the India-U.S. Bilateral Trade Agreement"
     }
    ],
-   "id": 29
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1424,7 +1298,7 @@
      "summary": ""
     }
    ],
-   "id": 30
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1458,41 +1332,7 @@
      "summary": ""
     }
    ],
-   "id": 31
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Hindu",
-    "The Indian Express"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-01T16:22+00:00",
-   "earliest": "2026-12-01T15:13+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Tata Steel scraps ₹28,000-crore business transfer, scales back APL Apollo deal",
-     "url": "https://www.thehindu.com/business/tata-steel-scraps-28000-crore-business-transfer-scales-back-apl-apollo-deal/article71765935.ece",
-     "via": "",
-     "published": "2026-12-01T16:22+00:00",
-     "summary": "To continue with open offer to acquire additional 26% stake in APL Apollo, price remain unchanged."
-    },
-    {
-     "outlet": "The Indian Express",
-     "region": "South Asia",
-     "title": "Investor backlash, SEBI scrutiny force Tata Steel to rejig APL Apollo deal",
-     "url": "https://indianexpress.com/article/business/tata-steel-rejigs-apl-apollo-deal-investor-backlash-sebi-scrutiny-10987138/",
-     "via": "",
-     "published": "2026-12-01T15:13+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 32
+   "id": 28
   }
  ]
 }
