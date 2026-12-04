@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-12-04T01:05:20+00:00",
+ "fetched_at": "2026-12-04T09:01:24+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 44,
- "items_read": 699,
+ "outlets_read": 39,
+ "items_read": 644,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 10,
+   "items": 9,
    "errors": []
   },
   "The Africa Report": {
@@ -17,8 +17,10 @@
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 32,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aminingweekly.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Ecofin Agency": {
    "region": "Africa",
@@ -27,62 +29,64 @@
   },
   "Caixin Global": {
    "region": "China",
-   "items": 5,
+   "items": 7,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 25,
+   "items": 27,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 8,
+   "items": 7,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 25,
+   "items": 39,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 22,
+   "items": 21,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 14,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aenglish.kyodonews.net%20when%3A3d&hl: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 24,
+   "items": 17,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 21,
+   "items": 41,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 24,
+   "items": 30,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 1,
+   "items": 3,
    "errors": []
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 8,
+   "items": 10,
    "errors": []
   },
   "Euronews": {
    "region": "Europe",
-   "items": 11,
+   "items": 13,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -92,42 +96,46 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 12,
+   "items": 10,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 9,
+   "items": 6,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 20,
+   "items": 21,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 24,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Atimesofisrael.com%20when%3A3d&hl=en-: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Amwaj.media": {
    "region": "Middle East",
-   "items": 1,
+   "items": 0,
    "errors": []
   },
   "MEED": {
    "region": "Middle East",
-   "items": 3,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ameed.com%20when%3A3d&hl=en-US&gl=US&: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Associated Press": {
    "region": "North America",
-   "items": 15,
+   "items": 19,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 18,
+   "items": 21,
    "errors": []
   },
   "Axios": {
@@ -137,7 +145,7 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 10,
+   "items": 9,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
@@ -154,7 +162,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 21,
+   "items": 20,
    "errors": []
   },
   "Australian Financial Review": {
@@ -164,17 +172,17 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 24,
+   "items": 11,
    "errors": []
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 4,
+   "items": 5,
    "errors": []
   },
   "Interfax": {
    "region": "Russia",
-   "items": 26,
+   "items": 23,
    "errors": []
   },
   "PortNews": {
@@ -189,12 +197,12 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 28,
+   "items": 24,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "The Indian Express": {
@@ -206,12 +214,12 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 23,
+   "items": 17,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "VnExpress International": {
@@ -226,7 +234,7 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 40,
+   "items": 41,
    "errors": []
   },
   "Rio Times": {
@@ -245,134 +253,161 @@
    "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
-    "MercoPress",
-    "DigiTimes",
-    "Euronews",
-    "ABC News (Australia)"
+    "Reuters",
+    "Associated Press",
+    "CBC News",
+    "Al Arabiya"
    ],
    "regions": [
-    "East Asia",
     "Europe",
-    "Latin America",
-    "Oceania"
+    "Middle East",
+    "North America"
    ],
-   "latest": "2026-12-03T23:56+00:00",
-   "earliest": "2026-12-02T21:32+00:00",
+   "latest": "2026-12-03T17:19+00:00",
+   "earliest": "2026-12-02T11:14+00:00",
    "items": [
     {
-     "outlet": "MercoPress",
-     "region": "Latin America",
-     "title": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
-     "url": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "via": "",
-     "published": "2026-12-03T23:56+00:00",
-     "summary": "Nvidia chief executive Jensen Huang acknowledged under oath for the first time on Thursday that computers containing the company's chips are being smuggled into China, at a tense Senate Banking Committee hearing that questioned his credibility."
-    },
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Jensen Huang faces bipartisan Senate questioning on smuggling, Megaspeed ties and his reinstatement",
-     "url": "https://www.digitimes.com/news/a20261204VL200/nvidia-ceo-chips-jensen-huang-2025.html",
-     "via": "",
-     "published": "2026-12-03T23:53+00:00",
-     "summary": "Nvidia CEO Jensen Huang, in his first public testimony since his reinstatement, conceded that computers carrying the company's chips are being smuggled, while insisting that Nvidia never knowingly sold to anyone diverting them to China. That defense failed to satisfy a Senate Banking Committee, where Republicans and Democrats alike questioned whether the head of the world's most valuable chipmaker"
-    },
-    {
-     "outlet": "Euronews",
+     "outlet": "Reuters",
      "region": "Europe",
-     "title": "Jensen Huang admits sexual affair with Nvidia employee at Senate hearing",
-     "url": "https://www.euronews.com/video/2026/12/03/jensen-huang-admits-sexual-affair-with-nvidia-employee-at-senate-hearing",
+     "title": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say",
+     "url": "https://www.reuters.com/world/middle-east/several-syrian-officers-killed-military-exercise-saudi-arabia-syria-says-2026-12-03/",
      "via": "",
-     "published": "2026-12-03T21:44+00:00",
-     "summary": "Nvidia chief executive Jensen Huang acknowledges a sexual relationship with a senior employee during a tense US Senate hearing in Washington."
+     "published": "2026-12-03T17:19+00:00",
+     "summary": ""
     },
     {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Nvidia CEO Jensen Huang concedes AI chips being smuggled to China",
-     "url": "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
+     "url": "https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937",
      "via": "",
-     "published": "2026-12-02T21:32+00:00",
-     "summary": "US officials who have grilled Nvidia CEO Jensen Huang in an 11-hour marathon of congressional hearings say he has conceded advanced AI computer chips are being smuggled to China."
+     "published": "2026-12-03T17:13+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "CBC News",
+     "region": "North America",
+     "title": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank",
+     "url": "https://www.cbc.ca/news/world/pope-leo-west-bank-violence-9.7444944",
+     "via": "",
+     "published": "2026-12-02T17:53+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Pope Leo decries ‘racist’ attacks on Palestinian churches",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/02/pope-leo-decries-racist-attacks-on-palestinian-churches",
+     "via": "",
+     "published": "2026-12-02T11:14+00:00",
+     "summary": ""
     }
    ],
    "id": 1
   },
   {
-   "independent_outlets": 4,
+   "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Business Standard",
-    "South China Morning Post",
-    "Associated Press",
-    "Kyodo News"
+    "Rio Times",
+    "Reuters",
+    "Bloomberg"
    ],
    "regions": [
-    "China",
-    "East Asia",
-    "North America",
-    "South Asia"
+    "Europe",
+    "Latin America",
+    "North America"
    ],
-   "latest": "2026-12-03T05:50+00:00",
-   "earliest": "2026-12-02T04:26+00:00",
+   "latest": "2026-12-04T08:40+00:00",
+   "earliest": "2026-12-03T16:08+00:00",
    "items": [
     {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill",
-     "url": "https://www.business-standard.com/world-news/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill-126120300268_1.html",
+     "outlet": "Rio Times",
+     "region": "Latin America",
+     "title": "Importers Sue for US$31 Billion in Refunds",
+     "url": "https://www.riotimesonline.com/importers-sue-us-31-billion-section-122-tariff-refunds/",
      "via": "",
-     "published": "2026-12-03T05:50+00:00",
+     "published": "2026-12-04T08:40+00:00",
+     "summary": "A proposed class action filed on 2 December asks a US trade court to repay over US$31 billion collected under a 150-day import surcharge. The post Importers Sue for US$31 Billion in Refunds appeared first on The Rio Times ."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
+     "url": "https://www.reuters.com/world/us/lawsuit-seeks-31-billion-refunds-us-expired-global-tariffs-2026-12-03/",
+     "via": "",
+     "published": "2026-12-03T19:05+00:00",
      "summary": ""
     },
     {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill",
-     "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
-     "via": "",
-     "published": "2026-12-02T20:09+00:00",
-     "summary": "Scrutiny of Jensen Huang and Nvidia continued for a second day on Wednesday, with the company’s general counsel facing US House lawmakers as Huang returned to Capitol Hill. A day after Huang’s marathon interview, Nvidia general counsel Tim Teter sat for a similar closed-door, transcribed interview with the House Foreign Affairs Committee and the Select Committee on China. Reporters crowded around "
-    },
-    {
-     "outlet": "Associated Press",
+     "outlet": "Bloomberg",
      "region": "North America",
-     "title": "Warren Buffett dies at 96, Nvidia’s Jensen Huang wraps 12-hour interview on Capitol Hill",
-     "url": "https://apnews.com/newsletter/morning-wire/december-2-2026",
+     "title": "Trump’s Expired Tariffs Face Suit for $31 Billion in Refunds",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds",
      "via": "",
-     "published": "2026-12-02T12:20+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "Nvidia's Jensen Huang wraps marathon 12-hour interview, but leaves lawmakers frustrated",
-     "url": "https://english.kyodonews.net/articles/-/93260",
-     "via": "",
-     "published": "2026-12-02T04:26+00:00",
-     "summary": ""
+     "published": "2026-12-03T16:08+00:00",
+     "summary": "The Trump administration is facing a new legal challenge to compel US customs authorities to refund approximately $31 billion that businesses paid in global tariffs during a five-month period this year."
     }
    ],
    "id": 2
   },
   {
    "independent_outlets": 3,
-   "same_headline_groups": [
-    [
-     "Africanews",
-     "Euronews"
-    ]
+   "same_headline_groups": [],
+   "outlets": [
+    "Business Standard",
+    "ABC News (Australia)",
+    "Associated Press"
    ],
+   "regions": [
+    "North America",
+    "Oceania",
+    "South Asia"
+   ],
+   "latest": "2026-12-03T17:30+00:00",
+   "earliest": "2026-12-03T01:56+00:00",
+   "items": [
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Nvidia lawyer says alleged Chinese spy sought job, contradicts CEO",
+     "url": "https://www.business-standard.com/world-news/nvidia-lawyer-says-alleged-chinese-spy-sought-job-contradicts-ceo-126120300992_1.html",
+     "via": "",
+     "published": "2026-12-03T17:30+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Nvidia boss accused of lying over alleged Chinese spy affair",
+     "url": "https://www.abc.net.au/news/2026-12-04/nvidia-ceo-jensen-huang-in-public-testimony/107459830",
+     "via": "",
+     "published": "2026-12-03T17:28+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Nvidia’s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry",
+     "url": "https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697",
+     "via": "",
+     "published": "2026-12-03T01:56+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 3
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
    "outlets": [
     "Africanews",
-    "Euronews",
     "The Straits Times",
     "South China Morning Post"
    ],
    "regions": [
     "Africa",
     "China",
-    "Europe",
     "Southeast Asia"
    ],
    "latest": "2026-12-03T11:03+00:00",
@@ -383,15 +418,6 @@
      "region": "Africa",
      "title": "China: Kim Jong Un concludes state visit with economic tour of Tianjin",
      "url": "http://www.africanews.com/2026/12/03/china-kim-jong-un-concludes-state-visit-with-economic-tour-of-tianjin/",
-     "via": "",
-     "published": "2026-12-03T11:03+00:00",
-     "summary": "North Korean leader Kim Jong Un has visited the Chinese port city of Tianjin on 2 and 3 December 2026, marking the final leg of his state visit to the country. The trip placed particular emphasis on economic development and urban planning."
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "China: Kim Jong Un concludes state visit with economic tour of Tianjin",
-     "url": "https://www.euronews.com/video/2026/12/03/china-kim-jong-un-concludes-state-visit-with-economic-tour-of-tianjin",
      "via": "",
      "published": "2026-12-03T11:03+00:00",
      "summary": "North Korean leader Kim Jong Un has visited the Chinese port city of Tianjin on 2 and 3 December 2026, marking the final leg of his state visit to the country. The trip placed particular emphasis on economic development and urban planning."
@@ -415,145 +441,7 @@
      "summary": "North Korean leader Kim Jong-un wound up his first state visit to China in the port city of Tianjin on Wednesday, after talks in Beijing during which he called building ties with China his country’s “primary strategic task”. Kim was believed to have boarded his train for home in Tianjin late on Wednesday, South Korea’s Yonhap News Agency reported, citing multiple sources. He was expected to pass t"
     }
    ],
-   "id": 3
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "Mining Weekly",
-    "MINING.COM"
-   ],
-   "regions": [
-    "Africa",
-    "North America",
-    "Oceania"
-   ],
-   "latest": "2026-12-03T22:39+00:00",
-   "earliest": "2026-12-03T18:21+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Chile environmental regulator issues charges against BHP’s Cerro Colorado mine",
-     "url": "https://mining.com.au/chile-environmental-regulator-issues-charges-against-bhps-cerro-colorado-mine/",
-     "via": "",
-     "published": "2026-12-03T22:39+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Chile environmental regulator issues five charges against BHP's Cerro Colorado mine",
-     "url": "https://www.miningweekly.com/article/chile-environmental-regulator-issues-five-charges-against-bhps-cerro-colorado-mine-2026-12-04",
-     "via": "",
-     "published": "2026-12-03T22:00+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Chile’s environmental regulator files five charges against BHP’s Cerro Colorado",
-     "url": "https://www.mining.com/chiles-environmental-regulator-files-five-charges-against-bhps-cerro-colorado/",
-     "via": "",
-     "published": "2026-12-03T18:21+00:00",
-     "summary": "The mine's operator, Compañía Minera Cerro Colorado Ltd, faces fines of up to $17.8 million."
-    }
-   ],
    "id": 4
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Associated Press",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-03T17:19+00:00",
-   "earliest": "2026-12-03T15:41+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Houthi strike kills Syrian officers deployed in Saudi mission, Syrian officials say",
-     "url": "https://www.reuters.com/world/middle-east/several-syrian-officers-killed-military-exercise-saudi-arabia-syria-says-2026-12-03/",
-     "via": "",
-     "published": "2026-12-03T17:19+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Navy commander among 4 Syrian officers killed in Houthi attack in Saudi Arabia, officials say",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbm1GMXA3ZUNwRkVfV3dTQzF5WjNFYzc2aVBUaHZtWG5Pd05iOFhKRHpQZWtpalBuQ1M3NHVEMXpIOE1mTUJhbGZHUlNPZG1PQVZLbnhJelNQNUZ6bmdITEhuS0pxZTlROXhxZDNhaGJCR1NFellZUWxOZFJEdXRIeWxhb3B3TVFlMFBEWHNKcUdKRUpueWlBYlZ3?oc=5",
-     "via": "Google News",
-     "published": "2026-12-03T17:13+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Syrian navy chief killed in Houthi strike on Saudi base amid conflict with rebel group",
-     "url": "https://www.timesofisrael.com/syrian-officers-killed-in-saudi-military-drill-accident-amid-tensions-with-houthis/",
-     "via": "",
-     "published": "2026-12-03T15:41+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "The Jakarta Post",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-03T06:15+00:00",
-   "earliest": "2026-12-03T04:09+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Saudi Civil Defense says four injured by debris from downed Houthi missile",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/03/saudi-civil-defense-agency-says-four-injured-by-debris-from-downed-houthi-missile",
-     "via": "",
-     "published": "2026-12-03T06:15+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Saudi agency says 4 injured by debris from downed Houthi missile - Middle East and Africa",
-     "url": "https://www.thejakartapost.com/world/2026/12/03/saudi-agency-says-4-injured-by-debris-from-downed-houthi-missile",
-     "via": "",
-     "published": "2026-12-03T05:22+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower",
-     "url": "https://www.reuters.com/world/middle-east/loud-boom-heard-riyadh-smoke-seen-city-centre-2026-12-02/",
-     "via": "",
-     "published": "2026-12-03T04:09+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 6
   },
   {
    "independent_outlets": 3,
@@ -599,373 +487,14 @@
      "summary": "Nvidia CEO Jensen Huang recanted his position that there had been little to no chip smuggling into China during a marathon, 12-hour grilling by members of Congress, a top House Republican said Tuesday. Why it matters: Two Republican committee chairs emerged questioning Huang's understanding of national security risks after the Nvidia leader offered assurances about his company's export practices i"
     }
    ],
-   "id": 7
+   "id": 5
   },
   {
    "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "DigiTimes",
-    "South China Morning Post",
-    "Yicai Global"
-   ],
-   "regions": [
-    "China",
-    "East Asia"
-   ],
-   "latest": "2026-12-03T09:23+00:00",
-   "earliest": "2026-12-01T11:57+00:00",
-   "items": [
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "US AI chip curbs push Tencent, Alibaba to redirect compute budgets toward domestic sourcing",
-     "url": "https://www.digitimes.com/news/a20261203PD238/tencent-alibaba-bytedance-ai-chip-nvidia.html",
-     "via": "",
-     "published": "2026-12-03T09:23+00:00",
-     "summary": "Tencent, Alibaba, and ByteDance are reportedly reallocating budgets away from Nvidia chip procurement and leasing toward domestic AI silicon after the US Bureau of Industry and Security (BIS) began requiring export licenses for advanced chips shipped to Singapore, Malaysia, Thailand, Indonesia, and Brazil. Tencent had planned to spend at least CNY30 billion (approx. US$4.5 billion) on Nvidia chips"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources",
-     "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
-     "via": "",
-     "published": "2026-12-02T08:50+00:00",
-     "summary": "Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for their artificial intelligence ambitions, according to four people familiar with the matter. The companies are revising their spending plans amid heightened US scrutiny of Nvidia’s business in "
-    },
-    {
-     "outlet": "Yicai Global",
-     "region": "China",
-     "title": "Chinese AI Chip Stocks Rally as US Export Curbs Spur Demand for Domestic Alternatives",
-     "url": "https://www.yicaiglobal.com/news/chinese-ai-chip-stocks-rally-as-us-export-curbs-spur-demand-for-domestic-alternatives",
-     "via": "",
-     "published": "2026-12-01T11:57+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "CBC News",
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-02T17:53+00:00",
-   "earliest": "2026-12-02T11:14+00:00",
-   "items": [
-    {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "Pope Leo condemns 'racist' Israeli settler attacks on churches in West Bank",
-     "url": "https://www.cbc.ca/news/world/pope-leo-west-bank-violence-9.7444944",
-     "via": "",
-     "published": "2026-12-02T17:53+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Pope Leo decries ‘racist’ church attacks, urges religious freedom for Palestinians",
-     "url": "https://www.timesofisrael.com/pope-leo-decries-racist-church-attacks-urges-religious-freedom-for-palestinians/",
-     "via": "",
-     "published": "2026-12-02T11:23+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Pope Leo decries ‘racist’ attacks on Palestinian churches",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/02/pope-leo-decries-racist-attacks-on-palestinian-churches",
-     "via": "",
-     "published": "2026-12-02T11:14+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "DigiTimes",
-    "Kyodo News",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia"
-   ],
-   "latest": "2026-12-03T08:35+00:00",
-   "earliest": "2026-12-02T22:48+00:00",
-   "items": [
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Japan's Rapidus splits 2nm production; AI chips pushed to FY28 onwards",
-     "url": "https://www.digitimes.com/news/a20261203PD231/rapidus-production-chips-2nm-2027.html",
-     "via": "",
-     "published": "2026-12-03T08:35+00:00",
-     "summary": "Japan's Rapidus will begin advanced semiconductor mass production in two stages, with standard 2nm chips scheduled to enter production in the second half of fiscal year 2027 (October 2027 to March 2028), while high-performance 2nm products for AI chips have been pushed to fiscal year 2028 or later, Nikkei reported."
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "Japan's state-backed Rapidus delays high-end chip output to FY2028 or later",
-     "url": "https://english.kyodonews.net/articles/-/93404",
-     "via": "",
-     "published": "2026-12-03T07:17+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Japan's Rapidus to postpone mass production of high-end AI chips",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-to-postpone-mass-production-of-high-end-ai-chips",
-     "via": "",
-     "published": "2026-12-02T22:48+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "Mining Weekly",
-     "Reuters"
-    ]
-   ],
-   "outlets": [
-    "Mining Weekly",
-    "Reuters",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Africa",
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-03T06:39+00:00",
-   "earliest": "2026-12-03T05:10+00:00",
-   "items": [
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Indonesia discovers rare earth reserves worth over $200 billion, president says",
-     "url": "https://www.miningweekly.com/article/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-2026-12-03",
-     "via": "",
-     "published": "2026-12-03T06:39+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Indonesia discovers rare earth reserves worth over $200 billion, president says",
-     "url": "https://www.reuters.com/markets/asia/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-2026-12-03/",
-     "via": "",
-     "published": "2026-12-03T06:07+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Indonesia discovers rare earth reserves worth over $260 billion: President",
-     "url": "https://www.straitstimes.com/asia/se-asia/indonesia-discovers-rare-earth-reserves-worth-over-260-billion-president",
-     "via": "",
-     "published": "2026-12-03T05:10+00:00",
-     "summary": "Jakarta is a major exporter of minerals such as nickel and copper, but only a minor producer of rare earths as a by-product."
-    }
-   ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "Oceania"
-   ],
-   "latest": "2026-12-03T22:30+00:00",
-   "earliest": "2026-12-03T22:13+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Southern Copper says Peru project start hinges on removal of illegal miners",
-     "url": "https://mining.com.au/southern-copper-says-peru-project-start-hinges-on-removal-of-illegal-miners/",
-     "via": "",
-     "published": "2026-12-03T22:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Southern Copper says Peru's Los Chancas start hinges on removal of illegal miners",
-     "url": "https://www.miningweekly.com/article/southern-copper-says-perus-los-chancas-start-hinges-on-removal-of-illegal-miners-2026-12-04",
-     "via": "",
-     "published": "2026-12-03T22:13+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Kyodo News"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe"
-   ],
-   "latest": "2026-12-03T20:03+00:00",
-   "earliest": "2026-12-01T15:13+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
-     "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
-     "via": "",
-     "published": "2026-12-03T20:03+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "BREAKING NEWS: Yen drops to 160 vs. dollar amid speculation of Fed rate hike",
-     "url": "https://english.kyodonews.net/articles/-/93195",
-     "via": "",
-     "published": "2026-12-01T15:13+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Bloomberg"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-03T19:05+00:00",
-   "earliest": "2026-12-03T16:08+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
-     "url": "https://www.reuters.com/world/us/lawsuit-seeks-31-billion-refunds-us-expired-global-tariffs-2026-12-03/",
-     "via": "",
-     "published": "2026-12-03T19:05+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Trump’s Expired Tariffs Face Suit for $31 Billion in Refunds",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-s-expired-tariffs-face-lawsuit-for-31-billion-in-refunds",
-     "via": "",
-     "published": "2026-12-03T16:08+00:00",
-     "summary": "The Trump administration is facing a new legal challenge to compel US customs authorities to refund approximately $31 billion that businesses paid in global tariffs during a five-month period this year."
-    }
-   ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Business Standard",
-    "BNamericas"
-   ],
-   "regions": [
-    "Latin America",
-    "South Asia"
-   ],
-   "latest": "2026-12-03T18:30+00:00",
-   "earliest": "2026-12-02T17:07+00:00",
-   "items": [
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "India's AI-driven Data Centre Growth Requires Integrated Water and Energy Planning, Finds TERI-Grundfos White Paper",
-     "url": "https://www.business-standard.com/content/press-releases-ani/india-s-ai-driven-data-centre-growth-requires-integrated-water-and-energy-planning-finds-teri-grundfos-white-paper-126120400001_1.html",
-     "via": "",
-     "published": "2026-12-03T18:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "OLACDE presents mining development, energy planning white paper",
-     "url": "https://www.bnamericas.com/en/news/olacde-presents-mining-development-energy-planning-white-paper",
-     "via": "",
-     "published": "2026-12-02T17:07+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Business Standard",
-    "Associated Press"
-   ],
-   "regions": [
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-03T17:30+00:00",
-   "earliest": "2026-12-03T01:56+00:00",
-   "items": [
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Nvidia lawyer says alleged Chinese spy sought job, contradicts CEO",
-     "url": "https://www.business-standard.com/world-news/nvidia-lawyer-says-alleged-chinese-spy-sought-job-contradicts-ceo-126120300992_1.html",
-     "via": "",
-     "published": "2026-12-03T17:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Nvidia’s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry",
-     "url": "https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697",
-     "via": "",
-     "published": "2026-12-03T01:56+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
     "Deutsche Welle",
+    "The Jakarta Post",
     "VnExpress International"
    ],
    "regions": [
@@ -985,6 +514,15 @@
      "summary": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain \"leakages.\""
     },
     {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Nvidia's Huang denies sharing secrets with suspected China spy",
+     "url": "https://www.thejakartapost.com/business/2026/12/02/nvidias-huang-denies-sharing-secrets-with-suspected-china-spy",
+     "via": "",
+     "published": "2026-12-02T02:01+00:00",
+     "summary": ""
+    },
+    {
      "outlet": "VnExpress International",
      "region": "Southeast Asia",
      "title": "Nvidia's Huang tells Congress he never gave secrets to suspected Chinese spy",
@@ -994,7 +532,385 @@
      "summary": "Nvidia chief executive Jensen Huang told Congress on Tuesday he did not believe he had given secrets away during an affair with a suspected Chinese spy, in a scandal roiling one of the world's most valuable companies and raising questions about U.S. national security."
     }
    ],
-   "id": 17
+   "id": 6
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [
+    [
+     "Al Arabiya",
+     "Reuters",
+     "The Straits Times"
+    ]
+   ],
+   "outlets": [
+    "Al Arabiya",
+    "Nikkei Asia",
+    "Reuters",
+    "The Straits Times"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-04T07:39+00:00",
+   "earliest": "2026-12-04T03:10+00:00",
+   "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "North Korea’s first nuclear-powered submarine in final construction stage, Seoul says",
+     "url": "https://english.alarabiya.net/News/world/2026/12/04/north-korea-s-first-nuclearpowered-submarine-in-final-construction-stage-seoul-says",
+     "via": "",
+     "published": "2026-12-04T07:39+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "North Korea's first nuclear submarine in final stage, Seoul says",
+     "url": "https://asia.nikkei.com/spotlight/north-korea-tensions/north-korea-s-first-nuclear-submarine-in-final-stage-seoul-says",
+     "via": "",
+     "published": "2026-12-04T04:11+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "North Korea's first nuclear-powered submarine in final construction stage, Seoul says",
+     "url": "https://www.reuters.com/business/aerospace-defense/north-koreas-first-nuclear-powered-submarine-final-construction-stage-seoul-says-2026-12-04/",
+     "via": "",
+     "published": "2026-12-04T03:30+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "North Korea’s first nuclear-powered submarine in final construction stage, Seoul says",
+     "url": "https://www.straitstimes.com/asia/east-asia/north-koreas-first-nuclear-powered-submarine-in-final-construction-stage-seoul-says",
+     "via": "",
+     "published": "2026-12-04T03:10+00:00",
+     "summary": "But it is unclear whether a working nuclear reactor has been installed, or when the vessel would be deployed."
+    }
+   ],
+   "id": 7
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Bloomberg"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-04T07:58+00:00",
+   "earliest": "2026-12-04T04:34+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "India surprises with outsized hike, stays hawkish as inflation risks grow",
+     "url": "https://www.reuters.com/world/asia-pacific/india-central-bank-surprises-with-outsized-50-basis-point-hike-inflation-risks-2026-12-04/",
+     "via": "",
+     "published": "2026-12-04T07:58+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "RBI Surprises With Jumbo India Rate Hike, Signals More to Come",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-delivers-bigger-than-forecast-half-point-hike",
+     "via": "",
+     "published": "2026-12-04T04:34+00:00",
+     "summary": "India’s central bank delivered a larger-than-forecast interest rate increase on Friday, striking an unusually hawkish tone as it signaled further hikes ahead to combat inflation."
+    }
+   ],
+   "id": 8
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Hindu",
+    "Bloomberg"
+   ],
+   "regions": [
+    "North America",
+    "South Asia"
+   ],
+   "latest": "2026-12-04T06:59+00:00",
+   "earliest": "2026-12-04T03:33+00:00",
+   "items": [
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6%",
+     "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
+     "via": "",
+     "published": "2026-12-04T06:59+00:00",
+     "summary": "With the rate hike, home, vehicle and corporate loans are set to become costlier, while EMIs for existing borrowers are also likely to increase"
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "RBI Policy Live: India Hikes Rate by 50 Basis Points to 6% to Cool Inflation",
+     "url": "https://www.bloomberg.com/news/live-blog/2026-12-04/reserve-bank-of-india-rate-decision",
+     "via": "",
+     "published": "2026-12-04T03:33+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Associated Press",
+    "Deutsche Welle"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-04T05:55+00:00",
+   "earliest": "2026-12-04T05:22+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
+     "url": "https://apnews.com/article/venezuela-opposition-edmundo-gonzalez-return-exile-maduro-37d39d9db59fbf1b3a1e598006a8eaf6",
+     "via": "",
+     "published": "2026-12-04T05:55+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Venezuela opposition leader Urrutia returns after 27 months in exile",
+     "url": "https://www.dw.com/en/venezuela-opposition-leader-urrutia-returns-after-27-months-in-exile/a-80137558?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-04T05:22+00:00",
+     "summary": "Supporters chanting \"Elections now!\" have welcomed Edmundo Gonzalez Urrutia back to Venezuela. The former presidential candidate returns to a country where Nicolas Maduro is gone and no election date has been set."
+    }
+   ],
+   "id": 10
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "gCaptain"
+   ],
+   "regions": [
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-04T05:22+00:00",
+   "earliest": "2026-12-03T15:36+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+     "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-04T05:22+00:00",
+     "summary": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow."
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "IMO Confirms More Than 150 Ship Incidents as Attacks Surge Around Strait of Hormuz",
+     "url": "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/",
+     "via": "",
+     "published": "2026-12-03T15:36+00:00",
+     "summary": "Attacks on commercial shipping in and around the Strait of Hormuz have intensified sharply over the past two months, with the International Maritime Organization (IMO) confirming 151 vessel-related incidents since..."
+    }
+   ],
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "DigiTimes",
+    "VnExpress International"
+   ],
+   "regions": [
+    "East Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-04T02:50+00:00",
+   "earliest": "2026-12-03T04:38+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Singapore data center operator DayOne said to cut ties with Megaspeed after US blacklisting",
+     "url": "https://www.digitimes.com/news/a20261204VL204/nvidia-investigation-asia-data-center-entity-list.html",
+     "via": "",
+     "published": "2026-12-04T02:50+00:00",
+     "summary": "The fallout from the US investigation into Nvidia chip diversion is reaching Southeast Asia's data center landlords. Singapore-based DayOne Data Centers told lenders last week it is cutting ties with Speedmatrix, Megaspeed International's Malaysian unit, which had rented 18 MW of capacity from DayOne, Bloomberg reported on December 3, citing people familiar with the matter. Reuters said it could n"
+    },
+    {
+     "outlet": "VnExpress International",
+     "region": "Southeast Asia",
+     "title": "Singapore's DayOne reportedly cuts ties with Malaysian unit of Alice Huang-linked MegaSpeed",
+     "url": "https://e.vnexpress.net/news/business/companies/singapore-s-dayone-reportedly-cuts-ties-with-malaysian-unit-of-alice-huang-linked-megaspeed-5151857.html",
+     "via": "",
+     "published": "2026-12-03T04:38+00:00",
+     "summary": "Data center operator DayOne ​is reportedly terminating its ‌contracts with a unit of ​MegaSpeed, the Singapore-based cloud company ​formerly controlled by Jensen Huang's alleged mistress Alice Huang, following U.S. chip ⁠curbs."
+    }
+   ],
+   "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "DigiTimes",
+    "Reuters"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe"
+   ],
+   "latest": "2026-12-04T02:34+00:00",
+   "earliest": "2026-12-03T04:34+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Indonesia claims US$200 billion rare earth find but gives few details",
+     "url": "https://www.digitimes.com/news/a20261204VL206/government-copper-2025.html?chid=10",
+     "via": "",
+     "published": "2026-12-04T02:34+00:00",
+     "summary": "Indonesian President Prabowo Subianto said on December 3 that the country has discovered new rare earth deposits worth more than US$200 billion, a claim that would bolster Indonesia's ambitions to become a major player in critical minerals, but one the government has yet to back with data."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Indonesia discovers rare earth reserves worth over $200 billion, president says",
+     "url": "https://www.reuters.com/markets/asia/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-2026-12-03/",
+     "via": "",
+     "published": "2026-12-03T04:34+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 13
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "MercoPress",
+    "DigiTimes"
+   ],
+   "regions": [
+    "East Asia",
+    "Latin America"
+   ],
+   "latest": "2026-12-03T23:56+00:00",
+   "earliest": "2026-12-03T23:53+00:00",
+   "items": [
+    {
+     "outlet": "MercoPress",
+     "region": "Latin America",
+     "title": "Jensen Huang tells Senate computers containing Nvidia chips are being smuggled into China",
+     "url": "https://en.mercopress.com/2026/12/03/jensen-huang-tells-senate-computers-containing-nvidia-chips-are-being-smuggled-into-china?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "via": "",
+     "published": "2026-12-03T23:56+00:00",
+     "summary": "Nvidia chief executive Jensen Huang acknowledged under oath for the first time on Thursday that computers containing the company's chips are being smuggled into China, at a tense Senate Banking Committee hearing that questioned his credibility."
+    },
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Jensen Huang faces bipartisan Senate questioning on smuggling, Megaspeed ties and his reinstatement",
+     "url": "https://www.digitimes.com/news/a20261204VL200/nvidia-ceo-chips-jensen-huang-2025.html",
+     "via": "",
+     "published": "2026-12-03T23:53+00:00",
+     "summary": "Nvidia CEO Jensen Huang, in his first public testimony since his reinstatement, conceded that computers carrying the company's chips are being smuggled, while insisting that Nvidia never knowingly sold to anyone diverting them to China. That defense failed to satisfy a Senate Banking Committee, where Republicans and Democrats alike questioned whether the head of the world's most valuable chipmaker"
+    }
+   ],
+   "id": 14
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "DigiTimes",
+    "South China Morning Post"
+   ],
+   "regions": [
+    "China",
+    "East Asia"
+   ],
+   "latest": "2026-12-03T23:37+00:00",
+   "earliest": "2026-12-03T15:00+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "China mineral curbs hit semiconductor equipment supply chain",
+     "url": "https://www.digitimes.com/news/a20261203PD233/equipment-supply-chain-materials-exports-component.html",
+     "via": "",
+     "published": "2026-12-03T23:37+00:00",
+     "summary": "China's restrictions on critical mineral exports are reportedly directly disrupting the semiconductor materials, components, and equipment supply chain. With Japanese component makers facing limited supplies of key raw materials including germanium, gallium, and yttrium, delivery times for components used by South Korean semiconductor equipment makers have surged from up to one year to as long as "
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Pentagon’s tougher China mineral rules risk disrupting US weapons supply",
+     "url": "https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply",
+     "via": "",
+     "published": "2026-12-03T15:00+00:00",
+     "summary": "The Pentagon is weeks away from tightening restrictions on Chinese-origin critical minerals used in US military equipment, risking disruptions to weapons production even as Beijing’s own export controls already strain American supply chains. From January 1, the Pentagon will expand sourcing restrictions on certain rare-earth magnets, as well as certain forms of tungsten and tantalum, to cover mate"
+    }
+   ],
+   "id": 15
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "MINING.COM"
+   ],
+   "regions": [
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-03T22:39+00:00",
+   "earliest": "2026-12-03T18:21+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Chile environmental regulator issues charges against BHP’s Cerro Colorado mine",
+     "url": "https://mining.com.au/chile-environmental-regulator-issues-charges-against-bhps-cerro-colorado-mine/",
+     "via": "",
+     "published": "2026-12-03T22:39+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Chile’s environmental regulator files five charges against BHP’s Cerro Colorado",
+     "url": "https://www.mining.com/chiles-environmental-regulator-files-five-charges-against-bhps-cerro-colorado/",
+     "via": "",
+     "published": "2026-12-03T18:21+00:00",
+     "summary": "The mine's operator, Compañía Minera Cerro Colorado Ltd, faces fines of up to $17.8 million."
+    }
+   ],
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1029,42 +945,7 @@
      "summary": ""
     }
    ],
-   "id": 18
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "DigiTimes",
-    "Business Standard"
-   ],
-   "regions": [
-    "East Asia",
-    "South Asia"
-   ],
-   "latest": "2026-12-03T07:52+00:00",
-   "earliest": "2026-12-02T02:11+00:00",
-   "items": [
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Commerce Secretary Lutnick to face Congress over Nvidia chip export controls",
-     "url": "https://www.digitimes.com/news/a20261203PD227/nvidia-donald-trump-bloomberg.html",
-     "via": "",
-     "published": "2026-12-03T07:52+00:00",
-     "summary": "The Senate Banking Committee said December 2 that Commerce Secretary Howard Lutnick will face senators in a closed-door questioning session on December 17 over Nvidia-related issues, with a transcript to be provided. Lutnick said he had nothing to hide."
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "US Commerce Secretary faces Senate subpoena threat over Nvidia chip exports",
-     "url": "https://www.business-standard.com/world-news/us-commerce-secretary-faces-senate-subpoena-threat-over-nvidia-chip-exports-126120200079_1.html",
-     "via": "",
-     "published": "2026-12-02T02:11+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 19
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1099,38 +980,106 @@
      "summary": ""
     }
    ],
+   "id": 18
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Arabiya",
+    "The Jakarta Post"
+   ],
+   "regions": [
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-03T06:15+00:00",
+   "earliest": "2026-12-03T05:22+00:00",
+   "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Saudi Civil Defense says four injured by debris from downed Houthi missile",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/03/saudi-civil-defense-agency-says-four-injured-by-debris-from-downed-houthi-missile",
+     "via": "",
+     "published": "2026-12-03T06:15+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Saudi agency says 4 injured by debris from downed Houthi missile - Middle East and Africa",
+     "url": "https://www.thejakartapost.com/world/2026/12/03/saudi-agency-says-4-injured-by-debris-from-downed-houthi-missile",
+     "via": "",
+     "published": "2026-12-03T05:22+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 19
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Deutsche Welle",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "latest": "2026-12-04T08:55+00:00",
+   "earliest": "2026-12-04T07:30+00:00",
+   "items": [
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Incident at Russian nuclear site leaves several dead, authorities say",
+     "url": "https://www.dw.com/en/incident-at-russian-nuclear-site-leaves-several-dead-authorities-say/a-80138476?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-04T08:55+00:00",
+     "summary": "Details are scarce, but the incident reportedly occurred during routine work. The Russian nuclear research center in Sarov said there was no danger to the environment or public."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Russian nuclear research centre reports serious incident, but says there is no risk to the public",
+     "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
+     "via": "",
+     "published": "2026-12-04T07:30+00:00",
+     "summary": ""
+    }
+   ],
    "id": 20
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Mining Weekly",
-    "Mining.com.au"
+    "DigiTimes",
+    "Nikkei Asia"
    ],
    "regions": [
-    "Africa",
-    "Oceania"
+    "East Asia"
    ],
-   "latest": "2026-12-03T06:41+00:00",
-   "earliest": "2026-12-03T04:51+00:00",
+   "latest": "2026-12-04T07:33+00:00",
+   "earliest": "2026-12-02T22:48+00:00",
    "items": [
     {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "BHP, Lundin greenlight costlier $8.7bn investment in Argentina copper project",
-     "url": "https://www.miningweekly.com/article/bhp-lundin-greenlight-costlier-87bn-investment-in-argentina-copper-project-2026-12-03",
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Rapidus targets 2nm mass production in 2027, Hokkaido cluster takes shape",
+     "url": "https://www.digitimes.com/news/a20261204PD216/rapidus-2nm-production-2027-development.html",
      "via": "",
-     "published": "2026-12-03T06:41+00:00",
-     "summary": ""
+     "published": "2026-12-04T07:33+00:00",
+     "summary": "Japan's effort to rebuild advanced semiconductor manufacturing is gradually shifting toward Hokkaido, where Rapidus is accelerating the development of its 2nm process. Chitose is evolving beyond a wafer fab construction site as international equipment makers, research institutions, universities and suppliers establish a presence, while local authorities invest in roads, water supply, housing and t"
     },
     {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "BHP and Lundin greenlight stage one of Vicuña copper mine",
-     "url": "https://mining.com.au/bhp-and-lundin-greenlight-stage-1-of-vicuna-copper-mine/",
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Japan's Rapidus to postpone mass production of high-end AI chips",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-to-postpone-mass-production-of-high-end-ai-chips",
      "via": "",
-     "published": "2026-12-03T04:51+00:00",
+     "published": "2026-12-02T22:48+00:00",
      "summary": ""
     }
    ],
@@ -1140,33 +1089,32 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Mining.com.au",
-    "MINING.COM"
+    "The Hindu",
+    "Business Standard"
    ],
    "regions": [
-    "North America",
-    "Oceania"
+    "South Asia"
    ],
-   "latest": "2026-12-03T05:08+00:00",
-   "earliest": "2026-12-02T12:57+00:00",
+   "latest": "2026-12-04T07:11+00:00",
+   "earliest": "2026-12-04T05:47+00:00",
    "items": [
     {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Endeavour Mining unveils major gold discovery in Senegal",
-     "url": "https://mining.com.au/endeavour-mining-unveils-major-gold-discovery-in-senegal/",
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "RBI MPC Meeting LIVE updates: Economy demonstrates resilience amid global uncertainty: RBI Governor",
+     "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
      "via": "",
-     "published": "2026-12-03T05:08+00:00",
-     "summary": ""
+     "published": "2026-12-04T07:11+00:00",
+     "summary": "The Monetary Policy Committee announces its decision today after a three-day review, with GDP growth at 7.9% and retail inflation above the RBI's 6% tolerance limit"
     },
     {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Endeavour hits gold jackpot at Senegal’s biggest mine",
-     "url": "https://www.mining.com/endeavour-hits-gold-jackpot-at-senegals-biggest-mine/",
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Repo rate, inflation and GDP projections: Key takeaways from RBI MPC meet",
+     "url": "https://www.business-standard.com/economy/news/repo-rate-inflation-and-gdp-projections-key-takeaways-from-rbi-mpc-meet-126120400291_1.html",
      "via": "",
-     "published": "2026-12-02T12:57+00:00",
-     "summary": "A 2 million-ounce gold find boosts resources by 39%, potentially increasing production and extending Sabodala-Massawa's mine life."
+     "published": "2026-12-04T05:47+00:00",
+     "summary": ""
     }
    ],
    "id": 22
@@ -1175,33 +1123,32 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Business Standard",
-    "Bloomberg"
+    "The Straits Times",
+    "The Jakarta Post"
    ],
    "regions": [
-    "North America",
-    "South Asia"
+    "Southeast Asia"
    ],
-   "latest": "2026-12-03T03:28+00:00",
-   "earliest": "2026-12-03T01:00+00:00",
+   "latest": "2026-12-04T06:42+00:00",
+   "earliest": "2026-12-02T09:04+00:00",
    "items": [
     {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "RBI set to deliver second consecutive rate hike amid inflation concerns",
-     "url": "https://www.business-standard.com/economy/news/rbi-set-to-deliver-second-consecutive-rate-hike-amid-inflation-concerns-126120300115_1.html",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Riots linked to Papua independence kill 62 in Indonesia: Police",
+     "url": "https://www.straitstimes.com/asia/se-asia/riots-linked-to-papua-independence-kill-62-in-indonesia-police",
      "via": "",
-     "published": "2026-12-03T03:28+00:00",
-     "summary": ""
+     "published": "2026-12-04T06:42+00:00",
+     "summary": "More than 11,100 people have been displaced, many fleeing from the risk of reprisal attacks."
     },
     {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "India’s RBI Set for a Second Consecutive Interest-Rate Hike",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-03/india-s-rbi-set-for-a-second-consecutive-interest-rate-hike",
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Six killed after attack in Papua around independence anniversary - Archipelago",
+     "url": "https://www.thejakartapost.com/indonesia/2026/12/02/six-killed-after-attack-in-papua-around-independence-anniversary",
      "via": "",
-     "published": "2026-12-03T01:00+00:00",
-     "summary": "India’s central bank will likely raise interest rates for a second straight meeting on Friday to contain broadening price pressures, with investors watching whether a larger increase could bring its tightening cycle to an early end."
+     "published": "2026-12-02T09:04+00:00",
+     "summary": ""
     }
    ],
    "id": 23
@@ -1210,32 +1157,31 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
-    "Times of Israel"
+    "DigiTimes",
+    "Nikkei Asia"
    ],
    "regions": [
-    "Middle East",
-    "North America"
+    "East Asia"
    ],
-   "latest": "2026-12-03T02:51+00:00",
-   "earliest": "2026-12-02T06:37+00:00",
+   "latest": "2026-12-04T06:05+00:00",
+   "earliest": "2026-12-03T06:59+00:00",
    "items": [
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says",
-     "url": "https://apnews.com/article/iran-war-port-shuaiba-attack-soldiers-08057c4d0fdfc445a58ecf3ba923d4bd",
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Toyota hesitation reportedly sets back MediaTek-Denso auto chip project",
+     "url": "https://www.digitimes.com/news/a20261204VL228/toyota-denso-automotive-chips-market.html",
      "via": "",
-     "published": "2026-12-03T02:51+00:00",
-     "summary": ""
+     "published": "2026-12-04T06:05+00:00",
+     "summary": "Toyota is reportedly hesitating to adopt automotive chips developed under a partnership between MediaTek and Denso, putting the entire project in question. The carmaker, which was the chip's largest intended customer, is reconsidering its software-defined vehicle (SDV) and advanced driver-assistance system (ADAS) strategy in the face of competition from Chinese EV producers and Tesla."
     },
     {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "US Army probe finds Iranian drone that killed 6 soldiers in Kuwait eluded defenses",
-     "url": "https://www.timesofisrael.com/us-army-probe-finds-iranian-drone-that-killed-6-soldiers-in-kuwait-eluded-defenses/",
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "MediaTek-Denso car chip project stalls as Toyota holds back",
+     "url": "https://asia.nikkei.com/business/automobiles/mediatek-denso-car-chip-project-stalls-as-toyota-holds-back",
      "via": "",
-     "published": "2026-12-02T06:37+00:00",
+     "published": "2026-12-03T06:59+00:00",
      "summary": ""
     }
    ],
@@ -1245,176 +1191,35 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "MINING.COM",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "North America"
-   ],
-   "latest": "2026-12-02T09:05+00:00",
-   "earliest": "2026-12-02T07:22+00:00",
-   "items": [
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Gold Fields turns up heat on Northern Star with $28 billion bid",
-     "url": "https://www.mining.com/gold-fields-turns-up-heat-on-northern-star-with-28-billion-bid/",
-     "via": "",
-     "published": "2026-12-02T09:05+00:00",
-     "summary": "CEO Mike Fraser is betting a sweeter cash offer will sway investors and pave the way for the world’s No. 2 gold producer."
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Gold Fields ups takeover offer for Northern Star by A$3.6-billion",
-     "url": "https://www.miningweekly.com/article/gold-fields-ups-takeover-offer-for-northern-star-by-a36-billion-2026-12-02",
-     "via": "",
-     "published": "2026-12-02T07:22+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 25
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Straits Times",
+    "DigiTimes",
     "Nikkei Asia"
    ],
    "regions": [
-    "East Asia",
-    "Southeast Asia"
+    "East Asia"
    ],
-   "latest": "2026-12-02T02:48+00:00",
-   "earliest": "2026-12-01T16:30+00:00",
+   "latest": "2026-12-04T03:30+00:00",
+   "earliest": "2026-12-03T20:57+00:00",
    "items": [
     {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Restricted Nvidia chips found at firms in China linked to Alice Huang",
-     "url": "https://www.straitstimes.com/business/restricted-nvidia-chips-found-at-firms-in-china-linked-to-alice-huang",
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Renesas reportedly plans JPY70B purchase of Sharp LCD plant for AI semiconductor hub",
+     "url": "https://www.digitimes.com/news/a20261204VL216/renesas-plant-lcd-sharp-production.html",
      "via": "",
-     "published": "2026-12-02T02:48+00:00",
-     "summary": "The findings may increase pressure on Nvidia as US lawmakers probe its export controls."
+     "published": "2026-12-04T03:30+00:00",
+     "summary": "Renesas Electronics plans to purchase Sharp's No. 2 LCD plant in Mie Prefecture for about JPY70 billion (US$434.6 million) and convert the former display facility into a semiconductor production hub, according to Nikkei Asia . The planned deal would redirect a large factory from LCD manufacturing toward producing chips for AI-related demand."
     },
     {
      "outlet": "Nikkei Asia",
      "region": "East Asia",
-     "title": "Nvidia's Jensen Huang denies knowing of Alice Huang's alleged China links",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-jensen-huang-denies-knowing-of-alice-huang-s-alleged-china-links",
+     "title": "Renesas set to buy shuttered Sharp LCD plant to make chips for AI servers",
+     "url": "https://asia.nikkei.com/business/business-deals/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers",
      "via": "",
-     "published": "2026-12-01T16:30+00:00",
+     "published": "2026-12-03T20:57+00:00",
      "summary": ""
     }
    ],
-   "id": 26
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "BNamericas",
-    "MINING.COM"
-   ],
-   "regions": [
-    "Latin America",
-    "North America"
-   ],
-   "latest": "2026-12-01T16:25+00:00",
-   "earliest": "2026-12-01T10:33+00:00",
-   "items": [
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Pan American Silver sells Argentina, Peru royalties and assets for US$300mn",
-     "url": "https://www.bnamericas.com/en/features/pan-american-silver-sells-argentina-peru-royalties-and-assets-for-us300mn",
-     "via": "",
-     "published": "2026-12-01T16:25+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Pan American Silver targets $300 million from non-core sales",
-     "url": "https://www.mining.com/pan-american-silver-targets-300-million-from-non-core-sales/",
-     "via": "",
-     "published": "2026-12-01T10:33+00:00",
-     "summary": "Miner is streamlining its portfolio by divesting assets to free up capital for its strategic growth projects."
-    }
-   ],
-   "id": 27
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "MINING.COM",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "North America"
-   ],
-   "latest": "2026-12-01T11:07+00:00",
-   "earliest": "2026-12-01T06:47+00:00",
-   "items": [
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "US licenses first uranium enrichment plant in 15 years",
-     "url": "https://www.mining.com/us-licenses-first-uranium-enrichment-plant-in-15-years/",
-     "via": "",
-     "published": "2026-12-01T11:07+00:00",
-     "summary": "The Kentucky facility targets production in 2030, two years after US exemptions to the Russian nuclear fuel ban expire."
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "US licenses plant that aims to be the first to enrich uranium with lasers",
-     "url": "https://www.miningweekly.com/article/us-licenses-plant-that-aims-to-be-the-first-to-enrich-uranium-with-lasers-2026-12-01",
-     "via": "",
-     "published": "2026-12-01T06:47+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 28
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Caixin Global",
-    "Kyodo News"
-   ],
-   "regions": [
-    "China",
-    "East Asia"
-   ],
-   "latest": "2026-12-01T08:13+00:00",
-   "earliest": "2026-12-01T07:00+00:00",
-   "items": [
-    {
-     "outlet": "Caixin Global",
-     "region": "China",
-     "title": "China Imposes Export Controls on Legged Robots",
-     "url": "https://www.caixinglobal.com/2026-12-01/china-imposes-export-controls-on-legged-robots-102510488.html",
-     "via": "",
-     "published": "2026-12-01T08:13+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "China imposes export controls on certain robots and related technology",
-     "url": "https://english.kyodonews.net/articles/-/93131",
-     "via": "",
-     "published": "2026-12-01T07:00+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 29
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1448,7 +1253,7 @@
      "summary": "Dry bulk and tanker shipping time charter rates"
     }
    ],
-   "id": 30
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1482,41 +1287,7 @@
      "summary": "Operation Atalanta conducts first flag verification boarding, confirming EU-sanctioned tanker Soufia 1 as flagless."
     }
    ],
-   "id": 31
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Africanews",
-    "Ecofin Agency"
-   ],
-   "regions": [
-    "Africa"
-   ],
-   "latest": "2026-12-03T09:35+00:00",
-   "earliest": "2026-12-02T15:01+00:00",
-   "items": [
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Kenya marks start of commercial oil production in bid to diversify exports",
-     "url": "http://www.africanews.com/2026/12/02/kenya-marks-start-of-commercial-oil-production-in-bid-to-diversify-exports/",
-     "via": "",
-     "published": "2026-12-03T09:35+00:00",
-     "summary": "Kenya joined the ranks of commercial oil producing nations on Wednesday as trucks carrying crude oil set out from Turkana County to the port of Mombasa for export."
-    },
-    {
-     "outlet": "Ecofin Agency",
-     "region": "Africa",
-     "title": "Kenya Begins Commercial Oil Production 14 Years After Its First Discovery",
-     "url": "https://www.ecofinagency.com/news-industry/0212-61412-kenya-begins-commercial-oil-production-14-years-after-its-first-discovery",
-     "via": "",
-     "published": "2026-12-02T15:01+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 32
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1550,63 +1321,63 @@
      "summary": "A delegation from the Office of the United States Trade Representative (USTR), headed by Brendan Lynch, was in India from November 30 to December 2, to take forward the discussions on the India-U.S. Bilateral Trade Agreement"
     }
    ],
-   "id": 33
+   "id": 28
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
+    "South China Morning Post",
+    "Yicai Global"
    ],
    "regions": [
-    "Middle East"
+    "China"
    ],
-   "latest": "2026-12-02T08:37+00:00",
-   "earliest": "2026-12-02T07:00+00:00",
+   "latest": "2026-12-02T08:50+00:00",
+   "earliest": "2026-12-01T11:57+00:00",
    "items": [
     {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Iran reports multiple tankers catching fire since yesterday after hitting mines in Strait of Hormuz",
-     "url": "https://www.timesofisrael.com/liveblog_entry/iran-reports-multiple-tankers-catching-fire-since-yesterday-after-hitting-mines-in-strait-of-hormuz/",
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources",
+     "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
      "via": "",
-     "published": "2026-12-02T08:37+00:00",
-     "summary": ""
+     "published": "2026-12-02T08:50+00:00",
+     "summary": "Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for their artificial intelligence ambitions, according to four people familiar with the matter. The companies are revising their spending plans amid heightened US scrutiny of Nvidia’s business in "
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/02/iran-s-irgc-says-two-oil-tankers-hit-sea-mines-in-strait-of-hormuz",
+     "outlet": "Yicai Global",
+     "region": "China",
+     "title": "Chinese AI Chip Stocks Rally as US Export Curbs Spur Demand for Domestic Alternatives",
+     "url": "https://www.yicaiglobal.com/news/chinese-ai-chip-stocks-rally-as-us-export-curbs-spur-demand-for-domestic-alternatives",
      "via": "",
-     "published": "2026-12-02T07:00+00:00",
+     "published": "2026-12-01T11:57+00:00",
      "summary": ""
     }
    ],
-   "id": 34
+   "id": 29
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Straits Times",
+    "VnExpress International",
     "The Jakarta Post"
    ],
    "regions": [
     "Southeast Asia"
    ],
-   "latest": "2026-12-02T07:24+00:00",
+   "latest": "2026-12-02T08:40+00:00",
    "earliest": "2026-12-02T05:18+00:00",
    "items": [
     {
-     "outlet": "The Straits Times",
+     "outlet": "VnExpress International",
      "region": "Southeast Asia",
-     "title": "Indonesia’s rupiah hits record low as energy costs spike",
-     "url": "https://www.straitstimes.com/business/indonesias-rupiah-hits-record-low-as-energy-costs-spike",
+     "title": "Indonesian rupiah, Asia's worst-performing currency this year, hits record low",
+     "url": "https://e.vnexpress.net/news/business/markets/indonesian-rupiah-asia-s-worst-performing-currency-this-year-hits-record-low-5151482.html",
      "via": "",
-     "published": "2026-12-02T07:24+00:00",
-     "summary": "The rupiah touched 18,414 to the greenback a day after oil prices jumped 5%."
+     "published": "2026-12-02T08:40+00:00",
+     "summary": "Indonesia's rupiah, Asia's worst-performing currency this year, hit a fresh record low against the dollar even as the central bank worked to shield the currency amid surging energy costs."
     },
     {
      "outlet": "The Jakarta Post",
@@ -1618,7 +1389,41 @@
      "summary": ""
     }
    ],
-   "id": 35
+   "id": 30
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Associated Press",
+    "Axios"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "latest": "2026-12-01T23:47+00:00",
+   "earliest": "2026-12-01T22:55+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "House passes bill to speed up permitting reviews for energy and infrastructure projects",
+     "url": "https://apnews.com/article/permitting-bill-house-power-grid-data-centers-83383dc30f5eabd8d75fd65d8d228cb7",
+     "via": "",
+     "published": "2026-12-01T23:47+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "The House sent a bill to President Trump's desk that would speed up energy permits",
+     "url": "https://www.axios.com/2026/12/01/house-permitting-trump-fossil-fuels-climate-renewable-energy",
+     "via": "",
+     "published": "2026-12-01T22:55+00:00",
+     "summary": "The House approved a major bipartisan bill Tuesday to cut permitting timelines for infrastructure projects and expand power transmission. Why it matters: It's the most important energy legislation in years, and lands as lawmakers face mounting pressure to address rising power costs and demand fueled by the AI boom. The White House-backed bill is a top priority for major business groups, uniting fo"
+    }
+   ],
+   "id": 31
   }
  ]
 }
