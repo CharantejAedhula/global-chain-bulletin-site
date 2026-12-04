@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-04T10:26:41+00:00",
+ "fetched_at": "2026-12-04T10:40:34+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 725,
+ "outlets_read": 42,
+ "items_read": 706,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,14 +12,12 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 0,
-   "errors": [
-    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 5,
+   "errors": []
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 29,
+   "items": 55,
    "errors": []
   },
   "Ecofin Agency": {
@@ -44,12 +42,12 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 46,
+   "items": 45,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 20,
+   "items": 24,
    "errors": []
   },
   "Kyodo News": {
@@ -69,12 +67,12 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 35,
+   "items": 33,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 4,
+   "items": 5,
    "errors": []
   },
   "Deutsche Welle": {
@@ -104,7 +102,7 @@
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 21,
+   "items": 18,
    "errors": []
   },
   "Times of Israel": {
@@ -124,12 +122,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 20,
+   "items": 16,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 21,
+   "items": 20,
    "errors": []
   },
   "Axios": {
@@ -139,14 +137,14 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 7,
+   "items": 9,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 26,
+   "items": 25,
    "errors": []
   },
   "gCaptain": {
@@ -156,8 +154,10 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 20,
-   "errors": []
+   "items": 6,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aabc.net.au%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Australian Financial Review": {
    "region": "Oceania",
@@ -166,7 +166,7 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 11,
+   "items": 14,
    "errors": []
   },
   "RNZ": {
@@ -176,8 +176,10 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 24,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ainterfax.com%20when%3A3d&hl=en-US&gl: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "PortNews": {
    "region": "Russia",
@@ -191,7 +193,7 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 24,
+   "items": 22,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -201,17 +203,19 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 5,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 19,
+   "items": 20,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 9,
+   "items": 12,
    "errors": []
   },
   "VnExpress International": {
@@ -226,7 +230,7 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 39,
+   "items": 38,
    "errors": []
   },
   "Rio Times": {
@@ -241,73 +245,6 @@
   }
  },
  "clusters": [
-  {
-   "independent_outlets": 5,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Africanews",
-    "Business Standard",
-    "Axios",
-    "Associated Press"
-   ],
-   "regions": [
-    "Africa",
-    "Middle East",
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-02T21:33+00:00",
-   "earliest": "2026-12-02T02:50+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Trump says Lutnick ready to testify to Congress in Nvidia scandal",
-     "url": "https://english.alarabiya.net/business/technology/2026/12/03/trump-says-lutnick-ready-to-testify-to-congress-in-nvidia-scandal",
-     "via": "",
-     "published": "2026-12-02T21:33+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "US lawmakers frustrated by Nvidia CEO's 'willful blindness' over China security threat",
-     "url": "http://www.africanews.com/2026/12/02/us-lawmakers-frustrated-by-nvidia-ceos-willful-blindness-over-china-security-threat/",
-     "via": "",
-     "published": "2026-12-02T12:00+00:00",
-     "summary": "Nvidia CEO Jensen Huang showed \"willful blindness\" to potential national security threats, lawmakers said after a 12-hour closed door grilling."
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "US lawmakers accuse Nvidia CEO Huang of 'willful blindness' on China risks",
-     "url": "https://www.business-standard.com/world-news/us-lawmakers-accuse-nvidia-ceo-huang-of-willful-blindness-on-china-risks-126120200260_1.html",
-     "via": "",
-     "published": "2026-12-02T05:08+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
-     "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
-     "via": "",
-     "published": "2026-12-02T03:32+00:00",
-     "summary": "Nvidia CEO Jensen Huang recanted his position that there had been little to no chip smuggling into China during a marathon, 12-hour grilling by members of Congress, a top House Republican said Tuesday. Why it matters: Two Republican committee chairs emerged questioning Huang's understanding of national security risks after the Nvidia leader offered assurances about his company's export practices i"
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "White House says Lutnick will testify before Congress on Nvidia after GOP chair threatens subpoena",
-     "url": "https://apnews.com/article/nvidia-lutnick-jensen-huang-congress-subpoena-b198d4b37821cf50c874e6e0cdc87da9",
-     "via": "",
-     "published": "2026-12-02T02:50+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 1
-  },
   {
    "independent_outlets": 4,
    "same_headline_groups": [],
@@ -362,7 +299,7 @@
      "summary": "Emergency services say radiation levels are within normal range after incident."
     }
    ],
-   "id": 2
+   "id": 1
   },
   {
    "independent_outlets": 3,
@@ -393,8 +330,8 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Lawsuit seeks $31 billion in refunds from US for expired global tariffs",
-     "url": "https://www.reuters.com/world/us/lawsuit-seeks-31-billion-refunds-us-expired-global-tariffs-2026-12-03/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTliWE5sc2k0R25tcVBRNjNlUjg5OHl1aE1Lc0tfdUhtZmFoUzlxWTdNWEYzbmNybDRGX2MtU1U1MGZRWXBiTGg1b2hia2wwRk9ELTZibVFpUzMyUW1rYzM1U1JlUWk1ajh4R2hoOUpjbHJtcW52X2JVQ1pUcGNxV2JzQWZneDFTODZWdW9RRVBJZkVMYWxqeFY3MUhnLUlqbC12d25R?oc=5",
+     "via": "Google News",
      "published": "2026-12-03T19:05+00:00",
      "summary": ""
     },
@@ -408,7 +345,7 @@
      "summary": "The Trump administration is facing a new legal challenge to compel US customs authorities to refund approximately $31 billion that businesses paid in global tariffs during a five-month period this year."
     }
    ],
-   "id": 3
+   "id": 2
   },
   {
    "independent_outlets": 3,
@@ -454,53 +391,7 @@
      "summary": "The mine's operator, Compañía Minera Cerro Colorado Ltd, faces fines of up to $17.8 million."
     }
    ],
-   "id": 4
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Business Standard",
-    "ABC News (Australia)",
-    "Associated Press"
-   ],
-   "regions": [
-    "North America",
-    "Oceania",
-    "South Asia"
-   ],
-   "latest": "2026-12-03T17:30+00:00",
-   "earliest": "2026-12-03T01:56+00:00",
-   "items": [
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Nvidia lawyer says alleged Chinese spy sought job, contradicts CEO",
-     "url": "https://www.business-standard.com/world-news/nvidia-lawyer-says-alleged-chinese-spy-sought-job-contradicts-ceo-126120300992_1.html",
-     "via": "",
-     "published": "2026-12-03T17:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Nvidia boss accused of lying over alleged Chinese spy affair",
-     "url": "https://www.abc.net.au/news/2026-12-04/nvidia-ceo-jensen-huang-in-public-testimony/107459830",
-     "via": "",
-     "published": "2026-12-03T17:28+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Nvidia’s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry",
-     "url": "https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697",
-     "via": "",
-     "published": "2026-12-03T01:56+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 5
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -516,7 +407,7 @@
     "North America"
    ],
    "latest": "2026-12-03T17:19+00:00",
-   "earliest": "2026-12-03T16:55+00:00",
+   "earliest": "2026-12-03T13:24+00:00",
    "items": [
     {
      "outlet": "Reuters",
@@ -539,14 +430,14 @@
     {
      "outlet": "Times of Israel",
      "region": "Middle East",
-     "title": "Houthis claim attack that killed Syrian officers at Saudi military camp",
-     "url": "https://www.timesofisrael.com/liveblog_entry/houthis-claim-attack-that-killed-syrian-officers-at-saudi-military-camp/",
+     "title": "Syrian navy chief killed in Houthi strike on Saudi base amid conflict with rebel group",
+     "url": "https://www.timesofisrael.com/syrian-officers-killed-in-saudi-military-drill-accident-amid-tensions-with-houthis/",
      "via": "",
-     "published": "2026-12-03T16:55+00:00",
+     "published": "2026-12-03T13:24+00:00",
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 4
   },
   {
    "independent_outlets": 3,
@@ -592,53 +483,53 @@
      "summary": "North Korean leader Kim Jong-un wound up his first state visit to China in the port city of Tianjin on Wednesday, after talks in Beijing during which he called building ties with China his country’s “primary strategic task”. Kim was believed to have boarded his train for home in Tianjin late on Wednesday, South Korea’s Yonhap News Agency reported, citing multiple sources. He was expected to pass t"
     }
    ],
-   "id": 7
+   "id": 5
   },
   {
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
+    "Africanews",
     "Business Standard",
-    "South China Morning Post",
-    "Associated Press"
+    "Axios"
    ],
    "regions": [
-    "China",
+    "Africa",
     "North America",
     "South Asia"
    ],
-   "latest": "2026-12-03T05:50+00:00",
-   "earliest": "2026-12-02T12:20+00:00",
+   "latest": "2026-12-02T12:00+00:00",
+   "earliest": "2026-12-02T03:32+00:00",
    "items": [
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "US lawmakers frustrated by Nvidia CEO's 'willful blindness' over China security threat",
+     "url": "http://www.africanews.com/2026/12/02/us-lawmakers-frustrated-by-nvidia-ceos-willful-blindness-over-china-security-threat/",
+     "via": "",
+     "published": "2026-12-02T12:00+00:00",
+     "summary": "Nvidia CEO Jensen Huang showed \"willful blindness\" to potential national security threats, lawmakers said after a 12-hour closed door grilling."
+    },
     {
      "outlet": "Business Standard",
      "region": "South Asia",
-     "title": "Jensen Huang to testify publicly as Nvidia scrutiny deepens on Capitol Hill",
-     "url": "https://www.business-standard.com/world-news/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill-126120300268_1.html",
+     "title": "US lawmakers accuse Nvidia CEO Huang of 'willful blindness' on China risks",
+     "url": "https://www.business-standard.com/world-news/us-lawmakers-accuse-nvidia-ceo-huang-of-willful-blindness-on-china-risks-126120200260_1.html",
      "via": "",
-     "published": "2026-12-03T05:50+00:00",
+     "published": "2026-12-02T05:08+00:00",
      "summary": ""
     },
     {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill",
-     "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
-     "via": "",
-     "published": "2026-12-02T20:09+00:00",
-     "summary": "Scrutiny of Jensen Huang and Nvidia continued for a second day on Wednesday, with the company’s general counsel facing US House lawmakers as Huang returned to Capitol Hill. A day after Huang’s marathon interview, Nvidia general counsel Tim Teter sat for a similar closed-door, transcribed interview with the House Foreign Affairs Committee and the Select Committee on China. Reporters crowded around "
-    },
-    {
-     "outlet": "Associated Press",
+     "outlet": "Axios",
      "region": "North America",
-     "title": "Warren Buffett dies at 96, Nvidia’s Jensen Huang wraps 12-hour interview on Capitol Hill",
-     "url": "https://apnews.com/newsletter/morning-wire/december-2-2026",
+     "title": "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
+     "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
      "via": "",
-     "published": "2026-12-02T12:20+00:00",
-     "summary": ""
+     "published": "2026-12-02T03:32+00:00",
+     "summary": "Nvidia CEO Jensen Huang recanted his position that there had been little to no chip smuggling into China during a marathon, 12-hour grilling by members of Congress, a top House Republican said Tuesday. Why it matters: Two Republican committee chairs emerged questioning Huang's understanding of national security risks after the Nvidia leader offered assurances about his company's export practices i"
     }
    ],
-   "id": 8
+   "id": 6
   },
   {
    "independent_outlets": 3,
@@ -683,7 +574,7 @@
      "summary": "Nvidia chief executive Jensen Huang told Congress on Tuesday he did not believe he had given secrets away during an affair with a suspected Chinese spy, in a scandal roiling one of the world's most valuable companies and raising questions about U.S. national security."
     }
    ],
-   "id": 9
+   "id": 7
   },
   {
    "independent_outlets": 3,
@@ -728,19 +619,17 @@
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 8
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [
     [
-     "Al Arabiya",
      "Reuters",
      "The Straits Times"
     ]
    ],
    "outlets": [
-    "Al Arabiya",
     "Nikkei Asia",
     "Reuters",
     "The Straits Times"
@@ -748,21 +637,11 @@
    "regions": [
     "East Asia",
     "Europe",
-    "Middle East",
     "Southeast Asia"
    ],
-   "latest": "2026-12-04T07:39+00:00",
+   "latest": "2026-12-04T04:11+00:00",
    "earliest": "2026-12-04T03:10+00:00",
    "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "North Korea’s first nuclear-powered submarine in final construction stage, Seoul says",
-     "url": "https://english.alarabiya.net/News/world/2026/12/04/north-korea-s-first-nuclearpowered-submarine-in-final-construction-stage-seoul-says",
-     "via": "",
-     "published": "2026-12-04T07:39+00:00",
-     "summary": ""
-    },
     {
      "outlet": "Nikkei Asia",
      "region": "East Asia",
@@ -791,7 +670,7 @@
      "summary": "But it is unclear whether a working nuclear reactor has been installed, or when the vessel would be deployed."
     }
    ],
-   "id": 11
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -842,7 +721,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -877,7 +756,7 @@
      "summary": "The US-backed partnership could help unlock a major East African deposit and strengthen Western critical mineral supply chains."
     }
    ],
-   "id": 13
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -912,7 +791,42 @@
      "summary": ""
     }
    ],
-   "id": 14
+   "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Jakarta Post",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-04T09:17+00:00",
+   "earliest": "2026-12-04T08:33+00:00",
+   "items": [
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data center financing",
+     "url": "https://www.thejakartapost.com/business/2026/12/04/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-center-financing?utm_source",
+     "via": "",
+     "published": "2026-12-04T09:17+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+     "url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/",
+     "via": "",
+     "published": "2026-12-04T08:33+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -945,6 +859,41 @@
      "via": "",
      "published": "2026-12-04T04:34+00:00",
      "summary": "India’s central bank delivered a larger-than-forecast interest rate increase on Friday, striking an unusually hawkish tone as it signaled further hikes ahead to combat inflation."
+    }
+   ],
+   "id": 14
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Hindu",
+    "Bloomberg"
+   ],
+   "regions": [
+    "North America",
+    "South Asia"
+   ],
+   "latest": "2026-12-04T06:59+00:00",
+   "earliest": "2026-12-04T03:33+00:00",
+   "items": [
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6%",
+     "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
+     "via": "",
+     "published": "2026-12-04T06:59+00:00",
+     "summary": "With the rate hike, home, vehicle and corporate loans are set to become costlier, while EMIs for existing borrowers are also likely to increase"
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "RBI Policy Live: India Hikes Rate by 50 Basis Points to 6% to Cool Inflation",
+     "url": "https://www.bloomberg.com/news/live-blog/2026-12-04/reserve-bank-of-india-rate-decision",
+     "via": "",
+     "published": "2026-12-04T03:33+00:00",
+     "summary": ""
     }
    ],
    "id": 15
@@ -1023,6 +972,41 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
+    "DigiTimes",
+    "VnExpress International"
+   ],
+   "regions": [
+    "East Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-04T02:50+00:00",
+   "earliest": "2026-12-03T04:38+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Singapore data center operator DayOne said to cut ties with Megaspeed after US blacklisting",
+     "url": "https://www.digitimes.com/news/a20261204VL204/nvidia-investigation-asia-data-center-entity-list.html",
+     "via": "",
+     "published": "2026-12-04T02:50+00:00",
+     "summary": "The fallout from the US investigation into Nvidia chip diversion is reaching Southeast Asia's data center landlords. Singapore-based DayOne Data Centers told lenders last week it is cutting ties with Speedmatrix, Megaspeed International's Malaysian unit, which had rented 18 MW of capacity from DayOne, Bloomberg reported on December 3, citing people familiar with the matter. Reuters said it could n"
+    },
+    {
+     "outlet": "VnExpress International",
+     "region": "Southeast Asia",
+     "title": "Singapore's DayOne reportedly cuts ties with Malaysian unit of Alice Huang-linked MegaSpeed",
+     "url": "https://e.vnexpress.net/news/business/companies/singapore-s-dayone-reportedly-cuts-ties-with-malaysian-unit-of-alice-huang-linked-megaspeed-5151857.html",
+     "via": "",
+     "published": "2026-12-03T04:38+00:00",
+     "summary": "Data center operator DayOne ​is reportedly terminating its ‌contracts with a unit of ​MegaSpeed, the Singapore-based cloud company ​formerly controlled by Jensen Huang's alleged mistress Alice Huang, following U.S. chip ⁠curbs."
+    }
+   ],
+   "id": 18
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
     "MercoPress",
     "DigiTimes"
    ],
@@ -1052,7 +1036,7 @@
      "summary": "Nvidia CEO Jensen Huang, in his first public testimony since his reinstatement, conceded that computers carrying the company's chips are being smuggled, while insisting that Nvidia never knowingly sold to anyone diverting them to China. That defense failed to satisfy a Senate Banking Committee, where Republicans and Democrats alike questioned whether the head of the world's most valuable chipmaker"
     }
    ],
-   "id": 18
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1087,7 +1071,77 @@
      "summary": "The Pentagon is weeks away from tightening restrictions on Chinese-origin critical minerals used in US military equipment, risking disruptions to weapons production even as Beijing’s own export controls already strain American supply chains. From January 1, the Pentagon will expand sourcing restrictions on certain rare-earth magnets, as well as certain forms of tungsten and tantalum, to cover mate"
     }
    ],
-   "id": 19
+   "id": 20
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "Mining Weekly"
+   ],
+   "regions": [
+    "Africa",
+    "Oceania"
+   ],
+   "latest": "2026-12-03T22:39+00:00",
+   "earliest": "2026-12-03T22:13+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Southern Copper says Peru project start hinges on removal of illegal miners",
+     "url": "https://mining.com.au/southern-copper-says-peru-project-start-hinges-on-removal-of-illegal-miners/",
+     "via": "",
+     "published": "2026-12-03T22:39+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Southern Copper says Peru's Los Chancas start hinges on removal of illegal miners",
+     "url": "https://www.miningweekly.com/article/southern-copper-says-perus-los-chancas-start-hinges-on-removal-of-illegal-miners-2026-12-04",
+     "via": "",
+     "published": "2026-12-03T22:13+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 21
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Business Standard",
+    "Associated Press"
+   ],
+   "regions": [
+    "North America",
+    "South Asia"
+   ],
+   "latest": "2026-12-03T17:30+00:00",
+   "earliest": "2026-12-03T01:56+00:00",
+   "items": [
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Nvidia lawyer says alleged Chinese spy sought job, contradicts CEO",
+     "url": "https://www.business-standard.com/world-news/nvidia-lawyer-says-alleged-chinese-spy-sought-job-contradicts-ceo-126120300992_1.html",
+     "via": "",
+     "published": "2026-12-03T17:30+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Nvidia’s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry",
+     "url": "https://apnews.com/article/jensen-huang-nvidia-trump-lutnick-chinese-spy-8772e75cc4e79ade3701c82ce4a9f697",
+     "via": "",
+     "published": "2026-12-03T01:56+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1122,7 +1176,7 @@
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1157,7 +1211,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1192,7 +1246,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1227,7 +1281,7 @@
      "summary": ""
     }
    ],
-   "id": 23
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1261,41 +1315,7 @@
      "summary": ""
     }
    ],
-   "id": 24
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Hindu",
-    "The Indian Express"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-04T07:11+00:00",
-   "earliest": "2026-12-04T01:46+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "RBI MPC Meeting LIVE updates: Economy demonstrates resilience amid global uncertainty: RBI Governor",
-     "url": "https://www.thehindu.com/business/Economy/rbi-mpc-meeting-today-live-december-4-2026-repo-rate/article71775741.ece",
-     "via": "",
-     "published": "2026-12-04T07:11+00:00",
-     "summary": "The Monetary Policy Committee announces its decision today after a three-day review, with GDP growth at 7.9% and retail inflation above the RBI's 6% tolerance limit"
-    },
-    {
-     "outlet": "The Indian Express",
-     "region": "South Asia",
-     "title": "RBI Monetary Policy meeting Live Updates: RBI raises GDP growth forecast for FY-27 as it hikes lending rate to 6%",
-     "url": "https://indianexpress.com/article/business/rbi-mpc-meeting-live-updates-repo-rate-announced-governor-sanjay-malhotra-10989908/",
-     "via": "",
-     "published": "2026-12-04T01:46+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 25
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1329,7 +1349,7 @@
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 28
   },
   {
    "independent_outlets": 2,
@@ -1363,7 +1383,41 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 29
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining Weekly",
+    "Ecofin Agency"
+   ],
+   "regions": [
+    "Africa"
+   ],
+   "latest": "2026-12-03T22:00+00:00",
+   "earliest": "2026-12-01T14:25+00:00",
+   "items": [
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Douta gold project, Senegal – update",
+     "url": "https://www.miningweekly.com/article/douta-gold-project-senegal-update-2026-12-04",
+     "via": "",
+     "published": "2026-12-03T22:00+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Ecofin Agency",
+     "region": "Africa",
+     "title": "Canada's Thor Explorations Approves $300 Million Douta Gold Mine Development in Senegal",
+     "url": "https://www.ecofinagency.com/news-industry/0112-61358-canadas-thor-explorations-approves-300-million-douta-gold-mine-development-in-senegal",
+     "via": "",
+     "published": "2026-12-01T14:25+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1397,7 +1451,7 @@
      "summary": "Dry bulk and tanker shipping time charter rates"
     }
    ],
-   "id": 28
+   "id": 31
   },
   {
    "independent_outlets": 2,
@@ -1431,7 +1485,7 @@
      "summary": "Operation Atalanta conducts first flag verification boarding, confirming EU-sanctioned tanker Soufia 1 as flagless."
     }
    ],
-   "id": 29
+   "id": 32
   },
   {
    "independent_outlets": 2,
@@ -1465,7 +1519,7 @@
      "summary": "A delegation from the Office of the United States Trade Representative (USTR), headed by Brendan Lynch, was in India from November 30 to December 2, to take forward the discussions on the India-U.S. Bilateral Trade Agreement"
     }
    ],
-   "id": 30
+   "id": 33
   },
   {
    "independent_outlets": 2,
@@ -1499,7 +1553,7 @@
      "summary": ""
     }
    ],
-   "id": 31
+   "id": 34
   },
   {
    "independent_outlets": 2,
@@ -1533,7 +1587,7 @@
      "summary": ""
     }
    ],
-   "id": 32
+   "id": 35
   },
   {
    "independent_outlets": 2,
@@ -1567,7 +1621,7 @@
      "summary": ""
     }
    ],
-   "id": 33
+   "id": 36
   },
   {
    "independent_outlets": 2,
@@ -1601,41 +1655,7 @@
      "summary": "The House approved a major bipartisan bill Tuesday to cut permitting timelines for infrastructure projects and expand power transmission. Why it matters: It's the most important energy legislation in years, and lands as lawmakers face mounting pressure to address rising power costs and demand fueled by the AI boom. The White House-backed bill is a top priority for major business groups, uniting fo"
     }
    ],
-   "id": 34
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Hindu",
-    "The Indian Express"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-01T16:22+00:00",
-   "earliest": "2026-12-01T15:13+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Tata Steel scraps ₹28,000-crore business transfer, scales back APL Apollo deal",
-     "url": "https://www.thehindu.com/business/tata-steel-scraps-28000-crore-business-transfer-scales-back-apl-apollo-deal/article71765935.ece",
-     "via": "",
-     "published": "2026-12-01T16:22+00:00",
-     "summary": "To continue with open offer to acquire additional 26% stake in APL Apollo, price remain unchanged."
-    },
-    {
-     "outlet": "The Indian Express",
-     "region": "South Asia",
-     "title": "Investor backlash, SEBI scrutiny force Tata Steel to rejig APL Apollo deal",
-     "url": "https://indianexpress.com/article/business/tata-steel-rejigs-apl-apollo-deal-investor-backlash-sebi-scrutiny-10987138/",
-     "via": "",
-     "published": "2026-12-01T15:13+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 35
+   "id": 37
   }
  ]
 }
