@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-05T02:55:27+00:00",
+ "fetched_at": "2026-12-05T04:09:57+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 43,
- "items_read": 746,
+ "items_read": 732,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -17,12 +17,12 @@
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 60,
+   "items": 58,
    "errors": []
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 39,
+   "items": 38,
    "errors": []
   },
   "Caixin Global": {
@@ -32,12 +32,12 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 27,
+   "items": 26,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "Mysteel": {
@@ -57,12 +57,12 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 29,
+   "items": 28,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 27,
+   "items": 28,
    "errors": []
   },
   "Reuters": {
@@ -77,12 +77,12 @@
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "Euronews": {
    "region": "Europe",
-   "items": 20,
+   "items": 19,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -97,17 +97,17 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 19,
+   "items": 20,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 17,
+   "items": 18,
    "errors": []
   },
   "Amwaj.media": {
@@ -127,17 +127,17 @@
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 21,
+   "items": 20,
    "errors": []
   },
   "Axios": {
    "region": "North America",
-   "items": 14,
+   "items": 12,
    "errors": []
   },
   "CBC News": {
    "region": "North America",
-   "items": 5,
+   "items": 4,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
@@ -164,7 +164,7 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 13,
+   "items": 12,
    "errors": []
   },
   "RNZ": {
@@ -174,7 +174,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 24,
+   "items": 22,
    "errors": []
   },
   "PortNews": {
@@ -194,7 +194,7 @@
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 17,
+   "items": 15,
    "errors": []
   },
   "The Indian Express": {
@@ -206,12 +206,12 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 20,
+   "items": 21,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 12,
+   "items": 11,
    "errors": []
   },
   "VnExpress International": {
@@ -242,14 +242,15 @@
  },
  "clusters": [
   {
-   "independent_outlets": 7,
+   "independent_outlets": 8,
    "same_headline_groups": [],
    "outlets": [
     "Financial Times",
+    "Associated Press",
     "Axios",
     "Livemint / Economic Times",
+    "ABC News (Australia)",
     "Deutsche Welle",
-    "Associated Press",
     "Al Jazeera",
     "Australian Financial Review"
    ],
@@ -273,6 +274,15 @@
      "summary": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down"
     },
     {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
+     "url": "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46",
+     "via": "",
+     "published": "2026-12-05T01:48+00:00",
+     "summary": ""
+    },
+    {
      "outlet": "Axios",
      "region": "North America",
      "title": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
@@ -291,6 +301,15 @@
      "summary": "Donald Trump has said the pilot of a US F-16 fighter jet that crashed near the Strait of Hormuz is safe, but the cause of the incident remains unclear. The crash comes amid heightened military activity in the strategic waterway and tensions between Washington and Tehran."
     },
     {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "US F-16 pilot rescued after crashing over Strait of Hormuz",
+     "url": "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512",
+     "via": "",
+     "published": "2026-12-05T01:12+00:00",
+     "summary": ""
+    },
+    {
      "outlet": "Deutsche Welle",
      "region": "Europe",
      "title": "US F-16 fighter jet goes down near Strait of Hormuz",
@@ -298,15 +317,6 @@
      "via": "",
      "published": "2026-12-05T00:33+00:00",
      "summary": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
-     "url": "https://apnews.com/article/nvidia-jensen-huang-trump-congress-03fc40c64c91eb145d892ad6d4fe299f",
-     "via": "",
-     "published": "2026-12-05T00:31+00:00",
-     "summary": ""
     },
     {
      "outlet": "Al Jazeera",
@@ -405,52 +415,6 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Axios",
-    "Reuters",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-05T01:11+00:00",
-   "earliest": "2026-12-04T17:00+00:00",
-   "items": [
-    {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "China space weapons test puts spotlight on Trump's Golden Dome",
-     "url": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
-     "via": "",
-     "published": "2026-12-05T01:11+00:00",
-     "summary": "China reportedly fired a space weapon at an Earth-launched missile during an October test, a notable revelation as the U.S. pursues similar defense tech. Why it matters: China's reported development of a satellite-based missile interceptor increases the threat of space warfare and raises the stakes in the U.S. government's ongoing national security space race. The test also comes as President Dona"
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
-     "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
-     "via": "",
-     "published": "2026-12-04T18:00+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "China fired satellite weapon at missile in unprecedented space test, sources say",
-     "url": "https://www.straitstimes.com/asia/east-asia/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
-     "via": "",
-     "published": "2026-12-04T17:00+00:00",
-     "summary": "A successful interception would be akin to hitting a bullet with another bullet."
-    }
-   ],
-   "id": 3
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
     "Reuters",
     "DigiTimes",
     "The Jakarta Post"
@@ -491,53 +455,53 @@
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 3
   },
   {
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
     "Associated Press",
-    "Reuters",
-    "Mining.com.au"
+    "Euronews",
+    "Al Arabiya"
    ],
    "regions": [
     "Europe",
-    "North America",
-    "Oceania"
+    "Middle East",
+    "North America"
    ],
-   "latest": "2026-12-03T22:52+00:00",
-   "earliest": "2026-12-02T04:04+00:00",
+   "latest": "2026-12-04T18:55+00:00",
+   "earliest": "2026-12-04T08:59+00:00",
    "items": [
     {
      "outlet": "Associated Press",
      "region": "North America",
-     "title": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment",
-     "url": "https://apnews.com/article/trump-energy-projects-permitting-bill-e36c563b6bb8bdb4d8a090db4729a2bc",
+     "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+     "url": "https://apnews.com/article/russia-nuclear-deaths-d0cea32447d316c4ee474f552e3dbb7b",
      "via": "",
-     "published": "2026-12-03T22:52+00:00",
+     "published": "2026-12-04T18:55+00:00",
      "summary": ""
     },
     {
-     "outlet": "Reuters",
+     "outlet": "Euronews",
      "region": "Europe",
-     "title": "Trump signs energy and infrastructure permitting bill into law",
-     "url": "https://www.reuters.com/legal/litigation/trump-signs-energy-infrastructure-permitting-bill-into-law-2026-12-03/",
+     "title": "Munitions blast kills five at Russian nuclear research centre",
+     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
      "via": "",
-     "published": "2026-12-03T20:48+00:00",
-     "summary": ""
+     "published": "2026-12-04T09:16+00:00",
+     "summary": "The site in Sarov develops warheads for Moscow's strategic missiles, but officials there insist the incident poses no wider danger."
     },
     {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "US House advances sweeping energy and infrastructure permitting bill",
-     "url": "https://mining.com.au/us-house-advances-sweeping-energy-and-infrastructure-permitting-bill/",
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Five killed in incident at Russian nuclear arms research center, officials say",
+     "url": "https://english.alarabiya.net/amp/News/world/2026/12/04/five-killed-in-incident-at-russian-nuclear-arms-research-center-officials-say",
      "via": "",
-     "published": "2026-12-02T04:04+00:00",
+     "published": "2026-12-04T08:59+00:00",
      "summary": ""
     }
    ],
-   "id": 5
+   "id": 4
   },
   {
    "independent_outlets": 3,
@@ -582,7 +546,7 @@
      "summary": "Prosecutors argue Yoon had risked a war by trying to induce a North Korea attack."
     }
    ],
-   "id": 6
+   "id": 5
   },
   {
    "independent_outlets": 3,
@@ -627,7 +591,7 @@
      "summary": "The US-backed partnership could help unlock a major East African deposit and strengthen Western critical mineral supply chains."
     }
    ],
-   "id": 7
+   "id": 6
   },
   {
    "independent_outlets": 3,
@@ -672,49 +636,90 @@
      "summary": ""
     }
    ],
+   "id": 7
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [
+    [
+     "Al Arabiya",
+     "The Straits Times"
+    ]
+   ],
+   "outlets": [
+    "Reuters",
+    "Al Arabiya",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-04T18:00+00:00",
+   "earliest": "2026-12-04T17:00+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
+     "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
+     "via": "",
+     "published": "2026-12-04T18:00+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "China fired satellite weapon at missile in unprecedented space test, sources say",
+     "url": "https://english.alarabiya.net/News/world/2026/12/04/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
+     "via": "",
+     "published": "2026-12-04T17:04+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "China fired satellite weapon at missile in unprecedented space test, sources say",
+     "url": "https://www.straitstimes.com/asia/east-asia/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
+     "via": "",
+     "published": "2026-12-04T17:00+00:00",
+     "summary": "A successful interception would be akin to hitting a bullet with another bullet."
+    }
+   ],
    "id": 8
   },
   {
-   "independent_outlets": 3,
+   "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
     "Business Standard",
-    "Associated Press",
-    "Axios"
+    "Reuters"
    ],
    "regions": [
-    "North America",
+    "Europe",
     "South Asia"
    ],
-   "latest": "2026-12-02T05:08+00:00",
-   "earliest": "2026-12-02T03:32+00:00",
+   "latest": "2026-12-05T03:20+00:00",
+   "earliest": "2026-12-05T02:38+00:00",
    "items": [
     {
      "outlet": "Business Standard",
      "region": "South Asia",
-     "title": "US lawmakers accuse Nvidia CEO Huang of 'willful blindness' on China risks",
-     "url": "https://www.business-standard.com/world-news/us-lawmakers-accuse-nvidia-ceo-huang-of-willful-blindness-on-china-risks-126120200260_1.html",
+     "title": "Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+     "url": "https://www.business-standard.com/world-news/huang-left-many-questions-unanswered-when-lawmakers-queried-nvidia-ceo-126120500114_1.html",
      "via": "",
-     "published": "2026-12-02T05:08+00:00",
+     "published": "2026-12-05T03:20+00:00",
      "summary": ""
     },
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Nvidia’s Jensen Huang wraps marathon 12-hour interview, but leaves lawmakers frustrated",
-     "url": "https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+     "url": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/",
      "via": "",
-     "published": "2026-12-02T04:21+00:00",
+     "published": "2026-12-05T02:38+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
-     "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
-     "via": "",
-     "published": "2026-12-02T03:32+00:00",
-     "summary": "Nvidia CEO Jensen Huang recanted his position that there had been little to no chip smuggling into China during a marathon, 12-hour grilling by members of Congress, a top House Republican said Tuesday. Why it matters: Two Republican committee chairs emerged questioning Huang's understanding of national security risks after the Nvidia leader offered assurances about his company's export practices i"
     }
    ],
    "id": 9
@@ -793,41 +798,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Newsroom Panama",
-    "Associated Press"
-   ],
-   "regions": [
-    "Latin America",
-    "North America"
-   ],
-   "latest": "2026-12-04T20:34+00:00",
-   "earliest": "2026-12-04T05:55+00:00",
-   "items": [
-    {
-     "outlet": "Newsroom Panama",
-     "region": "Latin America",
-     "title": "ALL THE REGIME’S OBSTACLES OVERCOME. Edmundo González Urrutia Returns to Venezuela.",
-     "url": "https://newsroompanama.com/2026/12/04/all-the-regimes-obstacles-overcome-edmundo-gonzalez-urrutia-returns-to-venezuela/",
-     "via": "",
-     "published": "2026-12-04T20:34+00:00",
-     "summary": "This is what the journey to Caracas looks like after elected president Edmundo González Urrutia... The post ALL THE REGIME’S OBSTACLES OVERCOME. Edmundo González Urrutia Returns to Venezuela. appeared first on Newsroom Panama ."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Edmundo González, widely recognized as Venezuela’s presidential election winner, returns from exile",
-     "url": "https://apnews.com/article/venezuela-opposition-edmundo-gonzalez-return-exile-maduro-37d39d9db59fbf1b3a1e598006a8eaf6",
-     "via": "",
-     "published": "2026-12-04T05:55+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Al Arabiya",
     "gCaptain"
    ],
@@ -857,7 +827,7 @@
      "summary": "U.S. Central Command (CENTCOM) says American forces have destroyed a second Iranian mine-laying maritime drone, underscoring the continuing threat of renewed mining operations in the Strait of Hormuz despite months..."
     }
    ],
-   "id": 13
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -892,7 +862,7 @@
      "summary": "The Australian company applied more than a year ago to build a vast, open-cast mine in the Dunstan Mountains."
     }
    ],
-   "id": 14
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -927,7 +897,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -960,6 +930,41 @@
      "via": "",
      "published": "2026-12-02T07:22+00:00",
      "summary": ""
+    }
+   ],
+   "id": 15
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-04T07:36+00:00",
+   "earliest": "2026-12-03T21:30+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
+     "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/",
+     "via": "",
+     "published": "2026-12-04T07:36+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+     "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo",
+     "via": "",
+     "published": "2026-12-03T21:30+00:00",
+     "summary": "The Dow Jones Industrial Average declines 0.20% to 51,156.87 points."
     }
    ],
    "id": 16
@@ -1038,6 +1043,41 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
+    "Reuters",
+    "Associated Press"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-03T20:48+00:00",
+   "earliest": "2026-12-03T12:26+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Trump signs energy and infrastructure permitting bill into law",
+     "url": "https://www.reuters.com/legal/litigation/trump-signs-energy-infrastructure-permitting-bill-into-law-2026-12-03/",
+     "via": "",
+     "published": "2026-12-03T20:48+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment",
+     "url": "https://apnews.com/article/trump-energy-projects-permitting-bill-e36c563b6bb8bdb4d8a090db4729a2bc",
+     "via": "",
+     "published": "2026-12-03T12:26+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 19
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
     "Associated Press",
     "South China Morning Post"
    ],
@@ -1067,7 +1107,7 @@
      "summary": "Under withering questioning from both Republican and Democratic senators on Thursday, Jensen Huang, chief executive of US chipmaker Nvidia, said he believed chips were diverted to China and disclosed further details about his relationship with a woman suspected of links to Chinese espionage. The Senate Banking Committee hearing in Washington marked Huang’s first public grilling since the scandal b"
     }
    ],
-   "id": 19
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1102,7 +1142,7 @@
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1137,7 +1177,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1172,7 +1212,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1207,7 +1247,7 @@
      "summary": "North Korean leader Kim Jong-un wound up his first state visit to China in the port city of Tianjin on Wednesday, after talks in Beijing during which he called building ties with China his country’s “primary strategic task”. Kim was believed to have boarded his train for home in Tianjin late on Wednesday, South Korea’s Yonhap News Agency reported, citing multiple sources. He was expected to pass t"
     }
    ],
-   "id": 23
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1242,7 +1282,42 @@
      "summary": ""
     }
    ],
-   "id": 24
+   "id": 25
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Associated Press",
+    "Times of Israel"
+   ],
+   "regions": [
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-03T02:51+00:00",
+   "earliest": "2026-12-02T06:37+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says",
+     "url": "https://apnews.com/article/iran-war-port-shuaiba-attack-soldiers-08057c4d0fdfc445a58ecf3ba923d4bd",
+     "via": "",
+     "published": "2026-12-03T02:51+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "US Army probe finds Iranian drone that killed 6 soldiers in Kuwait eluded defenses",
+     "url": "https://www.timesofisrael.com/us-army-probe-finds-iranian-drone-that-killed-6-soldiers-in-kuwait-eluded-defenses/",
+     "via": "",
+     "published": "2026-12-02T06:37+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1277,7 +1352,7 @@
      "summary": "Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives as new US restrictions threaten a key source of processing power for their artificial intelligence ambitions, according to four people familiar with the matter. The companies are revising their spending plans amid heightened US scrutiny of Nvidia’s business in "
     }
    ],
-   "id": 25
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1311,7 +1386,7 @@
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 28
   },
   {
    "independent_outlets": 2,
@@ -1345,7 +1420,7 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 29
   },
   {
    "independent_outlets": 2,
@@ -1379,7 +1454,7 @@
      "summary": "Chinese EV battery maker Eve Energy has vowed to defend itself against a patent infringement claim from a Panasonic subsidiary – the second such allegation it has faced in the US this year – as competition with Japanese and South Korean rivals intensifies. Panasonic Energy, the battery arm of Japan’s Panasonic Holdings, filed complaints against Eve on Tuesday with the US International Trade Commis"
     }
    ],
-   "id": 28
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1413,7 +1488,7 @@
      "summary": ""
     }
    ],
-   "id": 29
+   "id": 31
   },
   {
    "independent_outlets": 2,
@@ -1447,7 +1522,7 @@
      "summary": ""
     }
    ],
-   "id": 30
+   "id": 32
   },
   {
    "independent_outlets": 2,
@@ -1481,7 +1556,7 @@
      "summary": ""
     }
    ],
-   "id": 31
+   "id": 33
   },
   {
    "independent_outlets": 2,
@@ -1515,7 +1590,7 @@
      "summary": ""
     }
    ],
-   "id": 32
+   "id": 34
   }
  ]
 }
