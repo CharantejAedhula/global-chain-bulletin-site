@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-05T04:09:57+00:00",
+ "fetched_at": "2026-12-05T07:47:28+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 43,
- "items_read": 732,
+ "items_read": 700,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,42 +12,44 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 3,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 58,
+   "items": 64,
    "errors": []
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 38,
+   "items": 40,
    "errors": []
   },
   "Caixin Global": {
    "region": "China",
-   "items": 9,
+   "items": 8,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 26,
+   "items": 27,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 48,
+   "items": 38,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 23,
+   "items": 22,
    "errors": []
   },
   "Kyodo News": {
@@ -57,7 +59,7 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 28,
+   "items": 26,
    "errors": []
   },
   "DigiTimes": {
@@ -67,17 +69,17 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 38,
+   "items": 37,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 6,
+   "items": 5,
    "errors": []
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 6,
+   "items": 5,
    "errors": []
   },
   "Euronews": {
@@ -92,7 +94,7 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 10,
+   "items": 9,
    "errors": []
   },
   "Al Jazeera": {
@@ -102,7 +104,7 @@
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 20,
+   "items": 19,
    "errors": []
   },
   "Times of Israel": {
@@ -122,12 +124,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 23,
+   "items": 21,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 20,
+   "items": 19,
    "errors": []
   },
   "Axios": {
@@ -159,17 +161,17 @@
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 12,
+   "items": 9,
    "errors": []
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 4,
+   "items": 5,
    "errors": []
   },
   "Interfax": {
@@ -184,39 +186,37 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 27,
+   "items": 26,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 18,
+   "items": 14,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 15,
+   "items": 19,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 5,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 21,
+   "items": 20,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 11,
+   "items": 12,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "MercoPress": {
@@ -226,12 +226,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 46,
+   "items": 45,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 9,
+   "items": 4,
    "errors": []
   },
   "Newsroom Panama": {
@@ -245,14 +245,14 @@
    "independent_outlets": 8,
    "same_headline_groups": [],
    "outlets": [
-    "Financial Times",
+    "Euronews",
+    "Al Jazeera",
     "Associated Press",
+    "Financial Times",
     "Axios",
     "Livemint / Economic Times",
     "ABC News (Australia)",
-    "Deutsche Welle",
-    "Al Jazeera",
-    "Australian Financial Review"
+    "Deutsche Welle"
    ],
    "regions": [
     "Europe",
@@ -261,9 +261,36 @@
     "Oceania",
     "South Asia"
    ],
-   "latest": "2026-12-05T01:57+00:00",
-   "earliest": "2026-12-04T22:12+00:00",
+   "latest": "2026-12-05T06:35+00:00",
+   "earliest": "2026-12-05T00:33+00:00",
    "items": [
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Drone boat rescues pilot after F-16 goes down near Iran",
+     "url": "https://www.euronews.com/2026/12/05/drone-boat-rescues-pilot-after-f-16-goes-down-near-iran",
+     "via": "",
+     "published": "2026-12-05T06:35+00:00",
+     "summary": "US President Donald Trump said that the pilot of an F-16 was recovered and is in 'great shape' after the warplane was lost near Iran. The reason for the crash is still unclear."
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-05T04:16+00:00",
+     "summary": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
+     "url": "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46",
+     "via": "",
+     "published": "2026-12-05T03:45+00:00",
+     "summary": ""
+    },
     {
      "outlet": "Financial Times",
      "region": "Europe",
@@ -272,15 +299,6 @@
      "via": "",
      "published": "2026-12-05T01:57+00:00",
      "summary": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down"
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
-     "url": "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46",
-     "via": "",
-     "published": "2026-12-05T01:48+00:00",
-     "summary": ""
     },
     {
      "outlet": "Axios",
@@ -303,10 +321,10 @@
     {
      "outlet": "ABC News (Australia)",
      "region": "Oceania",
-     "title": "US F-16 pilot rescued after crashing over Strait of Hormuz",
+     "title": "US fighter pilot rescued after crashing over Strait of Hormuz",
      "url": "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512",
      "via": "",
-     "published": "2026-12-05T01:12+00:00",
+     "published": "2026-12-05T01:10+00:00",
      "summary": ""
     },
     {
@@ -317,24 +335,6 @@
      "via": "",
      "published": "2026-12-05T00:33+00:00",
      "summary": "It remains unclear whether the plane was shot down or experienced mechanical problems as the war with Iran technically stretches into its 10th month."
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-05T00:00+00:00",
-     "summary": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation."
-    },
-    {
-     "outlet": "Australian Financial Review",
-     "region": "Oceania",
-     "title": "F-16 jet goes down near Iran; Nvidia CEO says he ‘did not know’ more than 200 times",
-     "url": "https://www.afr.com/politics/federal/australia-news-live-updates-former-trump-adviser-turned-critic-john-bolton-jailed-20261205-p61k0q?ref=rss&utm_medium=rss&utm_source=rss_feed",
-     "via": "",
-     "published": "2026-12-04T22:12+00:00",
-     "summary": "A pilot has been rescued after crashing near the Strait of Hormuz; Jensen Huang grilled by House committee for ‘willful blindness’ on national security. Follow live updates."
     }
    ],
    "id": 1
@@ -413,95 +413,219 @@
   },
   {
    "independent_outlets": 3,
-   "same_headline_groups": [],
+   "same_headline_groups": [
+    [
+     "Al Arabiya",
+     "The Straits Times"
+    ]
+   ],
    "outlets": [
+    "Axios",
     "Reuters",
-    "DigiTimes",
-    "The Jakarta Post"
+    "Al Arabiya",
+    "The Straits Times"
    ],
    "regions": [
-    "East Asia",
     "Europe",
+    "Middle East",
+    "North America",
     "Southeast Asia"
    ],
-   "latest": "2026-12-04T19:03+00:00",
-   "earliest": "2026-12-04T09:17+00:00",
+   "latest": "2026-12-05T01:11+00:00",
+   "earliest": "2026-12-04T17:00+00:00",
    "items": [
+    {
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "China space weapons test puts spotlight on Trump's Golden Dome",
+     "url": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+     "via": "",
+     "published": "2026-12-05T01:11+00:00",
+     "summary": "China reportedly fired a space weapon at an Earth-launched missile during an October test, a notable revelation as the U.S. pursues similar defense tech. Why it matters: China's reported development of a satellite-based missile interceptor increases the threat of space warfare and raises the stakes in the U.S. government's ongoing national security space race. The test also comes as President Dona"
+    },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
-     "url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/",
+     "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
+     "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
      "via": "",
-     "published": "2026-12-04T19:03+00:00",
+     "published": "2026-12-04T18:00+00:00",
      "summary": ""
     },
     {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Samsung, SK Hynix face new risks from US curbs on Nvidia chips",
-     "url": "https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html",
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "China fired satellite weapon at missile in unprecedented space test, sources say",
+     "url": "https://english.alarabiya.net/News/world/2026/12/04/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
      "via": "",
-     "published": "2026-12-04T16:05+00:00",
-     "summary": "Tighter US export controls on advanced artificial intelligence (AI) chips are complicating financing for Asian data centers and disrupting Chinese infrastructure investment, exposing Samsung Electronics and SK Hynix to uneven memory demand as US lawmakers push for further restrictions."
+     "published": "2026-12-04T17:04+00:00",
+     "summary": ""
     },
     {
-     "outlet": "The Jakarta Post",
+     "outlet": "The Straits Times",
      "region": "Southeast Asia",
-     "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data center financing - Tech",
-     "url": "https://www.thejakartapost.com/business/2026/12/04/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-center-financing",
+     "title": "China fired satellite weapon at missile in unprecedented space test, sources say",
+     "url": "https://www.straitstimes.com/asia/east-asia/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
      "via": "",
-     "published": "2026-12-04T09:17+00:00",
-     "summary": ""
+     "published": "2026-12-04T17:00+00:00",
+     "summary": "A successful interception would be akin to hitting a bullet with another bullet."
     }
    ],
    "id": 3
   },
   {
    "independent_outlets": 3,
-   "same_headline_groups": [],
+   "same_headline_groups": [
+    [
+     "Africanews",
+     "Euronews"
+    ]
+   ],
    "outlets": [
-    "Associated Press",
+    "Africanews",
     "Euronews",
-    "Al Arabiya"
+    "Times of Israel",
+    "The Straits Times"
    ],
    "regions": [
+    "Africa",
     "Europe",
     "Middle East",
-    "North America"
+    "Southeast Asia"
    ],
-   "latest": "2026-12-04T18:55+00:00",
-   "earliest": "2026-12-04T08:59+00:00",
+   "latest": "2026-12-04T15:51+00:00",
+   "earliest": "2026-12-04T09:35+00:00",
    "items": [
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
-     "url": "https://apnews.com/article/russia-nuclear-deaths-d0cea32447d316c4ee474f552e3dbb7b",
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Australia: Sydney marks Hanukkah with moving tribute to Bondi attack victims",
+     "url": "http://www.africanews.com/2026/12/04/australia-sydney-marks-hanukkah-with-moving-tribute-to-bondi-attack-victims/",
      "via": "",
-     "published": "2026-12-04T18:55+00:00",
-     "summary": ""
+     "published": "2026-12-04T15:51+00:00",
+     "summary": "Some 6,200 handmade lights illuminate Sydney's Bondi Beach on Friday 4 December 2026, marking the first night of Hanukkah. The installation honours the victims of last year's attack and aims to help the community heal."
     },
     {
      "outlet": "Euronews",
      "region": "Europe",
-     "title": "Munitions blast kills five at Russian nuclear research centre",
-     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
+     "title": "Australia: Sydney marks Hanukkah with moving tribute to Bondi attack victims",
+     "url": "https://www.euronews.com/video/2026/12/04/australia-sydney-marks-hanukkah-with-moving-tribute-to-bondi-attack-victims",
      "via": "",
-     "published": "2026-12-04T09:16+00:00",
-     "summary": "The site in Sarov develops warheads for Moscow's strategic missiles, but officials there insist the incident poses no wider danger."
+     "published": "2026-12-04T15:50+00:00",
+     "summary": "Some 6,200 handmade lights illuminate Sydney's Bondi Beach on Friday 4 December 2026, marking the first night of Hanukkah. The installation honours the victims of last year's attack and aims to help the community heal."
     },
     {
-     "outlet": "Al Arabiya",
+     "outlet": "Times of Israel",
      "region": "Middle East",
-     "title": "Five killed in incident at Russian nuclear arms research center, officials say",
-     "url": "https://english.alarabiya.net/amp/News/world/2026/12/04/five-killed-in-incident-at-russian-nuclear-arms-research-center-officials-say",
+     "title": "Thousands of lights illuminate Bondi Beach Hanukkah attack site for first anniversary",
+     "url": "https://www.timesofisrael.com/liveblog_entry/thousands-of-lights-illuminate-bondi-beach-hanukkah-attack-site-for-first-anniversary/",
      "via": "",
-     "published": "2026-12-04T08:59+00:00",
+     "published": "2026-12-04T09:55+00:00",
      "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Thousands of lights illuminate Bondi Beach attack site for first anniversary",
+     "url": "https://www.straitstimes.com/asia/australianz/thousands-of-lights-illuminate-bondi-beach-attack-site-for-first-anniversary",
+     "via": "",
+     "published": "2026-12-04T09:35+00:00",
+     "summary": "Fifteen people were killed when two gunmen opened fire during a Hanukkah celebration on Dec 14, 2025."
     }
    ],
    "id": 4
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "ABC News (Australia)",
+    "Associated Press"
+   ],
+   "regions": [
+    "Middle East",
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-05T03:48+00:00",
+   "earliest": "2026-12-05T00:31+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times",
+     "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-05T03:48+00:00",
+     "summary": "Transcript shows Jensen Huang had a 'wilful blindness', according to the chair of the House Foreign Affairs Committee."
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Nvidia chief said 'don't recall, don't know' over 250 times in grilling",
+     "url": "https://www.abc.net.au/news/2026-12-05/nvidia-jensen-huang-could-not-recall-answers-hundreds-of-times/107465604",
+     "via": "",
+     "published": "2026-12-05T03:40+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+     "url": "https://apnews.com/article/nvidia-jensen-huang-trump-congress-03fc40c64c91eb145d892ad6d4fe299f",
+     "via": "",
+     "published": "2026-12-05T00:31+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 5
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Jakarta Post",
+    "Reuters",
+    "Nikkei Asia"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-05T03:46+00:00",
+   "earliest": "2026-12-04T20:35+00:00",
+   "items": [
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "SK Hynix drops plans for $45b chip factory in New York",
+     "url": "https://www.thejakartapost.com/business/2026/12/05/sk-hynix-drops-plans-for-45b-chip-factory-in-new-york?utm_source",
+     "via": "",
+     "published": "2026-12-05T03:46+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "SK Hynix drops plans for $45 billion chip factory in New York",
+     "url": "https://www.reuters.com/business/media-telecom/sk-hynix-drops-45-billion-nand-factory-plan-upstate-new-york-sources-2026-12-04/",
+     "via": "",
+     "published": "2026-12-04T23:18+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "SK Hynix drops plans for $45bn chip factory in New York",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-drops-plans-for-45bn-chip-factory-in-new-york",
+     "via": "",
+     "published": "2026-12-04T20:35+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 6
   },
   {
    "independent_outlets": 3,
@@ -546,7 +670,7 @@
      "summary": "Prosecutors argue Yoon had risked a war by trying to induce a North Korea attack."
     }
    ],
-   "id": 5
+   "id": 7
   },
   {
    "independent_outlets": 3,
@@ -591,7 +715,7 @@
      "summary": "The US-backed partnership could help unlock a major East African deposit and strengthen Western critical mineral supply chains."
     }
    ],
-   "id": 6
+   "id": 8
   },
   {
    "independent_outlets": 3,
@@ -636,58 +760,42 @@
      "summary": ""
     }
    ],
-   "id": 7
+   "id": 9
   },
   {
    "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "Al Arabiya",
-     "The Straits Times"
-    ]
-   ],
+   "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Al Arabiya",
-    "The Straits Times"
+    "Financial Times",
+    "Axios"
    ],
    "regions": [
     "Europe",
-    "Middle East",
-    "Southeast Asia"
+    "North America"
    ],
-   "latest": "2026-12-04T18:00+00:00",
-   "earliest": "2026-12-04T17:00+00:00",
+   "latest": "2026-12-05T04:18+00:00",
+   "earliest": "2026-12-03T17:40+00:00",
    "items": [
     {
-     "outlet": "Reuters",
+     "outlet": "Financial Times",
      "region": "Europe",
-     "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
-     "url": "https://www.reuters.com/world/china/china-fired-satellite-weapon-missile-unprecedented-space-test-sources-say-2026-12-04/",
+     "title": "Jensen Huang’s closed-door House testimony: five takeaways",
+     "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
      "via": "",
-     "published": "2026-12-04T18:00+00:00",
-     "summary": ""
+     "published": "2026-12-05T04:18+00:00",
+     "summary": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang"
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "China fired satellite weapon at missile in unprecedented space test, sources say",
-     "url": "https://english.alarabiya.net/News/world/2026/12/04/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Jensen Huang testimony: \"Possible\" chips were diverted to China",
+     "url": "https://www.axios.com/2026/12/03/jensen-huang-hearing",
      "via": "",
-     "published": "2026-12-04T17:04+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "China fired satellite weapon at missile in unprecedented space test, sources say",
-     "url": "https://www.straitstimes.com/asia/east-asia/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
-     "via": "",
-     "published": "2026-12-04T17:00+00:00",
-     "summary": "A successful interception would be akin to hitting a bullet with another bullet."
+     "published": "2026-12-03T17:40+00:00",
+     "summary": "Nvidia CEO Jensen Huang told Congress Thursday that he continued his affair with a suspected Chinese spy for months after Nvidia stopped selling chips to her company. After grilling Huang over what he disclosed to Nvidia's company's board, Sen. Pete Ricketts (R-Neb.) proposed subpoenaing the board members to testify. The Senate Banking Committee's chairman and its ranking Democrat member said they"
     }
    ],
-   "id": 8
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -722,42 +830,7 @@
      "summary": ""
     }
    ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "Oceania"
-   ],
-   "latest": "2026-12-04T23:37+00:00",
-   "earliest": "2026-12-03T09:23+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Normet invests $11.46 million in mining equipment expansion",
-     "url": "https://mining.com.au/normet-invests-11-46-million-in-mining-equipment-expansion/",
-     "via": "",
-     "published": "2026-12-04T23:37+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Normet invests €7m to expand Finnish equipment factory",
-     "url": "https://www.miningweekly.com/article/normet-invests-7m-to-expand-finnish-equipment-factory-2026-12-03",
-     "via": "",
-     "published": "2026-12-03T09:23+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 10
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -792,7 +865,112 @@
      "summary": ""
     }
    ],
-   "id": 11
+   "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "South China Morning Post"
+   ],
+   "regions": [
+    "China",
+    "Oceania"
+   ],
+   "latest": "2026-12-04T21:02+00:00",
+   "earliest": "2026-12-03T15:00+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Pentagon to ease Chinese critical minerals restrictions: report",
+     "url": "https://mining.com.au/pentagon-eases-chinese-critical-minerals-ban/",
+     "via": "",
+     "published": "2026-12-04T21:02+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Pentagon’s tougher China mineral rules risk disrupting US weapons supply",
+     "url": "https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply",
+     "via": "",
+     "published": "2026-12-03T15:00+00:00",
+     "summary": "The Pentagon is weeks away from tightening restrictions on Chinese-origin critical minerals used in US military equipment, risking disruptions to weapons production even as Beijing’s own export controls already strain American supply chains. From January 1, the Pentagon will expand sourcing restrictions on certain rare-earth magnets, as well as certain forms of tungsten and tantalum, to cover mate"
+    }
+   ],
+   "id": 13
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "Bloomberg"
+   ],
+   "regions": [
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-04T21:02+00:00",
+   "earliest": "2026-12-03T22:25+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Gold price trims losses after weak US payrolls data",
+     "url": "https://mining.com.au/gold-price-trims-losses-weak-us-payrolls/",
+     "via": "",
+     "published": "2026-12-04T21:02+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+     "via": "",
+     "published": "2026-12-03T22:25+00:00",
+     "summary": "US stocks tumbled as weaker-than-expected employment data and heightened jitters over the artificial-intelligence trade dented hopes that equities would rally into year-end after weeks of turbulence."
+    }
+   ],
+   "id": 14
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Associated Press",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-04T18:55+00:00",
+   "earliest": "2026-12-04T08:59+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+     "url": "https://apnews.com/article/russia-nuclear-deaths-d0cea32447d316c4ee474f552e3dbb7b",
+     "via": "",
+     "published": "2026-12-04T18:55+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Five killed in incident at Russian nuclear arms research center, officials say",
+     "url": "https://english.alarabiya.net/amp/News/world/2026/12/04/five-killed-in-incident-at-russian-nuclear-arms-research-center-officials-say",
+     "via": "",
+     "published": "2026-12-04T08:59+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -827,42 +1005,42 @@
      "summary": "U.S. Central Command (CENTCOM) says American forces have destroyed a second Iranian mine-laying maritime drone, underscoring the continuing threat of renewed mining operations in the Strait of Hormuz despite months..."
     }
    ],
-   "id": 12
+   "id": 16
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Mining Weekly",
-    "RNZ"
+    "DigiTimes",
+    "The Jakarta Post"
    ],
    "regions": [
-    "Africa",
-    "Oceania"
+    "East Asia",
+    "Southeast Asia"
    ],
-   "latest": "2026-12-04T12:13+00:00",
-   "earliest": "2026-12-04T06:15+00:00",
+   "latest": "2026-12-04T16:05+00:00",
+   "earliest": "2026-12-04T09:17+00:00",
    "items": [
     {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Santana Minerals secures draft fast-track approval to develop New Zealand gold mine",
-     "url": "https://www.miningweekly.com/article/santana-minerals-secures-draft-fast-track-approval-to-develop-new-zealand-gold-mine-2026-12-04",
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Samsung, SK Hynix face new risks from US curbs on Nvidia chips",
+     "url": "https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html",
      "via": "",
-     "published": "2026-12-04T12:13+00:00",
-     "summary": ""
+     "published": "2026-12-04T16:05+00:00",
+     "summary": "Tighter US export controls on advanced artificial intelligence (AI) chips are complicating financing for Asian data centers and disrupting Chinese infrastructure investment, exposing Samsung Electronics and SK Hynix to uneven memory demand as US lawmakers push for further restrictions."
     },
     {
-     "outlet": "RNZ",
-     "region": "Oceania",
-     "title": "Central Otago gold mine secures provisional fast-track approval",
-     "url": "https://www.rnz.co.nz/news/business/3007610/central-otago-gold-mine-secures-provisional-fast-track-approval",
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data center financing - Tech",
+     "url": "https://www.thejakartapost.com/business/2026/12/04/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-center-financing",
      "via": "",
-     "published": "2026-12-04T06:15+00:00",
-     "summary": "The Australian company applied more than a year ago to build a vast, open-cast mine in the Dunstan Mountains."
+     "published": "2026-12-04T09:17+00:00",
+     "summary": ""
     }
    ],
-   "id": 13
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -897,77 +1075,7 @@
      "summary": ""
     }
    ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "MINING.COM",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "North America"
-   ],
-   "latest": "2026-12-04T09:57+00:00",
-   "earliest": "2026-12-02T07:22+00:00",
-   "items": [
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Gold Fields hits back at Northern Star’s takeover claims",
-     "url": "https://www.mining.com/gold-fields-hits-back-at-northern-stars-takeover-claims/",
-     "via": "",
-     "published": "2026-12-04T09:57+00:00",
-     "summary": "The South African miner defends its revised proposal as shareholder Elliott Management presses for talks."
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Gold Fields ups takeover offer for Northern Star by A$3.6-billion",
-     "url": "https://www.miningweekly.com/article/gold-fields-ups-takeover-offer-for-northern-star-by-a36-billion-2026-12-02",
-     "via": "",
-     "published": "2026-12-02T07:22+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-04T07:36+00:00",
-   "earliest": "2026-12-03T21:30+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators",
-     "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/",
-     "via": "",
-     "published": "2026-12-04T07:36+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-     "url": "https://www.straitstimes.com/business/companies-markets/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo",
-     "via": "",
-     "published": "2026-12-03T21:30+00:00",
-     "summary": "The Dow Jones Industrial Average declines 0.20% to 51,156.87 points."
-    }
-   ],
-   "id": 16
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1002,7 +1110,7 @@
      "summary": "But it is unclear whether a working nuclear reactor has been installed, or when the vessel would be deployed."
     }
    ],
-   "id": 17
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1037,7 +1145,7 @@
      "summary": "The mine's operator, Compañía Minera Cerro Colorado Ltd, faces fines of up to $17.8 million."
     }
    ],
-   "id": 18
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1072,42 +1180,7 @@
      "summary": ""
     }
    ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "South China Morning Post"
-   ],
-   "regions": [
-    "China",
-    "North America"
-   ],
-   "latest": "2026-12-03T20:15+00:00",
-   "earliest": "2026-12-03T15:32+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "What Nvidia’s CEO told senators about his affair and his security clearance",
-     "url": "https://apnews.com/article/jensen-huang-nvidia-security-clearance-china-trump-b4765a51b25d9f93477cf2a3a2f161ff",
-     "via": "",
-     "published": "2026-12-03T20:15+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "US senators attack Jensen Huang as he responds to questions on security risks, affairs",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3376776/nvidia-ceo-jensen-huang-testifies-us-house-committee-over-chip-export-controls",
-     "via": "",
-     "published": "2026-12-03T15:32+00:00",
-     "summary": "Under withering questioning from both Republican and Democratic senators on Thursday, Jensen Huang, chief executive of US chipmaker Nvidia, said he believed chips were diverted to China and disclosed further details about his relationship with a woman suspected of links to Chinese espionage. The Senate Banking Committee hearing in Washington marked Huang’s first public grilling since the scandal b"
-    }
-   ],
-   "id": 20
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1142,7 +1215,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1177,7 +1250,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1212,7 +1285,7 @@
      "summary": ""
     }
    ],
-   "id": 23
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1247,7 +1320,7 @@
      "summary": "North Korean leader Kim Jong-un wound up his first state visit to China in the port city of Tianjin on Wednesday, after talks in Beijing during which he called building ties with China his country’s “primary strategic task”. Kim was believed to have boarded his train for home in Tianjin late on Wednesday, South Korea’s Yonhap News Agency reported, citing multiple sources. He was expected to pass t"
     }
    ],
-   "id": 24
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1279,41 +1352,6 @@
      "url": "https://www.thejakartapost.com/world/2026/12/03/saudi-agency-says-4-injured-by-debris-from-downed-houthi-missile",
      "via": "",
      "published": "2026-12-03T05:22+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 25
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-03T02:51+00:00",
-   "earliest": "2026-12-02T06:37+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says",
-     "url": "https://apnews.com/article/iran-war-port-shuaiba-attack-soldiers-08057c4d0fdfc445a58ecf3ba923d4bd",
-     "via": "",
-     "published": "2026-12-03T02:51+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "US Army probe finds Iranian drone that killed 6 soldiers in Kuwait eluded defenses",
-     "url": "https://www.timesofisrael.com/us-army-probe-finds-iranian-drone-that-killed-6-soldiers-in-kuwait-eluded-defenses/",
-     "via": "",
-     "published": "2026-12-02T06:37+00:00",
      "summary": ""
     }
    ],
@@ -1392,32 +1430,32 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Euronews",
-    "Reuters"
+    "The Indian Express",
+    "The Hindu"
    ],
    "regions": [
-    "Europe"
+    "South Asia"
    ],
-   "latest": "2026-12-04T17:04+00:00",
-   "earliest": "2026-12-04T11:59+00:00",
+   "latest": "2026-12-04T23:04+00:00",
+   "earliest": "2026-12-04T19:40+00:00",
    "items": [
     {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Europe Tonight: Russian nuclear blast kills five; Nvidia CEO admits chip smuggling",
-     "url": "https://www.euronews.com/2026/12/04/europe-tonight-russian-nuclear-blast-kills-five-nvidia-ceo-admits-chip-smuggling",
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
+     "url": "https://indianexpress.com/article/business/economy/rbi-hikes-repo-rate-by-50-bps-to-6-in-fight-against-inflation-10992302/",
      "via": "",
-     "published": "2026-12-04T17:04+00:00",
-     "summary": "A blast at Russia's Sarov nuclear site killed five, with no public risk reported. Marine Le Pen vowed to revoke France's Palestine recognition and slammed German EU \"blackmail,\" while Brussels extends Georgian visa curbs to 2029. Nvidia CEO Jensen Huang admitted chip smuggling at a US Senate hearing"
+     "published": "2026-12-04T23:04+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "What is Russia's Sarov nuclear arms research centre, where five staff were killed?",
-     "url": "https://www.reuters.com/world/what-is-russias-sarov-nuclear-arms-research-centre-where-five-staff-were-killed-2026-12-04/",
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Loans to turn costlier as RBI raises repo rate to 6%",
+     "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
      "via": "",
-     "published": "2026-12-04T11:59+00:00",
-     "summary": ""
+     "published": "2026-12-04T19:40+00:00",
+     "summary": "Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor says outlook for GDP growth is ‘brighter’ at 7.5%"
     }
    ],
    "id": 29
@@ -1460,6 +1498,40 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
+    "Australian Financial Review",
+    "ABC News (Australia)"
+   ],
+   "regions": [
+    "Oceania"
+   ],
+   "latest": "2026-12-04T10:42+00:00",
+   "earliest": "2026-12-04T09:29+00:00",
+   "items": [
+    {
+     "outlet": "Australian Financial Review",
+     "region": "Oceania",
+     "title": "Five killed in mystery incident at Russian nuclear weapons centre",
+     "url": "https://www.afr.com/world/europe/five-killed-in-mystery-incident-at-russian-nuclear-weapons-centre-20261204-p61k0h?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "via": "",
+     "published": "2026-12-04T10:42+00:00",
+     "summary": "Russia insists there is no threat to public safety after a fire broke out during an unspecified serious incident, saying radiation levels were normal."
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Five dead in incident at Russian nuclear centre, authorities say",
+     "url": "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422",
+     "via": "",
+     "published": "2026-12-04T09:29+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 31
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
     "DigiTimes",
     "Nikkei Asia"
    ],
@@ -1488,7 +1560,7 @@
      "summary": ""
     }
    ],
-   "id": 31
+   "id": 32
   },
   {
    "independent_outlets": 2,
@@ -1522,75 +1594,7 @@
      "summary": ""
     }
    ],
-   "id": 32
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "VnExpress International",
-    "The Jakarta Post"
-   ],
-   "regions": [
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-02T08:40+00:00",
-   "earliest": "2026-12-02T05:18+00:00",
-   "items": [
-    {
-     "outlet": "VnExpress International",
-     "region": "Southeast Asia",
-     "title": "Indonesian rupiah, Asia's worst-performing currency this year, hits record low",
-     "url": "https://e.vnexpress.net/news/business/markets/indonesian-rupiah-asia-s-worst-performing-currency-this-year-hits-record-low-5151482.html",
-     "via": "",
-     "published": "2026-12-02T08:40+00:00",
-     "summary": "Indonesia's rupiah, Asia's worst-performing currency this year, hit a fresh record low against the dollar even as the central bank worked to shield the currency amid surging energy costs."
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Rupiah hits record low above 18,400 as energy costs spike",
-     "url": "https://www.thejakartapost.com/business/2026/12/02/rupiah-hits-record-low-above-18400-as-energy-costs-spike",
-     "via": "",
-     "published": "2026-12-02T05:18+00:00",
-     "summary": ""
-    }
-   ],
    "id": 33
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-02T08:37+00:00",
-   "earliest": "2026-12-02T07:00+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Iran reports multiple tankers catching fire since yesterday after hitting mines in Strait of Hormuz",
-     "url": "https://www.timesofisrael.com/liveblog_entry/iran-reports-multiple-tankers-catching-fire-since-yesterday-after-hitting-mines-in-strait-of-hormuz/",
-     "via": "",
-     "published": "2026-12-02T08:37+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/02/iran-s-irgc-says-two-oil-tankers-hit-sea-mines-in-strait-of-hormuz",
-     "via": "",
-     "published": "2026-12-02T07:00+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 34
   }
  ]
 }
