@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-07T02:04:44+00:00",
+ "fetched_at": "2026-12-07T02:35:44+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 41,
- "items_read": 510,
+ "outlets_read": 42,
+ "items_read": 517,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,8 +12,10 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 2,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -22,7 +24,7 @@
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 25,
+   "items": 24,
    "errors": []
   },
   "Caixin Global": {
@@ -42,7 +44,7 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 9,
+   "items": 5,
    "errors": []
   },
   "Nikkei Asia": {
@@ -52,12 +54,12 @@
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 4,
+   "items": 5,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 18,
+   "items": 16,
    "errors": []
   },
   "DigiTimes": {
@@ -67,7 +69,7 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 29,
+   "items": 28,
    "errors": []
   },
   "Financial Times": {
@@ -107,7 +109,7 @@
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 16,
+   "items": 15,
    "errors": []
   },
   "Amwaj.media": {
@@ -122,7 +124,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 24,
+   "items": 25,
    "errors": []
   },
   "Bloomberg": {
@@ -154,7 +156,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 22,
+   "items": 26,
    "errors": []
   },
   "Australian Financial Review": {
@@ -164,10 +166,8 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 0,
-   "errors": [
-    "https://news.google.com/rss/search?q=site%3Amining.com.au%20when%3A3d&hl=en-US&g: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 3,
+   "errors": []
   },
   "RNZ": {
    "region": "Oceania",
@@ -191,7 +191,7 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 22,
+   "items": 21,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -201,14 +201,12 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 6,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 26,
+   "items": 24,
    "errors": []
   },
   "The Jakarta Post": {
@@ -223,7 +221,7 @@
   },
   "MercoPress": {
    "region": "Latin America",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "BNamericas": {
@@ -233,7 +231,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 1,
+   "items": 6,
    "errors": []
   },
   "Newsroom Panama": {
@@ -475,6 +473,159 @@
   },
   {
    "independent_outlets": 3,
+   "same_headline_groups": [
+    [
+     "Reuters",
+     "gCaptain"
+    ]
+   ],
+   "outlets": [
+    "The Straits Times",
+    "The Jakarta Post",
+    "Reuters",
+    "gCaptain"
+   ],
+   "regions": [
+    "Europe",
+    "North America",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-07T02:15+00:00",
+   "earliest": "2026-12-05T17:34+00:00",
+   "items": [
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "US, Philippines condemn China’s use of water cannon against Manila coast guard ship",
+     "url": "https://www.straitstimes.com/asia/us-philippines-condemn-chinas-use-of-water-cannon-against-manila-coast-guard-ship",
+     "via": "",
+     "published": "2026-12-07T02:15+00:00",
+     "summary": "The US has repeatedly warned that it is obligated to defend the Philippines, its oldest treaty ally in Asia"
+    },
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Philippines says China fired water cannon at ship in latest row",
+     "url": "https://www.thejakartapost.com/world/2026/12/06/philippines-says-china-fired-water-cannon-at-ship-in-latest-row?utm_source",
+     "via": "",
+     "published": "2026-12-06T03:48+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "China fires water cannon at Philippine vessel in South China Sea",
+     "url": "https://www.reuters.com/world/china/china-says-it-used-water-cannon-against-philippine-vessel-south-china-sea-2026-12-05/",
+     "via": "",
+     "published": "2026-12-06T03:22+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "China Fires Water Cannon At Philippine Vessel In South China Sea",
+     "url": "https://gcaptain.com/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/",
+     "via": "",
+     "published": "2026-12-05T17:34+00:00",
+     "summary": "By Bloomberg News Dec 5, 2026 (Bloomberg) –China’s coast guard said it used a water cannon against a Philippine coast guard ship in the South China Sea on Saturday after it..."
+    }
+   ],
+   "id": 5
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Deutsche Welle",
+    "Al Jazeera",
+    "Rio Times"
+   ],
+   "regions": [
+    "Europe",
+    "Latin America",
+    "Middle East"
+   ],
+   "latest": "2026-12-07T01:28+00:00",
+   "earliest": "2026-12-07T00:06+00:00",
+   "items": [
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "US military kills 2 in Caribbean boat strike",
+     "url": "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-07T01:28+00:00",
+     "summary": "No evidence was provided to back up the claim that the boat had been involved in smuggling drugs. Almost 250 people have been killed in similar operations since last year."
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "US military launches another boat strike in Caribbean Sea, killing two",
+     "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-07T00:40+00:00",
+     "summary": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025."
+    },
+    {
+     "outlet": "Rio Times",
+     "region": "Latin America",
+     "title": "US Kills Two in New Caribbean Boat Strike",
+     "url": "https://www.riotimesonline.com/us-strike-caribbean-boat-two-killed-december-2026/",
+     "via": "",
+     "published": "2026-12-07T00:06+00:00",
+     "summary": "The US military says it killed two suspected smugglers on a Caribbean boat on 5 December, its second disclosed strike within a week. The post US Kills Two in New Caribbean Boat Strike appeared first on The Rio Times ."
+    }
+   ],
+   "id": 6
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Rio Times",
+    "Axios",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "Latin America",
+    "North America"
+   ],
+   "latest": "2026-12-06T23:58+00:00",
+   "earliest": "2026-12-04T17:12+00:00",
+   "items": [
+    {
+     "outlet": "Rio Times",
+     "region": "Latin America",
+     "title": "US Warns Venezuela Opposition on Oil Deals",
+     "url": "https://www.riotimesonline.com/white-house-warns-machado-venezuela-oil-contracts/",
+     "via": "",
+     "published": "2026-12-06T23:58+00:00",
+     "summary": "The White House has warned Venezuela’s opposition leader not to disturb US-negotiated oil deals. Her adviser says lawful contracts would be honoured. The post US Warns Venezuela Opposition on Oil Deals appeared first on The Rio Times ."
+    },
+    {
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
+     "url": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil",
+     "via": "",
+     "published": "2026-12-06T14:42+00:00",
+     "summary": "The White House has issued a blunt warning to Venezuelan opposition leader Maria Corina Machado : Don't mess with U.S.-negotiated oil deals. Driving the news: A Machado adviser told Reuters on Friday that she might try to change petroleum contracts if she wins office — but U.S. officials tell Axios they're concerned that could threaten President Trump's \" biggest oil deal in world history ,\" which"
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Venezuela oil contracts will be reviewed and could be changed if opposition wins election, adviser says",
+     "url": "https://www.reuters.com/business/energy/venezuela-oil-contracts-will-be-reviewed-could-be-changed-if-opposition-wins-2026-12-04/",
+     "via": "",
+     "published": "2026-12-04T17:12+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 7
+  },
+  {
+   "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
     "South China Morning Post",
@@ -517,68 +668,7 @@
      "summary": ""
     }
    ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [
-    [
-     "Reuters",
-     "gCaptain"
-    ]
-   ],
-   "outlets": [
-    "The Jakarta Post",
-    "Reuters",
-    "gCaptain",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-06T03:48+00:00",
-   "earliest": "2026-12-05T17:27+00:00",
-   "items": [
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Philippines says China fired water cannon at ship in latest row",
-     "url": "https://www.thejakartapost.com/world/2026/12/06/philippines-says-china-fired-water-cannon-at-ship-in-latest-row?utm_source",
-     "via": "",
-     "published": "2026-12-06T03:48+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "China fires water cannon at Philippine vessel in South China Sea",
-     "url": "https://www.reuters.com/world/china/china-says-it-used-water-cannon-against-philippine-vessel-south-china-sea-2026-12-05/",
-     "via": "",
-     "published": "2026-12-06T03:22+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "China Fires Water Cannon At Philippine Vessel In South China Sea",
-     "url": "https://gcaptain.com/china-fires-water-cannon-at-philippine-vessel-in-south-china-sea/",
-     "via": "",
-     "published": "2026-12-05T17:34+00:00",
-     "summary": "By Bloomberg News Dec 5, 2026 (Bloomberg) –China’s coast guard said it used a water cannon against a Philippine coast guard ship in the South China Sea on Saturday after it..."
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "China says it used water cannon against Philippine vessel in South China Sea",
-     "url": "https://www.straitstimes.com/asia/china-says-it-used-water-cannon-against-philippine-vessel-in-south-china-sea",
-     "via": "",
-     "published": "2026-12-05T17:27+00:00",
-     "summary": "BEIJING, Dec 6 - The China Coast Guard said on Saturday it had taken \\\"necessary measures\\\", including warnings, route control and using water cannon, against a Philippine Coast Guard vessel that it said had approached a Chinese research ship in the South China Sea."
-    }
-   ],
-   "id": 6
+   "id": 8
   },
   {
    "independent_outlets": 3,
@@ -624,53 +714,7 @@
      "summary": ""
     }
    ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "VnExpress International",
-    "Associated Press",
-    "Business Standard"
-   ],
-   "regions": [
-    "North America",
-    "South Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-05T03:42+00:00",
-   "earliest": "2026-12-04T02:31+00:00",
-   "items": [
-    {
-     "outlet": "VnExpress International",
-     "region": "Southeast Asia",
-     "title": "Nvidia CEO Jensen Huang loses $10B after Senate hearing",
-     "url": "https://e.vnexpress.net/news/business/companies/nvidia-ceo-jensen-huang-loses-10b-after-senate-hearing-5152635.html",
-     "via": "",
-     "published": "2026-12-05T03:42+00:00",
-     "summary": "Nvidia CEO Jensen Huang’s net worth fell by US$10 billion on Friday, the world’s fourth-largest wealth loss that day, after he testified before the U.S. Senate."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Takeaways from a combative Senate hearing for Nvidia CEO",
-     "url": "https://apnews.com/newsletter/morning-wire/december-4-2026",
-     "via": "",
-     "published": "2026-12-04T11:37+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Five major takeaways from Nvidia CEO Jensen Huang's Senate hearing",
-     "url": "https://www.business-standard.com/world-news/five-major-takeaways-from-nvidia-ceo-jensen-huang-s-senate-hearing-126120400066_1.html",
-     "via": "",
-     "published": "2026-12-04T02:31+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 8
+   "id": 9
   },
   {
    "independent_outlets": 3,
@@ -716,7 +760,7 @@
      "summary": ""
     }
    ],
-   "id": 9
+   "id": 10
   },
   {
    "independent_outlets": 3,
@@ -761,7 +805,7 @@
      "summary": "Chinese EV battery maker Eve Energy has vowed to defend itself against a patent infringement claim from a Panasonic subsidiary – the second such allegation it has faced in the US this year – as competition with Japanese and South Korean rivals intensifies. Panasonic Energy, the battery arm of Japan’s Panasonic Holdings, filed complaints against Eve on Tuesday with the US International Trade Commis"
     }
    ],
-   "id": 10
+   "id": 11
   },
   {
    "independent_outlets": 3,
@@ -805,7 +849,7 @@
      "summary": "A U.S. Air Force F-16 went down Friday near the Strait of Hormuz, and the pilot was rescued by a drone boat, people familiar with the matter told Axios. The big picture: The military is now looking into whether the Lockheed Martin-made warplane was hit by an Iranian surface-to-air missile, according to an official. If it turns out Tehran shot down the jet — as early indications suggest, per the Wa"
     }
    ],
-   "id": 11
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -840,7 +884,7 @@
      "summary": "Saudi Arabia cut crude oil prices for Asian buyers for a third consecutive month as recovering Persian Gulf exports and declining refining margins intensified competition for market share. State-owned Saudi Aramco lowered the January selling price of its flagship Arab Light crude for Asian customers by $1 per barrel, setting it at an $8 discount ..."
     }
    ],
-   "id": 12
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -875,7 +919,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -910,7 +954,7 @@
      "summary": "By P R Sanjai Dec 6, 2026 (Bloomberg) —Adani Ports and Special Economic Zone Ltd. said Sunday it secured approval to acquire Karanja Terminal & Logistics Pvt., strengthening billionaire Gautam Adani’s..."
     }
    ],
-   "id": 14
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -945,7 +989,7 @@
      "summary": "An adult bear and cub were spotted in the city on Nov 17, with the cub captured that day."
     }
    ],
-   "id": 15
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -980,7 +1024,7 @@
      "summary": "Gambians began voting Saturday in a presidential election that could give incumbent Adama Barrow a third term, despite criticism over stalled democratic reforms and a lack of jobs that has pushed young people to risk dangerous sea crossings to Europe"
     }
    ],
-   "id": 16
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1015,7 +1059,7 @@
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1050,7 +1094,42 @@
      "summary": "The death of a 42-year-old Chinese-born chef following a subway attack in New York has sparked widespread grief and outrage online, heightening concerns about issues such as the vulnerability of ethnic Chinese people overseas, juvenile crime and the safety of late-night workers. On Friday, the family of Liang Jiecai, also known as Jacky, announced that he had died, nine days after a group of youth"
     }
    ],
-   "id": 18
+   "id": 19
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "VnExpress International",
+    "Associated Press"
+   ],
+   "regions": [
+    "North America",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-05T03:42+00:00",
+   "earliest": "2026-12-04T11:37+00:00",
+   "items": [
+    {
+     "outlet": "VnExpress International",
+     "region": "Southeast Asia",
+     "title": "Nvidia CEO Jensen Huang loses $10B after Senate hearing",
+     "url": "https://e.vnexpress.net/news/business/companies/nvidia-ceo-jensen-huang-loses-10b-after-senate-hearing-5152635.html",
+     "via": "",
+     "published": "2026-12-05T03:42+00:00",
+     "summary": "Nvidia CEO Jensen Huang’s net worth fell by US$10 billion on Friday, the world’s fourth-largest wealth loss that day, after he testified before the U.S. Senate."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Takeaways from a combative Senate hearing for Nvidia CEO",
+     "url": "https://apnews.com/newsletter/morning-wire/december-4-2026",
+     "via": "",
+     "published": "2026-12-04T11:37+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1085,7 +1164,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1120,7 +1199,7 @@
      "summary": "U.S. Central Command (CENTCOM) says American forces have destroyed a second Iranian mine-laying maritime drone, underscoring the continuing threat of renewed mining operations in the Strait of Hormuz despite months..."
     }
    ],
-   "id": 20
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1155,7 +1234,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1190,7 +1269,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1224,41 +1303,7 @@
      "summary": "The 15,953 foreign worker quota places approved for the restaurant subsector by the government were insufficient."
     }
    ],
-   "id": 23
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-06T20:45+00:00",
-   "earliest": "2026-12-06T20:08+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Commercial tanker in Gulf of Oman disabled by US military",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/07/commercial-tanker-in-gulf-of-oman-disabled-by-us-military",
-     "via": "",
-     "published": "2026-12-06T20:45+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "US military says it struck tanker in Gulf of Oman that tried to break blockade on Iran",
-     "url": "https://www.timesofisrael.com/liveblog_entry/us-military-says-it-struck-tanker-in-gulf-of-oman-that-tried-to-break-blockade-on-iran/",
-     "via": "",
-     "published": "2026-12-06T20:08+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 24
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1292,30 +1337,21 @@
      "summary": ""
     }
    ],
-   "id": 25
+   "id": 26
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Al Arabiya",
-    "Times of Israel"
+    "Times of Israel",
+    "Al Arabiya"
    ],
    "regions": [
     "Middle East"
    ],
-   "latest": "2026-12-06T08:11+00:00",
-   "earliest": "2026-12-05T16:47+00:00",
+   "latest": "2026-12-05T16:47+00:00",
+   "earliest": "2026-12-05T14:18+00:00",
    "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Saudi air defenses intercept three Houthi drones launched toward Riyadh region",
-     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/12/06/saudi-air-defenses-intercept-three-houthi-drones-launched-toward-riyadh-region",
-     "via": "",
-     "published": "2026-12-06T08:11+00:00",
-     "summary": ""
-    },
     {
      "outlet": "Times of Israel",
      "region": "Middle East",
@@ -1324,9 +1360,120 @@
      "via": "",
      "published": "2026-12-05T16:47+00:00",
      "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Saudi-led coalition launches decisive response operation against Yemen’s Houthis",
+     "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/05/saudiled-coalition-launches-decisive-response-operation-against-yemen-s-houthis",
+     "via": "",
+     "published": "2026-12-05T14:18+00:00",
+     "summary": ""
     }
    ],
-   "id": 26
+   "id": 27
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Indian Express",
+    "Business Standard"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-05T14:00+00:00",
+   "earliest": "2026-12-05T13:45+00:00",
+   "items": [
+    {
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "Working on resolving India-UK bulk scotch imports issue: Nirmala Sitharaman",
+     "url": "https://indianexpress.com/article/business/nirmala-sitharaman-india-uk-trade-deal-bulk-scotch-whisky-tariff-dispute-10993161/",
+     "via": "",
+     "published": "2026-12-05T14:00+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Hopeful of resolving bulk Scotch whisky import issue with UK: Sitharaman",
+     "url": "https://www.business-standard.com/economy/news/hopeful-of-resolving-bulk-scotch-whisky-import-issue-with-uk-sitharaman-126120500717_1.html",
+     "via": "",
+     "published": "2026-12-05T13:45+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 28
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Indian Express",
+    "The Hindu"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-04T23:04+00:00",
+   "earliest": "2026-12-04T19:40+00:00",
+   "items": [
+    {
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "RBI hikes repo rate by 50 bps to 6% in fight against inflation",
+     "url": "https://indianexpress.com/article/business/economy/rbi-hikes-repo-rate-by-50-bps-to-6-in-fight-against-inflation-10992302/",
+     "via": "",
+     "published": "2026-12-04T23:04+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Loans to turn costlier as RBI raises repo rate to 6%",
+     "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
+     "via": "",
+     "published": "2026-12-04T19:40+00:00",
+     "summary": "Central bank hikes its lending rate by 50 bps to tame inflation; this is the second hike in three months; EMIs likely to increase; RBI Governor says outlook for GDP growth is ‘brighter’ at 7.5%"
+    }
+   ],
+   "id": 29
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Hindu",
+    "The Indian Express"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-04T15:32+00:00",
+   "earliest": "2026-12-04T10:50+00:00",
+   "items": [
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "RBI sees no systemic risk in gold loans; flags stress at aggressive NBFCs",
+     "url": "https://www.thehindu.com/business/rbi-sees-no-systemic-risk-in-gold-loans-flags-stress-at-aggressive-nbfcs/article71777523.ece",
+     "via": "",
+     "published": "2026-12-04T15:32+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
+     "url": "https://indianexpress.com/article/business/economy/rbi-gold-loan-stress-sanjay-malhotra-monitoring-select-lenders-10991601/",
+     "via": "",
+     "published": "2026-12-04T10:50+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1360,7 +1507,7 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 31
   }
  ]
 }
