@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-09T05:05:31+00:00",
+ "fetched_at": "2026-12-09T05:51:46+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 43,
- "items_read": 671,
+ "items_read": 664,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -42,22 +42,22 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 24,
+   "items": 17,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 25,
+   "items": 26,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 12,
+   "items": 11,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 17,
+   "items": 14,
    "errors": []
   },
   "DigiTimes": {
@@ -69,12 +69,12 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 31,
+   "items": 29,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "Deutsche Welle": {
@@ -99,7 +99,7 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 13,
+   "items": 12,
    "errors": []
   },
   "Al Arabiya": {
@@ -109,7 +109,7 @@
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 19,
+   "items": 18,
    "errors": []
   },
   "Amwaj.media": {
@@ -129,7 +129,7 @@
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 26,
+   "items": 28,
    "errors": []
   },
   "Axios": {
@@ -156,7 +156,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 23,
+   "items": 21,
    "errors": []
   },
   "Australian Financial Review": {
@@ -166,7 +166,7 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 15,
+   "items": 19,
    "errors": []
   },
   "RNZ": {
@@ -176,7 +176,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 19,
+   "items": 18,
    "errors": []
   },
   "PortNews": {
@@ -186,12 +186,12 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 27,
+   "items": 28,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 20,
+   "items": 18,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -208,7 +208,7 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 22,
+   "items": 23,
    "errors": []
   },
   "The Jakarta Post": {
@@ -233,7 +233,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 3,
+   "items": 6,
    "errors": []
   },
   "Newsroom Panama": {
@@ -427,6 +427,52 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
+    "Reuters",
+    "Business Standard",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Europe",
+    "South Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-09T04:06+00:00",
+   "earliest": "2026-12-08T03:15+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
+     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/",
+     "via": "",
+     "published": "2026-12-09T04:06+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Asian markets fall as Nvidia uncertainty and AI spending concerns weigh",
+     "url": "https://www.business-standard.com/markets/news/asian-markets-fall-as-nvidia-uncertainty-and-ai-spending-concerns-weigh-126120900096_1.html",
+     "via": "",
+     "published": "2026-12-09T03:05+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Asian shares edge higher as AI concerns weigh on investors; oil, Aussie dollar fall",
+     "url": "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall",
+     "via": "",
+     "published": "2026-12-08T03:15+00:00",
+     "summary": "Tech shares led a selloff on Wall Street overnight following the collapse of Tesla and SpaceX merger talks."
+    }
+   ],
+   "id": 4
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
     "Nikkei Asia",
     "Mining.com.au",
     "MINING.COM"
@@ -465,52 +511,6 @@
      "via": "",
      "published": "2026-12-08T22:04+00:00",
      "summary": "Kennecott is the only fully integrated copper operation in the US, accounting for 17% of America’s refined copper production and 12% of mined copper."
-    }
-   ],
-   "id": 4
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Business Standard",
-    "Reuters",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-09T03:05+00:00",
-   "earliest": "2026-12-08T03:15+00:00",
-   "items": [
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Asian markets fall as Nvidia uncertainty and AI spending concerns weigh",
-     "url": "https://www.business-standard.com/markets/news/asian-markets-fall-as-nvidia-uncertainty-and-ai-spending-concerns-weigh-126120900096_1.html",
-     "via": "",
-     "published": "2026-12-09T03:05+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
-     "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-09/",
-     "via": "",
-     "published": "2026-12-09T02:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Asian shares edge higher as AI concerns weigh on investors; oil, Aussie dollar fall",
-     "url": "https://www.straitstimes.com/business/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall",
-     "via": "",
-     "published": "2026-12-08T03:15+00:00",
-     "summary": "Tech shares led a selloff on Wall Street overnight following the collapse of Tesla and SpaceX merger talks."
     }
    ],
    "id": 5
@@ -645,59 +645,13 @@
      "outlet": "Mining Weekly",
      "region": "Africa",
      "title": "Chile orders new water measures at Anglo American's Los Bronces mine",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQakpVWkhfQmZ0Ul9SWm5ocEExd2xRZlJjdVZzUFV0RXkzTGtMM3UxVmJTMnIxN1pwcDlURk1SNDcydEo5WExQSG13VVZBelZJQWl5UmxxbUVabzVWRlVBQVQ1eXViMTFQc0lYS1FJZnJ3cEFDcTItaS1sNjExTnJkWEFCYUw0ellSaG9CZFZHY01oYVhBUnJTRVUwcmsyNHVBSDVqaXFyM0t1TWdJNnIxXzFfbW80Zw?oc=5",
-     "via": "Google News",
+     "url": "https://www.miningweekly.com/article/chile-orders-new-water-measures-at-anglo-americans-los-bronces-mine-2026-12-08",
+     "via": "",
      "published": "2026-12-08T06:55+00:00",
      "summary": ""
     }
    ],
    "id": 8
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Business Standard",
-    "Reuters",
-    "South China Morning Post"
-   ],
-   "regions": [
-    "China",
-    "Europe",
-    "South Asia"
-   ],
-   "latest": "2026-12-08T17:30+00:00",
-   "earliest": "2026-12-08T00:47+00:00",
-   "items": [
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Nvidia lawyer's testimony raises fresh questions over China chip sales",
-     "url": "https://www.business-standard.com/world-news/nvidia-lawyer-s-testimony-raises-fresh-questions-over-china-chip-sales-126120801581_1.html",
-     "via": "",
-     "published": "2026-12-08T17:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Takeaways from Nvidia lawyer's testimony on China chip sales",
-     "url": "https://www.reuters.com/world/china/takeaways-nvidia-lawyers-testimony-china-chip-sales-2026-12-08/",
-     "via": "",
-     "published": "2026-12-08T15:40+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Nvidia lawyer grilled by Congress: 5 takeaways on China chip sales, Jensen Huang’s relationship",
-     "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377206/nvidia-lawyer-grilled-congress-5-takeaways-china-chip-sales-jensen-huangs-relationship",
-     "via": "",
-     "published": "2026-12-08T00:47+00:00",
-     "summary": "Almost a week after Nvidia’s top lawyer was questioned behind closed doors by US lawmakers, Congress on Monday released a transcript that showed him fielding questions about the chipmaker’s sales to China and the relationship company chief executive Jensen Huang had with Alice Huang, a former executive at Singapore-based company Megaspeed. Alice Huang has been accused by some US officials of havin"
-    }
-   ],
-   "id": 9
   },
   {
    "independent_outlets": 3,
@@ -743,7 +697,7 @@
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 9
   },
   {
    "independent_outlets": 3,
@@ -772,10 +726,10 @@
     {
      "outlet": "ABC News (Australia)",
      "region": "Oceania",
-     "title": "Woolworths website still offline after hacking attack | ABC News Top Stories",
-     "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/woolworths-website-still-offline-after-hacking-attack/107477762",
+     "title": "Woolworths still reeling from cyber attack as online services remain shut down",
+     "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406",
      "via": "",
-     "published": "2026-12-08T19:02+00:00",
+     "published": "2026-12-08T17:11+00:00",
      "summary": ""
     },
     {
@@ -786,6 +740,51 @@
      "via": "",
      "published": "2026-12-08T06:13+00:00",
      "summary": "The attack comes four days after hackers accessed a database containing the records of customers."
+    }
+   ],
+   "id": 10
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining Weekly",
+    "MINING.COM",
+    "Bloomberg"
+   ],
+   "regions": [
+    "Africa",
+    "North America"
+   ],
+   "latest": "2026-12-08T21:40+00:00",
+   "earliest": "2026-12-07T21:30+00:00",
+   "items": [
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Gold Fields withdraws bid to buy Australia's Northern Star",
+     "url": "https://www.miningweekly.com/article/gold-fields-withdraws-bid-to-buy-australias-northern-star-2026-12-08",
+     "via": "",
+     "published": "2026-12-08T21:40+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Gold Fields drops $26B bid for Australia’s top gold miner",
+     "url": "https://www.mining.com/gold-fields-drops-26b-bid-for-australias-top-gold-miner/",
+     "via": "",
+     "published": "2026-12-08T14:42+00:00",
+     "summary": "Decision comes after Northern Star’s board unanimously rejected a sweetened cash-and-share proposal."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Gold Fields Pulls Northern Star Bid after Second Rejection",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields",
+     "via": "",
+     "published": "2026-12-07T21:30+00:00",
+     "summary": "Gold Fields Ltd. withdrew its improved cash-and-shares takeover offer for Northern Star Resources Ltd. after a second rejection earlier this week, sending shares in Australia’s biggest gold miner down almost 12%."
     }
    ],
    "id": 11
@@ -838,6 +837,41 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
+    "Bloomberg",
+    "Deutsche Welle"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-09T05:26+00:00",
+   "earliest": "2026-12-09T04:21+00:00",
+   "items": [
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Houthis Strike Saudi Prince Alwaleed’s Iconic Tower, Injuring 13",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13",
+     "via": "",
+     "published": "2026-12-09T05:26+00:00",
+     "summary": "Iran-backed Houthi militants struck Riyadh’s landmark Kingdom Tower in an attack that injured 13 people and marked the latest in a series of tit-for-tat strikes between the militant group and Saudi Arabia."
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+     "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-09T04:21+00:00",
+     "summary": "The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure."
+    }
+   ],
+   "id": 13
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
     "Reuters",
     "Caixin Global"
    ],
@@ -867,7 +901,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -902,7 +936,7 @@
      "summary": "More than 80 shipping containers of bulk Scotch whisky had been held up at Indian ports in a row that soured trade relations."
     }
    ],
-   "id": 14
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -937,7 +971,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -972,7 +1006,7 @@
      "summary": "Megaspeed has been at the centre of an ongoing scandal involving Nvidia CEO Jensen Huang, who had an affair with a Megaspeed executive suspected of spying for Beijing."
     }
    ],
-   "id": 16
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1007,7 +1041,7 @@
      "summary": "Treasury Secretary Scott Bessent warned Iran it could face a 'devastating response' if it continues to lash out at the US and its allies. Bessent's remarks came at a press conference laying out the next phase of sanctions on Iran, where the Treasury secretary said that the US has an 'unprecedented' ability to restrict Iran's economy, (Source: Bloomberg)"
     }
    ],
-   "id": 17
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1042,7 +1076,7 @@
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1077,7 +1111,7 @@
      "summary": "The deal for tankers under construction at Hengli Shipbuilding will increase DHT’s fleet by 40%"
     }
    ],
-   "id": 19
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1112,7 +1146,7 @@
      "summary": "MOSCOW, Dec 8 - Russia said on Tuesday it had lodged a protest with Japan over plans to deploy new missile systems on the northern Japanese island of Hokkaido, warning that it would be forced to take unspecified countermeasures to ensure its national security."
     }
    ],
-   "id": 20
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1147,7 +1181,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1182,7 +1216,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1217,7 +1251,7 @@
      "summary": "The US Treasury chief predicts economic collapse will force Tehran into concessions, while Iranian officials mock the treasury secretary for living in a \"hideout\"."
     }
    ],
-   "id": 23
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1250,41 +1284,6 @@
      "via": "",
      "published": "2026-12-08T17:18+00:00",
      "summary": "The move temporarily ‌relaxes restrictions imposed in 2020 that required ‌Indian ⁠companies to seek special permission ⁠before importing goods and services from countries sharing a land border with India"
-    }
-   ],
-   "id": 24
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Hindu",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia"
-   ],
-   "latest": "2026-12-08T16:09+00:00",
-   "earliest": "2026-12-08T12:43+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Airlines face a turbulent 2027 as fuel bill hits record $438 billion, profits plunge 36%: IATA",
-     "url": "https://www.thehindu.com/business/Industry/airlines-face-a-turbulent-2027-as-fuel-bill-hits-record-438-billion-profits-plunge-36-iata/article71792275.ece",
-     "via": "",
-     "published": "2026-12-08T16:09+00:00",
-     "summary": "Fuel prices are unlikely to return to pre-conflict levels next year as disruptions to oil supply chains persist, adding to the industry’s cost burden."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Airline profits set for extended slide on record jet fuel costs, IATA says",
-     "url": "https://www.reuters.com/business/aerospace-defense/global-airline-profits-tumble-soaring-jet-fuel-costs-iata-says-2026-12-08/",
-     "via": "",
-     "published": "2026-12-08T12:43+00:00",
-     "summary": ""
     }
    ],
    "id": 25
@@ -1398,6 +1397,41 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
+    "Africanews",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Africa",
+    "Middle East"
+   ],
+   "latest": "2026-12-08T08:53+00:00",
+   "earliest": "2026-12-06T21:37+00:00",
+   "items": [
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Iran’s foreign ministry mocks crash of US jet fighter near Strait of Hormuz",
+     "url": "http://www.africanews.com/2026/12/07/irans-foreign-ministry-mocks-crash-of-us-jet-fighter-near-strait-of-hormuz/",
+     "via": "",
+     "published": "2026-12-08T08:53+00:00",
+     "summary": "Iran is mocking the crash of a US F-16 fighter jet near the Strait of Hormuz, dismissing it as an American show. The U.S. military says the jet went down following incorrect targeting by another American aircraft, forcing the pilot to eject."
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/07/another-american-aircraft-brought-down-us-f16-jet-near-strait-of-hormuz-us-military-says",
+     "via": "",
+     "published": "2026-12-06T21:37+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 29
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
     "MINING.COM",
     "Mining Weekly"
    ],
@@ -1427,7 +1461,7 @@
      "summary": ""
     }
    ],
-   "id": 29
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1462,7 +1496,7 @@
      "summary": ""
     }
    ],
-   "id": 30
+   "id": 31
   },
   {
    "independent_outlets": 2,
@@ -1497,7 +1531,7 @@
      "summary": "Strong exports, fuelled by the global AI boom, have helped shield China’s economy."
     }
    ],
-   "id": 31
+   "id": 32
   },
   {
    "independent_outlets": 2,
@@ -1532,7 +1566,7 @@
      "summary": ""
     }
    ],
-   "id": 32
+   "id": 33
   },
   {
    "independent_outlets": 2,
@@ -1567,31 +1601,22 @@
      "summary": ""
     }
    ],
-   "id": 33
+   "id": 34
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
-    "Business Standard"
+    "Business Standard",
+    "Associated Press"
    ],
    "regions": [
     "North America",
     "South Asia"
    ],
-   "latest": "2026-12-08T02:33+00:00",
-   "earliest": "2026-12-08T02:19+00:00",
+   "latest": "2026-12-08T02:19+00:00",
+   "earliest": "2026-12-07T20:28+00:00",
    "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
-     "url": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f",
-     "via": "",
-     "published": "2026-12-08T02:33+00:00",
-     "summary": ""
-    },
     {
      "outlet": "Business Standard",
      "region": "South Asia",
@@ -1600,9 +1625,18 @@
      "via": "",
      "published": "2026-12-08T02:19+00:00",
      "summary": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
+     "url": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f",
+     "via": "",
+     "published": "2026-12-07T20:28+00:00",
+     "summary": ""
     }
    ],
-   "id": 34
+   "id": 35
   },
   {
    "independent_outlets": 2,
@@ -1637,7 +1671,7 @@
      "summary": ""
     }
    ],
-   "id": 35
+   "id": 36
   },
   {
    "independent_outlets": 2,
@@ -1666,13 +1700,13 @@
      "outlet": "Mining Weekly",
      "region": "Africa",
      "title": "Peru's informal miners call indefinite nationwide protests",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNFFPTDQyemE1bjMzbkY4RnJhbzJ4aVpsMmx0SzA3ME9QMV9meGhhV0taOFNyX01WWGZmWkJjd3pwVHFOS0lsZzNsQldKckNHWHlkenR3SmRVV1RmZC1CQzc2RGhva2tNbGhXcEFybE5iMHloWHIwNGlSZUZ5cTZjOWI3d2pmc2VvMlBIMUhKU1NvZWhIcmVjaUFhUG9Oa004SkxVb1dnOHg?oc=5",
-     "via": "Google News",
+     "url": "https://www.miningweekly.com/article/perus-informal-miners-call-indefinite-nationwide-protests-2026-12-07",
+     "via": "",
      "published": "2026-12-07T08:31+00:00",
      "summary": ""
     }
    ],
-   "id": 36
+   "id": 37
   },
   {
    "independent_outlets": 2,
@@ -1707,7 +1741,7 @@
      "summary": ""
     }
    ],
-   "id": 37
+   "id": 38
   },
   {
    "independent_outlets": 2,
@@ -1742,7 +1776,7 @@
      "summary": ""
     }
    ],
-   "id": 38
+   "id": 39
   },
   {
    "independent_outlets": 2,
@@ -1777,7 +1811,7 @@
      "summary": "The White House has issued a blunt warning to Venezuelan opposition leader Maria Corina Machado : Don't mess with U.S.-negotiated oil deals. Driving the news: A Machado adviser told Reuters on Friday that she might try to change petroleum contracts if she wins office — but U.S. officials tell Axios they're concerned that could threaten President Trump's \" biggest oil deal in world history ,\" which"
     }
    ],
-   "id": 39
+   "id": 40
   },
   {
    "independent_outlets": 2,
@@ -1812,7 +1846,7 @@
      "summary": ""
     }
    ],
-   "id": 40
+   "id": 41
   },
   {
    "independent_outlets": 2,
@@ -1846,7 +1880,7 @@
      "summary": "The pair evaded more than $43k in alcohol duties; the prosecution has appealed against their sentences."
     }
    ],
-   "id": 41
+   "id": 42
   },
   {
    "independent_outlets": 2,
@@ -1880,7 +1914,7 @@
      "summary": ""
     }
    ],
-   "id": 42
+   "id": 43
   },
   {
    "independent_outlets": 2,
@@ -1914,7 +1948,7 @@
      "summary": "Long term partnership upgraded to drive innovation across low carbon offshore energy, propulsion and skid integrated solutions"
     }
    ],
-   "id": 43
+   "id": 44
   },
   {
    "independent_outlets": 2,
@@ -1946,40 +1980,6 @@
      "via": "",
      "published": "2026-12-07T15:16+00:00",
      "summary": ""
-    }
-   ],
-   "id": 44
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Bloomberg",
-    "MINING.COM"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "latest": "2026-12-07T21:30+00:00",
-   "earliest": "2026-12-07T19:08+00:00",
-   "items": [
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Gold Fields Pulls Northern Star Bid after Second Rejection",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields",
-     "via": "",
-     "published": "2026-12-07T21:30+00:00",
-     "summary": "Gold Fields Ltd. withdrew its improved cash-and-shares takeover offer for Northern Star Resources Ltd. after a second rejection earlier this week, sending shares in Australia’s biggest gold miner down almost 12%."
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Northern Star Resources board unanimously rejects Gold Fields takeover bid",
-     "url": "https://www.mining.com/northern-star-resources-board-unanimously-rejects-gold-fields-takeover-bid/",
-     "via": "",
-     "published": "2026-12-07T19:08+00:00",
-     "summary": "Gold Fields last week bet on a sweeter takeover offer for Australia’s biggest gold miner to win over shareholders despite resistance from its board."
     }
    ],
    "id": 45
