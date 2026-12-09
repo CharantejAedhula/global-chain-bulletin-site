@@ -1,83 +1,85 @@
 {
- "fetched_at": "2026-12-08T10:55:59+00:00",
+ "fetched_at": "2026-12-09T00:20:35+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 43,
- "items_read": 640,
+ "items_read": 687,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 20,
+   "items": 15,
    "errors": []
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 39,
+   "items": 41,
    "errors": []
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 31,
+   "items": 38,
    "errors": []
   },
   "Caixin Global": {
    "region": "China",
-   "items": 4,
+   "items": 6,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 32,
+   "items": 36,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 6,
+   "items": 9,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 47,
+   "items": 50,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 18,
+   "items": 23,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 13,
+   "items": 43,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 44,
+   "items": 28,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 28,
+   "items": 27,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 6,
+   "items": 5,
    "errors": []
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 5,
+   "items": 7,
    "errors": []
   },
   "Euronews": {
@@ -87,27 +89,27 @@
   },
   "Hellenic Shipping News": {
    "region": "Europe",
-   "items": 18,
+   "items": 17,
    "errors": []
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 12,
+   "items": 13,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 5,
+   "items": 9,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 24,
+   "items": 26,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 14,
+   "items": 18,
    "errors": []
   },
   "Amwaj.media": {
@@ -117,39 +119,41 @@
   },
   "MEED": {
    "region": "Middle East",
-   "items": 0,
+   "items": 3,
    "errors": []
   },
   "Associated Press": {
    "region": "North America",
-   "items": 19,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aapnews.com%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 25,
+   "items": 21,
    "errors": []
   },
   "Axios": {
    "region": "North America",
-   "items": 6,
+   "items": 10,
    "errors": []
   },
   "CBC News": {
    "region": "North America",
-   "items": 6,
+   "items": 10,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 9,
+   "items": 22,
    "errors": []
   },
   "gCaptain": {
    "region": "North America",
-   "items": 10,
+   "items": 11,
    "errors": []
   },
   "ABC News (Australia)": {
@@ -159,7 +163,7 @@
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 8,
+   "items": 5,
    "errors": []
   },
   "Mining.com.au": {
@@ -169,12 +173,12 @@
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Interfax": {
    "region": "Russia",
-   "items": 11,
+   "items": 19,
    "errors": []
   },
   "PortNews": {
@@ -189,29 +193,27 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 23,
+   "items": 20,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 9,
+   "items": 13,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 3,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 25,
+   "items": 27,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 7,
+   "items": 9,
    "errors": []
   },
   "VnExpress International": {
@@ -226,12 +228,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 21,
+   "items": 29,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 4,
+   "items": 2,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,66 +244,456 @@
  },
  "clusters": [
   {
-   "independent_outlets": 3,
-   "same_headline_groups": [
-    [
-     "Africanews",
-     "Euronews"
-    ]
-   ],
+   "independent_outlets": 5,
+   "same_headline_groups": [],
    "outlets": [
-    "Africanews",
+    "Australian Financial Review",
+    "Financial Times",
     "Euronews",
-    "South China Morning Post",
-    "Associated Press"
+    "Al Jazeera",
+    "ABC News (Australia)"
    ],
    "regions": [
-    "Africa",
-    "China",
     "Europe",
-    "North America"
+    "Middle East",
+    "Oceania"
    ],
-   "latest": "2026-12-08T08:02+00:00",
-   "earliest": "2026-12-05T15:37+00:00",
+   "latest": "2026-12-08T22:53+00:00",
+   "earliest": "2026-12-08T16:40+00:00",
    "items": [
     {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "New York: Protesters demand justice after fatal subway attack on Chinese immigrant",
-     "url": "http://www.africanews.com/2026/12/08/new-york-protesters-demand-justice-after-fatal-subway-attack-on-chinese-immigrant/",
+     "outlet": "Australian Financial Review",
+     "region": "Oceania",
+     "title": "CEO diverted Nvidia chips to Chinese military group, US says",
+     "url": "https://www.afr.com/world/asia/ceo-diverted-nvidia-chips-to-chinese-military-group-us-says-20261209-p61kwr?ref=rss&utm_medium=rss&utm_source=rss_feed",
      "via": "",
-     "published": "2026-12-08T08:02+00:00",
-     "summary": "Around 50 demonstrators gathered outside a courthouse in Brooklyn, on Monday 7 December 2026, demanding justice for Liang Jiecai, a 42-year-old Chinese immigrant who died following a violent subway assault. A 17-year-old suspect has been indicted on a murder charge."
+     "published": "2026-12-08T22:53+00:00",
+     "summary": "The US Justice Department has accused a Chinese businessman of conspiring to ship advanced AI chips on behalf of Jensen Huang-linked Megaspeed."
+    },
+    {
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
+     "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
+     "via": "",
+     "published": "2026-12-08T18:42+00:00",
+     "summary": "Justice department accuses a Chinese businessman of conspiring to ship advanced AI chips in violation of US export rules"
     },
     {
      "outlet": "Euronews",
      "region": "Europe",
-     "title": "New York: Protesters demand justice after fatal subway attack on Chinese immigrant",
-     "url": "https://www.euronews.com/video/2026/12/08/new-york-protesters-demand-justice-after-fatal-subway-attack-on-chinese-immigrant",
+     "title": "CEO linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+     "url": "https://www.euronews.com/2026/12/08/ceo-linked-to-megaspeed-charged-with-conspiring-to-divert-nvidia-chips-to-china",
      "via": "",
-     "published": "2026-12-08T08:02+00:00",
-     "summary": "Around 50 demonstrators gathered outside a courthouse in Brooklyn, on Monday 7 December 2026, demanding justice for Liang Jiecai, a 42-year-old Chinese immigrant who died following a violent subway assault. A 17-year-old suspect has been indicted on a murder charge."
+     "published": "2026-12-08T18:38+00:00",
+     "summary": "Megaspeed has been at the centre of an ongoing scandal involving Nvidia CEO Jensen Huang, who had an affair with a Megaspeed executive suspected of spying for Beijing."
     },
     {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Teens charged with murder in New York subway killing of Chinese chef Jacky Liang",
-     "url": "https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang",
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "US government accuses executive of diverting Nvidia AI chips to China",
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
      "via": "",
-     "published": "2026-12-07T21:59+00:00",
-     "summary": "Two teenagers have been charged with murder over the fatal attack on Chinese chef Jacky Liang Jiecai on the New York subway, an incident that shocked the city and sparked outrage in Asian-American communities. A 17-year-old boy has been indicted on a charge of second-degree murder over the beating late last month, while charges against a 13-year-old boy involved in the assault were also upgraded o"
+     "published": "2026-12-08T18:20+00:00",
+     "summary": "Department of Justice accuses several businessmen of seeking to circumvent US export controls to send chips to China."
     },
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged",
-     "url": "https://apnews.com/article/new-york-subway-attack-charges-death-f436c9c9b65d2c1e8428286f1fcf9c81",
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "US Justice Department indicts CEO over alleged Nvidia chip smuggling",
+     "url": "https://www.abc.net.au/news/2026-12-09/us-megaspeed-indictment-chip-smuggling/107477716",
      "via": "",
-     "published": "2026-12-05T15:37+00:00",
+     "published": "2026-12-08T16:40+00:00",
      "summary": ""
     }
    ],
    "id": 1
+  },
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Times of Israel",
+    "The Straits Times",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-08T22:20+00:00",
+   "earliest": "2026-12-08T07:12+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+     "url": "https://www.reuters.com/world/chinese-experts-installed-machinery-iranian-factory-run-by-us-sanctioned-2026-12-08/",
+     "via": "",
+     "published": "2026-12-08T22:20+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Chinese experts went to Iran to help rebuild missile and drone factory, documents suggest",
+     "url": "https://www.timesofisrael.com/chinese-experts-went-to-iran-to-help-rebuild-missile-and-drone-factory-documents-suggest/",
+     "via": "",
+     "published": "2026-12-08T12:36+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions: Sources",
+     "url": "https://www.straitstimes.com/asia/east-asia/chinese-experts-installed-machinery-at-iranian-factory-run-by-us-sanctioned-aerospace-firm-sources",
+     "via": "",
+     "published": "2026-12-08T07:13+00:00",
+     "summary": "Documents reviewed by Reuters show arrangements being made to bring in outside “specialists”."
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Chinese experts installed machinery at Iranian factory run by US-sanctioned firm: Sources",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/08/chinese-experts-installed-machinery-at-iranian-factory-run-by-ussanctioned-firm-sources",
+     "via": "",
+     "published": "2026-12-08T07:12+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 2
+  },
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
+    "Business Standard",
+    "The Hindu",
+    "The Indian Express",
+    "Livemint / Economic Times"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-08T14:38+00:00",
+   "earliest": "2026-12-08T04:36+00:00",
+   "items": [
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "India eases release of Scotch shipments: Why the tariff dispute isn’t over",
+     "url": "https://www.business-standard.com/video-gallery/companies/india-eases-release-of-scotch-shipments-why-the-tariff-dispute-isn-t-over-179552.htm",
+     "via": "",
+     "published": "2026-12-08T14:38+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "In major breakthrough, Indian Customs eases process to release seized U.K. scotch shipments",
+     "url": "https://www.thehindu.com/business/Economy/in-major-breakthrough-indian-customs-eases-process-to-release-seized-uk-scotch-shipments/article71790204.ece",
+     "via": "",
+     "published": "2026-12-08T09:50+00:00",
+     "summary": "The tariff treatment of concentrated and bulk scotch whisky has emerged as the first bone of contention between India and the U.K. since their bilateral trade deal came into effect on July 15"
+    },
+    {
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "India-UK FTA: Finance Ministry eases terms for release of bulk Scotch stuck at ports – for now",
+     "url": "https://indianexpress.com/article/business/india-uk-fta-finance-ministry-release-scotch-ports-bulk-10996366/",
+     "via": "",
+     "published": "2026-12-08T06:23+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "UK urges India to resolve Scotch whisky tariff dispute as bulk shipments remain stuck at customs | Details",
+     "url": "https://www.livemint.com/news/world/uk-urges-india-to-resolve-scotch-whisky-tariff-dispute-as-bulk-shipments-remain-stuck-at-customs-details-11796702580390.html",
+     "via": "",
+     "published": "2026-12-08T04:36+00:00",
+     "summary": "Britain has urged India to resolve a dispute over customs duties on bulk Scotch whisky imports, arguing that the levies go against the terms of their trade agreement. The issue is expected to feature in discussions between the two countries' finance ministers."
+    }
+   ],
+   "id": 3
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "Nikkei Asia"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-09T00:07+00:00",
+   "earliest": "2026-12-08T17:50+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+     "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
+     "via": "",
+     "published": "2026-12-09T00:07+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
+     "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-08T22:18+00:00",
+     "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China."
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Chinese CEO tied to Megaspeed diverted Nvidia AI chips to China: US indictment",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-ceo-tied-to-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment",
+     "via": "",
+     "published": "2026-12-08T17:50+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 4
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Bloomberg",
+    "Reuters",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Europe",
+    "North America",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-08T22:40+00:00",
+   "earliest": "2026-12-08T03:55+00:00",
+   "items": [
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/jen-warns-ai-puts-china-on-path-toward-3-trillion-trade-surplus",
+     "via": "",
+     "published": "2026-12-08T22:40+00:00",
+     "summary": "The ongoing artificial intelligence frenzy could help China dominate the global economy alongside with the US, but that may also push Beijing’s trade surplus — already a source of trade tensions — to nearly $3 trillion."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
+     "url": "https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/",
+     "via": "",
+     "published": "2026-12-08T07:25+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "China’s trade surplus hits record US$1.16 trillion as exports stay strong",
+     "url": "https://www.straitstimes.com/business/chinas-trade-surplus-hits-record-us1-16-trillion-as-exports-stay-strong",
+     "via": "",
+     "published": "2026-12-08T03:55+00:00",
+     "summary": "Strong exports, fuelled by the global AI boom, have helped shield China’s economy."
+    }
+   ],
+   "id": 5
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "MINING.COM",
+    "Mining Weekly"
+   ],
+   "regions": [
+    "Africa",
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-08T19:07+00:00",
+   "earliest": "2026-12-08T06:39+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "US eyes new copper smelter with Glencore, First Quantum",
+     "url": "https://mining.com.au/us-government-talks-glencore-new-copper-smelter/",
+     "via": "",
+     "published": "2026-12-08T19:07+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "US courts Glencore, First Quantum for new copper smelter",
+     "url": "https://www.mining.com/us-courts-glencore-first-quantum-for-new-copper-smelter/",
+     "via": "",
+     "published": "2026-12-08T09:14+00:00",
+     "summary": "The proposed Alabama facility could receive federal funding as Washington looks to boost processing capacity, FT reported."
+    },
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "US in talks with Glencore, First Quantum to build copper smelter, FT reports",
+     "url": "https://www.miningweekly.com/article/us-in-talks-with-glencore-first-quantum-to-build-copper-smelter-ft-reports-2026-12-08",
+     "via": "",
+     "published": "2026-12-08T06:39+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 6
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "ABC News (Australia)",
+    "Times of Israel"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "Oceania"
+   ],
+   "latest": "2026-12-08T18:48+00:00",
+   "earliest": "2026-12-08T12:01+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "AfD to lead Germany's first far-right state government since World War Two",
+     "url": "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/",
+     "via": "",
+     "published": "2026-12-08T18:48+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "AfD to lead Germany's first far-right state government since World War II",
+     "url": "https://www.abc.net.au/news/2026-12-09/germany-afd-far-right-state-government-first-since-wwii/107477448",
+     "via": "",
+     "published": "2026-12-08T13:26+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Far-right AfD candidate wins landmark vote to lead German state for the first time since World War II",
+     "url": "https://www.timesofisrael.com/liveblog_entry/far-right-afd-candidate-wins-landmark-vote-to-lead-german-state/",
+     "via": "",
+     "published": "2026-12-08T12:01+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 7
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "BNamericas",
+    "MINING.COM",
+    "Mining Weekly"
+   ],
+   "regions": [
+    "Africa",
+    "Latin America",
+    "North America"
+   ],
+   "latest": "2026-12-08T18:13+00:00",
+   "earliest": "2026-12-08T06:55+00:00",
+   "items": [
+    {
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Los Bronces copper mine halts discharges into Mapocho River, but regulator sees \"possible non-compliance\"",
+     "url": "https://www.bnamericas.com/en/features/los-bronces-copper-mine-halts-discharges-into-mapocho-river-but-regulator-sees-possible-non-compliance",
+     "via": "",
+     "published": "2026-12-08T18:13+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Chile tightens oversight of Anglo American’s Los Bronces mine",
+     "url": "https://www.mining.com/chile-tightens-oversight-of-anglo-americans-los-bronces-mine/",
+     "via": "",
+     "published": "2026-12-08T15:46+00:00",
+     "summary": "While discharges have decreased substantially, the regulator still wants Anglo to keep monitoring and prepare for future events."
+    },
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Chile orders new water measures at Anglo American's Los Bronces mine",
+     "url": "https://www.miningweekly.com/article/chile-orders-new-water-measures-at-anglo-americans-los-bronces-mine-2026-12-08",
+     "via": "",
+     "published": "2026-12-08T06:55+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 8
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Business Standard",
+    "Reuters",
+    "South China Morning Post"
+   ],
+   "regions": [
+    "China",
+    "Europe",
+    "South Asia"
+   ],
+   "latest": "2026-12-08T17:30+00:00",
+   "earliest": "2026-12-08T00:47+00:00",
+   "items": [
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Nvidia lawyer's testimony raises fresh questions over China chip sales",
+     "url": "https://www.business-standard.com/world-news/nvidia-lawyer-s-testimony-raises-fresh-questions-over-china-chip-sales-126120801581_1.html",
+     "via": "",
+     "published": "2026-12-08T17:30+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Takeaways from Nvidia lawyer's testimony on China chip sales",
+     "url": "https://www.reuters.com/world/china/takeaways-nvidia-lawyers-testimony-china-chip-sales-2026-12-08/",
+     "via": "",
+     "published": "2026-12-08T15:40+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Nvidia lawyer grilled by Congress: 5 takeaways on China chip sales, Jensen Huang’s relationship",
+     "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377206/nvidia-lawyer-grilled-congress-5-takeaways-china-chip-sales-jensen-huangs-relationship",
+     "via": "",
+     "published": "2026-12-08T00:47+00:00",
+     "summary": "Almost a week after Nvidia’s top lawyer was questioned behind closed doors by US lawmakers, Congress on Monday released a transcript that showed him fielding questions about the chipmaker’s sales to China and the relationship company chief executive Jensen Huang had with Alice Huang, a former executive at Singapore-based company Megaspeed. Alice Huang has been accused by some US officials of havin"
+    }
+   ],
+   "id": 9
   },
   {
    "independent_outlets": 3,
@@ -347,265 +739,530 @@
      "summary": "The investors were told by the Australian government in May to dispose of their shares."
     }
    ],
-   "id": 2
+   "id": 10
   },
   {
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "The Straits Times",
-    "Al Arabiya"
+    "Times of Israel",
+    "Al Arabiya",
+    "Nikkei Asia"
    ],
    "regions": [
-    "Europe",
-    "Middle East",
-    "Southeast Asia"
+    "East Asia",
+    "Middle East"
    ],
-   "latest": "2026-12-08T07:17+00:00",
-   "earliest": "2026-12-08T07:12+00:00",
+   "latest": "2026-12-06T09:15+00:00",
+   "earliest": "2026-12-06T08:52+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "EXCLUSIVE: Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm, sources say",
-     "url": "https://www.reuters.com/world/chinese-experts-installed-machinery-iranian-factory-run-by-us-sanctioned-2026-12-08/",
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Israel says it killed latest chief of Hamas military wing in Gaza City strike",
+     "url": "https://www.timesofisrael.com/israel-says-it-killed-latest-chief-of-hamas-military-wing-in-gaza-city-strike/",
      "via": "",
-     "published": "2026-12-08T07:17+00:00",
+     "published": "2026-12-06T09:15+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm: Sources",
-     "url": "https://www.straitstimes.com/asia/east-asia/chinese-experts-installed-machinery-at-iranian-factory-run-by-us-sanctioned-aerospace-firm-sources",
-     "via": "",
-     "published": "2026-12-08T07:13+00:00",
-     "summary": "Documents reviewed by Reuters show arrangements being made to bring in outside “specialists”."
     },
     {
      "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "Chinese experts installed machinery at Iranian factory run by US-sanctioned firm: Sources",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/08/chinese-experts-installed-machinery-at-iranian-factory-run-by-ussanctioned-firm-sources",
+     "title": "Israeli military kills chief of Hamas’ armed wing in Gaza strike",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/06/israeli-military-says-chief-of-hamas-armed-wing-killed-in-gaza-strike",
      "via": "",
-     "published": "2026-12-08T07:12+00:00",
+     "published": "2026-12-06T09:05+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Israel says it killed a top Hamas militant in Gaza strike",
+     "url": "https://asia.nikkei.com/politics/middle-east-crisis/israel-says-it-killed-a-top-hamas-militant-in-gaza-strike",
+     "via": "",
+     "published": "2026-12-06T08:52+00:00",
      "summary": ""
     }
    ],
-   "id": 3
+   "id": 11
   },
   {
-   "independent_outlets": 3,
+   "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "gCaptain",
-    "Seatrade Maritime",
-    "Al Arabiya"
+    "Mining.com.au",
+    "Reuters"
    ],
    "regions": [
     "Europe",
-    "Middle East",
+    "Oceania"
+   ],
+   "latest": "2026-12-09T00:00+00:00",
+   "earliest": "2026-12-08T14:27+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "EU earmarks 19 strategic mineral projects outside the bloc",
+     "url": "https://mining.com.au/eu-earmarks-19-strategic-mineral-projects-outside-the-bloc/",
+     "via": "",
+     "published": "2026-12-09T00:00+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "EU earmarks 19 strategic critical mineral projects outside the bloc",
+     "url": "https://www.reuters.com/world/china/eu-earmarks-19-strategic-critical-mineral-projects-outside-bloc-2026-12-08/",
+     "via": "",
+     "published": "2026-12-08T14:27+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "Bloomberg"
+   ],
+   "regions": [
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-09T00:00+00:00",
+   "earliest": "2026-12-08T22:04+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Rio Tinto commits $4.4 billion to extend Kennecott copper operations",
+     "url": "https://mining.com.au/rio-tinto-extends-kennecott-copper-mine-life/",
+     "via": "",
+     "published": "2026-12-09T00:00+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Rio Tinto Plans $2.9 Billion Expansion of Utah Copper Mine",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/rio-tinto-plans-2-9-billion-expansion-of-giant-utah-copper-mine",
+     "via": "",
+     "published": "2026-12-08T22:04+00:00",
+     "summary": "Rio Tinto Group plans to spend $2.9 billion expanding its Kennecott copper mine in Utah, a major investment in US production as demand for the industrial metal grows and the Trump administration pushes to secure domestic supplies."
+    }
+   ],
+   "id": 13
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "gCaptain",
+    "Seatrade Maritime"
+   ],
+   "regions": [
+    "Europe",
     "North America"
    ],
-   "latest": "2026-12-07T16:24+00:00",
-   "earliest": "2026-12-06T20:45+00:00",
+   "latest": "2026-12-08T23:02+00:00",
+   "earliest": "2026-12-08T12:39+00:00",
    "items": [
     {
      "outlet": "gCaptain",
      "region": "North America",
-     "title": "Six Tankers Attacked in Four Days as U.S. Disables Blockade Runner and Loses F-16 Near Hormuz",
-     "url": "https://gcaptain.com/six-tankers-attacked-in-four-days-as-u-s-disables-blockade-runner-and-loses-f-16-near-hormuz/",
+     "title": "DHT Bets Big on Supertankers With 10 VLCC Newbuilds",
+     "url": "https://gcaptain.com/dht-bets-big-on-supertankers-with-10-vlcc-newbuilds/",
      "via": "",
-     "published": "2026-12-07T16:24+00:00",
-     "summary": "Maritime security threat level raised in Gulf of Oman following a series of attacks on anchored tankers off the UAE. A fresh tanker attack in the Strait of Hormuz on..."
+     "published": "2026-12-08T23:02+00:00",
+     "summary": "Crude oil tanker owner DHT Holdings (NYSE: DHT) announced Tuesday a major fleet expansion involving the acquisition of 10 very large crude carrier (VLCC) newbuildings from an affiliate of Singapore-based..."
     },
     {
      "outlet": "Seatrade Maritime",
      "region": "Europe",
-     "title": "Iran hits five ships in Gulf of Oman targeting STS operations",
-     "url": "https://www.seatrade-maritime.com/security/iran-hits-five-ships-in-gulf-of-oman-targeting-sts-operations",
+     "title": "DHT Holdings acquiring 10 VLCC resales from EPS’ Quantum",
+     "url": "https://www.seatrade-maritime.com/tankers/dht-holdings-acquiring-10-vlcc-resales-from-eps-quantum",
      "via": "",
-     "published": "2026-12-07T05:03+00:00",
-     "summary": "At least six crew have been injured in a series of attacks of the coast of the UAE while US forces also disabled a tanker in the Gulf of Oman"
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Commercial tanker in Gulf of Oman disabled by US military",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/07/commercial-tanker-in-gulf-of-oman-disabled-by-us-military",
-     "via": "",
-     "published": "2026-12-06T20:45+00:00",
-     "summary": ""
+     "published": "2026-12-08T12:39+00:00",
+     "summary": "The deal for tankers under construction at Hengli Shipbuilding will increase DHT’s fleet by 40%"
     }
    ],
-   "id": 4
+   "id": 14
   },
   {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Business Standard",
-    "Times of Israel",
-    "Associated Press"
-   ],
-   "regions": [
-    "Middle East",
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-06T02:05+00:00",
-   "earliest": "2026-12-05T20:41+00:00",
-   "items": [
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Iran claims five oil tankers exploded while transiting the Strait of Hormuz",
-     "url": "https://www.business-standard.com/world-news/iran-claims-five-oil-tankers-exploded-while-transiting-the-strait-of-hormuz-126120600024_1.html",
-     "via": "",
-     "published": "2026-12-06T02:05+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Iran claims 5 oil tankers exploded trying to cross Hormuz, as Araghchi meets Saudi FM",
-     "url": "https://www.timesofisrael.com/iran-claims-5-oil-tankers-exploded-trying-to-cross-hormuz-as-araghchi-meets-saudi-fm/",
-     "via": "",
-     "published": "2026-12-06T01:59+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Iran claims 5 oil tankers have exploded, and other Mideast news",
-     "url": "https://apnews.com/article/saudi-houthis-f16-doha-forum-gaza-december-5-2026-9e75a295d3fb01036a73ab0c8fd96e6c",
-     "via": "",
-     "published": "2026-12-05T20:41+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 3,
+   "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
     "The Straits Times",
-    "Business Standard",
     "Livemint / Economic Times"
    ],
    "regions": [
     "South Asia",
     "Southeast Asia"
    ],
-   "latest": "2026-12-08T08:46+00:00",
-   "earliest": "2026-12-08T04:36+00:00",
+   "latest": "2026-12-08T21:50+00:00",
+   "earliest": "2026-12-08T21:11+00:00",
    "items": [
     {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
-     "title": "Not on the rocks: India releases seized Scotch whisky",
-     "url": "https://www.straitstimes.com/asia/south-asia/not-on-the-rocks-india-releases-seized-scotch-whisky",
+     "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+     "url": "https://www.straitstimes.com/business/companies-markets/wall-street-indexes-advance-as-tech-rebounds-investors-await-fed-decision",
      "via": "",
-     "published": "2026-12-08T08:46+00:00",
-     "summary": "More than 80 shipping containers of bulk Scotch whisky had been held up at Indian ports in a row that soured trade relations."
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "India eases bulk Scotch clearance as UK trade pact dispute continues",
-     "url": "https://www.business-standard.com/finance/news/customs-bulk-scotch-release-india-uk-ceta-tariff-classification-dispute-126120800314_1.html",
-     "via": "",
-     "published": "2026-12-08T05:29+00:00",
-     "summary": ""
+     "published": "2026-12-08T21:50+00:00",
+     "summary": "The Dow Jones Industrial Average rose 313.41 points, or 0.62%, to 50,734.02."
     },
     {
      "outlet": "Livemint / Economic Times",
      "region": "South Asia",
-     "title": "UK urges India to resolve Scotch whisky tariff dispute as bulk shipments remain stuck at customs | Details",
-     "url": "https://www.livemint.com/news/world/uk-urges-india-to-resolve-scotch-whisky-tariff-dispute-as-bulk-shipments-remain-stuck-at-customs-details-11796702580390.html",
+     "title": "US stocks rebound as tech stocks gain ahead of Fed rate decision",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-rebound-as-tech-stocks-gain-ahead-of-fed-decision-nvidia-steadies/articleshow/136573636.cms",
      "via": "",
-     "published": "2026-12-08T04:36+00:00",
-     "summary": "Britain has urged India to resolve a dispute over customs duties on bulk Scotch whisky imports, arguing that the levies go against the terms of their trade agreement. The issue is expected to feature in discussions between the two countries' finance ministers."
+     "published": "2026-12-08T21:11+00:00",
+     "summary": "Major indexes on Wall Street saw an uptick as renewed investor enthusiasm surged for technology stocks after earlier downturns. The S&P 500's tech sector proved to be the leader in this recovery, easing fears surrounding AI growth stability. Investors monitored Nvidia's stock closely, pending the forthcoming quarterly submission and insights from CEO Jensen Huang. Conversely, Tesla shares dipped f"
     }
    ],
-   "id": 6
+   "id": 15
   },
   {
-   "independent_outlets": 3,
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "gCaptain"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-08T20:54+00:00",
+   "earliest": "2026-12-08T18:19+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
+     "url": "https://www.reuters.com/world/middle-east/us-issues-fresh-iran-sanctions-2026-12-08/",
+     "via": "",
+     "published": "2026-12-08T20:54+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Bessent Claims Victory Over Iranian Oil Exports as Treasury Expands Sanctions",
+     "url": "https://gcaptain.com/bessent-claims-victory-over-iranian-oil-exports-as-treasury-expands-sanctions/",
+     "via": "",
+     "published": "2026-12-08T18:19+00:00",
+     "summary": "US Treasury Secretary Scott Bessent said on Tuesday that Iran's economic collapse is accelerating due to US pressure, as Washington imposed fresh sanctions targeting a shipping network accused of transporting millions of dollars' worth of oil for Tehran."
+    }
+   ],
+   "id": 16
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "CBC News",
+    "ABC News (Australia)"
+   ],
+   "regions": [
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-08T20:50+00:00",
+   "earliest": "2026-12-07T18:00+00:00",
+   "items": [
+    {
+     "outlet": "CBC News",
+     "region": "North America",
+     "title": "Bill C-39 an attack on environment and Indigenous people: First Nations youth leader",
+     "url": "https://www.cbc.ca/player/play/video/9.7452958",
+     "via": "",
+     "published": "2026-12-08T20:50+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Frightening rise in attacks on First Nations people by far-right groups",
+     "url": "https://www.abc.net.au/news/2026-12-08/national-inquiry-racism-violence-targeting-first-nations-report/107460072",
+     "via": "",
+     "published": "2026-12-07T18:00+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 17
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "Oceania"
+   ],
+   "latest": "2026-12-08T20:03+00:00",
+   "earliest": "2026-12-08T08:04+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "China clears first gallium shipment to US since 2023",
+     "url": "https://mining.com.au/china-clears-first-gallium-shipment-to-us/",
+     "via": "",
+     "published": "2026-12-08T20:03+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "EXCLUSIVE: China approves first US gallium shipment since 2023, sources say",
+     "url": "https://www.reuters.com/world/china/china-approves-first-us-gallium-shipment-since-2023-sources-say-2026-12-08/",
+     "via": "",
+     "published": "2026-12-08T08:04+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 18
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "gCaptain",
+    "The Hindu"
+   ],
+   "regions": [
+    "North America",
+    "South Asia"
+   ],
+   "latest": "2026-12-08T18:06+00:00",
+   "earliest": "2026-12-08T17:18+00:00",
+   "items": [
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "India Lifts Curbs on Chinese Tankers For Gulf Oil Imports",
+     "url": "https://gcaptain.com/india-lifts-curbs-on-chinese-tankers-for-gulf-oil-imports/",
+     "via": "",
+     "published": "2026-12-08T18:06+00:00",
+     "summary": "India has temporarily allowed its largest state refiners to hire tankers with flags from China or Hong Kong to carry imports of oil and gas from the Persian Gulf, according to a document seen by Bloomberg."
+    },
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+     "url": "https://www.thehindu.com/business/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports/article71792811.ece",
+     "via": "",
+     "published": "2026-12-08T17:18+00:00",
+     "summary": "The move temporarily ‌relaxes restrictions imposed in 2020 that required ‌Indian ⁠companies to seek special permission ⁠before importing goods and services from countries sharing a land border with India"
+    }
+   ],
+   "id": 19
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "ABC News (Australia)",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Oceania",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-08T17:11+00:00",
+   "earliest": "2026-12-08T06:13+00:00",
+   "items": [
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Woolworths still reeling from cyber attack as online services remain shut down",
+     "url": "https://www.abc.net.au/news/2026-12-09/woolworths-outage-wednesday/107477406",
+     "via": "",
+     "published": "2026-12-08T17:11+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Woolworths shuts online shopping after second cyberattack",
+     "url": "https://www.straitstimes.com/asia/australianz/woolworths-shuts-online-shopping-after-second-cyberattack",
+     "via": "",
+     "published": "2026-12-08T06:13+00:00",
+     "summary": "The attack comes four days after hackers accessed a database containing the records of customers."
+    }
+   ],
+   "id": 20
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "South China Morning Post",
+    "Bloomberg"
+   ],
+   "regions": [
+    "China",
+    "North America"
+   ],
+   "latest": "2026-12-08T16:43+00:00",
+   "earliest": "2026-12-08T16:10+00:00",
+   "items": [
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "China a ‘very good partner’ in US campaign to isolate Iran, Bessent says",
+     "url": "https://www.scmp.com/news/us/article/3377345/china-very-good-partner-us-campaign-isolate-iran-bessent-says",
+     "via": "",
+     "published": "2026-12-08T16:43+00:00",
+     "summary": "China has emerged as a “very good partner” in Washington’s campaign to turn Iran into a global economic pariah, US Treasury Secretary Scott Bessent said on Tuesday, pushing back against suggestions that Beijing remains central to sustaining Tehran’s oil trade. “China has been a very good partner,” he said, adding that there was “no Iranian oil for them to buy on the water”. He also cited “fulsome "
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Bessent Lays Out Next Phase of Iran Sanctions Campaign",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/bessent-lays-out-next-phase-of-iran-sanctions-campaign-video",
+     "via": "",
+     "published": "2026-12-08T16:10+00:00",
+     "summary": "Treasury Secretary Scott Bessent warned Iran it could face a 'devastating response' if it continues to lash out at the US and its allies. Bessent's remarks came at a press conference laying out the next phase of sanctions on Iran, where the Treasury secretary said that the US has an 'unprecedented' ability to restrict Iran's economy, (Source: Bloomberg)"
+    }
+   ],
+   "id": 21
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Hindu",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "South Asia"
+   ],
+   "latest": "2026-12-08T16:09+00:00",
+   "earliest": "2026-12-08T12:43+00:00",
+   "items": [
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Airlines face a turbulent 2027 as fuel bill hits record $438 billion, profits plunge 36%: IATA",
+     "url": "https://www.thehindu.com/business/Industry/airlines-face-a-turbulent-2027-as-fuel-bill-hits-record-438-billion-profits-plunge-36-iata/article71792275.ece",
+     "via": "",
+     "published": "2026-12-08T16:09+00:00",
+     "summary": "Fuel prices are unlikely to return to pre-conflict levels next year as disruptions to oil supply chains persist, adding to the industry’s cost burden."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Airline profits set for extended slide on record jet fuel costs, IATA says",
+     "url": "https://www.reuters.com/business/aerospace-defense/global-airline-profits-tumble-soaring-jet-fuel-costs-iata-says-2026-12-08/",
+     "via": "",
+     "published": "2026-12-08T12:43+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 22
+  },
+  {
+   "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
     "BNamericas",
-    "MercoPress",
-    "Axios"
+    "MINING.COM"
    ],
    "regions": [
     "Latin America",
     "North America"
    ],
-   "latest": "2026-12-07T16:48+00:00",
-   "earliest": "2026-12-06T14:42+00:00",
+   "latest": "2026-12-08T16:03+00:00",
+   "earliest": "2026-12-07T10:04+00:00",
    "items": [
     {
      "outlet": "BNamericas",
      "region": "Latin America",
-     "title": "White House warns Venezuela's Machado against touching US-backed oil deals",
-     "url": "https://www.bnamericas.com/en/news/white-house-warns-venezuelas-machado-against-touching-us-backed-oil-deals",
+     "title": "Minsur secures option for 75% of Peru copper project, then 100%",
+     "url": "https://www.bnamericas.com/en/news/minsur-secures-option-for-75-of-peru-copper-project-then-100",
      "via": "",
-     "published": "2026-12-07T16:48+00:00",
+     "published": "2026-12-08T16:03+00:00",
      "summary": ""
     },
     {
-     "outlet": "MercoPress",
-     "region": "Latin America",
-     "title": "Washington warns Machado not to touch oil deals signed with Venezuela",
-     "url": "https://en.mercopress.com/2026/12/07/washington-warns-machado-not-to-touch-oil-deals-signed-with-venezuela?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "via": "",
-     "published": "2026-12-07T02:46+00:00",
-     "summary": "The US government has warned Venezuelan opposition leader María Corina Machado not to interfere with oil deals negotiated by Washington with the government of acting President Delcy Rodríguez, according to the US news site Axios, after an adviser to Machado suggested a future government led by her could reverse contracts that violate the law."
-    },
-    {
-     "outlet": "Axios",
+     "outlet": "MINING.COM",
      "region": "North America",
-     "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
-     "url": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil",
+     "title": "Latin Metals lands $42.6 million Peru copper deal with Minsur",
+     "url": "https://www.mining.com/latin-metals-lands-42-6-million-peru-copper-deal-with-minsur/",
      "via": "",
-     "published": "2026-12-06T14:42+00:00",
-     "summary": "The White House has issued a blunt warning to Venezuelan opposition leader Maria Corina Machado : Don't mess with U.S.-negotiated oil deals. Driving the news: A Machado adviser told Reuters on Friday that she might try to change petroleum contracts if she wins office — but U.S. officials tell Axios they're concerned that could threaten President Trump's \" biggest oil deal in world history ,\" which"
+     "published": "2026-12-07T10:04+00:00",
+     "summary": "Misur could take full ownership of Lacsha, leaving the Canadian explorer with a permanent production royalty."
     }
    ],
-   "id": 7
+   "id": 23
   },
   {
    "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "Mining Weekly",
-     "Reuters"
-    ]
-   ],
+   "same_headline_groups": [],
    "outlets": [
-    "Mining.com.au",
-    "Mining Weekly",
-    "Reuters"
+    "The Hindu",
+    "CBC News"
+   ],
+   "regions": [
+    "North America",
+    "South Asia"
+   ],
+   "latest": "2026-12-08T14:04+00:00",
+   "earliest": "2026-12-06T02:04+00:00",
+   "items": [
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "India-Canada trade deal talks may miss Modi visit deadline",
+     "url": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
+     "via": "",
+     "published": "2026-12-08T14:04+00:00",
+     "summary": "PM Narendra Modi is set to visit Canada on December 11-12; officials said negotiations are still under way and the deal will be signed once all issues have been sorted"
+    },
+    {
+     "outlet": "CBC News",
+     "region": "North America",
+     "title": "CBC speaks with Goldy Hyder about India's Modi visiting Canada for a possible trade deal",
+     "url": "https://www.cbc.ca/player/play/video/9.7449806",
+     "via": "",
+     "published": "2026-12-06T02:04+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 24
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Euronews",
+    "Mining Weekly"
    ],
    "regions": [
     "Africa",
-    "Europe",
-    "Oceania"
+    "Europe"
    ],
-   "latest": "2026-12-08T06:45+00:00",
-   "earliest": "2026-12-07T13:03+00:00",
+   "latest": "2026-12-08T13:17+00:00",
+   "earliest": "2026-12-07T13:20+00:00",
    "items": [
     {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "China becomes third-largest global gold reserve holder",
-     "url": "https://mining.com.au/china-becomes-third-largest-global-gold-reserve-holder/",
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Has China overtaken France and Italy to become world's third-largest gold holder?",
+     "url": "https://www.euronews.com/2026/12/08/has-china-overtaken-france-and-italy-to-become-worlds-third-largest-gold-holder",
      "via": "",
-     "published": "2026-12-08T06:45+00:00",
-     "summary": ""
+     "published": "2026-12-08T13:17+00:00",
+     "summary": "China kept buying gold as prices fell in November. The world’s second-largest economy likely moved ahead of Italy and France to rank third among countries for official gold reserves, behind the US and Germany."
     },
     {
      "outlet": "Mining Weekly",
@@ -615,88 +1272,44 @@
      "via": "",
      "published": "2026-12-07T13:20+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "China set to become third-largest country holder of official gold reserves",
-     "url": "https://www.reuters.com/markets/asia/china-set-become-third-largest-country-holder-official-gold-reserves-2026-12-07/",
-     "via": "",
-     "published": "2026-12-07T13:03+00:00",
-     "summary": ""
     }
    ],
-   "id": 8
+   "id": 25
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
     "Reuters",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-08T09:34+00:00",
-   "earliest": "2026-12-07T18:14+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Nvidia investor sues board for damage caused by rehiring Huang",
-     "url": "https://www.reuters.com/world/china/nvidia-investor-sues-board-damage-caused-by-rehiring-huang-2026-12-07/",
-     "via": "",
-     "published": "2026-12-08T09:34+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Nvidia board sued by investor for rehiring Jensen Huang after affairs",
-     "url": "https://www.straitstimes.com/business/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-after-affairs",
-     "via": "",
-     "published": "2026-12-07T18:14+00:00",
-     "summary": "The board was accused of acting on the personal endorsement of a president who knew little about the intelligence on Alice Huang."
-    }
-   ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "DigiTimes",
-    "Financial Times"
+    "Nikkei Asia"
    ],
    "regions": [
     "East Asia",
     "Europe"
    ],
-   "latest": "2026-12-08T09:28+00:00",
-   "earliest": "2026-12-08T05:00+00:00",
+   "latest": "2026-12-08T11:22+00:00",
+   "earliest": "2026-12-07T20:56+00:00",
    "items": [
     {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Chinese smugglers turn to Europe for Nvidia chips",
-     "url": "https://www.digitimes.com/news/a20261208VL221/nvidia-chips-europe-asia-rtx.html",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Nvidia directors mull further delay in filing earnings report, Semafor says",
+     "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/",
      "via": "",
-     "published": "2026-12-08T09:28+00:00",
-     "summary": "Chinese smugglers are buying Nvidia chips in Europe after a US crackdown disrupted supplies through Southeast Asia, the Financial Times reported. European supplies remain smaller and less reliable than those previously available through Southeast Asia, and buyers in China are paying more for the chips they can find."
+     "published": "2026-12-08T11:22+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Financial Times",
-     "region": "Europe",
-     "title": "Chinese smugglers reroute AI chips through Europe",
-     "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0?syn-25a6b1a6=1",
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Nvidia shares drop nearly 9% on earnings delay, reported Alice Huang probe",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-shares-drop-nearly-9-on-earnings-delay-reported-alice-huang-probe2",
      "via": "",
-     "published": "2026-12-08T05:00+00:00",
-     "summary": "US crackdown on illegal trading through south-east Asia has left Beijing’s technology sector racing to shore up AI computing power"
+     "published": "2026-12-07T20:56+00:00",
+     "summary": ""
     }
    ],
-   "id": 10
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -731,182 +1344,112 @@
      "summary": ""
     }
    ],
-   "id": 11
+   "id": 27
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Mining.com.au",
-    "Mining Weekly"
+    "Africanews",
+    "Al Arabiya"
    ],
    "regions": [
     "Africa",
-    "Oceania"
+    "Middle East"
    ],
-   "latest": "2026-12-08T08:23+00:00",
-   "earliest": "2026-12-07T06:43+00:00",
+   "latest": "2026-12-08T08:53+00:00",
+   "earliest": "2026-12-06T21:37+00:00",
    "items": [
     {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Reko Diq mine attack victims named as UN reports nine dead",
-     "url": "https://mining.com.au/reko-diq-mine-attack-victims-named-as-un-reports-nine-dead/",
-     "via": "",
-     "published": "2026-12-08T08:23+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining Weekly",
+     "outlet": "Africanews",
      "region": "Africa",
-     "title": "Barrick confirms eight fatalities at Reko Diq after terrorist attack",
-     "url": "https://www.miningweekly.com/article/barrick-confirms-eight-fatalities-at-reko-diq-after-terrorist-attack-2026-12-07",
+     "title": "Iran’s foreign ministry mocks crash of US jet fighter near Strait of Hormuz",
+     "url": "http://www.africanews.com/2026/12/07/irans-foreign-ministry-mocks-crash-of-us-jet-fighter-near-strait-of-hormuz/",
      "via": "",
-     "published": "2026-12-07T06:43+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe"
-   ],
-   "latest": "2026-12-08T08:14+00:00",
-   "earliest": "2026-12-08T00:28+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Japan's Q3 GDP contraction widens on weak exports, inventories",
-     "url": "https://www.reuters.com/world/japan-revises-q3-gdp-down-annualised-08-contraction-2026-12-08/",
-     "via": "",
-     "published": "2026-12-08T08:14+00:00",
-     "summary": ""
+     "published": "2026-12-08T08:53+00:00",
+     "summary": "Iran is mocking the crash of a US F-16 fighter jet near the Strait of Hormuz, dismissing it as an American show. The U.S. military says the jet went down following incorrect targeting by another American aircraft, forcing the pilot to eject."
     },
     {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Japan revises Q3 GDP down to annualized 0.8% contraction",
-     "url": "https://asia.nikkei.com/economy/japan-revises-q3-gdp-down-to-annualized-0.8-contraction",
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/07/another-american-aircraft-brought-down-us-f16-jet-near-strait-of-hormuz-us-military-says",
      "via": "",
-     "published": "2026-12-08T00:28+00:00",
+     "published": "2026-12-06T21:37+00:00",
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 28
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Hindu",
-    "CBC News"
-   ],
-   "regions": [
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-08T07:39+00:00",
-   "earliest": "2026-12-06T02:04+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "India-Canada trade deal uncertain days ahead of Modi visit, but signing ‘99%’ likely",
-     "url": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece",
-     "via": "",
-     "published": "2026-12-08T07:39+00:00",
-     "summary": "PM Modi is set to visit Canada on December 11-12; officials said negotiations are still under way, with a signing possible only once all issues have been settled"
-    },
-    {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "CBC speaks with Goldy Hyder about India's Modi visiting Canada for a possible trade deal",
-     "url": "https://www.cbc.ca/player/play/video/9.7449806",
-     "via": "",
-     "published": "2026-12-06T02:04+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-08T07:25+00:00",
-   "earliest": "2026-12-08T03:55+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit",
-     "url": "https://www.reuters.com/world/chinas-november-exports-grow-302-yy-trade-surplus-hits-116-trillion-2026-12-08/",
-     "via": "",
-     "published": "2026-12-08T07:25+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "China’s trade surplus hits record US$1.16 trillion as exports stay strong",
-     "url": "https://www.straitstimes.com/business/chinas-trade-surplus-hits-record-us1-16-trillion-as-exports-stay-strong",
-     "via": "",
-     "published": "2026-12-08T03:55+00:00",
-     "summary": "Strong exports, fuelled by the global AI boom, have helped shield China’s economy."
-    }
-   ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining Weekly",
-    "MINING.COM"
+    "MINING.COM",
+    "Mining Weekly"
    ],
    "regions": [
     "Africa",
     "North America"
    ],
-   "latest": "2026-12-08T06:48+00:00",
-   "earliest": "2026-12-07T19:08+00:00",
+   "latest": "2026-12-08T08:51+00:00",
+   "earliest": "2026-12-08T06:57+00:00",
    "items": [
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Australia's Northern Star rebuffs Gold Fields' sweetened $25.9bn takeover bid",
-     "url": "https://www.miningweekly.com/article/australias-northern-star-rebuffs-gold-fields-sweetened-259bn-takeover-bid-2026-12-08",
-     "via": "",
-     "published": "2026-12-08T06:48+00:00",
-     "summary": ""
-    },
     {
      "outlet": "MINING.COM",
      "region": "North America",
-     "title": "Northern Star Resources board unanimously rejects Gold Fields takeover bid",
-     "url": "https://www.mining.com/northern-star-resources-board-unanimously-rejects-gold-fields-takeover-bid/",
+     "title": "Albemarle pulls plug on Kemerton lithium refinery restart",
+     "url": "https://www.mining.com/albemarle-pulls-plug-on-kemerton-lithium-refinery-restart/",
      "via": "",
-     "published": "2026-12-07T19:08+00:00",
-     "summary": "Gold Fields last week bet on a sweeter takeover offer for Australia’s biggest gold miner to win over shareholders despite resistance from its board."
+     "published": "2026-12-08T08:51+00:00",
+     "summary": "The US producer faces up to $2.6 billion in restructuring charges as weak market conditions squeeze Australian processing."
+    },
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Albemarle to not restart Kemerton lithium plant in Australia",
+     "url": "https://www.miningweekly.com/article/albemarle-to-not-restart-kemerton-lithium-plant-in-australia-2026-12-08",
+     "via": "",
+     "published": "2026-12-08T06:57+00:00",
+     "summary": ""
     }
    ],
-   "id": 16
+   "id": 29
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Africanews",
+    "South China Morning Post"
+   ],
+   "regions": [
+    "Africa",
+    "China"
+   ],
+   "latest": "2026-12-08T08:02+00:00",
+   "earliest": "2026-12-07T21:59+00:00",
+   "items": [
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "New York: Protesters demand justice after fatal subway attack on Chinese immigrant",
+     "url": "http://www.africanews.com/2026/12/08/new-york-protesters-demand-justice-after-fatal-subway-attack-on-chinese-immigrant/",
+     "via": "",
+     "published": "2026-12-08T08:02+00:00",
+     "summary": "Around 50 demonstrators gathered outside a courthouse in Brooklyn, on Monday 7 December 2026, demanding justice for Liang Jiecai, a 42-year-old Chinese immigrant who died following a violent subway assault. A 17-year-old suspect has been indicted on a murder charge."
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Teens charged with murder in New York subway killing of Chinese chef Jacky Liang",
+     "url": "https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang",
+     "via": "",
+     "published": "2026-12-07T21:59+00:00",
+     "summary": "Two teenagers have been charged with murder over the fatal attack on Chinese chef Jacky Liang Jiecai on the New York subway, an incident that shocked the city and sparked outrage in Asian-American communities. A 17-year-old boy has been indicted on a charge of second-degree murder over the beating late last month, while charges against a 13-year-old boy involved in the assault were also upgraded o"
+    }
+   ],
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -941,287 +1484,7 @@
      "summary": ""
     }
    ],
-   "id": 17
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia",
-    "North America"
-   ],
-   "latest": "2026-12-08T06:39+00:00",
-   "earliest": "2026-12-08T01:02+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
-     "url": "https://apnews.com/article/pearl-harbor-85th-anniversary-5d76732a2a4998344be81eea35ab8a3a",
-     "via": "",
-     "published": "2026-12-08T06:39+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Americans observe 85th anniversary of Pearl Harbor attack",
-     "url": "https://asia.nikkei.com/politics/international-relations/americans-observe-85th-anniversary-of-pearl-harbor-attack",
-     "via": "",
-     "published": "2026-12-08T01:02+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 18
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Straits Times",
-    "Bloomberg"
-   ],
-   "regions": [
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-08T06:26+00:00",
-   "earliest": "2026-12-08T03:30+00:00",
-   "items": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Myanmar’s economy may expand just 1% as civil war, costs bite",
-     "url": "https://www.straitstimes.com/asia/se-asia/myanmars-economy-may-expand-just-1-as-civil-war-costs-bite",
-     "via": "",
-     "published": "2026-12-08T06:26+00:00",
-     "summary": "The World Bank estimated that families have suffered losses in purchasing power equivalent to 13.5% of their spending."
-    },
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Myanmar Economy May Expand Just 1% as Civil War, Costs Bite",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-08/myanmar-s-economy-may-expand-just-1-as-civil-war-costs-bite",
-     "via": "",
-     "published": "2026-12-08T03:30+00:00",
-     "summary": "Myanmar’s economy may expand by just 1% in the current fiscal year — half the 2% forecast issued in June — as soaring costs and the ongoing civil war hurts businesses and households, the World Bank said in a report Tuesday."
-    }
-   ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe"
-   ],
-   "latest": "2026-12-08T03:46+00:00",
-   "earliest": "2026-12-07T20:56+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Nvidia directors mull further delay in filing earnings report, Semafor says",
-     "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/",
-     "via": "",
-     "published": "2026-12-08T03:46+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Nvidia shares drop nearly 9% on earnings delay, reported Alice Huang probe",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-shares-drop-nearly-9-on-earnings-delay-reported-alice-huang-probe2",
-     "via": "",
-     "published": "2026-12-07T20:56+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 20
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Seatrade Maritime",
-    "gCaptain"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-08T02:56+00:00",
-   "earliest": "2026-12-07T22:27+00:00",
-   "items": [
-    {
-     "outlet": "Seatrade Maritime",
-     "region": "Europe",
-     "title": "Sinokor VLCC struck, LNG tanker ablaze in Hormuz",
-     "url": "https://www.seatrade-maritime.com/security/sinokor-vlcc-struck-lng-tanker-ablaze-in-hormuz",
-     "via": "",
-     "published": "2026-12-08T02:56+00:00",
-     "summary": "A second LNG carrier has been hit in the Strait of Hormuz while Sinokor tankers continue to be targeted"
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
-     "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/",
-     "via": "",
-     "published": "2026-12-07T22:27+00:00",
-     "summary": "A liquefied natural gas (LNG) carrier is battling an onboard fire after being struck by an unidentified projectile while exiting the Strait of Hormuz on Monday, marking the latest in..."
-    }
-   ],
-   "id": 21
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Business Standard"
-   ],
-   "regions": [
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-08T02:33+00:00",
-   "earliest": "2026-12-08T02:19+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Nvidia agreed to ‘non public’ conditions with China to get key technology, testimony shows",
-     "url": "https://apnews.com/article/nvidia-jensen-huang-congress-61bd6158b61db4a93d3865bf7333578f",
-     "via": "",
-     "published": "2026-12-08T02:33+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Nvidia agreed to 'non-public' terms to get China key tech deal: Testimony",
-     "url": "https://www.business-standard.com/world-news/nvidia-agreed-to-non-public-terms-to-get-china-key-tech-deal-testimony-126120800076_1.html",
-     "via": "",
-     "published": "2026-12-08T02:19+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 22
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "South China Morning Post"
-   ],
-   "regions": [
-    "China",
-    "Europe"
-   ],
-   "latest": "2026-12-08T01:10+00:00",
-   "earliest": "2026-12-08T00:47+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Takeaways from Nvidia lawyer's testimony on China chip sales",
-     "url": "https://www.reuters.com/world/china/takeaways-nvidia-lawyers-testimony-china-chip-sales-2026-12-08/",
-     "via": "",
-     "published": "2026-12-08T01:10+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Nvidia lawyer grilled by Congress: 5 takeaways on China chip sales, Jensen Huang’s relationship",
-     "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377206/nvidia-lawyer-grilled-congress-5-takeaways-china-chip-sales-jensen-huangs-relationship",
-     "via": "",
-     "published": "2026-12-08T00:47+00:00",
-     "summary": "Almost a week after Nvidia’s top lawyer was questioned behind closed doors by US lawmakers, Congress on Monday released a transcript that showed him fielding questions about the chipmaker’s sales to China and the relationship company chief executive Jensen Huang had with Alice Huang, a former executive at Singapore-based company Megaspeed. Alice Huang has been accused by some US officials of havin"
-    }
-   ],
-   "id": 23
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "gCaptain"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-08T00:08+00:00",
-   "earliest": "2026-12-07T16:20+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
-     "url": "https://www.reuters.com/business/energy/us-removes-8-iran-linked-tankers-sanctions-list-appearing-clear-way-scrapping-2026-12-07/",
-     "via": "",
-     "published": "2026-12-08T00:08+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "U.S. Removes Eight Tankers From Sanctions List in Latest OFAC Review",
-     "url": "https://gcaptain.com/u-s-removes-eight-tankers-from-sanctions-list-in-latest-ofac-review/",
-     "via": "",
-     "published": "2026-12-07T16:20+00:00",
-     "summary": "The U.S. Department of the Treasury on Monday removed eight tankers from its sanctions blacklist, including vessels previously targeted for their links to Iranian shipping and oil trading networks, as..."
-    }
-   ],
-   "id": 24
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Straits Times",
-    "Associated Press"
-   ],
-   "regions": [
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-07T22:08+00:00",
-   "earliest": "2026-12-07T21:54+00:00",
-   "items": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-     "url": "https://www.straitstimes.com/business/companies-markets/wall-street-drops-as-ai-growth-worries-mount-tesla-tumbles",
-     "via": "",
-     "published": "2026-12-07T22:08+00:00",
-     "summary": "The Dow Jones Industrial Average fell 340.18 points, or 0.67%, to 50,420.61, the S&P 500 lost 74.53 points, or 1.02%, to 7,222.54."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
-     "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
-     "via": "",
-     "published": "2026-12-07T21:54+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 25
+   "id": 31
   },
   {
    "independent_outlets": 2,
@@ -1256,7 +1519,7 @@
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 32
   },
   {
    "independent_outlets": 2,
@@ -1291,77 +1554,112 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 33
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "gCaptain",
+    "BNamericas",
+    "Axios"
+   ],
+   "regions": [
+    "Latin America",
+    "North America"
+   ],
+   "latest": "2026-12-07T16:48+00:00",
+   "earliest": "2026-12-06T14:42+00:00",
+   "items": [
+    {
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "White House warns Venezuela's Machado against touching US-backed oil deals",
+     "url": "https://www.bnamericas.com/en/news/white-house-warns-venezuelas-machado-against-touching-us-backed-oil-deals",
+     "via": "",
+     "published": "2026-12-07T16:48+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
+     "url": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil",
+     "via": "",
+     "published": "2026-12-06T14:42+00:00",
+     "summary": "The White House has issued a blunt warning to Venezuelan opposition leader Maria Corina Machado : Don't mess with U.S.-negotiated oil deals. Driving the news: A Machado adviser told Reuters on Friday that she might try to change petroleum contracts if she wins office — but U.S. officials tell Axios they're concerned that could threaten President Trump's \" biggest oil deal in world history ,\" which"
+    }
+   ],
+   "id": 34
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "South China Morning Post",
+    "Business Standard"
+   ],
+   "regions": [
+    "China",
+    "South Asia"
+   ],
+   "latest": "2026-12-07T14:30+00:00",
+   "earliest": "2026-12-06T04:33+00:00",
+   "items": [
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang’s closed-door grilling",
+     "url": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling",
+     "via": "",
+     "published": "2026-12-07T14:30+00:00",
+     "summary": "A 253-page transcript of Nvidia CEO Jensen Huang’s closed-door grilling by US lawmakers has added fresh fuel to congressional probes into how the country’s most valuable chipmaker navigated export controls on China. The record of the nearly 12-hour interview on December 1 has been made public by two US House committees. It reveals behind-the-scenes haggling with US President Donald Trump over a 25"
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Trump backs Nvidia CEO Jensen Huang despite bruising congressional hearing",
+     "url": "https://www.business-standard.com/world-news/trump-backs-nvidia-ceo-jensen-huang-despite-bruising-congressional-hearing-126120600103_1.html",
+     "via": "",
+     "published": "2026-12-06T04:33+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 35
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Seatrade Maritime",
     "Al Arabiya"
    ],
    "regions": [
-    "Middle East",
-    "North America"
+    "Europe",
+    "Middle East"
    ],
-   "latest": "2026-12-07T10:29+00:00",
-   "earliest": "2026-12-05T18:50+00:00",
+   "latest": "2026-12-07T05:03+00:00",
+   "earliest": "2026-12-06T20:45+00:00",
    "items": [
     {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Russia Launches 10th Nuclear Icebreaker, Eyes Year-Round Arctic Shipping",
-     "url": "https://gcaptain.com/russia-launches-10th-nuclear-icebreaker-eyes-year-round-arctic-shipping/",
+     "outlet": "Seatrade Maritime",
+     "region": "Europe",
+     "title": "Iran hits five ships in Gulf of Oman targeting STS operations",
+     "url": "https://www.seatrade-maritime.com/security/iran-hits-five-ships-in-gulf-of-oman-targeting-sts-operations",
      "via": "",
-     "published": "2026-12-07T10:29+00:00",
-     "summary": "Russian President Vladimir Putin on Saturday oversaw the launch of the nuclear-powered icebreaker Leningrad at the Baltic Shipyard in St. Petersburg. The vessel is slated to become Russia’s 10th nuclear icebreaker in service and a key milestone in the country's efforts to achieve year round navigation along the Northern Sea Route (NSR)"
+     "published": "2026-12-07T05:03+00:00",
+     "summary": "At least six crew have been injured in a series of attacks of the coast of the UAE while US forces also disabled a tanker in the Gulf of Oman"
     },
     {
      "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "Russian President Vladimir Putin launches the nuclear-powered icebreaker",
-     "url": "https://english.alarabiya.net/amp/webtv/media/2026/12/05/russian-president-vladimir-putin-launches-the-nuclearpowered-icebreaker",
+     "title": "Commercial tanker in Gulf of Oman disabled by US military",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/07/commercial-tanker-in-gulf-of-oman-disabled-by-us-military",
      "via": "",
-     "published": "2026-12-05T18:50+00:00",
+     "published": "2026-12-06T20:45+00:00",
      "summary": ""
     }
    ],
-   "id": 28
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "The Jakarta Post"
-   ],
-   "regions": [
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-07T03:34+00:00",
-   "earliest": "2026-12-06T03:48+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "US and Philippines condemn China's use of a water cannon against a Manila coast guard ship",
-     "url": "https://apnews.com/article/south-china-sea-philippines-coast-guard-us-334856ac8c7ea6da778720b4235db90d",
-     "via": "",
-     "published": "2026-12-07T03:34+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Philippines says China fired water cannon at ship in latest row",
-     "url": "https://www.thejakartapost.com/world/2026/12/06/philippines-says-china-fired-water-cannon-at-ship-in-latest-row?utm_source",
-     "via": "",
-     "published": "2026-12-06T03:48+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 29
+   "id": 36
   },
   {
    "independent_outlets": 2,
@@ -1396,111 +1694,143 @@
      "summary": ""
     }
    ],
-   "id": 30
+   "id": 37
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
-    "Business Standard"
-   ],
-   "regions": [
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-05T19:22+00:00",
-   "earliest": "2026-12-05T17:17+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
-     "url": "https://apnews.com/article/doha-forum-gaza-israel-iran-us-war-1923daae07f4336cf22c9d811961d856",
-     "via": "",
-     "published": "2026-12-05T19:22+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Iran says US war remains volatile as Doha Forum leaders voice frustration",
-     "url": "https://www.business-standard.com/world-news/iran-says-us-war-remains-volatile-as-doha-forum-leaders-voice-frustration-126120500888_1.html",
-     "via": "",
-     "published": "2026-12-05T17:17+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 31
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Africanews",
-    "CBC News"
-   ],
-   "regions": [
-    "Africa",
-    "North America"
-   ],
-   "latest": "2026-12-05T17:02+00:00",
-   "earliest": "2026-12-05T14:38+00:00",
-   "items": [
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "U.S. F-16 fighter jet goes down over the Strait of Hormuz, Iran says",
-     "url": "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
-     "via": "",
-     "published": "2026-12-05T17:02+00:00",
-     "summary": "Iran's main military command, Khatam al-Anbiya Central Headquarters, said on Saturday that the crash of a U.S. F-16 fighter aircraft in the Strait of Hormuz the previous day was caused by friendly fire"
-    },
-    {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "U.S. fighter pilot rescued after F-16 goes down over Strait of Hormuz",
-     "url": "https://www.cbc.ca/player/play/video/9.7449498",
-     "via": "",
-     "published": "2026-12-05T14:38+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 32
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Seatrade Maritime",
-    "Hellenic Shipping News"
+    "Hellenic Shipping News",
+    "Seatrade Maritime"
    ],
    "regions": [
     "Europe"
    ],
-   "latest": "2026-12-08T05:54+00:00",
-   "earliest": "2026-12-07T22:00+00:00",
+   "latest": "2026-12-08T22:00+00:00",
+   "earliest": "2026-12-08T08:08+00:00",
    "items": [
-    {
-     "outlet": "Seatrade Maritime",
-     "region": "Europe",
-     "title": "Berg Propulsion and Jiangsu Dajin pass 100-vessel milestone",
-     "url": "https://www.seatrade-maritime.com/shipyards/berg-propulsion-and-jiangsu-dajin-pass-100-vessel-milestone",
-     "via": "",
-     "published": "2026-12-08T05:54+00:00",
-     "summary": "Swedish marine technology firm marks a century of propulsion orders with Chinese shipbuilder Jiangsu Dajin, cementing a five-year partnership"
-    },
     {
      "outlet": "Hellenic Shipping News",
      "region": "Europe",
-     "title": "Berg Propulsion and Jiangsu Dajin pass the 100-ship project collaboration milestone",
-     "url": "https://www.hellenicshippingnews.com/berg-propulsion-and-jiangsu-dajin-pass-the-100-ship-project-collaboration-milestone/",
+     "title": "Everllence and CIMC Raffles Expand Strategic Cooperation",
+     "url": "https://www.hellenicshippingnews.com/everllence-and-cimc-raffles-expand-strategic-cooperation/",
      "via": "",
-     "published": "2026-12-07T22:00+00:00",
-     "summary": "Yangzhong ceremony marks growing collaboration between Swedish marine technology and Chinese shipbuilding, as Berg Propulsion and Jiangsu Dajin move past the 100-ship project milestone. Hönö, Sweden, 07 December 2026: Berg Propulsion has reached a major milestone in China, after orders for its propulsion packages from leading shipbuilder Jiangsu Dajin Heavy Industry passed the 100-vessel mark. ..."
+     "published": "2026-12-08T22:00+00:00",
+     "summary": "On December 4, 2026, Everllence signed a collaboration agreement with the Yantai CIMC Raffles Ocean Technology Group (CIMC Raffles) in China. The agreement expands the two companies’ existing relationship to include: • marketing and business development; • tender-project support; • potential skid cooperation. CIMC Raffles is a leading global solution provider for offshore energy and ..."
+    },
+    {
+     "outlet": "Seatrade Maritime",
+     "region": "Europe",
+     "title": "CIMC Raffles and Everllence seal strategic cooperation agreement",
+     "url": "https://www.seatrade-maritime.com/shipyards/cimc-raffles-and-everllence-seal-strategic-cooperation-agreement",
+     "via": "",
+     "published": "2026-12-08T08:08+00:00",
+     "summary": "Long term partnership upgraded to drive innovation across low carbon offshore energy, propulsion and skid integrated solutions"
     }
    ],
-   "id": 33
+   "id": 38
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East"
+   ],
+   "latest": "2026-12-08T20:29+00:00",
+   "earliest": "2026-12-08T17:12+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+     "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-08T20:29+00:00",
+     "summary": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision."
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Hezbollah calls for strike, protests across Lebanon on Wednesday",
+     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/12/08/hezbollah-calls-for-strike-protests-across-lebanon-on-wednesday",
+     "via": "",
+     "published": "2026-12-08T17:12+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 39
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Financial Times",
+    "Euronews"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "latest": "2026-12-08T17:00+00:00",
+   "earliest": "2026-12-08T13:15+00:00",
+   "items": [
+    {
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "Germany elects first far-right state premier since second world war",
+     "url": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
+     "via": "",
+     "published": "2026-12-08T17:00+00:00",
+     "summary": "Alternative for Germany leader Ulrich Siegmund voted to run eastern state of Saxony-Anhalt"
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Moment AfD's Siegmund is elected and sworn in as German state premier",
+     "url": "https://www.euronews.com/video/2026/12/08/moment-afds-siegmund-is-elected-and-sworn-in-as-german-state-premier",
+     "via": "",
+     "published": "2026-12-08T13:15+00:00",
+     "summary": "The far-right Alternative for Germany (AfD) has secured the premiership of Saxony-Anhalt, making it the first far-right party to lead a German state government since the end of World War II."
+    }
+   ],
+   "id": 40
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "MINING.COM",
+    "Bloomberg"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "latest": "2026-12-08T14:42+00:00",
+   "earliest": "2026-12-07T21:30+00:00",
+   "items": [
+    {
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Gold Fields drops $26B bid for Australia’s top gold miner",
+     "url": "https://www.mining.com/gold-fields-drops-26b-bid-for-australias-top-gold-miner/",
+     "via": "",
+     "published": "2026-12-08T14:42+00:00",
+     "summary": "Decision comes after Northern Star’s board unanimously rejected a sweetened cash-and-share proposal."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Gold Fields Pulls Northern Star Bid as New Offer Rejected",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields",
+     "via": "",
+     "published": "2026-12-07T21:30+00:00",
+     "summary": "Gold Fields Ltd. withdrew a second takeover offer for Northern Star Resources Ltd. after Australia’s biggest gold miner rejected the approach, saying the sweetened cash portion was not sufficiently compelling."
+    }
+   ],
+   "id": 41
   },
   {
    "independent_outlets": 2,
@@ -1534,75 +1864,41 @@
      "summary": ""
     }
    ],
-   "id": 34
+   "id": 42
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
+    "Caixin Global",
+    "Yicai Global"
    ],
    "regions": [
-    "Middle East"
+    "China"
    ],
-   "latest": "2026-12-06T17:13+00:00",
-   "earliest": "2026-12-06T16:13+00:00",
+   "latest": "2026-12-07T08:13+00:00",
+   "earliest": "2026-12-07T07:15+00:00",
    "items": [
     {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Houthis claim attack on Riyadh’s Faisaliah Tower",
-     "url": "https://www.timesofisrael.com/liveblog_entry/houthis-claim-attack-on-riyadhs-faisaliah-tower/",
+     "outlet": "Caixin Global",
+     "region": "China",
+     "title": "GAC to Sell Logistics Subsidiary as Losses Mount",
+     "url": "https://www.caixinglobal.com/2026-12-07/gac-to-sell-logistics-subsidiary-as-losses-mount-102512742.html",
      "via": "",
-     "published": "2026-12-06T17:13+00:00",
+     "published": "2026-12-07T08:13+00:00",
      "summary": ""
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Houthi attacks target Riyadh office tower, Farasan power plant",
-     "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/06/riyadh-tower-targeted-with-projectile-no-injuries-coalition-",
+     "outlet": "Yicai Global",
+     "region": "China",
+     "title": "Chinese Carmaker GAC to Sell Controlling Stake in Logistics Unit for USD330 Million to Boost Performance",
+     "url": "https://www.yicaiglobal.com/news/chinese-carmaker-gac-to-sell-controlling-stake-in-logistics-unit-for-usd3299-million-to-boost-performance",
      "via": "",
-     "published": "2026-12-06T16:13+00:00",
+     "published": "2026-12-07T07:15+00:00",
      "summary": ""
     }
    ],
-   "id": 35
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-05T16:47+00:00",
-   "earliest": "2026-12-05T14:18+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Saudi-led coalition launches response as Houthis threaten Riyadh sites",
-     "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-launches-response-as-houthis-threaten-riyadh-sites/",
-     "via": "",
-     "published": "2026-12-05T16:47+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Saudi-led coalition launches decisive response operation against Yemen’s Houthis",
-     "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/05/saudiled-coalition-launches-decisive-response-operation-against-yemen-s-houthis",
-     "via": "",
-     "published": "2026-12-05T14:18+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 36
+   "id": 43
   }
  ]
 }
