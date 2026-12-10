@@ -1,19 +1,21 @@
 {
- "fetched_at": "2026-12-10T09:44:27+00:00",
+ "fetched_at": "2026-12-10T11:10:52+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 738,
+ "outlets_read": 41,
+ "items_read": 669,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 10,
+   "items": 9,
    "errors": []
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -22,37 +24,39 @@
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 42,
+   "items": 43,
    "errors": []
   },
   "Caixin Global": {
    "region": "China",
-   "items": 5,
+   "items": 7,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 33,
+   "items": 34,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 9,
+   "items": 8,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 57,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Amysteel.net%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 27,
+   "items": 28,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 13,
+   "items": 14,
    "errors": []
   },
   "The Korea Herald": {
@@ -64,17 +68,19 @@
    "region": "East Asia",
    "items": 0,
    "errors": [
-    "https://www.digitimes.com/rss/daily.xml: ParseError: not well-formed (invalid token): line 787, column 49"
+    "https://www.digitimes.com/rss/daily.xml: ParseError: not well-formed (invalid token): line 875, column 49"
    ]
   },
   "Reuters": {
    "region": "Europe",
-   "items": 28,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Areuters.com%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "Deutsche Welle": {
@@ -94,12 +100,12 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 18,
+   "items": 21,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 9,
+   "items": 7,
    "errors": []
   },
   "Al Arabiya": {
@@ -124,17 +130,17 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 22,
+   "items": 21,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 23,
+   "items": 22,
    "errors": []
   },
   "Axios": {
    "region": "North America",
-   "items": 11,
+   "items": 12,
    "errors": []
   },
   "CBC News": {
@@ -146,7 +152,7 @@
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 33,
+   "items": 32,
    "errors": []
   },
   "gCaptain": {
@@ -176,7 +182,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 21,
+   "items": 26,
    "errors": []
   },
   "PortNews": {
@@ -186,29 +192,27 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 22,
+   "items": 23,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 15,
+   "items": 14,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 4,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 25,
+   "items": 24,
    "errors": []
   },
   "The Jakarta Post": {
@@ -218,7 +222,7 @@
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "MercoPress": {
@@ -228,7 +232,7 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 36,
+   "items": 34,
    "errors": []
   },
   "Rio Times": {
@@ -244,9 +248,10 @@
  },
  "clusters": [
   {
-   "independent_outlets": 5,
+   "independent_outlets": 6,
    "same_headline_groups": [],
    "outlets": [
+    "Al Jazeera",
     "Euronews",
     "Deutsche Welle",
     "MercoPress",
@@ -256,12 +261,22 @@
    "regions": [
     "Europe",
     "Latin America",
+    "Middle East",
     "North America",
     "South Asia"
    ],
-   "latest": "2026-12-10T07:34+00:00",
-   "earliest": "2026-12-09T20:26+00:00",
+   "latest": "2026-12-10T10:35+00:00",
+   "earliest": "2026-12-10T00:27+00:00",
    "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Nvidia cuts Jensen Huang’s salary to $1: How will he get by?",
+     "url": "https://www.aljazeera.com/news/2026/12/10/nvidia-cuts-jensen-huangs-salary-to-1-how-will-he-get-by?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-10T10:35+00:00",
+     "summary": "The chipmaker's CEO will give up bonuses and new stock awards until 2028, while Nvidia rewards its other executives."
+    },
     {
      "outlet": "Euronews",
      "region": "Europe",
@@ -304,25 +319,23 @@
      "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
      "url": "https://apnews.com/article/nvidia-sec-filing-deadline-10q-delay-4d11f1f603f376e65ce56a45adeed408",
      "via": "",
-     "published": "2026-12-09T20:26+00:00",
+     "published": "2026-12-10T00:27+00:00",
      "summary": ""
     }
    ],
    "id": 1
   },
   {
-   "independent_outlets": 4,
+   "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
     "The Straits Times",
-    "Business Standard",
     "Associated Press",
     "Nikkei Asia"
    ],
    "regions": [
     "East Asia",
     "North America",
-    "South Asia",
     "Southeast Asia"
    ],
    "latest": "2026-12-09T14:25+00:00",
@@ -336,15 +349,6 @@
      "via": "",
      "published": "2026-12-09T14:25+00:00",
      "summary": "The DOJ alleged that Shao worked with Megaspeed to divert computer servers with Nvidia technology to China."
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "US indictment renews focus on what Nvidia knew of alleged chip smuggling",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaUZpZm5PSnQ4NXJGbVNyZG1JMlRmaUdlQXA2SkhUZkpvdWUzXzJCZGlUT1ZRREUzeWpONVNtVzF5WlpwLXlOQXpUcVd5eGZnRGFjeXlrVlF0Y3YtdGNkX2ZvaGl3ZVlXQm5jdExKZWZNMkF0b01aZVA1NjJ1NFJ0OExUSU56Rkxyb0lqWk4tZG40S2xlaENFcWFjZFFKY1JzRnR1WW03TU5rclU1WXZFeXBkUjBCanZrWHp0NkZTbExHWDhQWlE5RHZxeHJtWE5GeUc00gHYAUFVX3lxTE1ZcVJRSzVOTjZKM2w0ckoySmljXy1ZUWJFMG1ObUJRU0ppMVRnN1RucTBEME4yNmZ4VG9nQlBFblFTZk82WXNkdWdiSElRSjl1RTFGb3ZpZVREaU5MZXdjZVppNF9KV05EbXQ3SGJneUJ3YzNsdl9qRTBDOW9WVnBzS2JQWWdGX25Ta0MwV0JTaDI2dEZWcV9GOHdCZXRyN3UweVNqSURhaklaUVpPZWtrN0xNRkJwTGtaNVAtbWxmUmIybHBDdEtfakF6cWtkUVB4bGUwWERVRg?oc=5",
-     "via": "Google News",
-     "published": "2026-12-09T03:31+00:00",
-     "summary": ""
     },
     {
      "outlet": "Associated Press",
@@ -366,61 +370,6 @@
     }
    ],
    "id": 2
-  },
-  {
-   "independent_outlets": 4,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Al Jazeera",
-    "Euronews",
-    "Deutsche Welle"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-10T07:01+00:00",
-   "earliest": "2026-12-10T04:04+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Colombia president says he was target in attack which killed one person",
-     "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/",
-     "via": "",
-     "published": "2026-12-10T07:01+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Colombia’s president says drone missed him but killed a woman",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-10T04:08+00:00",
-     "summary": "Colombia’s president says a ‘terrorist’ drone attack missed his helicopter, but killed one woman."
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Drone attack on Colombian President De la Espriella's helicopter kills one",
-     "url": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one",
-     "via": "",
-     "published": "2026-12-10T04:08+00:00",
-     "summary": "A drone aimed at the helicopter of Colombian President Abelardo de la Espriella missed its target in the city of Pasto, close to Ecuador, killing one person and seriously injuring another."
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Colombia president says he was targeted by drone strike",
-     "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-10T04:04+00:00",
-     "summary": "Colombian President Abelardo De La Espriella called the incident in Pasto a \"terrorist attack,\" with US Secretary of State Marco Rubio expressing his concern. One person was killed and another injured."
-    }
-   ],
-   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -451,8 +400,8 @@
      "outlet": "Nikkei Asia",
      "region": "East Asia",
      "title": "Rio Tinto to extend life of US copper mine with $2.9bn investment",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM0M4NU43dWltZU1qbDk4YVd6MVFLTkF4aU5GYVJHbk5mSUY4cnZQU2NVc2UtU2FlVVZKMThrRVlucEdFZWxYNVZRbWVPMUg3VmY4djhrM2MyTDBIZkZsTThya0FCbjlPbUlqaGFob29wOU05YTBnQ3BSZzRUQThXTVlfNjFGbVNycWg5RzBzX2UwSDVCeUVtS3J4WmtRc056UGpSN1pLZ3RWRHhQcHNabnhRYXd4SjZV?oc=5",
-     "via": "Google News",
+     "url": "https://asia.nikkei.com/business/markets/commodities/rio-tinto-to-extend-life-of-us-copper-mine-with-2.9bn-investment",
+     "via": "",
      "published": "2026-12-09T03:21+00:00",
      "summary": ""
     },
@@ -466,7 +415,7 @@
      "summary": "Kennecott is the only fully integrated copper operation in the US, accounting for 17% of America’s refined copper production and 12% of mined copper."
     }
    ],
-   "id": 4
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -512,7 +461,97 @@
      "summary": ""
     }
    ],
+   "id": 4
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Hellenic Shipping News",
+    "Seatrade Maritime",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-10T11:00+00:00",
+   "earliest": "2026-12-08T07:52+00:00",
+   "items": [
+    {
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "Attack on Qatari LNG tanker puts Doha’s mediation under pressure",
+     "url": "https://www.hellenicshippingnews.com/attack-on-qatari-lng-tanker-puts-dohas-mediation-under-pressure/",
+     "via": "",
+     "published": "2026-12-10T11:00+00:00",
+     "summary": "Qatar has accused Iran of attacking a liquefied natural gas tanker off the coast of Oman, placing the incident within a wider escalation that threatens shipping and energy supplies across the region. The attack on the Umm Slal, owned by Qatar Gas Transport Company (Nakilat), has raised concerns over the growing risks to maritime trade ..."
+    },
+    {
+     "outlet": "Seatrade Maritime",
+     "region": "Europe",
+     "title": "Qatar calls attack on LNG carrier Umm Slal a ‘dangerous escalation’",
+     "url": "https://www.seatrade-maritime.com/security/qatar-calls-attack-on-lng-carrier-umm-slal-a-dangerous-escalation-",
+     "via": "",
+     "published": "2026-12-08T09:05+00:00",
+     "summary": "Both Qatar and the Gulf Cooperation Council (GCC) have strongly condemned the strike on the LNG tanker in the Strait of Hormuz"
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Qatar condemns Iranian attack on LNG tanker, warns of ‘dangerous escalation’",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/08/qatar-condemns-iranian-attack-on-lng-tanker-warns-of-dangerous-escalation-",
+     "via": "",
+     "published": "2026-12-08T07:52+00:00",
+     "summary": ""
+    }
+   ],
    "id": 5
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "Euronews",
+    "Deutsche Welle"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-10T04:08+00:00",
+   "earliest": "2026-12-10T04:04+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Colombia’s president says drone missed him but killed a woman",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-10T04:08+00:00",
+     "summary": "Colombia’s president says a ‘terrorist’ drone attack missed his helicopter, but killed one woman."
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Drone attack on Colombian President De la Espriella's helicopter kills one",
+     "url": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one",
+     "via": "",
+     "published": "2026-12-10T04:08+00:00",
+     "summary": "A drone aimed at the helicopter of Colombian President Abelardo de la Espriella missed its target in the city of Pasto, close to Ecuador, killing one person and seriously injuring another."
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Colombia president says he was targeted by drone strike",
+     "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-10T04:04+00:00",
+     "summary": "Colombian President Abelardo De La Espriella called the incident in Pasto a \"terrorist attack,\" with US Secretary of State Marco Rubio expressing his concern. One person was killed and another injured."
+    }
+   ],
+   "id": 6
   },
   {
    "independent_outlets": 3,
@@ -557,7 +596,52 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 7
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Arabiya",
+    "Nikkei Asia",
+    "Times of Israel"
+   ],
+   "regions": [
+    "East Asia",
+    "Middle East"
+   ],
+   "latest": "2026-12-09T06:25+00:00",
+   "earliest": "2026-12-09T00:41+00:00",
+   "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Houthi attack on tower in Riyadh injures 13, Saudi Civil Defense says",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/09/houthi-attack-on-tower-in-riyadh-injures-13-saudi-civil-defense-says",
+     "via": "",
+     "published": "2026-12-09T06:25+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Saudi Kingdom Tower damaged, 13 injured in Houthi attack",
+     "url": "https://asia.nikkei.com/politics/middle-east-crisis/saudi-kingdom-tower-damaged-13-injured-in-houthi-attack",
+     "via": "",
+     "published": "2026-12-09T04:42+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Saudi prince orders immediate repairs to Riyadh tower damaged in Houthi attack",
+     "url": "https://www.timesofisrael.com/liveblog_entry/saudi-prince-orders-immediate-repairs-to-riyadh-tower-damaged-in-houthi-attack/",
+     "via": "",
+     "published": "2026-12-09T00:41+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 8
   },
   {
    "independent_outlets": 3,
@@ -602,22 +686,66 @@
      "summary": ""
     }
    ],
-   "id": 7
+   "id": 9
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Al Jazeera",
-    "The Straits Times"
+    "Hellenic Shipping News",
+    "gCaptain"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-10T11:00+00:00",
+   "earliest": "2026-12-09T19:31+00:00",
+   "items": [
+    {
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "New mapping finds LNG tankers would cross BC’s North Coast more than 1,200 times a year, inside oil tanker moratorium zone",
+     "url": "https://www.hellenicshippingnews.com/new-mapping-finds-lng-tankers-would-cross-bcs-north-coast-more-than-1200-times-a-year-inside-oil-tanker-moratorium-zone/",
+     "via": "",
+     "published": "2026-12-10T11:00+00:00",
+     "summary": "Planned Liquefied Natural Gas (LNG) exports from BC’s North Coast would bring over 1,200 tanker transits a year, at peak, more than three large tankers a day, according to a new report from Maritime Beyond Methane (MARBEM). Together they would carry over 2 million m³ of LNG through the region each week, with traffic continuing ..."
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Canada’s LNG Boom Could Bring More Than 1,200 Annual Tanker Transits to Northern BC",
+     "url": "https://gcaptain.com/canadas-lng-boom-could-bring-more-than-1200-annual-tanker-transits-to-northern-bc/",
+     "via": "",
+     "published": "2026-12-09T19:31+00:00",
+     "summary": "Canada’s rapidly expanding liquefied natural gas export industry could generate more than 1,200 annual tanker transits along British Columbia’s northern coast at peak capacity, according to a new report from..."
+    }
+   ],
+   "id": 10
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Straits Times",
+    "Al Jazeera"
    ],
    "regions": [
     "Middle East",
     "Southeast Asia"
    ],
-   "latest": "2026-12-10T09:20+00:00",
-   "earliest": "2026-12-10T08:36+00:00",
+   "latest": "2026-12-10T09:49+00:00",
+   "earliest": "2026-12-10T09:20+00:00",
    "items": [
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "North Korea fires short-range ballistic missiles for a second straight day, Seoul says",
+     "url": "https://www.straitstimes.com/asia/north-korea-fires-short-range-ballistic-missiles-for-a-second-straight-day-seoul-says",
+     "via": "",
+     "published": "2026-12-10T09:49+00:00",
+     "summary": "SEOUL, Dec 10 - North Korea fired multiple short-range ballistic missiles on Thursday, South Korea's military said, a day after Pyongyang launched ballistic missiles toward the sea off its east coast."
+    },
     {
      "outlet": "Al Jazeera",
      "region": "Middle East",
@@ -626,18 +754,44 @@
      "via": "",
      "published": "2026-12-10T09:20+00:00",
      "summary": "Pyongyang continues weapons testing for second straight day with launches towards the East Sea/Sea of Japan."
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "North Korea fires ballistic missiles for second straight day: Seoul",
-     "url": "https://www.straitstimes.com/asia/east-asia/north-korea-fires-at-least-one-unidentified-projectile-seoul-military",
-     "via": "",
-     "published": "2026-12-10T08:36+00:00",
-     "summary": "The launch came just a day after Seoul said Pyongyang set off multiple short-range ballistic missiles."
     }
    ],
-   "id": 8
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "VnExpress International",
+    "Newsroom Panama"
+   ],
+   "regions": [
+    "Latin America",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-10T09:21+00:00",
+   "earliest": "2026-12-10T01:49+00:00",
+   "items": [
+    {
+     "outlet": "VnExpress International",
+     "region": "Southeast Asia",
+     "title": "Gasoline prices rise",
+     "url": "https://e.vnexpress.net/news/business/markets/gasoline-prices-rise-5154724.html",
+     "via": "",
+     "published": "2026-12-10T09:21+00:00",
+     "summary": "Vietnam gasoline prices rose on Thursday while diesel declined."
+    },
+    {
+     "outlet": "Newsroom Panama",
+     "region": "Latin America",
+     "title": "Gasoline Prices will Rise Starting this Friday while Diesel Prices Drop 12.4 Cents Per Liter.",
+     "url": "https://newsroompanama.com/2026/12/09/gasoline-prices-will-rise-starting-this-friday-while-diesel-prices-drop-12-4-cents-per-liter/",
+     "via": "",
+     "published": "2026-12-10T01:49+00:00",
+     "summary": "The maximum price of low-sulfur diesel will decrease by 12.4 cents per liter starting this... The post Gasoline Prices will Rise Starting this Friday while Diesel Prices Drop 12.4 Cents Per Liter. appeared first on Newsroom Panama ."
+    }
+   ],
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -657,8 +811,8 @@
      "outlet": "Mining.com.au",
      "region": "Oceania",
      "title": "Kennametal to buy tungsten concentrate from Uganda",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3REczTkVZcUpHQWF0Zk50Zml2YlJGSHhqVGp2N2VuY21vM3ItMmk1Q1QzTm0xQ29jeDMzV3NFdFB3S0l3bnVobHJhLTVTalQ3Ql9UX0tWU1lja3lVajFFSDNZdXhkQlFOT3o1WHFSRVo1ZU81YUxLeGx2aWhfQQ?oc=5",
-     "via": "Google News",
+     "url": "https://mining.com.au/kennametal-to-buy-tungsten-concentrate-from-uganda/",
+     "via": "",
      "published": "2026-12-10T08:33+00:00",
      "summary": ""
     },
@@ -672,7 +826,7 @@
      "summary": ""
     }
    ],
-   "id": 9
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -707,19 +861,13 @@
      "summary": "Silver-equivalent ounces increased by 98% to 109 Moz from 55.4 Moz."
     }
    ],
-   "id": 10
+   "id": 14
   },
   {
    "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "The Jakarta Post",
-     "The Straits Times"
-    ]
-   ],
+   "same_headline_groups": [],
    "outlets": [
     "The Jakarta Post",
-    "The Straits Times",
     "South China Morning Post"
    ],
    "regions": [
@@ -733,19 +881,10 @@
      "outlet": "The Jakarta Post",
      "region": "Southeast Asia",
      "title": "China displays swarm and strike drones at air show as rivals assess capabilities",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPcFBmbVhWa0tqZm5BdmtEcXN5YlY3c3dHekM4TUFDOV9PclpmVWpOanRneFJ6QWtkbFpfLTg2TjJXcUVlZDVpQlF1UG5TSXZDVDY1SEhsX05hNHdnSkRqSE1ESzBsTDhKTlNKM0E3QVJPVzg0UFBXT3l3VWdpeU9CamxLcmZ3eVNDMXNaWmFTNTBxUjlPTkpFNVRuZlNobGI2amx5WWI0akVWMTlHTXNjWUJXc0IwSVVmZ0VxOGF5aVBUd083UEM1dEJYY3dobENFQWZOQTJ4LVlEYnYyenRSWlhWRElpY3BpSjA1V1lrZnVZRFNZRG1TdWZpMDg4X01TWEtaYk9n?oc=5",
-     "via": "Google News",
+     "url": "https://www.thejakartapost.com/culture/2026/12/10/china-displays-swarm-and-strike-drones-at-air-show-as-rivals-assess-capabilities?utm_source",
+     "via": "",
      "published": "2026-12-10T08:17+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "China displays swarm and strike drones at air show as rivals assess capabilities",
-     "url": "https://www.straitstimes.com/asia/east-asia/china-displays-swarm-and-strike-drones-at-air-show-as-rivals-assess-capabilities",
-     "via": "",
-     "published": "2026-12-09T06:43+00:00",
-     "summary": "Hybrid fighters that can fly with or without pilots are also on show."
     },
     {
      "outlet": "South China Morning Post",
@@ -757,42 +896,7 @@
      "summary": "China has displayed the export version of its Atlas artificial intelligence-powered drone swarm system at the Zhuhai air show this week after showing its full capabilities for the first time in March. The state-owned defence electronics conglomerate China Electronics Technology Group Corporation (CETC) showcased the truck-launched unmanned aerial vehicle (UAV) swarm system, called the ATLUSS-A180 "
     }
    ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining Weekly",
-    "Reuters"
-   ],
-   "regions": [
-    "Africa",
-    "Europe"
-   ],
-   "latest": "2026-12-10T07:13+00:00",
-   "earliest": "2026-12-09T21:14+00:00",
-   "items": [
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Shell in talks with buyers looking to restart idled Louisiana refinery, sources say",
-     "url": "https://www.miningweekly.com/article/shell-in-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say-2026-12-10",
-     "via": "",
-     "published": "2026-12-10T07:13+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "EXCLUSIVE: Shell in talks with buyers looking to restart idled Louisiana refinery, sources say",
-     "url": "https://www.reuters.com/business/energy/shell-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say-2026-12-09/",
-     "via": "",
-     "published": "2026-12-09T21:14+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 12
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -827,42 +931,7 @@
      "summary": ""
     }
    ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-10T05:29+00:00",
-   "earliest": "2026-12-10T02:33+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Japan's military buildup reaches an island paradise where war ghosts linger",
-     "url": "https://www.reuters.com/world/china/japans-rearmament-reaches-an-island-paradise-where-war-ghosts-linger-2026-12-10/",
-     "via": "",
-     "published": "2026-12-10T05:29+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Japan's rearmament reaches an island paradise where war ghosts linger",
-     "url": "https://www.straitstimes.com/asia/japans-rearmament-reaches-an-island-paradise-where-war-ghosts-linger",
-     "via": "",
-     "published": "2026-12-10T02:33+00:00",
-     "summary": "CHICHIJIMA, Japan, Dec 10 - The last war to visit this remote Pacific paradise is still part of the scenery. Islanders cycle into town through a tunnel that once sheltered soldiers from US air raids. Rusting guns and abandoned bunkers dot the hills above."
-    }
-   ],
-   "id": 14
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -897,7 +966,7 @@
      "summary": "The man handpicked by Donald Trump to steer the Federal Reserve showed on Wednesday he can tune the president out."
     }
    ],
-   "id": 15
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -932,42 +1001,7 @@
      "summary": "COSCO Shipping has named its first 24,168-TEU methanol dual-fuel containership, marking a significant step in the deployment of alternative fuels aboard the world’s largest class of container vessels. The COSCO SHIPPING..."
     }
    ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "VnExpress International"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-10T01:21+00:00",
-   "earliest": "2026-12-10T00:50+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Huang to lead Nvidia for nominal $1 salary, loses $189 million in unvested equity",
-     "url": "https://www.reuters.com/technology/nvidia-ceo-huangs-salary-cut-1-year-2026-12-09/",
-     "via": "",
-     "published": "2026-12-10T01:21+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "VnExpress International",
-     "region": "Southeast Asia",
-     "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189M in stock",
-     "url": "https://e.vnexpress.net/news/business/companies/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189m-in-stock-5154437.html",
-     "via": "",
-     "published": "2026-12-10T00:50+00:00",
-     "summary": "Embattled Nvidia chief Jensen Huang forfeited US$189 million in unvested stock awards when he resigned last month, then agreed to take an annual base salary of $1 when he returned less than two weeks later, the company said Wednesday."
-    }
-   ],
-   "id": 17
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1002,7 +1036,77 @@
      "summary": "Federal Reserve officials voted unanimously to raise interest rates by a quarter percentage point and signaled more hikes are likely next year to combat persistent inflation, ignoring calls from President Donald Trump to lower borrowing costs."
     }
    ],
-   "id": 18
+   "id": 19
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Livemint / Economic Times",
+    "Bloomberg"
+   ],
+   "regions": [
+    "North America",
+    "South Asia"
+   ],
+   "latest": "2026-12-10T00:55+00:00",
+   "earliest": "2026-12-09T23:33+00:00",
+   "items": [
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Global Market Today: Asian stocks rise as Fed seen less hawkish, Nvidia gains",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-fed-seen-less-hawkish-nvidia-gains/articleshow/136608046.cms",
+     "via": "",
+     "published": "2026-12-10T00:55+00:00",
+     "summary": "Investors welcomed the positive tone of Federal Reserve Chair Kevin Warsh after the recent interest-rate hike. This led to a surge in tech stocks, notably Nvidia Corp., which gained ground after releasing its latest earnings. Broadcom Inc.'s optimistic revenue outlook added to the favorable tech atmosphere. While the Fed's decision included hints at future rate increases, worries linger about Nvid"
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
+     "via": "",
+     "published": "2026-12-09T23:33+00:00",
+     "summary": "Gold fell, reversing gains as investors weighed the Federal Reserve’s signal of further interest-rate hikes next year against Chair Kevin Warsh’s less-hawkish-than-expected comments."
+    }
+   ],
+   "id": 20
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Nikkei Asia",
+    "Axios"
+   ],
+   "regions": [
+    "East Asia",
+    "North America"
+   ],
+   "latest": "2026-12-09T23:30+00:00",
+   "earliest": "2026-12-09T10:15+00:00",
+   "items": [
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Nvidia cuts Jensen Huang's salary to $1 after reinstatement",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-cuts-jensen-huang-s-salary-to-1-after-reinstatement",
+     "via": "",
+     "published": "2026-12-09T23:30+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+     "url": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock",
+     "via": "",
+     "published": "2026-12-09T10:15+00:00",
+     "summary": "Sixteen days after President Trump brokered Jensen Huang's return to Nvidia , a steady drumbeat of revelations has only deepened the crisis engulfing America's most vital AI chip company. Why it matters: The White House, Wall Street and Silicon Valley treated Huang's Nov. 23 reinstatement as the end of an existential threat to the AI industry. But as Axios reported at the time, the evidence pointe"
+    }
+   ],
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1037,77 +1141,7 @@
      "summary": "Accelerated mine development in Peru and a key Chilean water project underpin plans to nearly double annual metal output."
     }
    ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Hellenic Shipping News",
-    "The Korea Herald"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe"
-   ],
-   "latest": "2026-12-09T22:00+00:00",
-   "earliest": "2026-12-09T14:32+00:00",
-   "items": [
-    {
-     "outlet": "Hellenic Shipping News",
-     "region": "Europe",
-     "title": "Hanwha Ocean wins largest single merchant ship contract in its history",
-     "url": "https://www.hellenicshippingnews.com/hanwha-ocean-wins-largest-single-merchant-ship-contract-in-its-history/",
-     "via": "",
-     "published": "2026-12-09T22:00+00:00",
-     "summary": "Hanwha Ocean won an order for 10 liquefied natural gas (LNG) carriers from a shipowner in the Americas for 3.22 trillion won ($2.4 billion), the largest single merchant ship contract in its history, as Korean shipbuilders bank on growing U.S. LNG exports to carry them through falling global orders and an increasingly competitive China. The ..."
-    },
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "Hanwha Ocean secures W3.22tr order for 10 LNG carriers",
-     "url": "https://www.koreaherald.com/article/10964074",
-     "via": "",
-     "published": "2026-12-09T14:32+00:00",
-     "summary": "Hanwha Ocean said Wednesday it had won its largest commercial shipbuilding order to date, a 3.22 trillion won ($2.4 billion) contract to build 10 liquefied natural gas carriers for a shipowner in the Americas. The Korean shipbuilder will build the vessels at its Geoje shipyard and expects to deliver all 10 in the first half of 2031. The deal brings Hanwha Ocean’s orders for the year to about $11 b"
-    }
-   ],
-   "id": 20
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Ecofin Agency"
-   ],
-   "regions": [
-    "Africa",
-    "Europe"
-   ],
-   "latest": "2026-12-09T20:23+00:00",
-   "earliest": "2026-12-09T08:59+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Venezuela warns Guyana against resuming exploration in offshore oil block",
-     "url": "https://www.reuters.com/business/energy/venezuela-warns-guyana-against-resuming-exploration-offshore-oil-block-2026-12-09/",
-     "via": "",
-     "published": "2026-12-09T20:23+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Ecofin Agency",
-     "region": "Africa",
-     "title": "Algeria's Sonatrach Considers Expanding Oil Exploration in Niger Beyond Kafra Block",
-     "url": "https://www.ecofinagency.com/news-industry/0912-61647-algerias-sonatrach-considers-expanding-oil-exploration-in-niger-beyond-kafra-block",
-     "via": "",
-     "published": "2026-12-09T08:59+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 21
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1142,7 +1176,7 @@
      "summary": "Gadi Eisenkot's chances of forming a minority government received a boost on Wednesday when he reached a deal with United Torah Judaism. But reported compromises on military service exemptions could upset supporters."
     }
    ],
-   "id": 22
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1174,41 +1208,6 @@
      "url": "https://www.caixinglobal.com/2026-12-09/airline-system-outage-disrupts-flights-in-hong-kong-japan-102513677.html",
      "via": "",
      "published": "2026-12-09T10:13+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 23
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "VnExpress International",
-    "Business Standard"
-   ],
-   "regions": [
-    "South Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-09T09:58+00:00",
-   "earliest": "2026-12-09T06:54+00:00",
-   "items": [
-    {
-     "outlet": "VnExpress International",
-     "region": "Southeast Asia",
-     "title": "World Bank, ADB lift Vietnam's 2026 GDP growth forecasts to 9% or higher",
-     "url": "https://e.vnexpress.net/news/business/economy/world-bank-adb-lift-vietnam-s-2026-gdp-growth-forecasts-to-9-or-higher-5154295.html",
-     "via": "",
-     "published": "2026-12-09T09:58+00:00",
-     "summary": "The World Bank and Asian Development Bank (ADB) on Wednesday raised their forecasts for Vietnam's economic growth in 2026 to 9.2% and 9%, respectively."
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "ADB lifts India's FY27 growth forecast to 7.1% on stronger demand, exports",
-     "url": "https://www.business-standard.com/economy/news/adb-india-gdp-growth-forecast-fy27-inflation-outlook-december-2026-126120900386_1.html",
-     "via": "",
-     "published": "2026-12-09T06:54+00:00",
      "summary": ""
     }
    ],
@@ -1253,41 +1252,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Al Arabiya",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia",
-    "Middle East"
-   ],
-   "latest": "2026-12-09T06:25+00:00",
-   "earliest": "2026-12-09T04:42+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Houthi attack on tower in Riyadh injures 13, Saudi Civil Defense says",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/09/houthi-attack-on-tower-in-riyadh-injures-13-saudi-civil-defense-says",
-     "via": "",
-     "published": "2026-12-09T06:25+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Saudi Kingdom Tower damaged, 13 injured in Houthi attack",
-     "url": "https://asia.nikkei.com/politics/middle-east-crisis/saudi-kingdom-tower-damaged-13-injured-in-houthi-attack",
-     "via": "",
-     "published": "2026-12-09T04:42+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 26
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Mining Weekly",
     "MINING.COM"
    ],
@@ -1317,112 +1281,42 @@
      "summary": "Decision comes after Northern Star’s board unanimously rejected a sweetened cash-and-share proposal."
     }
    ],
-   "id": 27
+   "id": 26
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "BNamericas",
-    "MINING.COM"
-   ],
-   "regions": [
-    "Latin America",
-    "North America"
-   ],
-   "latest": "2026-12-08T16:03+00:00",
-   "earliest": "2026-12-07T10:04+00:00",
-   "items": [
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Minsur secures option for 75% of Peru copper project, then 100%",
-     "url": "https://www.bnamericas.com/en/news/minsur-secures-option-for-75-of-peru-copper-project-then-100",
-     "via": "",
-     "published": "2026-12-08T16:03+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Latin Metals lands $42.6 million Peru copper deal with Minsur",
-     "url": "https://www.mining.com/latin-metals-lands-42-6-million-peru-copper-deal-with-minsur/",
-     "via": "",
-     "published": "2026-12-07T10:04+00:00",
-     "summary": "Misur could take full ownership of Lacsha, leaving the Canadian explorer with a permanent production royalty."
-    }
-   ],
-   "id": 28
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Associated Press"
+    "Associated Press",
+    "Times of Israel"
    ],
    "regions": [
     "Middle East",
     "North America"
    ],
-   "latest": "2026-12-08T12:01+00:00",
-   "earliest": "2026-12-08T04:06+00:00",
+   "latest": "2026-12-08T20:29+00:00",
+   "earliest": "2026-12-08T12:01+00:00",
    "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Far-right AfD candidate wins landmark vote to lead German state for the first time since World War II",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcW50R0ttOEgwdGdfSUh1MFFmVXo4dGJLVmE3Ulo4TG1DU3ZwSmJ4VVRnTkF3cXZuTzlOWmtEdjBDci1fdVpwX2oyV0ZJQWROelVfemp4ekhMODc3SDlhRXJ1N2prNmFmNC1ISGd4dkZVZ2hIZlBxcW9tNjJxY2F4eGk3RkJCX1hsRUdNOGh4OGNTZmFXYWQxdW1oZDI3M1piQmpUT2V4UEI0VzZfb2c?oc=5",
-     "via": "Google News",
-     "published": "2026-12-08T12:01+00:00",
-     "summary": ""
-    },
     {
      "outlet": "Associated Press",
      "region": "North America",
      "title": "Far-right party takes power in a German state for the first time since World War II",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-     "via": "Google News",
-     "published": "2026-12-08T04:06+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 29
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Seatrade Maritime",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-08T09:05+00:00",
-   "earliest": "2026-12-08T07:52+00:00",
-   "items": [
-    {
-     "outlet": "Seatrade Maritime",
-     "region": "Europe",
-     "title": "Qatar calls attack on LNG carrier Umm Slal a ‘dangerous escalation’",
-     "url": "https://www.seatrade-maritime.com/security/qatar-calls-attack-on-lng-carrier-umm-slal-a-dangerous-escalation-",
+     "url": "https://apnews.com/article/germany-far-right-alternative-for-germany-afd-85c284538c12f85fe6049dab4bfa8ac2",
      "via": "",
-     "published": "2026-12-08T09:05+00:00",
-     "summary": "Both Qatar and the Gulf Cooperation Council (GCC) have strongly condemned the strike on the LNG tanker in the Strait of Hormuz"
+     "published": "2026-12-08T20:29+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Al Arabiya",
+     "outlet": "Times of Israel",
      "region": "Middle East",
-     "title": "Qatar condemns Iranian attack on LNG tanker, warns of ‘dangerous escalation’",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/08/qatar-condemns-iranian-attack-on-lng-tanker-warns-of-dangerous-escalation-",
+     "title": "Far-right AfD candidate wins landmark vote to lead German state for the first time since World War II",
+     "url": "https://www.timesofisrael.com/liveblog_entry/far-right-afd-candidate-wins-landmark-vote-to-lead-german-state/",
      "via": "",
-     "published": "2026-12-08T07:52+00:00",
+     "published": "2026-12-08T12:01+00:00",
      "summary": ""
     }
    ],
-   "id": 30
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1457,7 +1351,7 @@
      "summary": ""
     }
    ],
-   "id": 31
+   "id": 28
   },
   {
    "independent_outlets": 2,
@@ -1492,7 +1386,41 @@
      "summary": ""
     }
    ],
-   "id": 32
+   "id": 29
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Hellenic Shipping News",
+    "Seatrade Maritime"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "latest": "2026-12-10T11:00+00:00",
+   "earliest": "2026-12-09T07:51+00:00",
+   "items": [
+    {
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "SSA Marine MIT Reaches 3 Million TEU Milestone in 2026",
+     "url": "https://www.hellenicshippingnews.com/ssa-marine-mit-reaches-3-million-teu-milestone-in-2026/",
+     "via": "",
+     "published": "2026-12-10T11:00+00:00",
+     "summary": "SSA Marine, one of the world’s leading independent marine terminal operators and the largest U.S.-based marine terminal operator, announced today that its SSA Marine MIT terminal in Colon, Panama, has handled 3 million twenty-foot equivalent units (TEUs) in 2026 as of December 3, the first time the terminal has achieved the distinction. SSA Marine opened ..."
+    },
+    {
+     "outlet": "Seatrade Maritime",
+     "region": "Europe",
+     "title": "Panama’s SSA Marine MIT marks 3m teu milestone",
+     "url": "https://www.seatrade-maritime.com/ports-logistics/panama-s-ssa-marine-mit-marks-3m-teu-milestone",
+     "via": "",
+     "published": "2026-12-09T07:51+00:00",
+     "summary": "It is the first time the terminal on the Panama Canal’s Atlantic side surpasses 3 million teu in a year"
+    }
+   ],
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1526,7 +1454,7 @@
      "summary": "Documents released under freedom of information laws show Canberra’s unease over China’s intent."
     }
    ],
-   "id": 33
+   "id": 31
   },
   {
    "independent_outlets": 2,
@@ -1560,41 +1488,75 @@
      "summary": ""
     }
    ],
-   "id": 34
+   "id": 32
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Seatrade Maritime",
-    "Hellenic Shipping News"
+    "The Indian Express",
+    "Livemint / Economic Times"
    ],
    "regions": [
-    "Europe"
+    "South Asia"
    ],
-   "latest": "2026-12-10T01:12+00:00",
-   "earliest": "2026-12-09T22:00+00:00",
+   "latest": "2026-12-09T23:50+00:00",
+   "earliest": "2026-12-09T17:39+00:00",
    "items": [
     {
-     "outlet": "Seatrade Maritime",
-     "region": "Europe",
-     "title": "ILO, IMO, UNCHR in joint call to protect seafarers against conflict",
-     "url": "https://www.seatrade-maritime.com/crewing/ilo-imo-unchr-in-joint-call-to-protect-seafarers-against-conflict",
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "India seeks $100-billion long-term investment commitment from Canada in trade talks",
+     "url": "https://indianexpress.com/article/business/india-canada-trade-deal-100-billion-investment-narendra-modi-visit-carney-meeting-10999088/",
      "via": "",
-     "published": "2026-12-10T01:12+00:00",
-     "summary": "Heads of three UN agencies urge the protection of ship’s crew and their rights as shipping increasingly comes under attack"
+     "published": "2026-12-09T23:50+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Hellenic Shipping News",
-     "region": "Europe",
-     "title": "Joint Statement: Seafarers serve the world. The world must protect them",
-     "url": "https://www.hellenicshippingnews.com/joint-statement-seafarers-serve-the-world-the-world-must-protect-them/",
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "India-Canada trade deal decoded: Why Delhi seeks $100 bn investment commitments in exchange for greater market access",
+     "url": "https://www.livemint.com/news/world/indiacanada-trade-deal-decoded-why-delhi-seeks-100-bn-investment-commitments-in-exchange-for-greater-market-access-11796836469836.html",
      "via": "",
-     "published": "2026-12-09T22:00+00:00",
-     "summary": "Joint Statement by the Director-General of the International Labour Organization (ILO), the Secretary-General of the International Maritime Organization (IMO), and the United Nations High Commissioner for Human Rights. We are deeply concerned by continuing attacks against merchant ships and their crews in several regions of the world, including in the Strait of Hormuz, the Red ..."
+     "published": "2026-12-09T17:39+00:00",
+     "summary": "India is seeking over $100 billion in long-term investment commitments from Canada in exchange for greater agricultural market access under the proposed CEPA. New Delhi is considering duty-free quotas for Canadian pulses, while negotiations aim to boost bilateral trade to $50 billion by 2030."
     }
    ],
-   "id": 35
+   "id": 33
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Korea Herald",
+    "Nikkei Asia"
+   ],
+   "regions": [
+    "East Asia"
+   ],
+   "latest": "2026-12-09T16:08+00:00",
+   "earliest": "2026-12-07T20:56+00:00",
+   "items": [
+    {
+     "outlet": "The Korea Herald",
+     "region": "East Asia",
+     "title": "Seoul shares dip over 1% ahead of Fed decision, Nvidia earnings",
+     "url": "https://www.koreaherald.com/article/10964438",
+     "via": "",
+     "published": "2026-12-09T16:08+00:00",
+     "summary": "Seoul shares ended lower Wednesday as investors remain wary ahead of Nvidia Corp.'s delayed quarterly earnings report and the Federal Reserve's interest-rate decision. The Korean won was trading higher against the US dollar. After opening 1.63 percent lower, the benchmark Korea Composite Stock Price Index fell 67.53 points, or 1.27 percent, to 5,260.88. Overnight, US stocks ended higher. The Dow J"
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Nvidia shares drop nearly 9% on earnings delay, reported Alice Huang probe",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-shares-drop-nearly-9-on-earnings-delay-reported-alice-huang-probe2",
+     "via": "",
+     "published": "2026-12-07T20:56+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 34
   },
   {
    "independent_outlets": 2,
@@ -1613,8 +1575,8 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "Iran FM urges easing trade across Iraq border amid US pressure to close crossings",
-     "url": "https://www.timesofisrael.com/liveblog_entry/iran-fm-urges-easing-trade-across-iraq-border-amid-us-pressure-to-close-crossings/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcjJDOTVudUtyNl9KVWVJdFU2ZnlUdjdtUUdCYi1CTTF1T1o3eDJkOVE1NTh5WEhvYm1ORXRHV2QtUlRwYmpRQXoxdElULVl2OUdINUhqcVdTb1lHcXJ2ajVyN1k1WTdIMHdveEtlRnFOaklQT2ZTeUp4Y0JUaUtzZ3B2Vk1xT0U1M2twRi1lRGxEZzdIYkhmT0N1NGphYngxWHJ0SWRTTmk2YlZWeEZSTHg3TTI0N3REQ2NsQ2FYTmQ0UmM1cHc?oc=5",
+     "via": "Google News",
      "published": "2026-12-09T08:31+00:00",
      "summary": ""
     },
@@ -1622,13 +1584,13 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Iran FM urges Iraq to facilitate trade amid US pressure to close border crossings",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/09/iraq-will-resist-us-pressure-to-tighten-sanctions-blockade-on-iran-araghchi-says",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVTdsbjd0Mk1NamFVVDJ4VW8wMU01bXFEYTJWNEFtYk5FeGtZTWstbXdFaTBWN0JwUUVkMEp6d2ktNHpuOW5udEVSaTVkMzFPSURTSmc5WHZwQjFCYTVSd0VOUUtOVlpXdWxVX21fZ0QyZ1ZfblhwY2YzMnpxdEwzc2JqZ0RQZWVHR1RKQ1pnZXVqdFlONlJjc0FweEZ0Q083TEk3a3h3YVY3UU96QmRzV1FNNFdKamRkMGUyQ09ZVTJFdk1XalRIUHNZdy1WZmhwWnR5bNIB2gFBVV95cUxOVWVhT3FwT3NSTHBGTnl5QkNnS2duOXNIMVduTXRaa2I1ZGpJZTRvVF85Q3NldDhhd3hJSUJxSFppUVJNS0tpTDRzRGxBVVR1Y2hSeGVRdUVqb3JrcEZYRTNnZURBdFB3T2ZKd3pTaUtYT1dNVzhuWXBUanRSUVNjc29BTWxYanBOMnlEa2ZjQmw4TmFjQmZUUUtDYnBDdmd5MndsWXh0ODRFN0ZRTzlYWXJOVlZwUjVtcENHeVRRcFRDT2Z3RUJZeFd3MWxqTjloWXMxSVFObHRHUQ?oc=5",
+     "via": "Google News",
      "published": "2026-12-09T06:48+00:00",
      "summary": ""
     }
    ],
-   "id": 36
+   "id": 35
   },
   {
    "independent_outlets": 2,
@@ -1656,13 +1618,13 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Hezbollah calls for strike, protests across Lebanon on Wednesday",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVWNpWTItQzA3emRoZnNJLURvWTNUWFdMQ2poS3NUVC0xUTM4LWZsSlhiMHZhR0ExV0ZuMnNRVTRWSktiWlVkRlA4OEtMX0FwMVd3Qk9jU2ptUnExcWRMQzI3bE9BQXNxcFJlaXN5MFoxYWtBaXcwWjhxTVZOXzhCWVVSdlRLYXYybzZ2YXVqemxuX3loWWEyZmJUUE1Fc2JxRHhWLXFqYjEtaGx6NlRwcVBjSkVMVWluaUh0VVg5TjNnYzDSAcMBQVVfeXFMTVVjaVkyLUMwN3pkaGZzSS1Eb1kzVFhXTENqaEtzVFQtMVEzOC1mbEpYYjB2YUdBMVdGbjJzUVU0VkpLYlpVZEZQODhLTF9BcDFXd0JPY1NqbVJxMXFkTEMyN2xPQUFzcXBSZWlzeTBaMWFrQWl3MFo4cU1WTl84QllVUnZUS2F2Mm82dmF1anpsbl95aFlhMmZiVFBNRXNicUR4Vi1xamIxLWhsejZUcHFQY0pFTFVpbmlIdFVYOU4zZ2Mw?oc=5",
-     "via": "Google News",
+     "url": "https://english.alarabiya.net/amp/News/middle-east/2026/12/08/hezbollah-calls-for-strike-protests-across-lebanon-on-wednesday",
+     "via": "",
      "published": "2026-12-08T17:12+00:00",
      "summary": ""
     }
    ],
-   "id": 37
+   "id": 36
   },
   {
    "independent_outlets": 2,
@@ -1696,7 +1658,7 @@
      "summary": ""
     }
    ],
-   "id": 38
+   "id": 37
   },
   {
    "independent_outlets": 2,
@@ -1730,41 +1692,7 @@
      "summary": "The pair evaded more than $43k in alcohol duties; the prosecution has appealed against their sentences."
     }
    ],
-   "id": 39
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-08T23:41+00:00",
-   "earliest": "2026-12-07T21:01+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Saudi-led coalition reports damage to Riyadh tower, says 2 Houthi missiles intercepted",
-     "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-reports-damage-to-riyadh-tower-says-2-houthi-missiles-intercepted/",
-     "via": "",
-     "published": "2026-12-08T23:41+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Saudi-led coalition intercepts, destroys Houthi missile fired toward Riyadh region",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMVhKZ1dQdEI3QndEVXI1Z2VORzQ5a3lNT29UMTdYU0locVNzM1FMNkdrOEJlMXBTVURjMVM5X1B1aXZvWDEyZDF2ekVLcFRLRjh0Y2F0d2Q1ZmJIYkR3eGl0cUJKWk5hcTlTd3Q5UldzRjZXMTNadk1hdXdkcWFBRHZac3QwU3cxNzhVV3FZYUZaUDZ5NFhGNDNHTS1Hd3VjZW94RExfLTE3ZlVWRXBtVlB0cDd6Y3VkUzdVLWVKNExyb1Q0Vy1HQzYwRdIB0AFBVV95cUxQTHpiZ2RwRTU5eHh0SUs4eHJvZFg4QWROOE1mbnZIbEc4SUlIV0RUVGx2bzAzc19FLWtjNEdxWjFsQzNHNG8yRzQ3VTh0bElkd2MwbHdseEQyZ2tkLUNyYlVMVVF0Q2JKZVhGRl9USzdDbHpWcTc3aEdrOERUN0k5RjBNbWJsdjhHa0RLeWgtQWxlOWJteUZ1Rzg4VldLYVpXbXpjMlRsZHp0b3ZTNGR0LTdXVDhaY3Bmc0Zid3BTNVpmNEYwLUFhSk9NTF9WaWZG?oc=5",
-     "via": "Google News",
-     "published": "2026-12-07T21:01+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 40
+   "id": 38
   },
   {
    "independent_outlets": 2,
@@ -1783,8 +1711,8 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "US announces raft of new Iran sanctions, vows ‘devastating response’ if Tehran reacts",
-     "url": "https://www.timesofisrael.com/us-announces-raft-of-new-iran-sanctions-vows-devastating-response-if-tehran-reacts/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDkzb0JLclFwenQ1OXZ5bU9XZU1Wd0FJY2pxSHQtLW41YmZCbWR0Y0V1UGVtNnBQN1FyWTFGdEE4amlELXVKVTlUUzl6MmRjRk83dG96Q0p3TWV4TFg5cloyVUFvbEZXd2VvRHVKamM0c0tab3ltejU2UUZYWk56bGdaZ3ZQUHVscVBWb2dSeXEyOTV0STBoM25BenhRcExfV2w4RGFtS2RoWEN1S1E1WnVJd9IBuAFBVV95cUxNWXkybDBDOW1aeU5ESnVKbVJFRVVBb1F2SDdOQWs2dkh2X0JtOFQyNndCc0FHekdVaG0tVVRCTWtudFpKTk92QTg1R0FhdkI0TWYtaDRWT0dlOGd1cDBpZ0FIdHV0cXpPT1BNZjFSOUMzVjYydUpyMVAwWVVIMGEtUTBtVHY2YjcyTXJkNFFRQ0JHTjBkNERPSTR2dlpvTDQ1VlVVVWt5NmJ5c0VMTVVMT3gwN0ZRR0JV?oc=5",
+     "via": "Google News",
      "published": "2026-12-08T18:07+00:00",
      "summary": ""
     },
@@ -1798,7 +1726,7 @@
      "summary": ""
     }
    ],
-   "id": 41
+   "id": 39
   },
   {
    "independent_outlets": 2,
@@ -1832,7 +1760,7 @@
      "summary": ""
     }
    ],
-   "id": 42
+   "id": 40
   }
  ]
 }
