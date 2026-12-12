@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-11T15:07:53+00:00",
+ "fetched_at": "2026-12-12T06:46:28+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 43,
- "items_read": 787,
+ "items_read": 737,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,22 +12,24 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 1,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 56,
+   "items": 57,
    "errors": []
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 37,
+   "items": 34,
    "errors": []
   },
   "Caixin Global": {
    "region": "China",
-   "items": 9,
+   "items": 7,
    "errors": []
   },
   "South China Morning Post": {
@@ -37,77 +39,77 @@
   },
   "Yicai Global": {
    "region": "China",
-   "items": 9,
+   "items": 12,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 54,
+   "items": 52,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 32,
+   "items": 31,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 15,
+   "items": 13,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 28,
+   "items": 35,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 45,
+   "items": 17,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 21,
+   "items": 25,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 4,
+   "items": 0,
    "errors": []
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 7,
+   "items": 9,
    "errors": []
   },
   "Euronews": {
    "region": "Europe",
-   "items": 15,
+   "items": 13,
    "errors": []
   },
   "Hellenic Shipping News": {
    "region": "Europe",
-   "items": 18,
+   "items": 19,
    "errors": []
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 21,
+   "items": 19,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 8,
+   "items": 6,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 23,
+   "items": 21,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 15,
+   "items": 17,
    "errors": []
   },
   "Amwaj.media": {
@@ -117,44 +119,44 @@
   },
   "MEED": {
    "region": "Middle East",
-   "items": 0,
+   "items": 1,
    "errors": []
   },
   "Associated Press": {
    "region": "North America",
-   "items": 23,
+   "items": 20,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 22,
+   "items": 19,
    "errors": []
   },
   "Axios": {
    "region": "North America",
-   "items": 12,
+   "items": 10,
    "errors": []
   },
   "CBC News": {
    "region": "North America",
-   "items": 3,
+   "items": 2,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 31,
+   "items": 29,
    "errors": []
   },
   "gCaptain": {
    "region": "North America",
-   "items": 11,
+   "items": 10,
    "errors": []
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 30,
+   "items": 22,
    "errors": []
   },
   "Australian Financial Review": {
@@ -174,7 +176,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 26,
+   "items": 24,
    "errors": []
   },
   "PortNews": {
@@ -184,54 +186,52 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 20,
+   "items": 21,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 20,
+   "items": 24,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 8,
+   "items": 7,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 4,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 30,
+   "items": 22,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 8,
+   "items": 7,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 11,
+   "items": 9,
    "errors": []
   },
   "MercoPress": {
    "region": "Latin America",
-   "items": 7,
+   "items": 5,
    "errors": []
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 27,
+   "items": 34,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 5,
+   "items": 3,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,35 +242,80 @@
  },
  "clusters": [
   {
-   "independent_outlets": 6,
+   "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
-    "MercoPress",
+    "Reuters",
+    "Times of Israel",
+    "Africanews",
+    "Associated Press"
+   ],
+   "regions": [
+    "Africa",
+    "Europe",
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-11T21:35+00:00",
+   "earliest": "2026-12-09T16:06+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
+     "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/",
+     "via": "",
+     "published": "2026-12-11T21:35+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Yemen’s Houthis threaten Saudi capital’s towers, Jeddah port",
+     "url": "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/",
+     "via": "",
+     "published": "2026-12-11T15:01+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
+     "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
+     "via": "",
+     "published": "2026-12-10T14:30+00:00",
+     "summary": "The Saudi-led coalition launched widespread strikes on Yemen on Thursday, Houthi media reported, a day after the group hit a landmark skyscraper in the heart of Riyadh."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
+     "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751",
+     "via": "",
+     "published": "2026-12-09T16:06+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 1
+  },
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
     "Business Standard",
     "Nikkei Asia",
     "VnExpress International",
-    "Associated Press",
     "Axios"
    ],
    "regions": [
     "East Asia",
-    "Latin America",
     "North America",
     "South Asia",
     "Southeast Asia"
    ],
-   "latest": "2026-12-10T04:21+00:00",
+   "latest": "2026-12-10T01:46+00:00",
    "earliest": "2026-12-09T10:15+00:00",
    "items": [
-    {
-     "outlet": "MercoPress",
-     "region": "Latin America",
-     "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of possible fines over Taiwan sales",
-     "url": "https://en.mercopress.com/2026/12/10/nvidia-cuts-jensen-huang-s-salary-to-1-and-warns-of-possible-fines-over-taiwan-sales?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "via": "",
-     "published": "2026-12-10T04:21+00:00",
-     "summary": "Nvidia has cut chief executive Jensen Huang's annual salary to $1 after reinstating him and warned it could face large fines over possible breaches of US export controls in deliveries to a customer in Taiwan, according to filings with the US Securities and Exchange Commission on Wednesday."
-    },
     {
      "outlet": "Business Standard",
      "region": "South Asia",
@@ -299,15 +344,6 @@
      "summary": "Embattled Nvidia chief Jensen Huang forfeited US$189 million in unvested stock awards when he resigned last month, then agreed to take an annual base salary of $1 when he returned less than two weeks later, the company said Wednesday."
     },
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
-     "url": "https://apnews.com/article/nvidia-sec-filing-deadline-10q-delay-4d11f1f603f376e65ce56a45adeed408",
-     "via": "",
-     "published": "2026-12-10T00:27+00:00",
-     "summary": ""
-    },
-    {
      "outlet": "Axios",
      "region": "North America",
      "title": "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
@@ -317,133 +353,50 @@
      "summary": "Sixteen days after President Trump brokered Jensen Huang's return to Nvidia , a steady drumbeat of revelations has only deepened the crisis engulfing America's most vital AI chip company. Why it matters: The White House, Wall Street and Silicon Valley treated Huang's Nov. 23 reinstatement as the end of an existential threat to the AI industry. But as Axios reported at the time, the evidence pointe"
     }
    ],
-   "id": 1
+   "id": 2
   },
   {
-   "independent_outlets": 4,
-   "same_headline_groups": [
-    [
-     "Reuters",
-     "The Straits Times"
-    ]
-   ],
+   "independent_outlets": 3,
+   "same_headline_groups": [],
    "outlets": [
-    "Reuters",
+    "Associated Press",
     "Al Jazeera",
-    "Deutsche Welle",
-    "The Straits Times",
-    "Associated Press"
+    "Deutsche Welle"
    ],
    "regions": [
     "Europe",
     "Middle East",
-    "North America",
-    "Southeast Asia"
+    "North America"
    ],
-   "latest": "2026-12-11T14:35+00:00",
-   "earliest": "2026-12-09T12:52+00:00",
+   "latest": "2026-12-12T04:56+00:00",
+   "earliest": "2026-12-12T00:14+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
-     "url": "https://www.reuters.com/business/environment/india-deploys-drones-elephants-special-forces-hunt-an-escaped-tiger-2026-12-11/",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say",
+     "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d",
      "via": "",
-     "published": "2026-12-11T14:35+00:00",
+     "published": "2026-12-12T04:56+00:00",
      "summary": ""
     },
     {
      "outlet": "Al Jazeera",
      "region": "Middle East",
-     "title": "Drones and elephants join India’s chaotic hunt for escaped wild tiger",
-     "url": "https://www.aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger?traffic_source=rss",
+     "title": "Milwaukee mosque attack: What we know about the victims, suspect",
+     "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
      "via": "",
-     "published": "2026-12-11T13:52+00:00",
-     "summary": "The 12-year-old male tiger, known as T37, broke out of his enclosure at Arignar Anna Zoological Park in southern India."
+     "published": "2026-12-12T03:41+00:00",
+     "summary": "Kaiden Fitterer, 19, allegedly killed a 21-year-old, who was reportedly a volunteer at the Islamic Dawah Center."
     },
     {
      "outlet": "Deutsche Welle",
      "region": "Europe",
-     "title": "India searches for escaped tiger with drones, elephants and commandos",
-     "url": "https://www.dw.com/en/india-searches-for-escaped-tiger-with-drones-elephants-and-commandos/a-80196544?maca=en-rss-en-all-1573-rdf",
+     "title": "Milwaukee shooting: Gunman kills 1, injures 1 outside mosque",
+     "url": "https://www.dw.com/en/milwaukee-shooting-gunman-kills-1-injures-1-outside-mosque/a-80205992?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-12-11T07:54+00:00",
-     "summary": "A tiger that escaped from an Indian rescue center has continued to evade some 300 people searching for it. Special forces are using sniffer dogs, two elephants, live bait and the urine of female tigers in the search."
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
-     "url": "https://www.straitstimes.com/asia/india-deploys-drones-elephants-and-special-forces-in-the-hunt-for-an-escaped-tiger",
-     "via": "",
-     "published": "2026-12-11T05:44+00:00",
-     "summary": "CHENNAI, Dec 11 - India has deployed drones, elephants and special forces to hunt down a tiger that escaped from a rescue centre near one of its largest cities, also cordoning off parts of the urban centre and surrounding villages as it tries to nab the deadly animal, officials said."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "A tiger on the run has commandos, drones and elephants on its trail in India",
-     "url": "https://apnews.com/article/india-tiger-wildlife-tamil-nadu-40b91b247e632cf1b57a2335dbd8fa03",
-     "via": "",
-     "published": "2026-12-09T12:52+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 2
-  },
-  {
-   "independent_outlets": 4,
-   "same_headline_groups": [],
-   "outlets": [
-    "Business Standard",
-    "The Straits Times",
-    "Associated Press",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia",
-    "North America",
-    "South Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-11T04:05+00:00",
-   "earliest": "2026-12-08T17:50+00:00",
-   "items": [
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Megaspeed denies links to Nvidia chip smuggling exec despite business ties",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYjRicmtmZVFFTW1nbnVrbE54NzVTU0RQSlFLZ1RkOUZwaXJDY0Q0LVJDTjNzNFYxVXhYN0ctSk9rbGJFbUlORWYtaHhfbmhXVXlEUmdkUlN3cW8zTEdFRXFqZ0tmMnFvSzRWRUFIR0dHWkc1YUdHLWIxVnFqM0JQSkJoWElCTms4eWJhNkQyRWloaE1mdU9vVjByaWZkbjJ0UG9ieklUamhES1ZwUTFtMWE5MXE4MVRlMkF2ai0yUzZFQUtHTFlKSzFFWGlTa0hqTENvbXlB0gHbAUFVX3lxTE9sQV9OcFBlXzhZdGM4LXhsSjFSTzR0NFJpZEVETmRNaFVfV1RkQ1dET3BhV1VtTnRmaVYzSnF3U2YyNDc4UnJJM3V6QUVaekxmWmwzQ1RQOVhXM1NZWXlfRmZoUTY5cjNhc0hVS0RaVVFKSG5RcTVfY2JoRHpYVzUzT3VhTU1uS0JxemV4SzZKX3c2Slc1SjFFcFo0RUZjWFlxX0NHUjJsTXFOTWppbnN3dFVGOEp0bU9naDMxcWE2RGtPQ3QxbzdJaVdnTjhvaUx2eDRBX2F3QUVBZw?oc=5",
-     "via": "Google News",
-     "published": "2026-12-11T04:05+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
-     "url": "https://www.straitstimes.com/business/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings",
-     "via": "",
-     "published": "2026-12-11T01:38+00:00",
-     "summary": "Shuwei Shao has been accused of diverting more than US$2.5 billion worth of servers containing Nvidia chips to China."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
-     "url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
-     "via": "",
-     "published": "2026-12-08T21:56+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Chinese CEO tied to Megaspeed diverted Nvidia AI chips to China: US indictment",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-ceo-tied-to-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment",
-     "via": "",
-     "published": "2026-12-08T17:50+00:00",
-     "summary": ""
+     "published": "2026-12-12T00:14+00:00",
+     "summary": "Police are treating the shooting as a \"targeted attack on the Muslim community.\" Ballistic armor emblazoned with a swastika belonging to the suspect was recovered from the scene."
     }
    ],
    "id": 3
@@ -452,44 +405,44 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Euronews",
-    "The Straits Times",
-    "Kyodo News"
+    "BNamericas",
+    "gCaptain",
+    "Seatrade Maritime"
    ],
    "regions": [
-    "East Asia",
     "Europe",
-    "Southeast Asia"
+    "Latin America",
+    "North America"
    ],
-   "latest": "2026-12-11T09:58+00:00",
-   "earliest": "2026-12-09T13:11+00:00",
+   "latest": "2026-12-11T15:54+00:00",
+   "earliest": "2026-12-11T09:29+00:00",
    "items": [
     {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Japan deploys long-range missiles near Russia amid souring relations with Moscow",
-     "url": "https://www.euronews.com/2026/12/11/japan-deploys-long-range-missiles-near-russia-amid-souring-relations-with-moscow",
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Panama Canal prequalifies three port operators, to relaunch gas pipeline tender",
+     "url": "https://www.bnamericas.com/en/news/panama-canal-prequalifies-three-port-operators-to-relaunch-gas-pipeline-tender",
      "via": "",
-     "published": "2026-12-11T09:58+00:00",
-     "summary": "Russia had lodged a protest at the Japanese embassy in Moscow on Monday over the planned installation."
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Japan deploys third set of long-range missiles, this time near Russia",
-     "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
-     "via": "",
-     "published": "2026-12-11T06:19+00:00",
-     "summary": "The move has been long planned but it comes at a time of fraught ties between Japan and Moscow."
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "Russia warns Japan against deploying long-range missiles to Hokkaido",
-     "url": "https://english.kyodonews.net/articles/-/93902",
-     "via": "",
-     "published": "2026-12-09T13:11+00:00",
+     "published": "2026-12-11T15:54+00:00",
      "summary": ""
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "MSC, Maersk and CMA CGM Shortlisted for Panama Canal’s $2.6 Billion Port Expansion",
+     "url": "https://gcaptain.com/msc-maersk-and-cma-cgm-shortlisted-for-panama-canals-2-6-billion-port-expansion/",
+     "via": "",
+     "published": "2026-12-11T15:21+00:00",
+     "summary": "The Panama Canal Authority (ACP) has shortlisted terminal operators backed by three of the world’s largest container shipping companies to develop and operate two new container transshipment terminals at opposite..."
+    },
+    {
+     "outlet": "Seatrade Maritime",
+     "region": "Europe",
+     "title": "MSC, Maersk and CMA CGM in running for Panama Canal terminals",
+     "url": "https://www.seatrade-maritime.com/terminals/msc-maersk-and-cma-cgm-in-running-for-panama-canal-terminals",
+     "via": "",
+     "published": "2026-12-11T09:29+00:00",
+     "summary": "The Panama Canal Authority has pre-qualified the terminal subsidiaries of the world's three largest container lines for concessions on its Atlantic and Pacific coasts."
     }
    ],
    "id": 4
@@ -544,43 +497,43 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Africanews",
-    "Associated Press",
+    "Nikkei Asia",
+    "South China Morning Post",
     "Al Arabiya"
    ],
    "regions": [
-    "Africa",
-    "Middle East",
-    "North America"
+    "China",
+    "East Asia",
+    "Middle East"
    ],
-   "latest": "2026-12-10T14:30+00:00",
-   "earliest": "2026-12-09T06:25+00:00",
+   "latest": "2026-12-10T19:34+00:00",
+   "earliest": "2026-12-10T15:05+00:00",
    "items": [
     {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Houthi media say Saudis hit Yemen after Riyadh tower attack",
-     "url": "http://www.africanews.com/2026/12/10/houthi-media-say-saudis-hit-yemen-after-riyadh-tower-attack/",
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Trump says US will extend China trade truce ahead of Xi meeting",
+     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
      "via": "",
-     "published": "2026-12-10T14:30+00:00",
-     "summary": "The Saudi-led coalition launched widespread strikes on Yemen on Thursday, Houthi media reported, a day after the group hit a landmark skyscraper in the heart of Riyadh."
+     "published": "2026-12-10T19:34+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Yemen’s Iran-backed Houthi rebels strike a second skyscraper in the Saudi capital",
-     "url": "https://apnews.com/article/houthi-yemen-attack-saudi-kingdom-tower-riyadh-f8c44939c2fceeeb516232cd2d2b1751",
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami",
+     "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami",
      "via": "",
-     "published": "2026-12-09T16:06+00:00",
-     "summary": ""
+     "published": "2026-12-10T15:44+00:00",
+     "summary": "US President Donald Trump said on Thursday that Washington will extend its fragile trade truce with China past its January 10 deadline, just days before he is scheduled to meet Chinese leader Xi Jinping on the sidelines of the Group of 20 (G20) summit in Miami. “We’ll extend it, yeah, we’ll do better,” Trump said when asked by reporters about the extension of the Busan trade agreement. “They’re go"
     },
     {
      "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "Houthi attack on tower in Riyadh injures 13, Saudi Civil Defense says",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/09/houthi-attack-on-tower-in-riyadh-injures-13-saudi-civil-defense-says",
+     "title": "Trump says US will extend trade truce with China",
+     "url": "https://english.alarabiya.net/News/world/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
      "via": "",
-     "published": "2026-12-09T06:25+00:00",
+     "published": "2026-12-10T15:05+00:00",
      "summary": ""
     }
    ],
@@ -636,91 +589,46 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
+    "Livemint / Economic Times",
     "Business Standard",
-    "Livemint / Economic Times"
+    "The Straits Times"
    ],
    "regions": [
-    "Europe",
-    "South Asia"
+    "South Asia",
+    "Southeast Asia"
    ],
-   "latest": "2026-12-11T10:51+00:00",
-   "earliest": "2026-12-10T18:36+00:00",
+   "latest": "2026-12-11T18:17+00:00",
+   "earliest": "2026-12-11T01:38+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5",
-     "via": "Google News",
-     "published": "2026-12-11T10:51+00:00",
-     "summary": ""
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Who is Shuwei ‘Sam’ Shao? Fugitive Chinese CEO charged with smuggling Nvidia chips as Megaspeed disavows ties",
+     "url": "https://www.livemint.com/news/us-news/who-is-shuwei-sam-shao-fugitive-chinese-ceo-charged-with-smuggling-nvidia-chips-as-megaspeed-disavows-ties-11797010848878.html",
+     "via": "",
+     "published": "2026-12-11T18:17+00:00",
+     "summary": "A day after Shao’s indictment, Megaspeed stated that any activity Shao conducted “under the name of Megaspeed” was “unrelated to the company,”"
     },
     {
      "outlet": "Business Standard",
      "region": "South Asia",
-     "title": "World's top-selling whisky is Indian, but now it's caught in UK tariff row",
-     "url": "https://www.business-standard.com/companies/news/world-s-top-selling-whisky-is-indian-but-now-it-s-caught-in-uk-tariff-row-126121100716_1.html",
+     "title": "Megaspeed denies links to Nvidia chip smuggling exec despite business ties",
+     "url": "https://www.business-standard.com/world-news/megaspeed-denies-links-to-nvidia-chip-smuggling-exec-despite-business-ties-126121100177_1.html",
      "via": "",
-     "published": "2026-12-11T10:16+00:00",
+     "published": "2026-12-11T04:05+00:00",
      "summary": ""
     },
     {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "India-UK trade ties: What is driving Indian firms’ £550 million investment push in Britain amid Scotch whisky dispute?",
-     "url": "https://www.livemint.com/news/world/indiauk-trade-ties-what-is-driving-indian-firms-550-million-investment-push-in-britain-amid-scotch-whisky-dispute-11796926913758.html",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+     "url": "https://www.straitstimes.com/business/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings",
      "via": "",
-     "published": "2026-12-10T18:36+00:00",
-     "summary": "Indian companies have pledged £550 million in fresh investments in the UK, expected to create 2,600 jobs, amid efforts to deepen bilateral trade ties under the India-UK trade agreement. This comes as differences over Scotch whisky import duties highlight challenges in implementing the trade pact."
+     "published": "2026-12-11T01:38+00:00",
+     "summary": "Shuwei Shao has been accused of diverting more than US$2.5 billion worth of servers containing Nvidia chips to China."
     }
    ],
    "id": 8
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Seatrade Maritime",
-    "Reuters",
-    "gCaptain"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-11T09:07+00:00",
-   "earliest": "2026-12-10T20:38+00:00",
-   "items": [
-    {
-     "outlet": "Seatrade Maritime",
-     "region": "Europe",
-     "title": "Carnival agrees to $10.1m settlement over wastewater discharges",
-     "url": "https://www.seatrade-maritime.com/regulations/carnival-agrees-to-10-1m-settlement-over-wastewater-discharges",
-     "via": "",
-     "published": "2026-12-11T09:07+00:00",
-     "summary": "DOJ agreement covers 88 cruise ships across US coastal waters and pauses open-loop scrubber discharges"
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Carnival to pay $10.1 million penalty over cruise ship pollution violations, DoJ says",
-     "url": "https://www.reuters.com/business/environment/carnival-pay-101-million-us-pollution-settlement-doj-says-2026-12-10/",
-     "via": "",
-     "published": "2026-12-10T21:54+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
-     "url": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
-     "via": "",
-     "published": "2026-12-10T20:38+00:00",
-     "summary": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S...."
-    }
-   ],
-   "id": 9
   },
   {
    "independent_outlets": 3,
@@ -765,42 +673,303 @@
      "summary": ""
     }
    ],
+   "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [
+    [
+     "The Straits Times",
+     "Reuters"
+    ]
+   ],
+   "outlets": [
+    "The Straits Times",
+    "Reuters",
+    "Associated Press"
+   ],
+   "regions": [
+    "Europe",
+    "North America",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-11T05:44+00:00",
+   "earliest": "2026-12-09T12:52+00:00",
+   "items": [
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+     "url": "https://www.straitstimes.com/asia/india-deploys-drones-elephants-and-special-forces-in-the-hunt-for-an-escaped-tiger",
+     "via": "",
+     "published": "2026-12-11T05:44+00:00",
+     "summary": "CHENNAI, Dec 11 - India has deployed drones, elephants and special forces to hunt down a tiger that escaped from a rescue centre near one of its largest cities, also cordoning off parts of the urban centre and surrounding villages as it tries to nab the deadly animal, officials said."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+     "url": "https://www.reuters.com/business/environment/india-deploys-drones-elephants-special-forces-hunt-an-escaped-tiger-2026-12-11/",
+     "via": "",
+     "published": "2026-12-11T05:34+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "A tiger on the run has commandos, drones and elephants on its trail in India",
+     "url": "https://apnews.com/article/india-tiger-wildlife-tamil-nadu-40b91b247e632cf1b57a2335dbd8fa03",
+     "via": "",
+     "published": "2026-12-09T12:52+00:00",
+     "summary": ""
+    }
+   ],
    "id": 10
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Seatrade Maritime",
-    "Al Jazeera"
+    "DigiTimes",
+    "The Straits Times"
    ],
    "regions": [
-    "Europe",
-    "Middle East"
+    "East Asia",
+    "Southeast Asia"
    ],
-   "latest": "2026-12-11T12:14+00:00",
-   "earliest": "2026-12-11T11:05+00:00",
+   "latest": "2026-12-12T06:19+00:00",
+   "earliest": "2026-12-11T09:57+00:00",
    "items": [
     {
-     "outlet": "Seatrade Maritime",
-     "region": "Europe",
-     "title": "Iran closes Hormuz to vessels calling Israeli ports",
-     "url": "https://www.seatrade-maritime.com/security/iran-closes-hormuz-to-vessels-calling-israeli-ports",
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "OpenAI enters China for hardware, not ChatGPT",
+     "url": "https://www.digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html",
      "via": "",
-     "published": "2026-12-11T12:14+00:00",
-     "summary": "PGSA announces two-year Strait of Hormuz ban for ships calling “occupied Palestine” ports."
+     "published": "2026-12-12T06:19+00:00",
+     "summary": "OpenAI has set up its first company in China, and it is not there to sell ChatGPT. Aolian (Shanghai) Supply Chain Management Co. is registered for supply chain management, procurement, and electronics hardware sales. The move gives OpenAI a legal base in China, where many of the suppliers building its first AI devices are located."
     },
     {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Iran’s 24-month Hormuz ban on ships visiting Israeli ports: What we know",
-     "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "OpenAI sets up first mainland China subsidiary as it expands into consumer hardware",
+     "url": "https://www.straitstimes.com/business/companies-markets/openai-sets-up-first-mainland-china-subsidiary-as-it-expands-into-consumer-hardware",
      "via": "",
-     "published": "2026-12-11T11:05+00:00",
-     "summary": "Iran already bans Israel-linked ships from the Strait of Hormuz, so how does this new ban change things?"
+     "published": "2026-12-11T09:57+00:00",
+     "summary": "This Shanghai unit will support supply chain operations as the ChatGPT maker moves into AI hardware."
     }
    ],
    "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Livemint / Economic Times",
+    "CBC News"
+   ],
+   "regions": [
+    "North America",
+    "South Asia"
+   ],
+   "latest": "2026-12-12T05:01+00:00",
+   "earliest": "2026-12-10T00:03+00:00",
+   "items": [
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "PM Modi says India-Canada expect $70 billion in trade by 2030 as two sides work to finalise CEPA amid strained relations",
+     "url": "https://www.livemint.com/news/india/pm-modi-says-india-canada-expect-70-billion-in-trade-by-2030-as-two-sides-work-to-finalise-cepa-amid-strained-relations-11797051044932.html",
+     "via": "",
+     "published": "2026-12-12T05:01+00:00",
+     "summary": "Prime Minister Narendra Modi's Canada visit comes as New Delhi and Ottawa work towards finalising a landmark trade pact and have set a target of $70 billion in bilateral trade by 2030, signalling efforts to rebuild strained ties and deepen economic cooperation."
+    },
+    {
+     "outlet": "CBC News",
+     "region": "North America",
+     "title": "How Canada-India relations went from frozen to a $70B trade deal",
+     "url": "https://www.cbc.ca/player/play/video/9.7455004",
+     "via": "",
+     "published": "2026-12-10T00:03+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Korea Herald",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "East Asia",
+    "Middle East"
+   ],
+   "latest": "2026-12-11T22:04+00:00",
+   "earliest": "2026-12-11T10:01+00:00",
+   "items": [
+    {
+     "outlet": "The Korea Herald",
+     "region": "East Asia",
+     "title": "Iran declares fresh public holiday to save energy",
+     "url": "https://www.koreaherald.com/article/10967290",
+     "via": "",
+     "published": "2026-12-11T22:04+00:00",
+     "summary": "Iran said that Saturday, the first day of the working week, will be a public holiday, extending a shutdown aimed at curbing a flu outbreak and saving fuel as war exacerbates shortages. Iran had already declared a nationwide public holiday on Wednesday in an effort to save resources, closing government offices and public institutions for the day. \"Today we approved the decision to declare Saturday "
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Iran declares public holiday on Saturday to save energy",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/11/iran-declares-public-holiday-on-saturday-to-save-energy",
+     "via": "",
+     "published": "2026-12-11T10:01+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 13
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "South China Morning Post"
+   ],
+   "regions": [
+    "China",
+    "Oceania"
+   ],
+   "latest": "2026-12-11T22:03+00:00",
+   "earliest": "2026-12-11T11:21+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "London’s gold standards gain foothold in Hong Kong’s new trading hub",
+     "url": "https://mining.com.au/londons-gold-standards-gain-foothold-in-hong-kongs-new-trading-hub/",
+     "via": "",
+     "published": "2026-12-11T22:03+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Hong Kong taps London bullion standards as gold hub ambitions gather pace",
+     "url": "https://www.scmp.com/business/commodities/article/3377768/hong-kong-taps-london-bullion-standards-gold-hub-ambitions-gather-pace",
+     "via": "",
+     "published": "2026-12-11T11:21+00:00",
+     "summary": "Hong Kong’s new gold clearing system will use London’s benchmark list of accredited refiners in managing its own register, embedding international standards into its infrastructure as the city pushes to become a global bullion hub. Hong Kong Precious Metals Central Clearing Company Limited (HKPMCC) has signed a licensing agreement with the London Bullion Market Association (LBMA) to use its Good D"
+    }
+   ],
+   "id": 14
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Korea Herald",
+    "The Straits Times"
+   ],
+   "regions": [
+    "East Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-11T21:56+00:00",
+   "earliest": "2026-12-11T12:58+00:00",
+   "items": [
+    {
+     "outlet": "The Korea Herald",
+     "region": "East Asia",
+     "title": "Japan sets $410 billion defense plan as US presses allies for more",
+     "url": "https://www.koreaherald.com/article/10967289",
+     "via": "",
+     "published": "2026-12-11T21:56+00:00",
+     "summary": "​Japan on Friday said it will spend 66.3 trillion yen ($410 billion) on its military over the next five years, up 54% ‌from the previous plan but short of the 3.5 percent of GDP that Washington has asked its allies to spend on defence. The figure follows weeks of wrangling between defence officials seeking ‌more funds to counter China's growing military might and the finance ministry trying to rei"
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Japan sets $410 billion defence plan as US presses allies for more",
+     "url": "https://www.straitstimes.com/asia/japan-sets-410-billion-defence-plan-as-us-presses-allies-for-more",
+     "via": "",
+     "published": "2026-12-11T12:58+00:00",
+     "summary": "TOKYO, Dec 11 - Japan on Friday said it will spend 66.3 trillion yen ($410 billion) on its military over the next five years, up 54% from the previous plan but short of the 3.5% of GDP that Washington has asked its allies to spend on defence."
+    }
+   ],
+   "id": 15
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Bloomberg",
+    "The Straits Times"
+   ],
+   "regions": [
+    "North America",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-11T21:06+00:00",
+   "earliest": "2026-12-11T11:06+00:00",
+   "items": [
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "India's Modi Arrives in Toronto to Seek Canada Trade Deal",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+     "via": "",
+     "published": "2026-12-11T21:06+00:00",
+     "summary": "Indian PM Narendra Modi arrived in Toronto Friday where he and Canadian PM Mark Carney are expected to announce nearly a dozen agreements, including a provisional trade deal and defense and security pacts. (Source: Bloomberg)"
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Modi to seek trade deal in Canada as protesters gather ahead of Toronto rally",
+     "url": "https://www.straitstimes.com/asia/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests",
+     "via": "",
+     "published": "2026-12-11T11:06+00:00",
+     "summary": "TORONTO, Dec 11 - Indian Prime Minister Narendra Modi arrives in Toronto on Friday for his first official visit to Canada in more than a decade, as he and counterpart Mark Carney hope to finalize a trade deal and rebuild their countries’ relationship."
+    }
+   ],
+   "id": 16
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "MINING.COM",
+    "Mining Weekly"
+   ],
+   "regions": [
+    "Africa",
+    "North America"
+   ],
+   "latest": "2026-12-11T11:59+00:00",
+   "earliest": "2026-12-11T08:52+00:00",
+   "items": [
+    {
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Glencore sells New Caledonia nickel stake for just $1",
+     "url": "https://www.mining.com/glencore-sells-new-caledonia-nickel-stake-for-just-1/",
+     "via": "",
+     "published": "2026-12-11T11:59+00:00",
+     "summary": "The Swiss mining giant also wiped out $16 billion in debt as local partner SMSP seeks to revive the idled Koniambo operation."
+    },
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Glencore cedes stake in idled New Caledonia nickel plant to partner SMSP",
+     "url": "https://www.miningweekly.com/article/glencore-cedes-stake-in-idled-new-caledonia-nickel-plant-to-partner-smsp-2026-12-11",
+     "via": "",
+     "published": "2026-12-11T08:52+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -835,112 +1004,147 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 18
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Korea Herald",
-    "The Straits Times"
+    "MINING.COM",
+    "BNamericas"
+   ],
+   "regions": [
+    "Latin America",
+    "North America"
+   ],
+   "latest": "2026-12-11T10:58+00:00",
+   "earliest": "2026-12-10T15:42+00:00",
+   "items": [
+    {
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Argentina’s mining fee hike puts pressure on juniors",
+     "url": "https://www.mining.com/argentinas-mining-fee-hike-puts-pressure-on-juniors/",
+     "via": "",
+     "published": "2026-12-11T10:58+00:00",
+     "summary": "Higher landholding costs could squeeze explorers across the country’s emerging copper and lithium districts in the Andes."
+    },
+    {
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Argentina raises mining fee 33.1% for 2027; juniors to feel the brunt",
+     "url": "https://www.bnamericas.com/en/features/argentina-raises-mining-fee-331-for-2027-juniors-to-feel-the-brunt",
+     "via": "",
+     "published": "2026-12-10T15:42+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 19
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Business Standard"
+   ],
+   "regions": [
+    "Europe",
+    "South Asia"
+   ],
+   "latest": "2026-12-11T10:51+00:00",
+   "earliest": "2026-12-11T10:16+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute",
+     "url": "https://www.reuters.com/world/india/6-indian-whisky-outsells-every-scotch-its-now-caught-india-uk-tariff-dispute-2026-12-11/",
+     "via": "",
+     "published": "2026-12-11T10:51+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "World's top-selling whisky is Indian, but now it's caught in UK tariff row",
+     "url": "https://www.business-standard.com/companies/news/world-s-top-selling-whisky-is-indian-but-now-it-s-caught-in-uk-tariff-row-126121100716_1.html",
+     "via": "",
+     "published": "2026-12-11T10:16+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 20
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Seatrade Maritime",
+    "gCaptain"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-11T09:07+00:00",
+   "earliest": "2026-12-10T20:38+00:00",
+   "items": [
+    {
+     "outlet": "Seatrade Maritime",
+     "region": "Europe",
+     "title": "Carnival agrees to $10.1m settlement over wastewater discharges",
+     "url": "https://www.seatrade-maritime.com/regulations/carnival-agrees-to-10-1m-settlement-over-wastewater-discharges",
+     "via": "",
+     "published": "2026-12-11T09:07+00:00",
+     "summary": "DOJ agreement covers 88 cruise ships across US coastal waters and pauses open-loop scrubber discharges"
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Carnival Agrees to $10.1 Million Settlement Over Illegal Cruise Ship Discharges",
+     "url": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
+     "via": "",
+     "published": "2026-12-10T20:38+00:00",
+     "summary": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S...."
+    }
+   ],
+   "id": 21
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Straits Times",
+    "Kyodo News"
    ],
    "regions": [
     "East Asia",
     "Southeast Asia"
    ],
-   "latest": "2026-12-11T09:43+00:00",
-   "earliest": "2026-12-10T20:47+00:00",
+   "latest": "2026-12-11T06:19+00:00",
+   "earliest": "2026-12-09T13:11+00:00",
    "items": [
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "S. Korea, US agree to resume nuclear-powered submarine talks; no tangible progress on US-N. Korea dialogue: Seoul official",
-     "url": "https://www.koreaherald.com/article/10966433",
-     "via": "",
-     "published": "2026-12-11T09:43+00:00",
-     "summary": "South Korea and the United States have agreed to swiftly resume consultations on nuclear-powered submarines, uranium enrichment and spent nuclear fuel reprocessing, National Security Adviser Wi Sung-lac said Thursday. \"We agreed to swiftly resume security-related consultations under the joint fact sheet in the near future, particularly in the areas of enrichment, reprocessing and nuclear-powered s"
-    },
     {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
-     "title": "US, South Korea agree to restart nuclear fuel, submarine talks, Yonhap reports",
-     "url": "https://www.straitstimes.com/asia/east-asia/us-south-korea-agree-to-restart-nuclear-fuel-submarine-talks-yonhap-reports",
+     "title": "Japan deploys third set of long-range missiles, this time near Russia",
+     "url": "https://www.straitstimes.com/asia/east-asia/japan-deploys-third-set-of-long-range-missiles-this-time-near-russia",
      "via": "",
-     "published": "2026-12-10T20:47+00:00",
-     "summary": "The two countries held talks in June on expanding South Korea’s uranium enrichment."
-    }
-   ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining Weekly",
-    "Mining.com.au"
-   ],
-   "regions": [
-    "Africa",
-    "Oceania"
-   ],
-   "latest": "2026-12-11T06:38+00:00",
-   "earliest": "2026-12-10T20:43+00:00",
-   "items": [
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Chile regulator charges Codelco over mine accident, document shows",
-     "url": "https://www.miningweekly.com/article/chile-regulator-charges-codelco-over-mine-accident-document-shows-2026-12-11",
-     "via": "",
-     "published": "2026-12-11T06:38+00:00",
-     "summary": ""
+     "published": "2026-12-11T06:19+00:00",
+     "summary": "The move has been long planned but it comes at a time of fraught ties between Japan and Moscow."
     },
     {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Chile regulator charges Codelco over mine accident",
-     "url": "https://mining.com.au/chile-regulator-charges-codelco-over-mine-accident/",
-     "via": "",
-     "published": "2026-12-10T20:43+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Yicai Global",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "China",
-    "East Asia"
-   ],
-   "latest": "2026-12-11T04:36+00:00",
-   "earliest": "2026-12-08T16:58+00:00",
-   "items": [
-    {
-     "outlet": "Yicai Global",
-     "region": "China",
-     "title": "Western Sportswear Brands Shift Production to Southeast Asia From China Amid Supply Chain Overhaul",
-     "url": "https://www.yicaiglobal.com/news/western-sportswear-brands-shift-production-to-southeast-asia-from-china-amid-supply-chain-overhaul",
-     "via": "",
-     "published": "2026-12-11T04:36+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
+     "outlet": "Kyodo News",
      "region": "East Asia",
-     "title": "Samsung, Panasonic expand AI server supply chains in Southeast Asia",
-     "url": "https://asia.nikkei.com/spotlight/supply-chain/samsung-panasonic-expand-ai-server-supply-chains-in-southeast-asia",
+     "title": "Russia warns Japan against deploying long-range missiles to Hokkaido",
+     "url": "https://english.kyodonews.net/articles/-/93902",
      "via": "",
-     "published": "2026-12-08T16:58+00:00",
+     "published": "2026-12-09T13:11+00:00",
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -975,21 +1179,91 @@
      "summary": "US congressional scrutiny of Nvidia continues over the export control of advanced chips to China and the CEO’s relationship with a woman US officials allege is a Chinese spy. Jensen Huang, the chipmaker’s embattled chief executive, struck a more apologetic tone on Thursday in his third appearance before Congress in under two weeks, this time before the House Permanent Select Committee on Intellige"
     }
    ],
-   "id": 16
+   "id": 23
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Nikkei Asia",
+    "Deutsche Welle"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe"
+   ],
+   "latest": "2026-12-11T03:01+00:00",
+   "earliest": "2026-12-10T10:25+00:00",
+   "items": [
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "25 years on, China's WTO accession fuels debate as its trade surplus swells",
+     "url": "https://asia.nikkei.com/economy/trade/25-years-on-china-s-wto-accession-fuels-debate-as-its-trade-surplus-swells",
+     "via": "",
+     "published": "2026-12-11T03:01+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "How China's WTO membership changed global trade forever",
+     "url": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-10T10:25+00:00",
+     "summary": "The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?"
+    }
+   ],
+   "id": 24
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
     "Associated Press",
-    "Africanews"
+    "Nikkei Asia"
    ],
    "regions": [
-    "Africa",
+    "East Asia",
+    "North America"
+   ],
+   "latest": "2026-12-10T21:25+00:00",
+   "earliest": "2026-12-10T17:03+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+     "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919",
+     "via": "",
+     "published": "2026-12-10T21:25+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Dow drops 1,000 points after inflation stays high in latest data",
+     "url": "https://asia.nikkei.com/business/markets/dow-drops-1-000-points-after-inflation-stays-high-in-latest-data",
+     "via": "",
+     "published": "2026-12-10T17:03+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 25
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Associated Press",
+    "Times of Israel"
+   ],
+   "regions": [
+    "Middle East",
     "North America"
    ],
    "latest": "2026-12-10T19:25+00:00",
-   "earliest": "2026-12-10T08:58+00:00",
+   "earliest": "2026-12-10T18:21+00:00",
    "items": [
     {
      "outlet": "Associated Press",
@@ -1001,16 +1275,16 @@
      "summary": ""
     },
     {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "ICC is 'not going away', says Nobel Peace Prize winner Navi Pillay",
-     "url": "http://www.africanews.com/2026/12/09/icc-is-not-going-away-says-nobel-peace-prize-winner-pillay/",
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Receiving Nobel Prize, Pillay condemns attacks on ICC, urges new Israeli government to heed world court",
+     "url": "https://www.timesofisrael.com/receiving-nobel-prize-pillay-condemns-attacks-on-icc-urges-new-israeli-government-to-heed-world-court/",
      "via": "",
-     "published": "2026-12-10T08:58+00:00",
-     "summary": "Nobel Peace Prize winner Navi Pillay, a South African jurist, said Wednesday that the international legal order established after World War II will survive the serious challenges it faces today."
+     "published": "2026-12-10T18:21+00:00",
+     "summary": ""
     }
    ],
-   "id": 17
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1023,7 +1297,7 @@
     "Middle East",
     "North America"
    ],
-   "latest": "2026-12-10T17:49+00:00",
+   "latest": "2026-12-10T16:12+00:00",
    "earliest": "2026-12-10T07:28+00:00",
    "items": [
     {
@@ -1032,7 +1306,7 @@
      "title": "North Korea fires ballistic missiles into sea for second straight day",
      "url": "https://apnews.com/article/north-korea-launch-tensions-08f76b191dc72a9a1fd33fee04b91cbd",
      "via": "",
-     "published": "2026-12-10T17:49+00:00",
+     "published": "2026-12-10T16:12+00:00",
      "summary": ""
     },
     {
@@ -1045,42 +1319,7 @@
      "summary": ""
     }
    ],
-   "id": 18
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "DigiTimes",
-    "South China Morning Post"
-   ],
-   "regions": [
-    "China",
-    "East Asia"
-   ],
-   "latest": "2026-12-10T16:20+00:00",
-   "earliest": "2026-12-09T23:15+00:00",
-   "items": [
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "US House passes bill to bar Chinese cars through 2042",
-     "url": "https://www.digitimes.com/news/a20261210PD229/2026-ban-automakers-market-auto-industry.html",
-     "via": "",
-     "published": "2026-12-10T16:20+00:00",
-     "summary": "The US House of Representatives on December 9, 2026, unanimously passed legislation by voice vote to ban the import, sale, or manufacture of Chinese cars in the US through at least 2042, aiming to protect the domestic auto industry and national security."
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "US House passes Chinese car ban after lengthy negotiations",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3377496/us-house-passes-chinese-car-ban-after-lengthy-negotiations",
-     "via": "",
-     "published": "2026-12-09T23:15+00:00",
-     "summary": "The US House of Representatives on Wednesday passed legislation to bar Chinese-linked connected vehicles from the American market, following months of negotiations over how broadly the restrictions should apply. The Connected Vehicle Security Act of 2026, a bipartisan bill sponsored by Republican congressman John Moolenaar and Democratic congresswoman Debbie Dingell, would ban the import, manufact"
-    }
-   ],
-   "id": 19
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1115,7 +1354,7 @@
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 28
   },
   {
    "independent_outlets": 2,
@@ -1150,42 +1389,77 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 29
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "MercoPress",
-    "Axios"
+    "Business Standard",
+    "Associated Press"
    ],
    "regions": [
-    "Latin America",
-    "North America"
+    "North America",
+    "South Asia"
    ],
-   "latest": "2026-12-10T04:33+00:00",
-   "earliest": "2026-12-09T19:20+00:00",
+   "latest": "2026-12-10T03:57+00:00",
+   "earliest": "2026-12-10T03:20+00:00",
    "items": [
     {
-     "outlet": "MercoPress",
-     "region": "Latin America",
-     "title": "Rubio warns it would be 'very destructive' for Venezuela to break oil deals with the US",
-     "url": "https://en.mercopress.com/2026/12/10/rubio-warns-it-would-be-very-destructive-for-venezuela-to-break-oil-deals-with-the-us?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "AI attacks hit unemployment systems in 17 US states, 7 take portals offline",
+     "url": "https://www.business-standard.com/technology/tech-news/ai-attacks-hit-unemployment-systems-in-17-us-states-7-take-portals-offline-126121000106_1.html",
      "via": "",
-     "published": "2026-12-10T04:33+00:00",
-     "summary": "US Secretary of State Marco Rubio warned on Wednesday that it \"would be very destructive for Venezuela\" if a future government led by opposition leader María Corina Machado failed to honour the oil agreements reached between Washington and the government of acting President Delcy Rodríguez."
+     "published": "2026-12-10T03:57+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Axios",
+     "outlet": "Associated Press",
      "region": "North America",
-     "title": "Rubio defends Trump's Venezuela oil deals",
-     "url": "https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections",
+     "title": "AI attacks hit at least 17 states’ unemployment systems and 7 take portals offline, AP source says",
+     "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
      "via": "",
-     "published": "2026-12-09T19:20+00:00",
-     "summary": "Secretary of State Marco Rubio on Wednesday defended the Trump administration's oil deals in Venezuela, dismissing accusations of neo-imperialism and warning that a future Venezuelan government would be making a mistake by undoing the agreements. Why it matters: Both Rubio and Venezuelan leader Delcy Rodríguez have said the country's economic recovery is critical before it can transition to democr"
+     "published": "2026-12-10T03:20+00:00",
+     "summary": ""
     }
    ],
-   "id": 22
+   "id": 30
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Associated Press",
+    "Business Standard"
+   ],
+   "regions": [
+    "North America",
+    "South Asia"
+   ],
+   "latest": "2026-12-09T16:19+00:00",
+   "earliest": "2026-12-09T12:03+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Vietnam concludes US trade talks as Hanoi fast-tracks a Trump Tower project",
+     "url": "https://apnews.com/article/trump-hanoi-vietnam-tariffs-g20-85a698745c502e6a8fbeb563e094288c",
+     "via": "",
+     "published": "2026-12-09T16:19+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Vietnam says US trade talks concluded after unveiling Trump Tower plan",
+     "url": "https://www.business-standard.com/world-news/vietnam-says-us-trade-talks-concluded-after-unveiling-trump-tower-plan-126120900899_1.html",
+     "via": "",
+     "published": "2026-12-09T12:03+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 31
   },
   {
    "independent_outlets": 2,
@@ -1220,42 +1494,75 @@
      "summary": ""
     }
    ],
-   "id": 23
+   "id": 32
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Mining Weekly",
-    "MINING.COM"
+    "Livemint / Economic Times",
+    "Business Standard"
    ],
    "regions": [
-    "Africa",
-    "North America"
+    "South Asia"
    ],
-   "latest": "2026-12-09T06:49+00:00",
-   "earliest": "2026-12-08T22:04+00:00",
+   "latest": "2026-12-12T04:42+00:00",
+   "earliest": "2026-12-12T01:52+00:00",
    "items": [
     {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Rio Tinto plans $2.9bn extension of Utah copper mine through 2041",
-     "url": "https://www.miningweekly.com/article/rio-tinto-plans-29bn-extension-of-utah-copper-mine-through-2041-2026-12-09/page:423",
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Crude oil prices dip 6%, hit lowest levels since August on hopes of de-escalation. Where are prices headed from here?",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/crude-oil-prices-dip-6-hit-lowest-levels-since-august-on-hopes-of-de-escalation-where-are-prices-headed-from-here/articleshow/136672491.cms",
      "via": "",
-     "published": "2026-12-09T06:49+00:00",
+     "published": "2026-12-12T04:42+00:00",
+     "summary": "Crude oil price : Brent crude fell 6% to $84.77 a barrel, its lowest level since August, amid hopes of de-escalation in the Iran conflict. However, Goldman Sachs sees prices potentially touching $140 in 2027 if Gulf supplies remain constrained, while ANZ warns that Brent could still breach $100 even without further escalation."
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Oil falls to lowest level since August amid US economy slowdown concerns",
+     "url": "https://www.business-standard.com/world-news/oil-falls-to-lowest-level-since-august-amid-us-economy-slowdown-concerns-126121200050_1.html",
+     "via": "",
+     "published": "2026-12-12T01:52+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 33
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Associated Press",
+    "Bloomberg"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "latest": "2026-12-11T21:47+00:00",
+   "earliest": "2026-12-10T22:22+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+     "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146",
+     "via": "",
+     "published": "2026-12-11T21:47+00:00",
      "summary": ""
     },
     {
-     "outlet": "MINING.COM",
+     "outlet": "Bloomberg",
      "region": "North America",
-     "title": "Rio Tinto invests $2.9B to extend Kennecott copper mine life",
-     "url": "https://www.mining.com/rio-tinto-invests-2-9b-to-extend-kennecott-copper-mine-life/",
+     "title": "Tech Stocks Drive Wall Street Gains as Oil Tumbles: Markets Wrap",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
      "via": "",
-     "published": "2026-12-08T22:04+00:00",
-     "summary": "Kennecott is the only fully integrated copper operation in the US, accounting for 17% of America’s refined copper production and 12% of mined copper."
+     "published": "2026-12-10T22:22+00:00",
+     "summary": "Wall Street ended a turbulent week with gains in stocks as artificial-intelligence shares bounced and oil prices plunged."
     }
    ],
-   "id": 24
+   "id": 34
   },
   {
    "independent_outlets": 2,
@@ -1283,81 +1590,13 @@
      "outlet": "Ecofin Agency",
      "region": "Africa",
      "title": "Tunisia Expects Olive Oil Production to Fall by 40% to 50% After a Record Season",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbE5JbzNxeXo4d2FiN1YxTml4LWI2U3pPZUdzdWR4dGxYWjFYSENpMG9mRHRMUmVTM2FZN3ZQMkJPcW1uLXRVNndhZi1DdUdsQTFYTHFIeHh2UEZ6Q1hOSjdTZW0xLTZTNGlnMU0yVjA2bWVVQjNGTWs4aEZGaEJpeGdFSlFDbXBZdm1NbmVEdElqRHJxOVcyN1hmVDZyQU5pRk5QMmZFWGxFZjhzR1VHUmhHOFA1dUlMNDdBXzg3dDVMbUtoUjVEOWhvX09wT3hU?oc=5",
-     "via": "Google News",
+     "url": "https://www.ecofinagency.com/news-agriculture/1112-61748-tunisia-expects-olive-oil-production-to-fall-by-40-to-50-after-a-record-season",
+     "via": "",
      "published": "2026-12-11T08:55+00:00",
      "summary": ""
     }
    ],
-   "id": 25
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Livemint / Economic Times",
-    "Business Standard"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-11T06:36+00:00",
-   "earliest": "2026-12-11T05:36+00:00",
-   "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "AI crash hits D-Street! E2E Networks, Hitachi Energy, other AI-linked multibagger stocks drop up to 5% amid global selloff",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-crash-hits-d-street-e2e-networks-hitachi-energy-other-ai-linked-multibagger-stocks-drop-up-to-5-amid-global-selloff/articleshow/136645429.cms",
-     "via": "",
-     "published": "2026-12-11T06:36+00:00",
-     "summary": "AI-linked Indian stocks tumble as global technology shares face a sharp selloff over concerns about AI infrastructure financing and the sustainability of hyperscalers' spending, despite strong long-term returns."
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Asian stocks tumble as US inflation data, AI concerns trigger selloff",
-     "url": "https://www.business-standard.com/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html",
-     "via": "",
-     "published": "2026-12-11T05:36+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 26
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Deutsche Welle",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "latest": "2026-12-11T04:43+00:00",
-   "earliest": "2026-12-10T11:04+00:00",
-   "items": [
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "US lawmakers blast Nvidia as it outlines new chip controls",
-     "url": "https://www.dw.com/en/us-lawmakers-blast-nvidia-as-it-outlines-new-chip-controls/a-80196000?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-11T04:43+00:00",
-     "summary": "US tech giant Nvidia says it plans to keep ownership of some AI systems it supplies abroad so it can track who uses them. US lawmakers still want to know how its advanced chips reached China in the first place."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "US lawmakers blast Nvidia despite new move to fight chip smuggling",
-     "url": "https://www.reuters.com/business/us-lawmakers-grill-nvidia-ceo-classified-intelligence-briefing-2026-12-10/",
-     "via": "",
-     "published": "2026-12-10T11:04+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 27
+   "id": 35
   },
   {
    "independent_outlets": 2,
@@ -1391,75 +1630,41 @@
      "summary": ""
     }
    ],
-   "id": 28
+   "id": 36
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
+    "The Hindu",
+    "The Indian Express"
    ],
    "regions": [
-    "Middle East"
+    "South Asia"
    ],
-   "latest": "2026-12-09T15:59+00:00",
-   "earliest": "2026-12-09T14:16+00:00",
+   "latest": "2026-12-10T12:52+00:00",
+   "earliest": "2026-12-10T09:37+00:00",
    "items": [
     {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "8-year-old girl reportedly killed by IDF drone strike in Gaza; army says it's unaware of the incident",
-     "url": "https://www.timesofisrael.com/liveblog_entry/8-year-old-girl-reportedly-killed-by-idf-drone-strike-army-says-its-unaware-of-the-incident/",
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Gold and silver ETFs outshine equity funds as mutual fund inflows slump: AMFI data shows",
+     "url": "https://www.thehindu.com/business/markets/gold-and-silver-etfs-outshine-equity-funds-as-mutual-fund-inflows-slump-amfi-data-shows/article71799593.ece",
      "via": "",
-     "published": "2026-12-09T15:59+00:00",
-     "summary": ""
+     "published": "2026-12-10T12:52+00:00",
+     "summary": "Net inflows into equity schemes fell to 42-month low of ₹6,929.26 crore in November from ₹32,993.64 crore in October."
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Israeli strikes in Gaza kill two including girl: Hospital",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/09/israeli-strikes-in-gaza-kill-two-including-girl-hospital",
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "Gold, silver investments shine in November, equities lose lustre: Mutual fund data",
+     "url": "https://indianexpress.com/article/business/equity-mutual-fund-inflows-november-gold-silver-funds-10999863/",
      "via": "",
-     "published": "2026-12-09T14:16+00:00",
+     "published": "2026-12-10T09:37+00:00",
      "summary": ""
     }
    ],
-   "id": 29
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-09T08:31+00:00",
-   "earliest": "2026-12-09T06:48+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Iran FM urges easing trade across Iraq border amid US pressure to close crossings",
-     "url": "https://www.timesofisrael.com/liveblog_entry/iran-fm-urges-easing-trade-across-iraq-border-amid-us-pressure-to-close-crossings/",
-     "via": "",
-     "published": "2026-12-09T08:31+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Iran FM urges Iraq to facilitate trade amid US pressure to close border crossings",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/09/iraq-will-resist-us-pressure-to-tighten-sanctions-blockade-on-iran-araghchi-says",
-     "via": "",
-     "published": "2026-12-09T06:48+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 30
+   "id": 37
   }
  ]
 }
