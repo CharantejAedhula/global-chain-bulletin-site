@@ -1,40 +1,38 @@
 {
- "fetched_at": "2026-12-12T06:46:28+00:00",
+ "fetched_at": "2026-12-12T10:18:26+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 737,
+ "outlets_read": 42,
+ "items_read": 699,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 10,
+   "items": 11,
    "errors": []
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 0,
-   "errors": [
-    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 2,
+   "errors": []
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 57,
+   "items": 58,
    "errors": []
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 34,
+   "items": 35,
    "errors": []
   },
   "Caixin Global": {
    "region": "China",
-   "items": 7,
+   "items": 5,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 48,
+   "items": 45,
    "errors": []
   },
   "Yicai Global": {
@@ -49,17 +47,17 @@
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 31,
+   "items": 26,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 13,
+   "items": 9,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 35,
+   "items": 33,
    "errors": []
   },
   "DigiTimes": {
@@ -69,7 +67,7 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 25,
+   "items": 24,
    "errors": []
   },
   "Financial Times": {
@@ -94,22 +92,22 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 19,
+   "items": 16,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 21,
+   "items": 24,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 17,
+   "items": 15,
    "errors": []
   },
   "Amwaj.media": {
@@ -124,7 +122,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 20,
+   "items": 22,
    "errors": []
   },
   "Bloomberg": {
@@ -134,19 +132,19 @@
   },
   "Axios": {
    "region": "North America",
-   "items": 10,
+   "items": 9,
    "errors": []
   },
   "CBC News": {
    "region": "North America",
-   "items": 2,
+   "items": 1,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 29,
+   "items": 27,
    "errors": []
   },
   "gCaptain": {
@@ -156,7 +154,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 22,
+   "items": 20,
    "errors": []
   },
   "Australian Financial Review": {
@@ -166,7 +164,7 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 15,
+   "items": 16,
    "errors": []
   },
   "RNZ": {
@@ -176,7 +174,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 24,
+   "items": 23,
    "errors": []
   },
   "PortNews": {
@@ -191,32 +189,34 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 24,
+   "items": 25,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 22,
+   "items": 20,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "MercoPress": {
@@ -231,7 +231,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 3,
+   "items": 0,
    "errors": []
   },
   "Newsroom Panama": {
@@ -241,6 +241,78 @@
   }
  },
  "clusters": [
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [
+    [
+     "Africanews",
+     "Euronews"
+    ]
+   ],
+   "outlets": [
+    "Deutsche Welle",
+    "Africanews",
+    "Associated Press",
+    "Euronews",
+    "Al Jazeera"
+   ],
+   "regions": [
+    "Africa",
+    "Europe",
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-12T10:11+00:00",
+   "earliest": "2026-12-12T08:38+00:00",
+   "items": [
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Several killed, hundreds hurt by blast at Serbian explosives factory",
+     "url": "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-12T10:11+00:00",
+     "summary": "An explosion at a Serbian explosives factory killed several people, including a firefighter, and injured hundreds more, authorities said. Residents were evacuated from the area as firefighters battled blazes."
+    },
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
+     "url": "http://www.africanews.com/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory/",
+     "via": "",
+     "published": "2026-12-12T09:40+00:00",
+     "summary": "A series of explosions at an explosives factory near Belgrade damaged much of the surrounding town and forced residents to evacuate, with officials reporting many injured and fearing deaths."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+     "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
+     "via": "",
+     "published": "2026-12-12T09:03+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
+     "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory",
+     "via": "",
+     "published": "2026-12-12T08:50+00:00",
+     "summary": "A series of explosions at an explosives factory near Belgrade damaged much of the surrounding town and forced residents to evacuate, with officials reporting many injured and fearing deaths."
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Large blasts in explosives factory near Belgrade",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/large-blasts-in-explosives-factory-near-belgrade?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-12T08:38+00:00",
+     "summary": "A series of powerful explosions at a Prva Iskra explosives factory lit up an industrial area near Belgrade, Serbia"
+    }
+   ],
+   "id": 1
+  },
   {
    "independent_outlets": 4,
    "same_headline_groups": [],
@@ -296,64 +368,63 @@
      "summary": ""
     }
    ],
-   "id": 1
+   "id": 2
   },
   {
    "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
-    "Business Standard",
-    "Nikkei Asia",
-    "VnExpress International",
-    "Axios"
+    "Associated Press",
+    "CBC News",
+    "Reuters",
+    "The Straits Times"
    ],
    "regions": [
-    "East Asia",
+    "Europe",
     "North America",
-    "South Asia",
     "Southeast Asia"
    ],
-   "latest": "2026-12-10T01:46+00:00",
-   "earliest": "2026-12-09T10:15+00:00",
+   "latest": "2026-12-12T07:09+00:00",
+   "earliest": "2026-12-11T11:06+00:00",
    "items": [
     {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Nvidia cuts CEO Huang's salary to $1, no bonuses or awards through 2028",
-     "url": "https://www.business-standard.com/world-news/nvidia-cuts-ceo-huang-s-salary-to-1-no-bonuses-or-awards-through-2028-126121000023_1.html",
-     "via": "",
-     "published": "2026-12-10T01:46+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Nvidia cuts Jensen Huang's salary to $1 after reinstatement",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-cuts-jensen-huang-s-salary-to-1-after-reinstatement",
-     "via": "",
-     "published": "2026-12-10T01:25+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "VnExpress International",
-     "region": "Southeast Asia",
-     "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189M in stock",
-     "url": "https://e.vnexpress.net/news/business/companies/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189m-in-stock-5154437.html",
-     "via": "",
-     "published": "2026-12-10T00:50+00:00",
-     "summary": "Embattled Nvidia chief Jensen Huang forfeited US$189 million in unvested stock awards when he resigned last month, then agreed to take an annual base salary of $1 when he returned less than two weeks later, the company said Wednesday."
-    },
-    {
-     "outlet": "Axios",
+     "outlet": "Associated Press",
      "region": "North America",
-     "title": "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
-     "url": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock",
+     "title": "India’s Modi arrives in Canada with a trade deal in sight 2 years after diplomatic expulsions",
+     "url": "https://apnews.com/article/canada-india-modi-visit-carney-04764c626bb9d83a1aa1f2711492f429",
      "via": "",
-     "published": "2026-12-09T10:15+00:00",
-     "summary": "Sixteen days after President Trump brokered Jensen Huang's return to Nvidia , a steady drumbeat of revelations has only deepened the crisis engulfing America's most vital AI chip company. Why it matters: The White House, Wall Street and Silicon Valley treated Huang's Nov. 23 reinstatement as the end of an existential threat to the AI industry. But as Axios reported at the time, the evidence pointe"
+     "published": "2026-12-12T07:09+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "CBC News",
+     "region": "North America",
+     "title": "Trade deal between Canada and India taking 'final shape,' Modi tells Toronto rally",
+     "url": "https://www.cbc.ca/lite/story/9.7456812",
+     "via": "",
+     "published": "2026-12-12T02:27+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally",
+     "url": "https://www.reuters.com/world/americas/modi-seek-trade-deal-canada-carney-skips-rally-sikhs-plan-protests-2026-12-11/",
+     "via": "",
+     "published": "2026-12-12T02:12+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Modi to seek trade deal in Canada as protesters gather ahead of Toronto rally",
+     "url": "https://www.straitstimes.com/asia/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests",
+     "via": "",
+     "published": "2026-12-11T11:06+00:00",
+     "summary": "TORONTO, Dec 11 - Indian Prime Minister Narendra Modi arrives in Toronto on Friday for his first official visit to Canada in more than a decade, as he and counterpart Mark Carney hope to finalize a trade deal and rebuild their countries’ relationship."
     }
    ],
-   "id": 2
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -399,7 +470,53 @@
      "summary": "Police are treating the shooting as a \"targeted attack on the Muslim community.\" Ballistic armor emblazoned with a swastika belonging to the suspect was recovered from the scene."
     }
    ],
-   "id": 3
+   "id": 4
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Arabiya",
+    "Nikkei Asia",
+    "South China Morning Post"
+   ],
+   "regions": [
+    "China",
+    "East Asia",
+    "Middle East"
+   ],
+   "latest": "2026-12-11T17:28+00:00",
+   "earliest": "2026-12-10T15:44+00:00",
+   "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "China confirms Xi’s G20 trip, declines to say if trade truce with the US will be extended",
+     "url": "https://english.alarabiya.net/News/world/2026/12/11/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended",
+     "via": "",
+     "published": "2026-12-11T17:28+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Trump says US will extend China trade truce ahead of Xi meeting",
+     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
+     "via": "",
+     "published": "2026-12-10T19:34+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami",
+     "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami",
+     "via": "",
+     "published": "2026-12-10T15:44+00:00",
+     "summary": "US President Donald Trump said on Thursday that Washington will extend its fragile trade truce with China past its January 10 deadline, just days before he is scheduled to meet Chinese leader Xi Jinping on the sidelines of the Group of 20 (G20) summit in Miami. “We’ll extend it, yeah, we’ll do better,” Trump said when asked by reporters about the extension of the Busan trade agreement. “They’re go"
+    }
+   ],
+   "id": 5
   },
   {
    "independent_outlets": 3,
@@ -445,7 +562,7 @@
      "summary": "The Panama Canal Authority has pre-qualified the terminal subsidiaries of the world's three largest container lines for concessions on its Atlantic and Pacific coasts."
     }
    ],
-   "id": 4
+   "id": 6
   },
   {
    "independent_outlets": 3,
@@ -491,53 +608,7 @@
      "summary": ""
     }
    ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Nikkei Asia",
-    "South China Morning Post",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "China",
-    "East Asia",
-    "Middle East"
-   ],
-   "latest": "2026-12-10T19:34+00:00",
-   "earliest": "2026-12-10T15:05+00:00",
-   "items": [
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Trump says US will extend China trade truce ahead of Xi meeting",
-     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
-     "via": "",
-     "published": "2026-12-10T19:34+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami",
-     "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami",
-     "via": "",
-     "published": "2026-12-10T15:44+00:00",
-     "summary": "US President Donald Trump said on Thursday that Washington will extend its fragile trade truce with China past its January 10 deadline, just days before he is scheduled to meet Chinese leader Xi Jinping on the sidelines of the Group of 20 (G20) summit in Miami. “We’ll extend it, yeah, we’ll do better,” Trump said when asked by reporters about the extension of the Busan trade agreement. “They’re go"
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Trump says US will extend trade truce with China",
-     "url": "https://english.alarabiya.net/News/world/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
-     "via": "",
-     "published": "2026-12-10T15:05+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 6
+   "id": 7
   },
   {
    "independent_outlets": 3,
@@ -583,7 +654,53 @@
      "summary": ""
     }
    ],
-   "id": 7
+   "id": 8
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Business Standard",
+    "Nikkei Asia",
+    "VnExpress International"
+   ],
+   "regions": [
+    "East Asia",
+    "South Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-10T01:46+00:00",
+   "earliest": "2026-12-10T00:50+00:00",
+   "items": [
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Nvidia cuts CEO Huang's salary to $1, no bonuses or awards through 2028",
+     "url": "https://www.business-standard.com/world-news/nvidia-cuts-ceo-huang-s-salary-to-1-no-bonuses-or-awards-through-2028-126121000023_1.html",
+     "via": "",
+     "published": "2026-12-10T01:46+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Nvidia cuts Jensen Huang's salary to $1 after reinstatement",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-cuts-jensen-huang-s-salary-to-1-after-reinstatement",
+     "via": "",
+     "published": "2026-12-10T01:25+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "VnExpress International",
+     "region": "Southeast Asia",
+     "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189M in stock",
+     "url": "https://e.vnexpress.net/news/business/companies/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189m-in-stock-5154437.html",
+     "via": "",
+     "published": "2026-12-10T00:50+00:00",
+     "summary": "Embattled Nvidia chief Jensen Huang forfeited US$189 million in unvested stock awards when he resigned last month, then agreed to take an annual base salary of $1 when he returned less than two weeks later, the company said Wednesday."
+    }
+   ],
+   "id": 9
   },
   {
    "independent_outlets": 3,
@@ -628,52 +745,7 @@
      "summary": "Shuwei Shao has been accused of diverting more than US$2.5 billion worth of servers containing Nvidia chips to China."
     }
    ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Jakarta Post",
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-09T10:47+00:00",
-   "earliest": "2026-12-09T07:46+00:00",
-   "items": [
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Iran shuts govt to conserve fuel as war strains energy supplies - Middle East and Africa",
-     "url": "https://www.thejakartapost.com/world/2026/12/09/iran-shuts-govt-to-conserve-fuel-as-war-strains-energy-supplies?utm_source",
-     "via": "",
-     "published": "2026-12-09T10:47+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Iran shuts government offices, businesses to conserve fuel as war strains energy supplies",
-     "url": "https://www.timesofisrael.com/liveblog_entry/iran-shuts-government-offices-businesses-to-conserve-fuel-as-war-strains-energy-supplies/",
-     "via": "",
-     "published": "2026-12-09T08:01+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Iran shuts govt offices, businesses to conserve fuel as war strains energy supplies",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/09/iran-shuts-govt-offices-businesses-to-conserve-fuel-as-war-strains-energy-supplies",
-     "via": "",
-     "published": "2026-12-09T07:46+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 9
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -724,7 +796,77 @@
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Euronews",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-12T08:11+00:00",
+   "earliest": "2026-12-12T06:52+00:00",
+   "items": [
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Major explosion in Serbia: Over 700 hundred are injured",
+     "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+     "via": "",
+     "published": "2026-12-12T08:11+00:00",
+     "summary": "A series of powerful explosions at an explosives factory near the Serbian capital, Belgrade, prompted a major emergency response on Saturday. Hundreds of people sought medical attention. The authorities ordered the evacuation of the affected village of Barič."
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Powerful explosion rips through industrial area in Serbia, injuring hundreds",
+     "url": "https://english.alarabiya.net/News/world/2026/12/12/about-300-injured-in-serbian-explosives-factory-blast-doctor-says",
+     "via": "",
+     "published": "2026-12-12T06:52+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-12T06:59+00:00",
+   "earliest": "2026-12-11T22:09+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Palestinian basketball player Musa killed in Israeli attack on Gaza",
+     "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-basketball-player-musa-killed-in-israeli-attack-on-gaza?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-12T06:59+00:00",
+     "summary": "Musa Khaled Musa, who had represented Palestine, was killed in an attack on the Maghazi refugee camp in central Gaza."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
+     "url": "https://www.reuters.com/world/middle-east/palestinian-basketball-player-among-10-killed-israeli-strikes-gaza-2026-12-11/",
+     "via": "",
+     "published": "2026-12-11T22:09+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -759,42 +901,42 @@
      "summary": "This Shanghai unit will support supply chain operations as the ChatGPT maker moves into AI hardware."
     }
    ],
-   "id": 11
+   "id": 14
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Livemint / Economic Times",
-    "CBC News"
+    "Mining.com.au",
+    "Reuters"
    ],
    "regions": [
-    "North America",
-    "South Asia"
+    "Europe",
+    "Oceania"
    ],
-   "latest": "2026-12-12T05:01+00:00",
-   "earliest": "2026-12-10T00:03+00:00",
+   "latest": "2026-12-12T04:18+00:00",
+   "earliest": "2026-12-12T00:14+00:00",
    "items": [
     {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "PM Modi says India-Canada expect $70 billion in trade by 2030 as two sides work to finalise CEPA amid strained relations",
-     "url": "https://www.livemint.com/news/india/pm-modi-says-india-canada-expect-70-billion-in-trade-by-2030-as-two-sides-work-to-finalise-cepa-amid-strained-relations-11797051044932.html",
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Gold Reserve alleges US pressure in $1.84 billion suit over Venezuela mining deal",
+     "url": "https://mining.com.au/gold-reserve-alleges-us-pressure-in-1-84-billion-suit-over-venezuela-mining-deal/",
      "via": "",
-     "published": "2026-12-12T05:01+00:00",
-     "summary": "Prime Minister Narendra Modi's Canada visit comes as New Delhi and Ottawa work towards finalising a landmark trade pact and have set a target of $70 billion in bilateral trade by 2030, signalling efforts to rebuild strained ties and deepen economic cooperation."
+     "published": "2026-12-12T04:18+00:00",
+     "summary": ""
     },
     {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "How Canada-India relations went from frozen to a $70B trade deal",
-     "url": "https://www.cbc.ca/player/play/video/9.7455004",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
+     "url": "https://www.reuters.com/legal/litigation/gold-reserve-alleges-us-pressure-12-billion-suit-over-venezuela-mining-deal-2026-12-12/",
      "via": "",
-     "published": "2026-12-10T00:03+00:00",
+     "published": "2026-12-12T00:14+00:00",
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -829,7 +971,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -864,7 +1006,7 @@
      "summary": "Hong Kong’s new gold clearing system will use London’s benchmark list of accredited refiners in managing its own register, embedding international standards into its infrastructure as the city pushes to become a global bullion hub. Hong Kong Precious Metals Central Clearing Company Limited (HKPMCC) has signed a licensing agreement with the London Bullion Market Association (LBMA) to use its Good D"
     }
    ],
-   "id": 14
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -899,42 +1041,7 @@
      "summary": "TOKYO, Dec 11 - Japan on Friday said it will spend 66.3 trillion yen ($410 billion) on its military over the next five years, up 54% from the previous plan but short of the 3.5% of GDP that Washington has asked its allies to spend on defence."
     }
    ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Bloomberg",
-    "The Straits Times"
-   ],
-   "regions": [
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-11T21:06+00:00",
-   "earliest": "2026-12-11T11:06+00:00",
-   "items": [
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "India's Modi Arrives in Toronto to Seek Canada Trade Deal",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
-     "via": "",
-     "published": "2026-12-11T21:06+00:00",
-     "summary": "Indian PM Narendra Modi arrived in Toronto Friday where he and Canadian PM Mark Carney are expected to announce nearly a dozen agreements, including a provisional trade deal and defense and security pacts. (Source: Bloomberg)"
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Modi to seek trade deal in Canada as protesters gather ahead of Toronto rally",
-     "url": "https://www.straitstimes.com/asia/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests",
-     "via": "",
-     "published": "2026-12-11T11:06+00:00",
-     "summary": "TORONTO, Dec 11 - Indian Prime Minister Narendra Modi arrives in Toronto on Friday for his first official visit to Canada in more than a decade, as he and counterpart Mark Carney hope to finalize a trade deal and rebuild their countries’ relationship."
-    }
-   ],
-   "id": 16
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -969,7 +1076,7 @@
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1004,7 +1111,7 @@
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1039,7 +1146,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1074,7 +1181,7 @@
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1109,7 +1216,42 @@
      "summary": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S...."
     }
    ],
-   "id": 21
+   "id": 23
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining Weekly",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Africa",
+    "Middle East"
+   ],
+   "latest": "2026-12-11T06:40+00:00",
+   "earliest": "2026-12-10T17:14+00:00",
+   "items": [
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Putin wants to convert Arctic coal mines into underground data centres with US",
+     "url": "https://www.miningweekly.com/article/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centres-with-us-2026-12-11",
+     "via": "",
+     "published": "2026-12-11T06:40+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Putin wants to convert Arctic coal mines into underground data centers with US",
+     "url": "https://english.alarabiya.net/News/world/2026/12/10/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us",
+     "via": "",
+     "published": "2026-12-10T17:14+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1144,7 +1286,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1179,7 +1321,7 @@
      "summary": "US congressional scrutiny of Nvidia continues over the export control of advanced chips to China and the CEO’s relationship with a woman US officials allege is a Chinese spy. Jensen Huang, the chipmaker’s embattled chief executive, struck a more apologetic tone on Thursday in his third appearance before Congress in under two weeks, this time before the House Permanent Select Committee on Intellige"
     }
    ],
-   "id": 23
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1214,7 +1356,7 @@
      "summary": "The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?"
     }
    ],
-   "id": 24
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1249,7 +1391,7 @@
      "summary": ""
     }
    ],
-   "id": 25
+   "id": 28
   },
   {
    "independent_outlets": 2,
@@ -1284,7 +1426,7 @@
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 29
   },
   {
    "independent_outlets": 2,
@@ -1319,7 +1461,7 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1354,7 +1496,7 @@
      "summary": ""
     }
    ],
-   "id": 28
+   "id": 31
   },
   {
    "independent_outlets": 2,
@@ -1389,7 +1531,7 @@
      "summary": ""
     }
    ],
-   "id": 29
+   "id": 32
   },
   {
    "independent_outlets": 2,
@@ -1424,7 +1566,7 @@
      "summary": ""
     }
    ],
-   "id": 30
+   "id": 33
   },
   {
    "independent_outlets": 2,
@@ -1459,76 +1601,7 @@
      "summary": ""
     }
    ],
-   "id": 31
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "MINING.COM",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "North America"
-   ],
-   "latest": "2026-12-09T08:58+00:00",
-   "earliest": "2026-12-09T07:03+00:00",
-   "items": [
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Hudbay breaks ground on $2 billion-plus Arizona copper mine",
-     "url": "https://www.mining.com/hudbay-breaks-ground-on-2-billion-plus-arizona-copper-mine/",
-     "via": "",
-     "published": "2026-12-09T08:58+00:00",
-     "summary": "The Copper World project is slated to enter production in 2029, lifting the Canadian miner’s consolidated output of the metal by more than 50%."
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Hudbay breaks ground on Copper World build in Arizona",
-     "url": "https://www.miningweekly.com/article/hudbay-breaks-ground-on-copper-world-build-in-arizona-2026-12-09",
-     "via": "",
-     "published": "2026-12-09T07:03+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 32
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Livemint / Economic Times",
-    "Business Standard"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-12T04:42+00:00",
-   "earliest": "2026-12-12T01:52+00:00",
-   "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Crude oil prices dip 6%, hit lowest levels since August on hopes of de-escalation. Where are prices headed from here?",
-     "url": "https://economictimes.indiatimes.com/markets/commodities/news/crude-oil-prices-dip-6-hit-lowest-levels-since-august-on-hopes-of-de-escalation-where-are-prices-headed-from-here/articleshow/136672491.cms",
-     "via": "",
-     "published": "2026-12-12T04:42+00:00",
-     "summary": "Crude oil price : Brent crude fell 6% to $84.77 a barrel, its lowest level since August, amid hopes of de-escalation in the Iran conflict. However, Goldman Sachs sees prices potentially touching $140 in 2027 if Gulf supplies remain constrained, while ANZ warns that Brent could still breach $100 even without further escalation."
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Oil falls to lowest level since August amid US economy slowdown concerns",
-     "url": "https://www.business-standard.com/world-news/oil-falls-to-lowest-level-since-august-amid-us-economy-slowdown-concerns-126121200050_1.html",
-     "via": "",
-     "published": "2026-12-12T01:52+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 33
+   "id": 34
   },
   {
    "independent_outlets": 2,
@@ -1562,7 +1635,41 @@
      "summary": "Wall Street ended a turbulent week with gains in stocks as artificial-intelligence shares bounced and oil prices plunged."
     }
    ],
-   "id": 34
+   "id": 35
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Nikkei Asia",
+    "The Korea Herald"
+   ],
+   "regions": [
+    "East Asia"
+   ],
+   "latest": "2026-12-11T16:42+00:00",
+   "earliest": "2026-12-11T11:36+00:00",
+   "items": [
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "South Korea's SK Hynix to build chip-packaging plant in Malaysia",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNmpzZnN5dzZ0eDFqWThBTUVKWjlwVzMzVFdIbUlOLTlTSllWVk04REhhY1l4TzVCYkZhQ0d1c2lSSXNOVElTMTlrbERDRlNGVkdWeThuYnJxSjRLVTZUVzg4ZWRZYmNVU2JIdVU4S1NTR1NOSHljOHZBb0VTT2Z4bHFUWHVTbXV3VzZ2VlFZaEF1WjlqOGNuZ2dTRmYyTnEyWGFsSGFfcTBkRjFIY1BoRjhWZTh2cDhO?oc=5",
+     "via": "Google News",
+     "published": "2026-12-11T16:42+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Korea Herald",
+     "region": "East Asia",
+     "title": "SK hynix to build memory chip packaging plant in Malaysia",
+     "url": "https://www.koreaherald.com/article/10966733",
+     "via": "",
+     "published": "2026-12-11T11:36+00:00",
+     "summary": "SK hynix plans to build a memory chip packaging and testing plant in Malaysia, as it seeks to diversify its overseas manufacturing base for conventional memory chips. According to industry sources Friday, the chipmaker's board recently approved plans to establish a back-end production facility in the Southeast Asian country. The company has yet to finalize the location of the plant, the size of th"
+    }
+   ],
+   "id": 36
   },
   {
    "independent_outlets": 2,
@@ -1596,7 +1703,75 @@
      "summary": ""
     }
    ],
-   "id": 35
+   "id": 37
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "VnExpress International",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-11T09:34+00:00",
+   "earliest": "2026-12-11T06:30+00:00",
+   "items": [
+    {
+     "outlet": "VnExpress International",
+     "region": "Southeast Asia",
+     "title": "29 Malaysian gold outlets inspected over alleged fraudulent investment scheme",
+     "url": "https://e.vnexpress.net/news/business/companies/29-malaysian-gold-outlets-inspected-over-alleged-fraudulent-investment-scheme-5155096.html",
+     "via": "",
+     "published": "2026-12-11T09:34+00:00",
+     "summary": "Malaysian police have raided 29 gold outlets after receiving complaints about an allegedly fraudulent gold investment scheme in which investors hand over their gold for promised returns."
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "29 gold outlets in Malaysia raided over fake investments",
+     "url": "https://www.straitstimes.com/asia/se-asia/29-gold-outlets-in-malaysia-raided-over-fake-investments",
+     "via": "",
+     "published": "2026-12-11T06:30+00:00",
+     "summary": "Officials said victims were promised returns and the return of the jewellery they handed over, or different pieces of equal value."
+    }
+   ],
+   "id": 38
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Times of Israel",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East"
+   ],
+   "latest": "2026-12-10T19:09+00:00",
+   "earliest": "2026-12-10T10:29+00:00",
+   "items": [
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Several Iranian provinces shutter schools and universities to save energy",
+     "url": "https://www.timesofisrael.com/several-iranian-provinces-shutter-schools-and-universities-to-save-energy/",
+     "via": "",
+     "published": "2026-12-10T19:09+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Iranian province closes schools, universities to save energy",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/10/iranian-province-closes-schools-universities-to-save-energy-",
+     "via": "",
+     "published": "2026-12-10T10:29+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 39
   },
   {
    "independent_outlets": 2,
@@ -1609,7 +1784,7 @@
     "East Asia"
    ],
    "latest": "2026-12-10T17:40+00:00",
-   "earliest": "2026-12-09T12:33+00:00",
+   "earliest": "2026-12-09T12:20+00:00",
    "items": [
     {
      "outlet": "Nikkei Asia",
@@ -1623,48 +1798,48 @@
     {
      "outlet": "Kyodo News",
      "region": "East Asia",
-     "title": "Japan security policy draft to allow nuclear-armed ship emergency port calls",
-     "url": "https://english.kyodonews.net/articles/-/94043",
+     "title": "BREAKING NEWS: Japan security policy draft to allow nuclear-armed ship emergency port calls",
+     "url": "https://english.kyodonews.net/articles/-/94039",
      "via": "",
-     "published": "2026-12-09T12:33+00:00",
+     "published": "2026-12-09T12:20+00:00",
      "summary": ""
     }
    ],
-   "id": 36
+   "id": 40
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Hindu",
-    "The Indian Express"
+    "Times of Israel",
+    "Al Arabiya"
    ],
    "regions": [
-    "South Asia"
+    "Middle East"
    ],
-   "latest": "2026-12-10T12:52+00:00",
-   "earliest": "2026-12-10T09:37+00:00",
+   "latest": "2026-12-10T09:47+00:00",
+   "earliest": "2026-12-10T06:31+00:00",
    "items": [
     {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Gold and silver ETFs outshine equity funds as mutual fund inflows slump: AMFI data shows",
-     "url": "https://www.thehindu.com/business/markets/gold-and-silver-etfs-outshine-equity-funds-as-mutual-fund-inflows-slump-amfi-data-shows/article71799593.ece",
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Days before Iran war, CENTCOM chief said it needed ‘more rigorous planning’ — NYT",
+     "url": "https://www.timesofisrael.com/days-before-iran-war-centcom-chief-said-it-needed-more-rigorous-planning-nyt/",
      "via": "",
-     "published": "2026-12-10T12:52+00:00",
-     "summary": "Net inflows into equity schemes fell to 42-month low of ₹6,929.26 crore in November from ₹32,993.64 crore in October."
+     "published": "2026-12-10T09:47+00:00",
+     "summary": ""
     },
     {
-     "outlet": "The Indian Express",
-     "region": "South Asia",
-     "title": "Gold, silver investments shine in November, equities lose lustre: Mutual fund data",
-     "url": "https://indianexpress.com/article/business/equity-mutual-fund-inflows-november-gold-silver-funds-10999863/",
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "CENTCOM chief warned of inadequate planning before Iran war, report says",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/10/centcom-chief-warned-of-inadequate-planning-before-iran-war-report-says",
      "via": "",
-     "published": "2026-12-10T09:37+00:00",
+     "published": "2026-12-10T06:31+00:00",
      "summary": ""
     }
    ],
-   "id": 37
+   "id": 41
   }
  ]
 }
