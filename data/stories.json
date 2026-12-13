@@ -1,63 +1,79 @@
 {
- "fetched_at": "2026-12-13T09:56:09+00:00",
+ "fetched_at": "2026-12-13T13:28:56+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 606,
+ "outlets_read": 25,
+ "items_read": 282,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 13,
+   "items": 14,
    "errors": []
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 2,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 30,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aminingweekly.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 34,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aecofinagency.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Caixin Global": {
    "region": "China",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Acaixinglobal.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 36,
+   "items": 35,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 3,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ayicaiglobal.com%20when%3A3d&hl=en-US: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Mysteel": {
    "region": "China",
-   "items": 55,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Amysteel.net%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 25,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com%20when%3A3d&hl=en-US: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 6,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aenglish.kyodonews.net%20when%3A3d&hl: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 23,
+   "items": 31,
    "errors": []
   },
   "DigiTimes": {
@@ -67,12 +83,14 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 29,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Areuters.com%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 2,
+   "items": 4,
    "errors": []
   },
   "Deutsche Welle": {
@@ -82,7 +100,7 @@
   },
   "Euronews": {
    "region": "Europe",
-   "items": 14,
+   "items": 15,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -92,42 +110,52 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 11,
+   "items": 7,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 6,
+   "items": 8,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 31,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aenglish.alarabiya.net%20when%3A3d&hl: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 15,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Atimesofisrael.com%20when%3A3d&hl=en-: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Amwaj.media": {
    "region": "Middle East",
    "items": 0,
-   "errors": []
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aamwaj.media%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "MEED": {
    "region": "Middle East",
-   "items": 1,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ameed.com%20when%3A3d&hl=en-US&gl=US&: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Associated Press": {
    "region": "North America",
-   "items": 18,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aapnews.com%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 9,
+   "items": 8,
    "errors": []
   },
   "Axios": {
@@ -137,14 +165,15 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 3,
+   "items": 0,
    "errors": [
-    "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
+    "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out",
+    "https://news.google.com/rss/search?q=site%3Acbc.ca%20when%3A3d&hl=en-US&gl=US&ce: HTTPError: HTTP Error 503: Service Unavailable"
    ]
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 18,
+   "items": 11,
    "errors": []
   },
   "gCaptain": {
@@ -154,18 +183,22 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 15,
-   "errors": []
+   "items": 6,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aabc.net.au%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 6,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Amining.com.au%20when%3A3d&hl=en-US&g: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "RNZ": {
    "region": "Oceania",
@@ -174,25 +207,27 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 17,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ainterfax.com%20when%3A3d&hl=en-US&gl: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "PortNews": {
    "region": "Russia",
    "items": 0,
-   "errors": [
-    "https://en.portnews.ru/news/rss/: HTTPError: HTTP Error 502: Bad Gateway"
-   ]
+   "errors": []
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 22,
+   "items": 21,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 20,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Abusiness-standard.com%20when%3A3d&hl: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
@@ -201,20 +236,20 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 2,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 12,
+   "items": 8,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 2,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Athejakartapost.com%20when%3A3d&hl=en: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "VnExpress International": {
    "region": "Southeast Asia",
@@ -228,12 +263,14 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 24,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Abnamericas.com%20when%3A3d&hl=en-US&: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 2,
+   "items": 4,
    "errors": []
   },
   "Newsroom Panama": {
@@ -244,48 +281,38 @@
  },
  "clusters": [
   {
-   "independent_outlets": 4,
+   "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Deutsche Welle",
-    "Euronews",
-    "ABC News (Australia)",
+    "Financial Times",
+    "Al Jazeera",
     "Bloomberg"
    ],
    "regions": [
     "Europe",
-    "North America",
-    "Oceania"
+    "Middle East",
+    "North America"
    ],
-   "latest": "2026-12-13T08:44+00:00",
+   "latest": "2026-12-13T13:26+00:00",
    "earliest": "2026-12-12T07:04+00:00",
    "items": [
     {
-     "outlet": "Deutsche Welle",
+     "outlet": "Financial Times",
      "region": "Europe",
-     "title": "Serbian prosecutors probe deadly blast at explosives factory",
-     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
+     "title": "Serbia seeks cause of arms factory explosions as death toll rises",
+     "url": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1",
      "via": "",
-     "published": "2026-12-13T08:44+00:00",
-     "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister."
+     "published": "2026-12-13T13:26+00:00",
+     "summary": "Thirteen people confirmed dead as a result of blasts outside Belgrade, with almost 2,000 injured"
     },
     {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Serbia begins national mourning after deadly factory blast",
-     "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Serbia mourns as factory explosions death toll rises to 13",
+     "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
      "via": "",
-     "published": "2026-12-13T06:52+00:00",
-     "summary": "The cause of the explosion has yet to be determined. Caretaker Defence Minister Bratislav Gašić said he had not ruled out the \"possibility of sabotage.\""
-    },
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Serbia mourns after 11 people die in explosives factory blasts",
-     "url": "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680",
-     "via": "",
-     "published": "2026-12-12T20:26+00:00",
-     "summary": ""
+     "published": "2026-12-13T12:25+00:00",
+     "summary": "Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people."
     },
     {
      "outlet": "Bloomberg",
@@ -300,11 +327,10 @@
    "id": 1
   },
   {
-   "independent_outlets": 4,
+   "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
     "Newsroom Panama",
-    "BNamericas",
     "gCaptain",
     "Seatrade Maritime"
    ],
@@ -324,15 +350,6 @@
      "via": "",
      "published": "2026-12-12T22:13+00:00",
      "summary": "Port operators linked to MSC, Maersk and CMA CGM are moving forward with the process to develop two terminals that would require a joint investment of $2.6 billion and would increase the country's trans-shipment capacity by up to six million additional TEUs per year. The post Three Maritime Giants Compete for Corozal and Telfers Ports. The Bidding War for the Panama Canal Ports Continues. appeared"
-    },
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Panama Canal prequalifies three port operators, to relaunch gas pipeline tender",
-     "url": "https://www.bnamericas.com/en/news/panama-canal-prequalifies-three-port-operators-to-relaunch-gas-pipeline-tender",
-     "via": "",
-     "published": "2026-12-11T15:54+00:00",
-     "summary": ""
     },
     {
      "outlet": "gCaptain",
@@ -359,338 +376,116 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Nikkei Asia",
-    "The Jakarta Post"
+    "VnExpress International",
+    "Livemint / Economic Times",
+    "The Straits Times"
    ],
    "regions": [
-    "East Asia",
-    "Europe",
+    "South Asia",
     "Southeast Asia"
    ],
-   "latest": "2026-12-13T08:16+00:00",
-   "earliest": "2026-12-13T02:11+00:00",
+   "latest": "2026-12-13T03:04+00:00",
+   "earliest": "2026-12-12T18:13+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
-     "url": "https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/",
-     "via": "",
-     "published": "2026-12-13T08:16+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Canada and India clinch trade deal with farm tariff concessions",
-     "url": "https://asia.nikkei.com/economy/canada-and-india-clinch-trade-deal-with-farm-tariff-concessions",
-     "via": "",
-     "published": "2026-12-13T06:16+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Jakarta Post",
+     "outlet": "VnExpress International",
      "region": "Southeast Asia",
-     "title": "Canada clinches India trade deal with tariff concessions, investment pledges - Economy",
-     "url": "https://www.thejakartapost.com/business/2026/12/13/canada-clinches-india-trade-deal-with-tariff-concessions-investment-pledges",
+     "title": "US to sign trade deal with Vietnam next week",
+     "url": "https://e.vnexpress.net/news/business/economy/us-to-sign-trade-deal-with-vietnam-next-week-5155579.html",
      "via": "",
-     "published": "2026-12-13T02:11+00:00",
-     "summary": ""
+     "published": "2026-12-13T03:04+00:00",
+     "summary": "U.S. President Donald ⁠Trump ⁠will sign a trade agreement with Vietnam during next ⁠week's G20 leaders' summit, U.S. officials said on Saturday."
+    },
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Trump to meet China's Xi Jinping, sign Vietnam trade deal during two-day G20 Leaders' Summit in Florida",
+     "url": "https://www.livemint.com/news/us-news/trump-to-meet-chinas-xi-jinping-sign-vietnam-trade-deal-during-two-day-g20-leaders-summit-in-florida-11797124546868.html",
+     "via": "",
+     "published": "2026-12-13T01:37+00:00",
+     "summary": "Donald Trump is set to sign a trade deal with Vietnam and meet Xi Jinping during the G20 Summit in Florida. An announcement on India-US trade negotiations is also expected, with Trump scheduled to meet PM Modi."
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Trump to sign trade deal with Vietnam during G-20 summit, White House says",
+     "url": "https://www.straitstimes.com/asia/se-asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
+     "via": "",
+     "published": "2026-12-12T18:13+00:00",
+     "summary": "US negotiators are making progress on a similar deal with India, US officials said."
     }
    ],
    "id": 3
   },
   {
-   "independent_outlets": 3,
+   "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "ABC News (Australia)",
-    "Associated Press",
-    "Reuters"
+    "Al Jazeera",
+    "Deutsche Welle"
    ],
    "regions": [
     "Europe",
-    "North America",
-    "Oceania"
+    "Middle East"
    ],
-   "latest": "2026-12-13T00:15+00:00",
-   "earliest": "2026-12-12T15:01+00:00",
+   "latest": "2026-12-13T11:34+00:00",
+   "earliest": "2026-12-12T22:24+00:00",
    "items": [
     {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Baby boy delivered by C-section after mother killed in Israeli air strike",
-     "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866",
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "India, Canada announce trade deal: How do they each gain?",
+     "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
      "via": "",
-     "published": "2026-12-13T00:15+00:00",
-     "summary": ""
+     "published": "2026-12-13T11:34+00:00",
+     "summary": "PMs Narendra Modi and Mark Carney hail 'new momentum' in relationship after finalising the free trade agreement."
     },
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "A baby in Gaza is delivered alive but in critical condition after an Israeli strike kills his mother",
-     "url": "https://apnews.com/article/israel-gaza-newborn-baby-strike-palestinians-eisenkot-6bdfbc70bacaa5632eebc0f22beaee94",
-     "via": "",
-     "published": "2026-12-12T18:29+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
+     "outlet": "Deutsche Welle",
      "region": "Europe",
-     "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
-     "url": "https://www.reuters.com/world/middle-east/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say-2026-12-12/",
+     "title": "India, Canada end trade talks to cut tariffs, Carney says",
+     "url": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-12-12T15:01+00:00",
-     "summary": ""
+     "published": "2026-12-12T22:24+00:00",
+     "summary": "Prime ministers Mark Carney and Narendra Modi announced the conclusion of talks over a free trade agreement that will cut or eliminate tariffs on 95% of trade. DW has more."
     }
    ],
    "id": 4
   },
   {
-   "independent_outlets": 3,
+   "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Ecofin Agency",
-    "Nikkei Asia",
-    "Deutsche Welle"
+    "Livemint / Economic Times",
+    "Bloomberg"
    ],
    "regions": [
-    "Africa",
-    "East Asia",
-    "Europe"
+    "North America",
+    "South Asia"
    ],
-   "latest": "2026-12-12T15:58+00:00",
-   "earliest": "2026-12-10T10:25+00:00",
+   "latest": "2026-12-13T10:22+00:00",
+   "earliest": "2026-12-13T09:38+00:00",
    "items": [
     {
-     "outlet": "Ecofin Agency",
-     "region": "Africa",
-     "title": "How China Reshaped Global Agricultural Trade in 25 Years",
-     "url": "https://www.ecofinagency.com/news/1212-61787-how-china-reshaped-global-agricultural-trade-in-25-years",
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Russia Now Has Sarmat Missile System on Combat Duty, Putin Says",
+     "url": "https://www.livemint.com/news/world/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says-11797157376617.html",
      "via": "",
-     "published": "2026-12-12T15:58+00:00",
-     "summary": ""
+     "published": "2026-12-13T10:22+00:00",
+     "summary": "Russia’s nuclear-capable Sarmat intercontinental ballistic missile is now on “combat duty” after a successful test earlier in the year, according to Vladimir Putin, fulfilling a vow the Russian president made in May."
     },
     {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "25 years on, China's WTO accession fuels debate as its trade surplus swells",
-     "url": "https://asia.nikkei.com/economy/trade/25-years-on-china-s-wto-accession-fuels-debate-as-its-trade-surplus-swells",
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Russia Has Sarmat Missile System on Combat Duty, Putin Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
      "via": "",
-     "published": "2026-12-11T03:01+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "How China's WTO membership changed global trade forever",
-     "url": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-10T10:25+00:00",
-     "summary": "The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?"
+     "published": "2026-12-13T09:38+00:00",
+     "summary": "Russia’s nuclear-capable Sarmat intercontinental ballistic missile is now on “combat duty” after a successful test earlier in the year, according to Vladimir Putin, fulfilling a vow the Russian president made in May."
     }
    ],
    "id": 5
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "CBC News",
-    "The Straits Times",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-12T02:27+00:00",
-   "earliest": "2026-12-11T11:05+00:00",
-   "items": [
-    {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "Trade deal between Canada and India taking 'final shape,' Modi tells Toronto rally",
-     "url": "https://www.cbc.ca/lite/story/9.7456812",
-     "via": "",
-     "published": "2026-12-12T02:27+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Modi to seek trade deal in Canada as protesters gather ahead of Toronto rally",
-     "url": "https://www.straitstimes.com/asia/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests",
-     "via": "",
-     "published": "2026-12-11T11:06+00:00",
-     "summary": "TORONTO, Dec 11 - Indian Prime Minister Narendra Modi arrives in Toronto on Friday for his first official visit to Canada in more than a decade, as he and counterpart Mark Carney hope to finalize a trade deal and rebuild their countries’ relationship."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally",
-     "url": "https://www.reuters.com/world/americas/modi-seek-trade-deal-canada-carney-skips-rally-sikhs-plan-protests-2026-12-11/",
-     "via": "",
-     "published": "2026-12-11T11:05+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 6
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Nikkei Asia",
-    "South China Morning Post"
-   ],
-   "regions": [
-    "China",
-    "East Asia",
-    "Middle East"
-   ],
-   "latest": "2026-12-11T17:28+00:00",
-   "earliest": "2026-12-10T15:44+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "China confirms Xi’s G20 trip, declines to say if trade truce with the US will be extended",
-     "url": "https://english.alarabiya.net/News/world/2026/12/11/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended",
-     "via": "",
-     "published": "2026-12-11T17:28+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Trump says US will extend China trade truce ahead of Xi meeting",
-     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
-     "via": "",
-     "published": "2026-12-10T19:34+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Trump says US will extend China trade truce ahead of G20 meeting with Xi in Miami",
-     "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami",
-     "via": "",
-     "published": "2026-12-10T15:44+00:00",
-     "summary": "US President Donald Trump said on Thursday that Washington will extend its fragile trade truce with China past its January 10 deadline, just days before he is scheduled to meet Chinese leader Xi Jinping on the sidelines of the Group of 20 (G20) summit in Miami. “We’ll extend it, yeah, we’ll do better,” Trump said when asked by reporters about the extension of the Busan trade agreement. “They’re go"
-    }
-   ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Euronews",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-12T21:50+00:00",
-   "earliest": "2026-12-12T06:52+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "At least 11 killed, over 1,600 injured in massive blast at Serbian explosives factory",
-     "url": "https://www.timesofisrael.com/at-least-7-killed-over-1300-injured-in-massive-blast-at-serbian-explosives-factory/",
-     "via": "",
-     "published": "2026-12-12T21:50+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "At least eleven killed, more than 1,700 injured in Serbian factory blast",
-     "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
-     "via": "",
-     "published": "2026-12-12T08:11+00:00",
-     "summary": "The prime minister in Serbia’s caretaker government, Djuro Macut, said 1,772 people have sought help for medical injuries so far. Macut has declared three days of mourning across Serbia."
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Serbia factory blasts killed 11, injured over 1600: Head of emergency services",
-     "url": "https://english.alarabiya.net/News/world/2026/12/12/about-300-injured-in-serbian-explosives-factory-blast-doctor-says",
-     "via": "",
-     "published": "2026-12-12T06:52+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "The Korea Herald",
-     "The Straits Times",
-     "Reuters"
-    ]
-   ],
-   "outlets": [
-    "The Korea Herald",
-    "The Straits Times",
-    "Reuters",
-    "Kyodo News"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-13T09:37+00:00",
-   "earliest": "2026-12-12T13:04+00:00",
-   "items": [
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
-     "url": "https://www.koreaherald.com/article/10967710",
-     "via": "",
-     "published": "2026-12-13T09:37+00:00",
-     "summary": "North ​Korea warned on Saturday that Japanese military sites hosting long-range strike ‌weapons would become targets for its strategic weapons, accusing Tokyo of pursuing dangerous military expansion, ‌state media KCNA reported. Kim Jong-sik, a senior ruling Workers' Party official, said in a statement that Japan's ⁠deployment of high-speed glide projectiles in Hokkaido threatened regional securit"
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "North Korea warns Japan’s missile deployments will become targets for its strategic weapons",
-     "url": "https://www.straitstimes.com/asia/east-asia/north-korea-warns-japans-missile-deployments-will-become-targets-for-its-strategic-weapons",
-     "via": "",
-     "published": "2026-12-12T21:34+00:00",
-     "summary": "SEOUL, Dec 13 - North Korea warned on Saturday that Japanese military sites hosting long-range strike weapons would become targets for its strategic weapons, accusing Tokyo of pursuing dangerous military expansion, state media KCNA reported."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
-     "url": "https://www.reuters.com/business/aerospace-defense/north-korea-warns-japans-missile-deployments-will-become-targets-its-strategic-2026-12-12/",
-     "via": "",
-     "published": "2026-12-12T21:33+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "BREAKING NEWS: N. Korea denounces Japan's recent deployment of long-range missiles",
-     "url": "https://english.kyodonews.net/articles/-/94357",
-     "via": "",
-     "published": "2026-12-12T13:04+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -725,42 +520,7 @@
      "summary": "A dayslong search for an escaped tiger using drones and even elephants has been successful. The prodigal animal is now in the care of vets."
     }
    ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "VnExpress International",
-    "Livemint / Economic Times"
-   ],
-   "regions": [
-    "South Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-13T03:04+00:00",
-   "earliest": "2026-12-13T01:37+00:00",
-   "items": [
-    {
-     "outlet": "VnExpress International",
-     "region": "Southeast Asia",
-     "title": "US to sign trade deal with Vietnam next week",
-     "url": "https://e.vnexpress.net/news/business/economy/us-to-sign-trade-deal-with-vietnam-next-week-5155579.html",
-     "via": "",
-     "published": "2026-12-13T03:04+00:00",
-     "summary": "U.S. President Donald ⁠Trump ⁠will sign a trade agreement with Vietnam during next ⁠week's G20 leaders' summit, U.S. officials said on Saturday."
-    },
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Trump to meet China's Xi Jinping, sign Vietnam trade deal during two-day G20 Leaders' Summit in Florida",
-     "url": "https://www.livemint.com/news/us-news/trump-to-meet-chinas-xi-jinping-sign-vietnam-trade-deal-during-two-day-g20-leaders-summit-in-florida-11797124546868.html",
-     "via": "",
-     "published": "2026-12-13T01:37+00:00",
-     "summary": "Donald Trump is set to sign a trade deal with Vietnam and meet Xi Jinping during the G20 Summit in Florida. An announcement on India-US trade negotiations is also expected, with Trump scheduled to meet PM Modi."
-    }
-   ],
-   "id": 11
+   "id": 6
   },
   {
    "independent_outlets": 2,
@@ -795,217 +555,7 @@
      "summary": "A series of explosions at an explosives factory near Belgrade damaged much of the surrounding town and forced residents to evacuate, with officials reporting many injured and fearing deaths."
     }
    ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "DigiTimes",
-    "The Straits Times"
-   ],
-   "regions": [
-    "East Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-12T06:19+00:00",
-   "earliest": "2026-12-11T09:57+00:00",
-   "items": [
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "OpenAI enters China for hardware, not ChatGPT",
-     "url": "https://www.digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html",
-     "via": "",
-     "published": "2026-12-12T06:19+00:00",
-     "summary": "OpenAI has set up its first company in China, and it is not there to sell ChatGPT. Aolian (Shanghai) Supply Chain Management Co. is registered for supply chain management, procurement, and electronics hardware sales. The move gives OpenAI a legal base in China, where many of the suppliers building its first AI devices are located."
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "OpenAI sets up first mainland China subsidiary as it expands into consumer hardware",
-     "url": "https://www.straitstimes.com/business/companies-markets/openai-sets-up-first-mainland-china-subsidiary-as-it-expands-into-consumer-hardware",
-     "via": "",
-     "published": "2026-12-11T09:57+00:00",
-     "summary": "This Shanghai unit will support supply chain operations as the ChatGPT maker moves into AI hardware."
-    }
-   ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-11T21:35+00:00",
-   "earliest": "2026-12-11T15:01+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
-     "url": "https://www.reuters.com/world/middle-east/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port-2026-12-11/",
-     "via": "",
-     "published": "2026-12-11T21:35+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Yemen’s Houthis threaten Saudi capital’s towers, Jeddah port",
-     "url": "https://www.timesofisrael.com/liveblog_entry/yemens-houthis-threaten-saudi-capitals-towers-jeddah-port/",
-     "via": "",
-     "published": "2026-12-11T15:01+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "MINING.COM",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "North America"
-   ],
-   "latest": "2026-12-11T17:58+00:00",
-   "earliest": "2026-12-11T06:48+00:00",
-   "items": [
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "EU taps British Columbia rare earth project to diversify supply",
-     "url": "https://www.mining.com/eu-taps-british-columbia-rare-earth-project-to-diversify-supply/",
-     "via": "",
-     "published": "2026-12-11T17:58+00:00",
-     "summary": "The Wicheeda deposit is estimated to hold 34 million tonnes of measured and indicated resources grading 2.02% total rare earth oxides."
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Korea's LS to supply rare earths to us as defence demand surges",
-     "url": "https://www.miningweekly.com/article/koreas-ls-to-supply-rare-earths-to-us-as-defence-demand-surges-2026-12-11",
-     "via": "",
-     "published": "2026-12-11T06:48+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "MINING.COM",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "North America"
-   ],
-   "latest": "2026-12-11T11:59+00:00",
-   "earliest": "2026-12-11T08:52+00:00",
-   "items": [
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Glencore sells New Caledonia nickel stake for just $1",
-     "url": "https://www.mining.com/glencore-sells-new-caledonia-nickel-stake-for-just-1/",
-     "via": "",
-     "published": "2026-12-11T11:59+00:00",
-     "summary": "The Swiss mining giant also wiped out $16 billion in debt as local partner SMSP seeks to revive the idled Koniambo operation."
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Glencore cedes stake in idled New Caledonia nickel plant to partner SMSP",
-     "url": "https://www.miningweekly.com/article/glencore-cedes-stake-in-idled-new-caledonia-nickel-plant-to-partner-smsp-2026-12-11",
-     "via": "",
-     "published": "2026-12-11T08:52+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "MINING.COM",
-    "BNamericas"
-   ],
-   "regions": [
-    "Latin America",
-    "North America"
-   ],
-   "latest": "2026-12-11T10:58+00:00",
-   "earliest": "2026-12-10T15:42+00:00",
-   "items": [
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Argentina’s mining fee hike puts pressure on juniors",
-     "url": "https://www.mining.com/argentinas-mining-fee-hike-puts-pressure-on-juniors/",
-     "via": "",
-     "published": "2026-12-11T10:58+00:00",
-     "summary": "Higher landholding costs could squeeze explorers across the country’s emerging copper and lithium districts in the Andes."
-    },
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Argentina raises mining fee 33.1% for 2027; juniors to feel the brunt",
-     "url": "https://www.bnamericas.com/en/features/argentina-raises-mining-fee-331-for-2027-juniors-to-feel-the-brunt",
-     "via": "",
-     "published": "2026-12-10T15:42+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 17
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Business Standard"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia"
-   ],
-   "latest": "2026-12-11T10:51+00:00",
-   "earliest": "2026-12-11T10:16+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute",
-     "url": "https://www.reuters.com/world/india/6-indian-whisky-outsells-every-scotch-its-now-caught-india-uk-tariff-dispute-2026-12-11/",
-     "via": "",
-     "published": "2026-12-11T10:51+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "World's top-selling whisky is Indian, but now it's caught in UK tariff row",
-     "url": "https://www.business-standard.com/companies/news/world-s-top-selling-whisky-is-indian-but-now-it-s-caught-in-uk-tariff-row-126121100716_1.html",
-     "via": "",
-     "published": "2026-12-11T10:16+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 18
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -1040,7 +590,7 @@
      "summary": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S...."
     }
    ],
-   "id": 19
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -1075,250 +625,41 @@
      "summary": "Gadi Eisenkot, a former chief of staff of the Israeli army, became Israel's new prime minister on Thursday after winning a confidence vote in the Knesset by 58 votes to 50, with 11 abstentions. The result, after weeks of negotiations following the October election, sends Benjamin Netanyahu into opposition for the second time since 2009."
     }
    ],
-   "id": 20
+   "id": 9
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Mining Weekly",
-    "Al Arabiya"
+    "Deutsche Welle",
+    "Euronews"
    ],
    "regions": [
-    "Africa",
-    "Middle East"
+    "Europe"
    ],
-   "latest": "2026-12-11T06:40+00:00",
-   "earliest": "2026-12-10T17:14+00:00",
+   "latest": "2026-12-13T08:44+00:00",
+   "earliest": "2026-12-13T06:52+00:00",
    "items": [
     {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Putin wants to convert Arctic coal mines into underground data centres with US",
-     "url": "https://www.miningweekly.com/article/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centres-with-us-2026-12-11",
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Serbian prosecutors probe deadly blast at explosives factory",
+     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-12-11T06:40+00:00",
-     "summary": ""
+     "published": "2026-12-13T08:44+00:00",
+     "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister."
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Putin wants to convert Arctic coal mines into underground data centers with US",
-     "url": "https://english.alarabiya.net/News/world/2026/12/10/putin-wants-to-convert-arctic-coal-mines-into-underground-data-centers-with-us",
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Serbia begins national mourning after deadly factory blast",
+     "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
      "via": "",
-     "published": "2026-12-10T17:14+00:00",
-     "summary": ""
+     "published": "2026-12-13T06:52+00:00",
+     "summary": "The cause of the explosion has yet to be determined. Caretaker Defence Minister Bratislav Gašić said he had not ruled out the \"possibility of sabotage.\""
     }
    ],
-   "id": 21
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "South China Morning Post"
-   ],
-   "regions": [
-    "China",
-    "North America"
-   ],
-   "latest": "2026-12-11T03:07+00:00",
-   "earliest": "2026-12-10T16:42+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill",
-     "url": "https://apnews.com/article/nvidia-jensen-huang-congress-china-80e060ae08258803638e588ab1c1a921",
-     "via": "",
-     "published": "2026-12-11T03:07+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Nvidia’s Jensen Huang strikes apologetic tone in third Capitol Hill appearance",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
-     "via": "",
-     "published": "2026-12-10T16:42+00:00",
-     "summary": "US congressional scrutiny of Nvidia continues over the export control of advanced chips to China and the CEO’s relationship with a woman US officials allege is a Chinese spy. Jensen Huang, the chipmaker’s embattled chief executive, struck a more apologetic tone on Thursday in his third appearance before Congress in under two weeks, this time before the House Permanent Select Committee on Intellige"
-    }
-   ],
-   "id": 22
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia",
-    "North America"
-   ],
-   "latest": "2026-12-10T21:25+00:00",
-   "earliest": "2026-12-10T17:03+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
-     "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919",
-     "via": "",
-     "published": "2026-12-10T21:25+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Dow drops 1,000 points after inflation stays high in latest data",
-     "url": "https://asia.nikkei.com/business/markets/dow-drops-1-000-points-after-inflation-stays-high-in-latest-data",
-     "via": "",
-     "published": "2026-12-10T17:03+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 23
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-10T19:25+00:00",
-   "earliest": "2026-12-10T18:21+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court",
-     "url": "https://apnews.com/article/norway-nobel-navi-pillay-international-law-trump-59f410161da668de7e5a9c2bc3ce6204",
-     "via": "",
-     "published": "2026-12-10T19:25+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Receiving Nobel Prize, Pillay condemns attacks on ICC, urges new Israeli government to heed world court",
-     "url": "https://www.timesofisrael.com/receiving-nobel-prize-pillay-condemns-attacks-on-icc-urges-new-israeli-government-to-heed-world-court/",
-     "via": "",
-     "published": "2026-12-10T18:21+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 24
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Kyodo News"
-   ],
-   "regions": [
-    "East Asia",
-    "North America"
-   ],
-   "latest": "2026-12-10T16:12+00:00",
-   "earliest": "2026-12-10T11:38+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "North Korea fires ballistic missiles into sea for second straight day",
-     "url": "https://apnews.com/article/north-korea-launch-tensions-08f76b191dc72a9a1fd33fee04b91cbd",
-     "via": "",
-     "published": "2026-12-10T16:12+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "North Korea fires at least 2 suspected ballistic missiles: Japan",
-     "url": "https://english.kyodonews.net/articles/-/94140",
-     "via": "",
-     "published": "2026-12-10T11:38+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 25
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Nikkei Asia",
-    "The Korea Herald"
-   ],
-   "regions": [
-    "East Asia"
-   ],
-   "latest": "2026-12-11T16:42+00:00",
-   "earliest": "2026-12-11T11:36+00:00",
-   "items": [
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "South Korea's SK Hynix to build chip-packaging plant in Malaysia",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-chip-packaging-plant-in-malaysia",
-     "via": "",
-     "published": "2026-12-11T16:42+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "SK hynix to build memory chip packaging plant in Malaysia",
-     "url": "https://www.koreaherald.com/article/10966733",
-     "via": "",
-     "published": "2026-12-11T11:36+00:00",
-     "summary": "SK hynix plans to build a memory chip packaging and testing plant in Malaysia, as it seeks to diversify its overseas manufacturing base for conventional memory chips. According to industry sources Friday, the chipmaker's board recently approved plans to establish a back-end production facility in the Southeast Asian country. The company has yet to finalize the location of the plant, the size of th"
-    }
-   ],
-   "id": 26
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Africanews",
-    "Ecofin Agency"
-   ],
-   "regions": [
-    "Africa"
-   ],
-   "latest": "2026-12-11T12:56+00:00",
-   "earliest": "2026-12-11T08:55+00:00",
-   "items": [
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Heat and drought could almost halve Tunisia's olive oil production",
-     "url": "http://www.africanews.com/2026/12/11/heat-and-drought-could-almost-halve-tunisias-olive-oil-production/",
-     "via": "",
-     "published": "2026-12-11T12:56+00:00",
-     "summary": "The forecast 40 per cent decline will threaten one of its most important agricultural exports and a main source of its foreign currency."
-    },
-    {
-     "outlet": "Ecofin Agency",
-     "region": "Africa",
-     "title": "Tunisia Expects Olive Oil Production to Fall by 40% to 50% After a Record Season",
-     "url": "https://www.ecofinagency.com/news-agriculture/1112-61748-tunisia-expects-olive-oil-production-to-fall-by-40-to-50-after-a-record-season",
-     "via": "",
-     "published": "2026-12-11T08:55+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 27
+   "id": 10
   }
  ]
 }
