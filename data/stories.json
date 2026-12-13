@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-13T08:11:50+00:00",
+ "fetched_at": "2026-12-13T08:54:11+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 583,
+ "outlets_read": 42,
+ "items_read": 568,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -42,12 +42,12 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 16,
+   "items": 15,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 26,
+   "items": 25,
    "errors": []
   },
   "Kyodo News": {
@@ -67,7 +67,7 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 31,
+   "items": 30,
    "errors": []
   },
   "Financial Times": {
@@ -92,12 +92,12 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 12,
+   "items": 11,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 8,
+   "items": 6,
    "errors": []
   },
   "Al Arabiya": {
@@ -122,7 +122,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 17,
+   "items": 18,
    "errors": []
   },
   "Bloomberg": {
@@ -149,8 +149,10 @@
   },
   "gCaptain": {
    "region": "North America",
-   "items": 10,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://gcaptain.com/feed/: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "ABC News (Australia)": {
    "region": "Oceania",
@@ -189,12 +191,12 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 21,
+   "items": 20,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 16,
+   "items": 17,
    "errors": []
   },
   "The Indian Express": {
@@ -211,7 +213,7 @@
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 4,
+   "items": 2,
    "errors": []
   },
   "VnExpress International": {
@@ -231,7 +233,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 1,
+   "items": 2,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,251 +244,30 @@
  },
  "clusters": [
   {
-   "independent_outlets": 4,
-   "same_headline_groups": [],
-   "outlets": [
-    "Newsroom Panama",
-    "BNamericas",
-    "gCaptain",
-    "Seatrade Maritime"
-   ],
-   "regions": [
-    "Europe",
-    "Latin America",
-    "North America"
-   ],
-   "latest": "2026-12-12T22:13+00:00",
-   "earliest": "2026-12-11T09:29+00:00",
-   "items": [
-    {
-     "outlet": "Newsroom Panama",
-     "region": "Latin America",
-     "title": "Three Maritime Giants Compete for Corozal and Telfers Ports. The Bidding War for the Panama Canal Ports Continues.",
-     "url": "https://newsroompanama.com/2026/12/12/three-maritime-giants-compete-for-corozal-and-telfers-ports-the-bidding-war-for-the-panama-canal-ports-continues/",
-     "via": "",
-     "published": "2026-12-12T22:13+00:00",
-     "summary": "Port operators linked to MSC, Maersk and CMA CGM are moving forward with the process to develop two terminals that would require a joint investment of $2.6 billion and would increase the country's trans-shipment capacity by up to six million additional TEUs per year. The post Three Maritime Giants Compete for Corozal and Telfers Ports. The Bidding War for the Panama Canal Ports Continues. appeared"
-    },
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Panama Canal prequalifies three port operators, to relaunch gas pipeline tender",
-     "url": "https://www.bnamericas.com/en/news/panama-canal-prequalifies-three-port-operators-to-relaunch-gas-pipeline-tender",
-     "via": "",
-     "published": "2026-12-11T15:54+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "MSC, Maersk and CMA CGM Shortlisted for Panama Canal’s $2.6 Billion Port Expansion",
-     "url": "https://gcaptain.com/msc-maersk-and-cma-cgm-shortlisted-for-panama-canals-2-6-billion-port-expansion/",
-     "via": "",
-     "published": "2026-12-11T15:21+00:00",
-     "summary": "The Panama Canal Authority (ACP) has shortlisted terminal operators backed by three of the world’s largest container shipping companies to develop and operate two new container transshipment terminals at opposite..."
-    },
-    {
-     "outlet": "Seatrade Maritime",
-     "region": "Europe",
-     "title": "MSC, Maersk and CMA CGM in running for Panama Canal terminals",
-     "url": "https://www.seatrade-maritime.com/terminals/msc-maersk-and-cma-cgm-in-running-for-panama-canal-terminals",
-     "via": "",
-     "published": "2026-12-11T09:29+00:00",
-     "summary": "The Panama Canal Authority has pre-qualified the terminal subsidiaries of the world's three largest container lines for concessions on its Atlantic and Pacific coasts."
-    }
-   ],
-   "id": 1
-  },
-  {
-   "independent_outlets": 4,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Deutsche Welle",
-    "Euronews",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-12T21:50+00:00",
-   "earliest": "2026-12-12T06:52+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "At least 11 killed, over 1,600 injured in massive blast at Serbian explosives factory",
-     "url": "https://www.timesofisrael.com/at-least-7-killed-over-1300-injured-in-massive-blast-at-serbian-explosives-factory/",
-     "via": "",
-     "published": "2026-12-12T21:50+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Blast at Serbian explosives factory kills 11, injures over 1,700",
-     "url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-12T12:41+00:00",
-     "summary": "An explosion at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, authorities have said. Residents were evacuated from the area as firefighters battled the resulting fires."
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "At least eleven killed, more than 1,700 injured in Serbian factory blast",
-     "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
-     "via": "",
-     "published": "2026-12-12T08:11+00:00",
-     "summary": "The prime minister in Serbia’s caretaker government, Djuro Macut, said 1,772 people have sought help for medical injuries so far. Macut has declared three days of mourning across Serbia."
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Serbia factory blasts killed 11, injured over 1600: Head of emergency services",
-     "url": "https://english.alarabiya.net/News/world/2026/12/12/about-300-injured-in-serbian-explosives-factory-blast-doctor-says",
-     "via": "",
-     "published": "2026-12-12T06:52+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 2
-  },
-  {
    "independent_outlets": 3,
-   "same_headline_groups": [
-    [
-     "The Korea Herald",
-     "The Straits Times",
-     "Reuters"
-    ]
-   ],
+   "same_headline_groups": [],
    "outlets": [
-    "The Korea Herald",
-    "The Straits Times",
     "Reuters",
-    "Kyodo News",
-    "Al Arabiya"
+    "Nikkei Asia",
+    "The Jakarta Post"
    ],
    "regions": [
     "East Asia",
     "Europe",
-    "Middle East",
     "Southeast Asia"
    ],
-   "latest": "2026-12-13T09:37+00:00",
-   "earliest": "2026-12-11T07:40+00:00",
+   "latest": "2026-12-13T08:16+00:00",
+   "earliest": "2026-12-13T02:11+00:00",
    "items": [
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
-     "url": "https://www.koreaherald.com/article/10967710",
-     "via": "",
-     "published": "2026-12-13T09:37+00:00",
-     "summary": "North ​Korea warned on Saturday that Japanese military sites hosting long-range strike ‌weapons would become targets for its strategic weapons, accusing Tokyo of pursuing dangerous military expansion, ‌state media KCNA reported. Kim Jong-sik, a senior ruling Workers' Party official, said in a statement that Japan's ⁠deployment of high-speed glide projectiles in Hokkaido threatened regional securit"
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "North Korea warns Japan’s missile deployments will become targets for its strategic weapons",
-     "url": "https://www.straitstimes.com/asia/east-asia/north-korea-warns-japans-missile-deployments-will-become-targets-for-its-strategic-weapons",
-     "via": "",
-     "published": "2026-12-12T21:34+00:00",
-     "summary": "SEOUL, Dec 13 - North Korea warned on Saturday that Japanese military sites hosting long-range strike weapons would become targets for its strategic weapons, accusing Tokyo of pursuing dangerous military expansion, state media KCNA reported."
-    },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
-     "url": "https://www.reuters.com/business/aerospace-defense/north-korea-warns-japans-missile-deployments-will-become-targets-its-strategic-2026-12-12/",
+     "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
+     "url": "https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/",
      "via": "",
-     "published": "2026-12-12T21:33+00:00",
+     "published": "2026-12-13T08:16+00:00",
      "summary": ""
     },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "BREAKING NEWS: N. Korea denounces Japan's recent deployment of long-range missiles",
-     "url": "https://english.kyodonews.net/articles/-/94357",
-     "via": "",
-     "published": "2026-12-12T13:04+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Japan deploys long-range missiles near Russia",
-     "url": "https://english.alarabiya.net/News/world/2026/12/11/japan-deploys-longrange-missiles-near-russia",
-     "via": "",
-     "published": "2026-12-11T07:40+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 3
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Euronews",
-    "ABC News (Australia)",
-    "Bloomberg"
-   ],
-   "regions": [
-    "Europe",
-    "North America",
-    "Oceania"
-   ],
-   "latest": "2026-12-13T06:52+00:00",
-   "earliest": "2026-12-12T07:04+00:00",
-   "items": [
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Serbia begins national mourning after deadly factory blast",
-     "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
-     "via": "",
-     "published": "2026-12-13T06:52+00:00",
-     "summary": "The cause of the explosion has yet to be determined. Caretaker Defence Minister Bratislav Gašić said he had not ruled out the \"possibility of sabotage.\""
-    },
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Serbia mourns after 11 people die in explosives factory blasts",
-     "url": "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680",
-     "via": "",
-     "published": "2026-12-12T20:26+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Death Toll Rises as Serbia Probes Cause of Defense Plant Blast",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
-     "via": "",
-     "published": "2026-12-12T07:04+00:00",
-     "summary": "Serbia declared three days of national mourning as it investigates the cause, including possible sabotage, of a series of blasts at a large explosives manufacturer near Belgrade that killed at least 11 people and injured at least 1,770 people."
-    }
-   ],
-   "id": 4
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Nikkei Asia",
-    "The Jakarta Post",
-    "Reuters"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-13T06:16+00:00",
-   "earliest": "2026-12-13T01:17+00:00",
-   "items": [
     {
      "outlet": "Nikkei Asia",
      "region": "East Asia",
@@ -504,18 +285,9 @@
      "via": "",
      "published": "2026-12-13T02:11+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
-     "url": "https://www.reuters.com/world/americas/canada-concludes-trade-deal-talks-with-india-carney-says-2026-12-12/",
-     "via": "",
-     "published": "2026-12-13T01:17+00:00",
-     "summary": ""
     }
    ],
-   "id": 5
+   "id": 1
   },
   {
    "independent_outlets": 3,
@@ -561,7 +333,53 @@
      "summary": "The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?"
     }
    ],
-   "id": 6
+   "id": 2
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "CBC News",
+    "The Straits Times",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "North America",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-12T02:27+00:00",
+   "earliest": "2026-12-11T11:05+00:00",
+   "items": [
+    {
+     "outlet": "CBC News",
+     "region": "North America",
+     "title": "Trade deal between Canada and India taking 'final shape,' Modi tells Toronto rally",
+     "url": "https://www.cbc.ca/lite/story/9.7456812",
+     "via": "",
+     "published": "2026-12-12T02:27+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Modi to seek trade deal in Canada as protesters gather ahead of Toronto rally",
+     "url": "https://www.straitstimes.com/asia/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests",
+     "via": "",
+     "published": "2026-12-11T11:06+00:00",
+     "summary": "TORONTO, Dec 11 - Indian Prime Minister Narendra Modi arrives in Toronto on Friday for his first official visit to Canada in more than a decade, as he and counterpart Mark Carney hope to finalize a trade deal and rebuild their countries’ relationship."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Modi kicks off trip to repair Canada ties, boost trade with Toronto mega rally",
+     "url": "https://www.reuters.com/world/americas/modi-seek-trade-deal-canada-carney-skips-rally-sikhs-plan-protests-2026-12-11/",
+     "via": "",
+     "published": "2026-12-11T11:05+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -607,6 +425,158 @@
      "summary": "US President Donald Trump said on Thursday that Washington will extend its fragile trade truce with China past its January 10 deadline, just days before he is scheduled to meet Chinese leader Xi Jinping on the sidelines of the Group of 20 (G20) summit in Miami. “We’ll extend it, yeah, we’ll do better,” Trump said when asked by reporters about the extension of the Busan trade agreement. “They’re go"
     }
    ],
+   "id": 4
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Deutsche Welle",
+    "Euronews",
+    "ABC News (Australia)"
+   ],
+   "regions": [
+    "Europe",
+    "Oceania"
+   ],
+   "latest": "2026-12-13T08:44+00:00",
+   "earliest": "2026-12-12T20:26+00:00",
+   "items": [
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Serbian prosecutors probe deadly blast at explosives factory",
+     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-13T08:44+00:00",
+     "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister."
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Serbia begins national mourning after deadly factory blast",
+     "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
+     "via": "",
+     "published": "2026-12-13T06:52+00:00",
+     "summary": "The cause of the explosion has yet to be determined. Caretaker Defence Minister Bratislav Gašić said he had not ruled out the \"possibility of sabotage.\""
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Serbia mourns after 11 people die in explosives factory blasts",
+     "url": "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680",
+     "via": "",
+     "published": "2026-12-12T20:26+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 5
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Times of Israel",
+    "Euronews",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-12T21:50+00:00",
+   "earliest": "2026-12-12T06:52+00:00",
+   "items": [
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "At least 11 killed, over 1,600 injured in massive blast at Serbian explosives factory",
+     "url": "https://www.timesofisrael.com/at-least-7-killed-over-1300-injured-in-massive-blast-at-serbian-explosives-factory/",
+     "via": "",
+     "published": "2026-12-12T21:50+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "At least eleven killed, more than 1,700 injured in Serbian factory blast",
+     "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+     "via": "",
+     "published": "2026-12-12T08:11+00:00",
+     "summary": "The prime minister in Serbia’s caretaker government, Djuro Macut, said 1,772 people have sought help for medical injuries so far. Macut has declared three days of mourning across Serbia."
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Serbia factory blasts killed 11, injured over 1600: Head of emergency services",
+     "url": "https://english.alarabiya.net/News/world/2026/12/12/about-300-injured-in-serbian-explosives-factory-blast-doctor-says",
+     "via": "",
+     "published": "2026-12-12T06:52+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 6
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [
+    [
+     "The Korea Herald",
+     "The Straits Times",
+     "Reuters"
+    ]
+   ],
+   "outlets": [
+    "The Korea Herald",
+    "The Straits Times",
+    "Reuters",
+    "Kyodo News"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-13T09:37+00:00",
+   "earliest": "2026-12-12T13:04+00:00",
+   "items": [
+    {
+     "outlet": "The Korea Herald",
+     "region": "East Asia",
+     "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
+     "url": "https://www.koreaherald.com/article/10967710",
+     "via": "",
+     "published": "2026-12-13T09:37+00:00",
+     "summary": "North ​Korea warned on Saturday that Japanese military sites hosting long-range strike ‌weapons would become targets for its strategic weapons, accusing Tokyo of pursuing dangerous military expansion, ‌state media KCNA reported. Kim Jong-sik, a senior ruling Workers' Party official, said in a statement that Japan's ⁠deployment of high-speed glide projectiles in Hokkaido threatened regional securit"
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "North Korea warns Japan’s missile deployments will become targets for its strategic weapons",
+     "url": "https://www.straitstimes.com/asia/east-asia/north-korea-warns-japans-missile-deployments-will-become-targets-for-its-strategic-weapons",
+     "via": "",
+     "published": "2026-12-12T21:34+00:00",
+     "summary": "SEOUL, Dec 13 - North Korea warned on Saturday that Japanese military sites hosting long-range strike weapons would become targets for its strategic weapons, accusing Tokyo of pursuing dangerous military expansion, state media KCNA reported."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
+     "url": "https://www.reuters.com/business/aerospace-defense/north-korea-warns-japans-missile-deployments-will-become-targets-its-strategic-2026-12-12/",
+     "via": "",
+     "published": "2026-12-12T21:33+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Kyodo News",
+     "region": "East Asia",
+     "title": "BREAKING NEWS: N. Korea denounces Japan's recent deployment of long-range missiles",
+     "url": "https://english.kyodonews.net/articles/-/94357",
+     "via": "",
+     "published": "2026-12-12T13:04+00:00",
+     "summary": ""
+    }
+   ],
    "id": 7
   },
   {
@@ -648,6 +618,41 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
+    "Bloomberg",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-13T05:46+00:00",
+   "earliest": "2026-12-11T10:06+00:00",
+   "items": [
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
+     "via": "",
+     "published": "2026-12-13T05:46+00:00",
+     "summary": "A Marshall Islands-flagged oil and chemical tanker with several Indian crew members aboard was struck by an unidentified projectile while sailing through the Strait of Hormuz on Dec. 11, India’s Shipping Minister Sarbananda Sonowal said late Saturday."
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Iran says two oil tankers hit naval mines in Strait of Hormuz",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/11/iran-says-two-oil-tankers-hit-naval-mines-in-strait-of-hormuz",
+     "via": "",
+     "published": "2026-12-11T10:06+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
     "VnExpress International",
     "Livemint / Economic Times"
    ],
@@ -677,7 +682,7 @@
      "summary": "Donald Trump is set to sign a trade deal with Vietnam and meet Xi Jinping during the G20 Summit in Florida. An announcement on India-US trade negotiations is also expected, with Trump scheduled to meet PM Modi."
     }
    ],
-   "id": 9
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -712,7 +717,7 @@
      "summary": "Prime ministers Mark Carney and Narendra Modi announced the conclusion of talks over a free trade agreement that will cut or eliminate tariffs on 95% of trade. DW has more."
     }
    ],
-   "id": 10
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -747,7 +752,7 @@
      "summary": ""
     }
    ],
-   "id": 11
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -780,41 +785,6 @@
      "via": "",
      "published": "2026-12-12T10:15+00:00",
      "summary": "A series of explosions at an explosives factory near Belgrade damaged much of the surrounding town and forced residents to evacuate, with officials reporting many injured and fearing deaths."
-    }
-   ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "South China Morning Post",
-    "The Jakarta Post"
-   ],
-   "regions": [
-    "China",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-12T14:25+00:00",
-   "earliest": "2026-12-10T08:17+00:00",
-   "items": [
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "China’s giant CH-9 combat drone unveiled in full arsenal at Zhuhai air show",
-     "url": "https://www.scmp.com/news/china/military/article/3377848/chinas-giant-ch-9-combat-drone-unveiled-full-arsenal-zhuhai-air-show",
-     "via": "",
-     "published": "2026-12-12T14:25+00:00",
-     "summary": "Drones have been on display this week across China’s largest air show, though few have taken centre stage on an exhibitor’s stand – let alone debuted in public in full combat configuration. One clear exception is the Caihong-9, the largest member of the “CH” drone family from China Aerospace Science and Technology Corporation (CASC). Dominating the state defence contractor’s stand at the Zhuhai ai"
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "China displays swarm and strike drones at air show as rivals assess capabilities - Science & Tech",
-     "url": "https://www.thejakartapost.com/culture/2026/12/10/china-displays-swarm-and-strike-drones-at-air-show-as-rivals-assess-capabilities",
-     "via": "",
-     "published": "2026-12-10T08:17+00:00",
-     "summary": ""
     }
    ],
    "id": 13
@@ -951,8 +921,8 @@
      "outlet": "Mining Weekly",
      "region": "Africa",
      "title": "Glencore cedes stake in idled New Caledonia nickel plant to partner SMSP",
-     "url": "https://www.miningweekly.com/article/glencore-cedes-stake-in-idled-new-caledonia-nickel-plant-to-partner-smsp-2026-12-11",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU01QcE85RlFHOWpKOWk0LWdwUG53ektZU1phZG13SlBqRGRVMEp5dE9SbndhN0pQUjZ4LVhHV1E3UzdERUFFTjZaTE1OTG1BV2NLNWlxdFM0eFoyZURqbFdXZWZGd3piOWM2WmRfd3FnNEhVVFlKWFdDU3pqX3JCY0JWc21Oc3RBZUswZHpMNDFXeGlTS1YyZm9LMHRlN2NsSW5wQ19oMnhtTjdlZ1N2NU5YcDNyN05nZ2Yycw?oc=5",
+     "via": "Google News",
      "published": "2026-12-11T08:52+00:00",
      "summary": ""
     }
@@ -1068,41 +1038,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Seatrade Maritime",
-    "gCaptain"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-11T09:07+00:00",
-   "earliest": "2026-12-10T20:38+00:00",
-   "items": [
-    {
-     "outlet": "Seatrade Maritime",
-     "region": "Europe",
-     "title": "Carnival agrees to $10.1m settlement over wastewater discharges",
-     "url": "https://www.seatrade-maritime.com/regulations/carnival-agrees-to-10-1m-settlement-over-wastewater-discharges",
-     "via": "",
-     "published": "2026-12-11T09:07+00:00",
-     "summary": "DOJ agreement covers 88 cruise ships across US coastal waters and pauses open-loop scrubber discharges"
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Carnival Agrees to $10.1 Million Settlement Over Illegal Cruise Ship Discharges",
-     "url": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/",
-     "via": "",
-     "published": "2026-12-10T20:38+00:00",
-     "summary": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S...."
-    }
-   ],
-   "id": 21
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Africanews",
     "MercoPress"
    ],
@@ -1132,7 +1067,7 @@
      "summary": "Gadi Eisenkot, a former chief of staff of the Israeli army, became Israel's new prime minister on Thursday after winning a confidence vote in the Knesset by 58 votes to 50, with 11 abstentions. The result, after weeks of negotiations following the October election, sends Benjamin Netanyahu into opposition for the second time since 2009."
     }
    ],
-   "id": 22
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1167,7 +1102,7 @@
      "summary": ""
     }
    ],
-   "id": 23
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1202,7 +1137,7 @@
      "summary": "US congressional scrutiny of Nvidia continues over the export control of advanced chips to China and the CEO’s relationship with a woman US officials allege is a Chinese spy. Jensen Huang, the chipmaker’s embattled chief executive, struck a more apologetic tone on Thursday in his third appearance before Congress in under two weeks, this time before the House Permanent Select Committee on Intellige"
     }
    ],
-   "id": 24
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1237,7 +1172,7 @@
      "summary": ""
     }
    ],
-   "id": 25
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1272,7 +1207,7 @@
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1304,6 +1239,40 @@
      "url": "https://english.kyodonews.net/articles/-/94140",
      "via": "",
      "published": "2026-12-10T11:38+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 26
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Newsroom Panama",
+    "BNamericas"
+   ],
+   "regions": [
+    "Latin America"
+   ],
+   "latest": "2026-12-12T22:13+00:00",
+   "earliest": "2026-12-11T15:54+00:00",
+   "items": [
+    {
+     "outlet": "Newsroom Panama",
+     "region": "Latin America",
+     "title": "Three Maritime Giants Compete for Corozal and Telfers Ports. The Bidding War for the Panama Canal Ports Continues.",
+     "url": "https://newsroompanama.com/2026/12/12/three-maritime-giants-compete-for-corozal-and-telfers-ports-the-bidding-war-for-the-panama-canal-ports-continues/",
+     "via": "",
+     "published": "2026-12-12T22:13+00:00",
+     "summary": "Port operators linked to MSC, Maersk and CMA CGM are moving forward with the process to develop two terminals that would require a joint investment of $2.6 billion and would increase the country's trans-shipment capacity by up to six million additional TEUs per year. The post Three Maritime Giants Compete for Corozal and Telfers Ports. The Bidding War for the Panama Canal Ports Continues. appeared"
+    },
+    {
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Panama Canal prequalifies three port operators, to relaunch gas pipeline tender",
+     "url": "https://www.bnamericas.com/en/news/panama-canal-prequalifies-three-port-operators-to-relaunch-gas-pipeline-tender",
+     "via": "",
+     "published": "2026-12-11T15:54+00:00",
      "summary": ""
     }
    ],
