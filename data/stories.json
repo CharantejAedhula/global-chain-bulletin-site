@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-13T09:07:56+00:00",
+ "fetched_at": "2026-12-13T09:56:09+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 43,
- "items_read": 574,
+ "items_read": 606,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,14 +12,12 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 0,
-   "errors": [
-    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 2,
+   "errors": []
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 34,
+   "items": 30,
    "errors": []
   },
   "Ecofin Agency": {
@@ -29,12 +27,12 @@
   },
   "Caixin Global": {
    "region": "China",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 37,
+   "items": 36,
    "errors": []
   },
   "Yicai Global": {
@@ -44,7 +42,7 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 15,
+   "items": 55,
    "errors": []
   },
   "Nikkei Asia": {
@@ -54,7 +52,7 @@
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "The Korea Herald": {
@@ -69,7 +67,7 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 30,
+   "items": 29,
    "errors": []
   },
   "Financial Times": {
@@ -104,12 +102,12 @@
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 32,
+   "items": 31,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 16,
+   "items": 15,
    "errors": []
   },
   "Amwaj.media": {
@@ -156,7 +154,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 13,
+   "items": 15,
    "errors": []
   },
   "Australian Financial Review": {
@@ -176,13 +174,15 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 16,
+   "items": 17,
    "errors": []
   },
   "PortNews": {
    "region": "Russia",
    "items": 0,
-   "errors": []
+   "errors": [
+    "https://en.portnews.ru/news/rss/: HTTPError: HTTP Error 502: Bad Gateway"
+   ]
   },
   "The Hindu": {
    "region": "South Asia",
@@ -191,22 +191,24 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 18,
+   "items": 20,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 17,
+   "items": 18,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 13,
+   "items": 12,
    "errors": []
   },
   "The Jakarta Post": {
@@ -216,7 +218,7 @@
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 9,
+   "items": 8,
    "errors": []
   },
   "MercoPress": {
@@ -241,6 +243,62 @@
   }
  },
  "clusters": [
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
+    "Deutsche Welle",
+    "Euronews",
+    "ABC News (Australia)",
+    "Bloomberg"
+   ],
+   "regions": [
+    "Europe",
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-13T08:44+00:00",
+   "earliest": "2026-12-12T07:04+00:00",
+   "items": [
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Serbian prosecutors probe deadly blast at explosives factory",
+     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-13T08:44+00:00",
+     "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister."
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Serbia begins national mourning after deadly factory blast",
+     "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
+     "via": "",
+     "published": "2026-12-13T06:52+00:00",
+     "summary": "The cause of the explosion has yet to be determined. Caretaker Defence Minister Bratislav Gašić said he had not ruled out the \"possibility of sabotage.\""
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Serbia mourns after 11 people die in explosives factory blasts",
+     "url": "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680",
+     "via": "",
+     "published": "2026-12-12T20:26+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Death Toll Rises as Serbia Probes Cause of Defense Plant Blast",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
+     "via": "",
+     "published": "2026-12-12T07:04+00:00",
+     "summary": "Serbia declared three days of national mourning as it investigates the cause, including possible sabotage, of a series of blasts at a large explosives manufacturer near Belgrade that killed at least 11 people and injured at least 1,770 people."
+    }
+   ],
+   "id": 1
+  },
   {
    "independent_outlets": 4,
    "same_headline_groups": [],
@@ -295,7 +353,7 @@
      "summary": "The Panama Canal Authority has pre-qualified the terminal subsidiaries of the world's three largest container lines for concessions on its Atlantic and Pacific coasts."
     }
    ],
-   "id": 1
+   "id": 2
   },
   {
    "independent_outlets": 3,
@@ -341,7 +399,53 @@
      "summary": ""
     }
    ],
-   "id": 2
+   "id": 3
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "ABC News (Australia)",
+    "Associated Press",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-13T00:15+00:00",
+   "earliest": "2026-12-12T15:01+00:00",
+   "items": [
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Baby boy delivered by C-section after mother killed in Israeli air strike",
+     "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866",
+     "via": "",
+     "published": "2026-12-13T00:15+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "A baby in Gaza is delivered alive but in critical condition after an Israeli strike kills his mother",
+     "url": "https://apnews.com/article/israel-gaza-newborn-baby-strike-palestinians-eisenkot-6bdfbc70bacaa5632eebc0f22beaee94",
+     "via": "",
+     "published": "2026-12-12T18:29+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
+     "url": "https://www.reuters.com/world/middle-east/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say-2026-12-12/",
+     "via": "",
+     "published": "2026-12-12T15:01+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 4
   },
   {
    "independent_outlets": 3,
@@ -387,7 +491,7 @@
      "summary": "The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?"
     }
    ],
-   "id": 3
+   "id": 5
   },
   {
    "independent_outlets": 3,
@@ -433,7 +537,7 @@
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 6
   },
   {
    "independent_outlets": 3,
@@ -479,52 +583,7 @@
      "summary": "US President Donald Trump said on Thursday that Washington will extend its fragile trade truce with China past its January 10 deadline, just days before he is scheduled to meet Chinese leader Xi Jinping on the sidelines of the Group of 20 (G20) summit in Miami. “We’ll extend it, yeah, we’ll do better,” Trump said when asked by reporters about the extension of the Busan trade agreement. “They’re go"
     }
    ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Deutsche Welle",
-    "Euronews",
-    "ABC News (Australia)"
-   ],
-   "regions": [
-    "Europe",
-    "Oceania"
-   ],
-   "latest": "2026-12-13T08:44+00:00",
-   "earliest": "2026-12-12T20:26+00:00",
-   "items": [
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Serbian prosecutors probe deadly blast at explosives factory",
-     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-13T08:44+00:00",
-     "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister."
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Serbia begins national mourning after deadly factory blast",
-     "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
-     "via": "",
-     "published": "2026-12-13T06:52+00:00",
-     "summary": "The cause of the explosion has yet to be determined. Caretaker Defence Minister Bratislav Gašić said he had not ruled out the \"possibility of sabotage.\""
-    },
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Serbia mourns after 11 people die in explosives factory blasts",
-     "url": "https://www.abc.net.au/news/2026-12-13/serbia-mourns-explosives-factory-blasts-11-dead/107493680",
-     "via": "",
-     "published": "2026-12-12T20:26+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 6
+   "id": 7
   },
   {
    "independent_outlets": 3,
@@ -569,7 +628,7 @@
      "summary": ""
     }
    ],
-   "id": 7
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -631,7 +690,7 @@
      "summary": ""
     }
    ],
-   "id": 8
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -666,7 +725,7 @@
      "summary": "A dayslong search for an escaped tiger using drones and even elephants has been successful. The prodigal animal is now in the care of vets."
     }
    ],
-   "id": 9
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -701,77 +760,7 @@
      "summary": "Donald Trump is set to sign a trade deal with Vietnam and meet Xi Jinping during the G20 Summit in Florida. An announcement on India-US trade negotiations is also expected, with Trump scheduled to meet PM Modi."
     }
    ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Deutsche Welle"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-12T23:53+00:00",
-   "earliest": "2026-12-12T22:24+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
-     "url": "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade",
-     "via": "",
-     "published": "2026-12-12T23:53+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "India, Canada end trade talks to cut tariffs, Carney says",
-     "url": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-12T22:24+00:00",
-     "summary": "Prime ministers Mark Carney and Narendra Modi announced the conclusion of talks over a free trade agreement that will cut or eliminate tariffs on 95% of trade. DW has more."
-    }
-   ],
    "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-12T18:29+00:00",
-   "earliest": "2026-12-12T15:01+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "A baby in Gaza is delivered alive but in critical condition after an Israeli strike kills his mother",
-     "url": "https://apnews.com/article/israel-gaza-newborn-baby-strike-palestinians-eisenkot-6bdfbc70bacaa5632eebc0f22beaee94",
-     "via": "",
-     "published": "2026-12-12T18:29+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
-     "url": "https://www.reuters.com/world/middle-east/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say-2026-12-12/",
-     "via": "",
-     "published": "2026-12-12T15:01+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -806,7 +795,7 @@
      "summary": "A series of explosions at an explosives factory near Belgrade damaged much of the surrounding town and forced residents to evacuate, with officials reporting many injured and fearing deaths."
     }
    ],
-   "id": 13
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -841,7 +830,7 @@
      "summary": "This Shanghai unit will support supply chain operations as the ChatGPT maker moves into AI hardware."
     }
    ],
-   "id": 14
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -876,7 +865,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -911,7 +900,7 @@
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -946,7 +935,7 @@
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -981,7 +970,7 @@
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1016,42 +1005,7 @@
      "summary": ""
     }
    ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Caixin Global",
-    "Kyodo News"
-   ],
-   "regions": [
-    "China",
-    "East Asia"
-   ],
-   "latest": "2026-12-11T10:31+00:00",
-   "earliest": "2026-12-10T09:30+00:00",
-   "items": [
-    {
-     "outlet": "Caixin Global",
-     "region": "China",
-     "title": "Chart of the Day: China’s Yearly Car Exports Top 10 Million for First Time",
-     "url": "https://www.caixinglobal.com/2026-12-11/chart-of-the-day-chinas-car-exports-top-10-million-for-first-time-102514238.html",
-     "via": "",
-     "published": "2026-12-11T10:31+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "China's auto exports top 10 million for 1st time ever",
-     "url": "https://english.kyodonews.net/articles/-/94162",
-     "via": "",
-     "published": "2026-12-10T09:30+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 20
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1086,7 +1040,7 @@
      "summary": "Carnival Corporation has agreed to pay a $10.1 million civil penalty and implement fleetwide corrective measures to resolve alleged Clean Water Act violations involving 88 cruise ships operating in U.S...."
     }
    ],
-   "id": 21
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1121,7 +1075,7 @@
      "summary": "Gadi Eisenkot, a former chief of staff of the Israeli army, became Israel's new prime minister on Thursday after winning a confidence vote in the Knesset by 58 votes to 50, with 11 abstentions. The result, after weeks of negotiations following the October election, sends Benjamin Netanyahu into opposition for the second time since 2009."
     }
    ],
-   "id": 22
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1156,7 +1110,7 @@
      "summary": ""
     }
    ],
-   "id": 23
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1191,7 +1145,7 @@
      "summary": "US congressional scrutiny of Nvidia continues over the export control of advanced chips to China and the CEO’s relationship with a woman US officials allege is a Chinese spy. Jensen Huang, the chipmaker’s embattled chief executive, struck a more apologetic tone on Thursday in his third appearance before Congress in under two weeks, this time before the House Permanent Select Committee on Intellige"
     }
    ],
-   "id": 24
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1226,7 +1180,7 @@
      "summary": ""
     }
    ],
-   "id": 25
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1261,7 +1215,7 @@
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1296,7 +1250,7 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1330,7 +1284,7 @@
      "summary": "SK hynix plans to build a memory chip packaging and testing plant in Malaysia, as it seeks to diversify its overseas manufacturing base for conventional memory chips. According to industry sources Friday, the chipmaker's board recently approved plans to establish a back-end production facility in the Southeast Asian country. The company has yet to finalize the location of the plant, the size of th"
     }
    ],
-   "id": 28
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1364,75 +1318,7 @@
      "summary": ""
     }
    ],
-   "id": 29
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-11T08:36+00:00",
-   "earliest": "2026-12-10T09:47+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Did top commander warn Trump about planning before Iran war? Former CENTCOM adviser reacts",
-     "url": "https://english.alarabiya.net/webtv/programs/gnt/2026/12/11/did-top-commander-warn-trump-about-planning-before-iran-war-former-centcom-adviser-reacts",
-     "via": "",
-     "published": "2026-12-11T08:36+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Days before Iran war, CENTCOM chief said it needed ‘more rigorous planning’ — NYT",
-     "url": "https://www.timesofisrael.com/days-before-iran-war-centcom-chief-said-it-needed-more-rigorous-planning-nyt/",
-     "via": "",
-     "published": "2026-12-10T09:47+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 30
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Hindu",
-    "The Indian Express"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-10T12:52+00:00",
-   "earliest": "2026-12-10T09:37+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Gold and silver ETFs outshine equity funds as mutual fund inflows slump: AMFI data shows",
-     "url": "https://www.thehindu.com/business/markets/gold-and-silver-etfs-outshine-equity-funds-as-mutual-fund-inflows-slump-amfi-data-shows/article71799593.ece",
-     "via": "",
-     "published": "2026-12-10T12:52+00:00",
-     "summary": "Net inflows into equity schemes fell to 42-month low of ₹6,929.26 crore in November from ₹32,993.64 crore in October."
-    },
-    {
-     "outlet": "The Indian Express",
-     "region": "South Asia",
-     "title": "Gold, silver investments shine in November, equities lose lustre: Mutual fund data",
-     "url": "https://indianexpress.com/article/business/equity-mutual-fund-inflows-november-gold-silver-funds-10999863/",
-     "via": "",
-     "published": "2026-12-10T09:37+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 31
+   "id": 27
   }
  ]
 }
