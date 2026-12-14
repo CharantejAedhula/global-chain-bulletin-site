@@ -1,25 +1,23 @@
 {
- "fetched_at": "2026-12-14T09:11:01+00:00",
+ "fetched_at": "2026-12-14T09:31:48+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 42,
- "items_read": 594,
+ "outlets_read": 41,
+ "items_read": 610,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 15,
+   "items": 14,
    "errors": []
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 0,
-   "errors": [
-    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 4,
+   "errors": []
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 18,
+   "items": 17,
    "errors": []
   },
   "Ecofin Agency": {
@@ -44,22 +42,24 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 58,
+   "items": 59,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 17,
+   "items": 18,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aenglish.kyodonews.net%20when%3A3d&hl: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 14,
+   "items": 15,
    "errors": []
   },
   "DigiTimes": {
@@ -69,7 +69,7 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 26,
+   "items": 29,
    "errors": []
   },
   "Financial Times": {
@@ -94,17 +94,17 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 9,
+   "items": 7,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 5,
+   "items": 8,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 28,
+   "items": 29,
    "errors": []
   },
   "Times of Israel": {
@@ -120,9 +120,7 @@
   "MEED": {
    "region": "Middle East",
    "items": 0,
-   "errors": [
-    "https://news.google.com/rss/search?q=site%3Ameed.com%20when%3A3d&hl=en-US&gl=US&: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "errors": []
   },
   "Associated Press": {
    "region": "North America",
@@ -178,7 +176,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 10,
+   "items": 12,
    "errors": []
   },
   "PortNews": {
@@ -193,7 +191,7 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 21,
+   "items": 28,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -203,8 +201,10 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 3,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   "The Straits Times": {
    "region": "Southeast Asia",
@@ -213,7 +213,7 @@
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 7,
+   "items": 8,
    "errors": []
   },
   "VnExpress International": {
@@ -233,7 +233,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 1,
+   "items": 3,
    "errors": []
   },
   "Newsroom Panama": {
@@ -359,6 +359,98 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
+    "Nikkei Asia",
+    "Reuters",
+    "Mining.com.au"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Oceania"
+   ],
+   "latest": "2026-12-14T09:18+00:00",
+   "earliest": "2026-12-14T07:18+00:00",
+   "items": [
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Rio Tinto plans $4bn copper push, unlocks $12bn in capital",
+     "url": "https://asia.nikkei.com/business/materials/rio-tinto-plans-4bn-copper-push-unlocks-12bn-in-capital",
+     "via": "",
+     "published": "2026-12-14T09:18+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Rio Tinto plans $4 billion copper push, unlocks $12 billion capital",
+     "url": "https://www.reuters.com/legal/transactional/rio-tinto-announces-plans-unlock-12-billion-capital-2026-12-14/",
+     "via": "",
+     "published": "2026-12-14T09:04+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Rio Tinto earmarks $6.1 billion for copper mining expansion",
+     "url": "https://mining.com.au/rio-tinto-earmarks-6-1-billion-for-copper-mining-expansion/",
+     "via": "",
+     "published": "2026-12-14T07:18+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 3
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "ABC News (Australia)"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "Oceania"
+   ],
+   "latest": "2026-12-14T09:07+00:00",
+   "earliest": "2026-12-13T23:01+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
+     "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-14T09:07+00:00",
+     "summary": "Several Aston Martin staff members reportedly quit in protest after being asked to promote Ondas."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Aston Martin F1 team ends relationship with attack drone maker Ondas Inc.",
+     "url": "https://www.reuters.com/sports/formula1/aston-martin-f1-team-ends-relationship-with-attack-drone-maker-ondas-inc-2026-12-13/",
+     "via": "",
+     "published": "2026-12-14T06:17+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "F1 team ends deal with military drone maker after staff walkout",
+     "url": "https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656",
+     "via": "",
+     "published": "2026-12-13T23:01+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 4
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
     "Al Jazeera",
     "Livemint / Economic Times",
     "The Straits Times"
@@ -399,7 +491,7 @@
      "summary": "Rescue efforts are underway to reach around 40 miners feared trapped following powerful explosion at a coal mine near Asansol in West Bengal, India."
     }
    ],
-   "id": 3
+   "id": 5
   },
   {
    "independent_outlets": 3,
@@ -445,7 +537,112 @@
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 6
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Euronews",
+    "Reuters",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-14T09:26+00:00",
+   "earliest": "2026-12-14T02:45+00:00",
+   "items": [
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "European stocks edge higher as oil rebounds from four-month lows",
+     "url": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows",
+     "via": "",
+     "published": "2026-12-14T09:26+00:00",
+     "summary": "European shares opened higher on Monday, led by banks and carmakers, as investors awaited key interest rate decisions this week. Oil prices rebounded amid fears of further Houthi attacks on Saudi Arabia."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Oil rebounds from 4-month lows on continued attacks in Middle East",
+     "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
+     "via": "",
+     "published": "2026-12-14T09:00+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+     "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+     "via": "",
+     "published": "2026-12-14T02:45+00:00",
+     "summary": "The world oil market is likely to see a smaller surplus in 2027, says the International Energy Agency."
+    }
+   ],
+   "id": 7
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [
+    [
+     "Al Arabiya",
+     "Euronews"
+    ]
+   ],
+   "outlets": [
+    "Al Jazeera",
+    "Al Arabiya",
+    "Euronews",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-14T09:06+00:00",
+   "earliest": "2026-12-14T03:42+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Kuwait condemns Iranian drone and missile attacks as ‘flagrant violation’",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/kuwait-condemns-iranian-drone-and-missile-attacks-as-flagrant?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-14T09:06+00:00",
+     "summary": "Iran’s IRGC said it launched drones and missiles at a US communications control centre at Kuwait’s Ali al Salem air base"
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Kuwait slams ‘dangerous escalation’ after Iranian drone attack",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/kuwait-slams-dangerous-escalation-after-iranian-drone-attack",
+     "via": "",
+     "published": "2026-12-14T07:28+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Kuwait slams 'dangerous escalation' after Iranian drone attack",
+     "url": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-",
+     "via": "",
+     "published": "2026-12-14T04:48+00:00",
+     "summary": "Iran ratcheted up attacks on Kuwait and Gulf neighbour Bahrain in November as it continued to assert control over the Strait of Hormuz during its war with the United States."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Iran's IRGC says it targeted US drone communication centre in Kuwait",
+     "url": "https://www.reuters.com/world/middle-east/irans-irgc-says-it-targeted-us-drone-communication-centre-kuwait-2026-12-14/",
+     "via": "",
+     "published": "2026-12-14T03:42+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 8
   },
   {
    "independent_outlets": 3,
@@ -490,7 +687,7 @@
      "summary": ""
     }
    ],
-   "id": 5
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -541,7 +738,7 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -576,7 +773,7 @@
      "summary": ""
     }
    ],
-   "id": 7
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -604,14 +801,14 @@
     {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
-     "title": "Sembcorp to acquire minority stake in Thai energy company B Grimm Power for $441 million",
+     "title": "Sembcorp to acquire minority stake in Thai energy company B.Grimm Power for $441 million",
      "url": "https://www.straitstimes.com/business/sembcorp-to-acquire-minority-stake-in-thai-energy-company-b-grimm-power-for-441-million",
      "via": "",
      "published": "2026-12-14T07:26+00:00",
      "summary": "According to a company statement, the deal will likely be completed in the first half of 2027."
     }
    ],
-   "id": 8
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -624,29 +821,29 @@
     "Europe",
     "Southeast Asia"
    ],
-   "latest": "2026-12-14T07:39+00:00",
-   "earliest": "2026-12-14T02:45+00:00",
+   "latest": "2026-12-14T08:18+00:00",
+   "earliest": "2026-12-14T05:58+00:00",
    "items": [
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "Oil rebounds from 4-month lows on fear of more Houthi attacks",
-     "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
+     "title": "IndiGo cancels 287 flights as Microsoft outage strands thousands",
+     "url": "https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/",
      "via": "",
-     "published": "2026-12-14T07:39+00:00",
+     "published": "2026-12-14T08:18+00:00",
      "summary": ""
     },
     {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
-     "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
-     "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+     "title": "India’s IndiGo cancels 287 flights as Microsoft outage strands thousands",
+     "url": "https://www.straitstimes.com/asia/south-asia/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage",
      "via": "",
-     "published": "2026-12-14T02:45+00:00",
-     "summary": "The world oil market is likely to see a smaller surplus in 2027, says the International Energy Agency."
+     "published": "2026-12-14T05:58+00:00",
+     "summary": "A global Microsoft service outage affected Indigo's reservation system, according to India's largest airline."
     }
    ],
-   "id": 9
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -679,146 +876,6 @@
      "via": "",
      "published": "2026-12-14T07:09+00:00",
      "summary": "A deadly explosion has triggered a large-scale rescue operation involving India's air force as well as teams from the national ⁠disaster response agency."
-    }
-   ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Seatrade Maritime",
-    "The Indian Express"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia"
-   ],
-   "latest": "2026-12-14T07:04+00:00",
-   "earliest": "2026-12-12T23:50+00:00",
-   "items": [
-    {
-     "outlet": "Seatrade Maritime",
-     "region": "Europe",
-     "title": "Ship recycling breakthrough as Indian yards win EU approval",
-     "url": "https://www.seatrade-maritime.com/regulations/ship-recycling-breakthrough-as-indian-yards-win-eu-approval",
-     "via": "",
-     "published": "2026-12-14T07:04+00:00",
-     "summary": "The first Sub-continent recycling yards have been added to the European approved list along with 41 in the EU, Türkiye and the US"
-    },
-    {
-     "outlet": "The Indian Express",
-     "region": "South Asia",
-     "title": "Ahead of trade pact, EU approves two ship recycling yards in Gujarat’s Alang",
-     "url": "https://indianexpress.com/article/business/european-union-approves-indian-alang-ship-recycling-yards-free-trade-agreement-11003288/",
-     "via": "",
-     "published": "2026-12-12T23:50+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "ABC News (Australia)"
-   ],
-   "regions": [
-    "Europe",
-    "Oceania"
-   ],
-   "latest": "2026-12-14T06:17+00:00",
-   "earliest": "2026-12-13T23:01+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Aston Martin F1 team ends relationship with attack drone maker Ondas Inc.",
-     "url": "https://www.reuters.com/sports/formula1/aston-martin-f1-team-ends-relationship-with-attack-drone-maker-ondas-inc-2026-12-13/",
-     "via": "",
-     "published": "2026-12-14T06:17+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "F1 team ends deal with military drone maker after staff walkout",
-     "url": "https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656",
-     "via": "",
-     "published": "2026-12-13T23:01+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "Oceania"
-   ],
-   "latest": "2026-12-14T06:02+00:00",
-   "earliest": "2026-12-14T02:16+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Peru ends decade-long informal mining program amid protests",
-     "url": "https://mining.com.au/peru-ends-decade-long-informal-mining-program-amid-protests/",
-     "via": "",
-     "published": "2026-12-14T06:02+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Peruvian Senate votes to end informal mining scheme despite protests",
-     "url": "https://www.miningweekly.com/article/peruvian-senate-votes-to-end-informal-mining-scheme-despite-protests-2026-12-14",
-     "via": "",
-     "published": "2026-12-14T02:16+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Straits Times",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-14T05:58+00:00",
-   "earliest": "2026-12-14T05:46+00:00",
-   "items": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "India’s IndiGo cancels 287 flights as Microsoft outage strands thousands",
-     "url": "https://www.straitstimes.com/asia/south-asia/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage",
-     "via": "",
-     "published": "2026-12-14T05:58+00:00",
-     "summary": "A global Microsoft service outage affected Indigo's reservation system, according to India's largest airline."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
-     "url": "https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/",
-     "via": "",
-     "published": "2026-12-14T05:46+00:00",
-     "summary": ""
     }
    ],
    "id": 14
@@ -897,41 +954,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
-    "Business Standard"
-   ],
-   "regions": [
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-13T17:28+00:00",
-   "earliest": "2026-12-13T06:30+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
-     "url": "https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab",
-     "via": "",
-     "published": "2026-12-13T17:28+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Trump, Xi prepare to meet again as Nvidia row clouds US-China relations",
-     "url": "https://www.business-standard.com/world-news/trump-xi-prepare-to-meet-again-as-nvidia-row-clouds-us-china-relations-126121300236_1.html",
-     "via": "",
-     "published": "2026-12-13T06:30+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 17
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "gCaptain",
     "Al Arabiya"
    ],
@@ -961,42 +983,7 @@
      "summary": ""
     }
    ],
-   "id": 18
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Euronews",
-    "Interfax"
-   ],
-   "regions": [
-    "Europe",
-    "Russia"
-   ],
-   "latest": "2026-12-13T12:08+00:00",
-   "earliest": "2026-12-11T16:05+00:00",
-   "items": [
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "“Shift” in nature of economic cooperation with US, says Azerbaijan, as deals signed ahead of G20",
-     "url": "https://www.euronews.com/2026/12/13/shift-in-nature-of-economic-cooperation-with-us-says-azerbaijan-as-deals-signed-ahead-of-g",
-     "via": "",
-     "published": "2026-12-13T12:08+00:00",
-     "summary": "Azerbaijan and the US sign new energy and technology deals over the weekend ahead of the G20 summit, which officially starts on Monday 14 December. This shows a “shift in the nature of economic cooperation” between the two countries says Azerbaijan’s Economy Minister."
-    },
-    {
-     "outlet": "Interfax",
-     "region": "Russia",
-     "title": "Tajikistan and Malaysia sign number of documents on economic, energy, digital technology cooperation",
-     "url": "https://interfax.com/newsroom/top-stories/120323/",
-     "via": "",
-     "published": "2026-12-11T16:05+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 19
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1031,7 +1018,7 @@
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1066,7 +1053,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1100,7 +1087,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1134,7 +1121,7 @@
      "summary": ""
     }
    ],
-   "id": 23
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1168,7 +1155,7 @@
      "summary": ""
     }
    ],
-   "id": 24
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1202,7 +1189,7 @@
      "summary": ""
     }
    ],
-   "id": 25
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1236,7 +1223,7 @@
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1270,7 +1257,7 @@
      "summary": "SK hynix plans to build a memory chip packaging and testing plant in Malaysia, as it seeks to diversify its overseas manufacturing base for conventional memory chips. According to industry sources Friday, the chipmaker's board recently approved plans to establish a back-end production facility in the Southeast Asian country. The company has yet to finalize the location of the plant, the size of th"
     }
    ],
-   "id": 27
+   "id": 25
   }
  ]
 }
