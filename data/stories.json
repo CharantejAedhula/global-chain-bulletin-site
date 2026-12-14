@@ -1,38 +1,38 @@
 {
- "fetched_at": "2026-12-14T04:37:47+00:00",
+ "fetched_at": "2026-12-14T08:45:42+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 42,
- "items_read": 557,
+ "outlets_read": 41,
+ "items_read": 554,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 15,
+   "items": 14,
    "errors": []
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 2,
+   "items": 3,
    "errors": []
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 29,
+   "items": 18,
    "errors": []
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 25,
+   "items": 24,
    "errors": []
   },
   "Caixin Global": {
    "region": "China",
-   "items": 3,
+   "items": 2,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 33,
+   "items": 28,
    "errors": []
   },
   "Yicai Global": {
@@ -42,32 +42,32 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 57,
+   "items": 56,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 16,
+   "items": 17,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 15,
+   "items": 14,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 31,
+   "items": 41,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 23,
+   "items": 27,
    "errors": []
   },
   "Financial Times": {
@@ -77,7 +77,7 @@
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 10,
+   "items": 9,
    "errors": []
   },
   "Euronews": {
@@ -92,22 +92,24 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 8,
+   "items": 11,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 29,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aenglish.alarabiya.net%20when%3A3d&hl: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 15,
+   "items": 16,
    "errors": []
   },
   "Amwaj.media": {
@@ -117,17 +119,17 @@
   },
   "MEED": {
    "region": "Middle East",
-   "items": 1,
+   "items": 0,
    "errors": []
   },
   "Associated Press": {
    "region": "North America",
-   "items": 14,
+   "items": 15,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 17,
+   "items": 15,
    "errors": []
   },
   "Axios": {
@@ -137,7 +139,7 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 6,
+   "items": 11,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
@@ -154,17 +156,17 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 13,
+   "items": 16,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 0,
+   "items": 8,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 9,
+   "items": 15,
    "errors": []
   },
   "RNZ": {
@@ -184,17 +186,17 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 19,
+   "items": 21,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 18,
+   "items": 21,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 15,
+   "items": 16,
    "errors": []
   },
   "The Indian Express": {
@@ -206,12 +208,12 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 12,
+   "items": 14,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 3,
+   "items": 6,
    "errors": []
   },
   "VnExpress International": {
@@ -231,7 +233,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 4,
+   "items": 1,
    "errors": []
   },
   "Newsroom Panama": {
@@ -245,9 +247,64 @@
    "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
+    "Reuters",
+    "ABC News (Australia)",
+    "Euronews",
+    "Business Standard"
+   ],
+   "regions": [
+    "Europe",
+    "Oceania",
+    "South Asia"
+   ],
+   "latest": "2026-12-14T08:39+00:00",
+   "earliest": "2026-12-14T05:13+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+     "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
+     "via": "",
+     "published": "2026-12-14T08:39+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Meta investigates after global outage takes down Facebook and Instagram",
+     "url": "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944",
+     "via": "",
+     "published": "2026-12-14T07:37+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Instagram, WhatsApp, Facebook down in major global Meta outage",
+     "url": "https://www.euronews.com/2026/12/14/instagram-whatsapp-facebook-down-in-major-global-meta-outage",
+     "via": "",
+     "published": "2026-12-14T06:20+00:00",
+     "summary": "Tens of thousands of users across Europe and around the world are waking up to widespread service disruptions across Meta’s platforms, with feeds failing to load and messages unable to send."
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Meta fixes WhatsApp Cloud API, Ads Manager issues after widespread outage",
+     "url": "https://www.business-standard.com/technology/tech-news/meta-s-whatsapp-instagram-facebook-down-as-users-report-worldwide-outage-126121400257_1.html",
+     "via": "",
+     "published": "2026-12-14T05:13+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 1
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
     "Al Jazeera",
     "Livemint / Economic Times",
-    "Al Arabiya",
     "The Straits Times"
    ],
    "regions": [
@@ -261,11 +318,11 @@
     {
      "outlet": "Al Jazeera",
      "region": "Middle East",
-     "title": "Forty Indian coal miners feared trapped after mine explosion",
+     "title": "Two killed, dozens trapped after Indian coal mine explosion",
      "url": "https://www.aljazeera.com/news/2026/12/14/forty-indian-coal-miners-feared-trapped-after-mine-explosion?traffic_source=rss",
      "via": "",
      "published": "2026-12-14T02:15+00:00",
-     "summary": "Officials say rescue operations under way after Sunday evening blast in West Bengal; local media report two deaths"
+     "summary": "Officials in India's West Bengal state say 48 workers are feared trapped underground."
     },
     {
      "outlet": "Livemint / Economic Times",
@@ -277,15 +334,6 @@
      "summary": "As per preliminary information, 82 workers were on duty when the explosion occurred during the second shift at the colliery in the Sodepur area on Sunday evening."
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Around 40 miners are feared trapped after an explosion at a coal mine near",
-     "url": "https://english.alarabiya.net/webtv/media/2026/12/14/around-40-miners-are-feared-trapped-after-an-explosion-at-a-coal-mine-near",
-     "via": "",
-     "published": "2026-12-13T22:00+00:00",
-     "summary": ""
-    },
-    {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
      "title": "40 Indian miners feared trapped after coal mine explosion",
@@ -295,7 +343,7 @@
      "summary": "Rescue efforts are underway to reach around 40 miners feared trapped following powerful explosion at a coal mine near Asansol in West Bengal, India."
     }
    ],
-   "id": 1
+   "id": 2
   },
   {
    "independent_outlets": 3,
@@ -341,29 +389,162 @@
      "summary": ""
     }
    ],
-   "id": 2
+   "id": 3
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Bloomberg",
+    "Euronews",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-14T08:42+00:00",
+   "earliest": "2026-12-14T04:19+00:00",
+   "items": [
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "BP Sells North Sea Business to Serica for $3.6 Billion",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-14/bp-sells-north-sea-business-to-serica-for-3-6-billion-video",
+     "via": "",
+     "published": "2026-12-14T08:42+00:00",
+     "summary": "BP agreed to sell its UK North Sea business for as much as $3.6 billion to Serica, making the British oil major the final global energy giant to dismantle its standalone unit in the aging basin. Bloomberg's James Herron reports. (Source: Bloomberg)"
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "BP agrees to sell North Sea business to Serica Energy for up to €3.34bn",
+     "url": "https://www.euronews.com/2026/12/14/bp-agrees-to-sell-north-sea-business-to-serica-energy-for-up-to-334bn",
+     "via": "",
+     "published": "2026-12-14T07:12+00:00",
+     "summary": "British energy giant BP has agreed to sell its North Sea business to UK-based oil and gas producer Serica Energy for up to $3.6 billion (around €3.34bn), the firm said in a statement on Sunday."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "BP sells North Sea business to Serica Energy in deal worth up to $3.6 billion",
+     "url": "https://www.reuters.com/legal/transactional/bp-nearing-deal-sell-its-north-sea-operations-serica-energy-sky-news-reports-2026-12-13/",
+     "via": "",
+     "published": "2026-12-14T04:19+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 4
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [
     [
-     "The Straits Times",
-     "Reuters"
+     "Mining Weekly",
+     "The Straits Times"
     ]
    ],
    "outlets": [
+    "Mining Weekly",
     "The Straits Times",
-    "Livemint / Economic Times",
-    "Reuters"
+    "Mining.com.au"
+   ],
+   "regions": [
+    "Africa",
+    "Oceania",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-14T06:26+00:00",
+   "earliest": "2026-12-14T06:02+00:00",
+   "items": [
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "One dead, 50 feared trapped after coal mine explosion in eastern India",
+     "url": "https://www.miningweekly.com/article/one-dead-50-feared-trapped-after-coal-mine-explosion-in-eastern-india-2026-12-14",
+     "via": "",
+     "published": "2026-12-14T06:26+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "One dead, 50 feared trapped after coal mine explosion in eastern India",
+     "url": "https://www.straitstimes.com/asia/one-dead-50-feared-trapped-after-coal-mine-explosion-in-eastern-india",
+     "via": "",
+     "published": "2026-12-14T06:14+00:00",
+     "summary": "BHUBANESWAR, India, Dec 14 - At least one person has died and around 50 workers are trapped following an explosion at a coal mine operated by a unit of state-run Coal India Ltd in the eastern Indian state of West Bengal, the company said on Monday."
+    },
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "One dead, 50 feared trapped after eastern India coal mine explosion",
+     "url": "https://mining.com.au/one-dead-50-feared-trapped-after-eastern-india-coal-mine-explosion/",
+     "via": "",
+     "published": "2026-12-14T06:02+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 5
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Korea Herald",
+    "Associated Press"
+   ],
+   "regions": [
+    "East Asia",
+    "North America"
+   ],
+   "latest": "2026-12-14T09:41+00:00",
+   "earliest": "2026-12-11T21:47+00:00",
+   "items": [
+    {
+     "outlet": "The Korea Herald",
+     "region": "East Asia",
+     "title": "Seoul stocks open higher on Wall Street gains, falling oil prices",
+     "url": "https://www.koreaherald.com/article/10968302",
+     "via": "",
+     "published": "2026-12-14T09:41+00:00",
+     "summary": "Seoul stocks opened higher Monday, rebounding from sharp losses in the previous session, as US tech shares recovered and oil prices fell amid hopes for easing tensions in the Middle East. After opening 1.95 percent higher, the benchmark Korea Composite Stock Price Index extended its gains, rising 106.97 points, or 2.11 percent, to 5,171.29, as of 9:15 a.m. The index plunged 5.36 percent Friday ami"
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+     "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146",
+     "via": "",
+     "published": "2026-12-11T21:47+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 6
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "The Straits Times"
    ],
    "regions": [
     "Europe",
-    "South Asia",
     "Southeast Asia"
    ],
-   "latest": "2026-12-14T02:45+00:00",
-   "earliest": "2026-12-14T01:56+00:00",
+   "latest": "2026-12-14T07:39+00:00",
+   "earliest": "2026-12-14T02:45+00:00",
    "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Oil rebounds from 4-month lows on fear of more Houthi attacks",
+     "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
+     "via": "",
+     "published": "2026-12-14T07:39+00:00",
+     "summary": ""
+    },
     {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
@@ -372,62 +553,184 @@
      "via": "",
      "published": "2026-12-14T02:45+00:00",
      "summary": "The world oil market is likely to see a smaller surplus in 2027, says the International Energy Agency."
-    },
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Oil Price Today (December 14): Brent crude rises above $85 after 4-month lows as traders weigh attack worries. What are experts saying?",
-     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-december-14-brent-crude-rises-above-85-after-4-month-lows-as-traders-weigh-attack-worries-what-are-experts-saying/articleshow/136713639.cms",
-     "via": "",
-     "published": "2026-12-14T02:16+00:00",
-     "summary": "Crude oil price : Oil prices rebounded Monday after touching lows, as investors assessed Houthi threats against Saudi targets. Brent rose 0.54% and WTI gained 0.41%, following losses exceeding 7% last week. Houthis reported attacks in Saudi Arabia as US lawmakers and Israel's government signaled shifts on Iran. Analysts said Brent could top $100. Goldman Sachs projected prices if Gulf output fell,"
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
-     "url": "https://www.reuters.com/business/energy/oil-rebounds-four-month-lows-fear-more-houthi-attacks-2026-12-14/",
-     "via": "",
-     "published": "2026-12-14T01:56+00:00",
-     "summary": ""
     }
    ],
-   "id": 3
+   "id": 7
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Livemint / Economic Times",
+    "Reuters",
+    "ABC News (Australia)"
+   ],
+   "regions": [
+    "Europe",
+    "Oceania"
+   ],
+   "latest": "2026-12-14T07:28+00:00",
+   "earliest": "2026-12-14T07:09+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "India mobilises air force, rescue teams after mine blast traps 40 workers",
+     "url": "https://www.reuters.com/world/india/india-mobilises-air-force-rescue-teams-after-mine-blast-traps-40-workers-2026-12-14/",
+     "via": "",
+     "published": "2026-12-14T07:28+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers",
+     "url": "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602",
+     "via": "",
+     "published": "2026-12-14T07:09+00:00",
+     "summary": "A deadly explosion has triggered a large-scale rescue operation involving India's air force as well as teams from the national ⁠disaster response agency."
+    }
+   ],
+   "id": 8
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Straits Times",
     "Reuters"
    ],
    "regions": [
     "Europe",
-    "South Asia"
+    "Southeast Asia"
    ],
-   "latest": "2026-12-14T02:28+00:00",
-   "earliest": "2026-12-14T02:04+00:00",
+   "latest": "2026-12-14T06:21+00:00",
+   "earliest": "2026-12-14T06:05+00:00",
    "items": [
     {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "IndiGo says operations ‘progressively stabilising’ after cancelling over 260 flights across major cities | Check list",
-     "url": "https://www.livemint.com/news/india/indigo-says-operations-progressively-stabilising-after-cancelling-269-flights-across-major-cities-check-full-list-11797214757534.html",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade pact",
+     "url": "https://www.straitstimes.com/asia/se-asia/vietnam-announces-boeing-deals-approval-of-trump-tower-ahead-of-us-trade-agreement",
      "via": "",
-     "published": "2026-12-14T02:28+00:00",
-     "summary": "IndiGo said its flight operations are progressively stabilizing after a global Microsoft Azure outage disrupted its systems. The airline cancelled around 269 flights and offered affected passengers full refunds or free rescheduling."
+     "published": "2026-12-14T06:21+00:00",
+     "summary": "It is one of three Trump-branded projects in the works in Vietnam."
     },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "India's IndiGo says systems back up after Microsoft outage disrupts flights",
-     "url": "https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/",
+     "title": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade agreement",
+     "url": "https://www.reuters.com/business/aerospace-defense/vietnam-announces-boeing-deals-approval-trump-tower-ahead-us-trade-agreement-2026-12-14/",
      "via": "",
-     "published": "2026-12-14T02:04+00:00",
+     "published": "2026-12-14T06:05+00:00",
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "ABC News (Australia)"
+   ],
+   "regions": [
+    "Europe",
+    "Oceania"
+   ],
+   "latest": "2026-12-14T06:17+00:00",
+   "earliest": "2026-12-13T23:01+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Aston Martin F1 team ends relationship with attack drone maker Ondas Inc.",
+     "url": "https://www.reuters.com/sports/formula1/aston-martin-f1-team-ends-relationship-with-attack-drone-maker-ondas-inc-2026-12-13/",
+     "via": "",
+     "published": "2026-12-14T06:17+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "F1 team ends deal with military drone maker after staff walkout",
+     "url": "https://www.abc.net.au/news/2026-12-14/aston-martin-f1-ends-deal-with-military-drone-company-ondas/107495656",
+     "via": "",
+     "published": "2026-12-13T23:01+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 10
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "Mining Weekly"
+   ],
+   "regions": [
+    "Africa",
+    "Oceania"
+   ],
+   "latest": "2026-12-14T06:02+00:00",
+   "earliest": "2026-12-14T02:16+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Peru ends decade-long informal mining program amid protests",
+     "url": "https://mining.com.au/peru-ends-decade-long-informal-mining-program-amid-protests/",
+     "via": "",
+     "published": "2026-12-14T06:02+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Peruvian Senate votes to end informal mining scheme despite protests",
+     "url": "https://www.miningweekly.com/article/peruvian-senate-votes-to-end-informal-mining-scheme-despite-protests-2026-12-14",
+     "via": "",
+     "published": "2026-12-14T02:16+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Straits Times",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-14T05:58+00:00",
+   "earliest": "2026-12-14T05:46+00:00",
+   "items": [
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "India’s IndiGo cancels 287 flights as Microsoft outage strands thousands",
+     "url": "https://www.straitstimes.com/asia/south-asia/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage",
+     "via": "",
+     "published": "2026-12-14T05:58+00:00",
+     "summary": "A global Microsoft service outage affected Indigo's reservation system, according to India's largest airline."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
+     "url": "https://www.reuters.com/world/india/indias-indigo-adjusts-flight-schedule-amid-global-microsoft-outage-2026-12-14/",
+     "via": "",
+     "published": "2026-12-14T05:46+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -462,7 +765,7 @@
      "summary": "President Trump is planning to meet new Israeli Prime Minister Gadi Eisenkot next week at Mar-a-Lago for the first time, according to U.S. and Israeli officials. Why it matters: Trump has said a new Israeli government must be in place before he would resume major combat operations against Iran. Any such offensive would likely be a joint U.S.–Israeli operation. Driving the news: Trump has said repe"
     }
    ],
-   "id": 5
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -497,7 +800,7 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -532,112 +835,77 @@
      "summary": ""
     }
    ],
-   "id": 7
+   "id": 15
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "South China Morning Post",
-    "Al Arabiya"
+    "Associated Press",
+    "Business Standard"
    ],
    "regions": [
-    "China",
-    "Middle East"
-   ],
-   "latest": "2026-12-13T16:22+00:00",
-   "earliest": "2026-12-11T17:28+00:00",
-   "items": [
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Trump sidesteps question on China trade truce as Xi arrives in Miami for G20",
-     "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
-     "via": "",
-     "published": "2026-12-13T16:22+00:00",
-     "summary": "US President Donald Trump sidestepped a question on Sunday about whether Chinese President Xi Jinping had personally agreed to extend their fragile trade truce, hours after the Chinese leader arrived in Miami for the Group of 20 summit. “Well, we have a good relationship. What can I tell you?” Trump told reporters after arriving in South Florida, when asked whether Xi had agreed to an extension an"
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "China confirms Xi’s G20 trip, declines to say if trade truce with the US will be extended",
-     "url": "https://english.alarabiya.net/News/world/2026/12/11/china-confirms-xi-s-g20-trip-declines-to-say-if-trade-truce-with-the-us-will-be-extended",
-     "via": "",
-     "published": "2026-12-11T17:28+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "gCaptain",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-13T16:07+00:00",
-   "earliest": "2026-12-13T09:06+00:00",
-   "items": [
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit",
-     "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
-     "via": "",
-     "published": "2026-12-13T16:07+00:00",
-     "summary": "DUBAI, Dec 13 (Reuters) – Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran’s Revolutionary Guards navy said in two separate statements,..."
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Iran says three tankers struck mines, caught fire in Strait of Hormuz",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz",
-     "via": "",
-     "published": "2026-12-13T09:06+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Livemint / Economic Times",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East",
+    "North America",
     "South Asia"
    ],
-   "latest": "2026-12-13T10:22+00:00",
-   "earliest": "2026-12-13T09:54+00:00",
+   "latest": "2026-12-13T17:28+00:00",
+   "earliest": "2026-12-13T06:30+00:00",
    "items": [
     {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Russia Now Has Sarmat Missile System on Combat Duty, Putin Says",
-     "url": "https://www.livemint.com/news/world/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says-11797157376617.html",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "The latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for US-China relations",
+     "url": "https://apnews.com/article/trump-g20-xi-nvidia-trade-1b294e807f6d707c04d60dd84d83a0ab",
      "via": "",
-     "published": "2026-12-13T10:22+00:00",
-     "summary": "Russia’s nuclear-capable Sarmat intercontinental ballistic missile is now on “combat duty” after a successful test earlier in the year, according to Vladimir Putin, fulfilling a vow the Russian president made in May."
+     "published": "2026-12-13T17:28+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Putin says Russia has put Sarmat nuclear missile into operational service",
-     "url": "https://english.alarabiya.net/News/world/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-",
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Trump, Xi prepare to meet again as Nvidia row clouds US-China relations",
+     "url": "https://www.business-standard.com/world-news/trump-xi-prepare-to-meet-again-as-nvidia-row-clouds-us-china-relations-126121300236_1.html",
      "via": "",
-     "published": "2026-12-13T09:54+00:00",
+     "published": "2026-12-13T06:30+00:00",
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 16
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Euronews",
+    "Interfax"
+   ],
+   "regions": [
+    "Europe",
+    "Russia"
+   ],
+   "latest": "2026-12-13T12:08+00:00",
+   "earliest": "2026-12-11T16:05+00:00",
+   "items": [
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "“Shift” in nature of economic cooperation with US, says Azerbaijan, as deals signed ahead of G20",
+     "url": "https://www.euronews.com/2026/12/13/shift-in-nature-of-economic-cooperation-with-us-says-azerbaijan-as-deals-signed-ahead-of-g",
+     "via": "",
+     "published": "2026-12-13T12:08+00:00",
+     "summary": "Azerbaijan and the US sign new energy and technology deals over the weekend ahead of the G20 summit, which officially starts on Monday 14 December. This shows a “shift in the nature of economic cooperation” between the two countries says Azerbaijan’s Economy Minister."
+    },
+    {
+     "outlet": "Interfax",
+     "region": "Russia",
+     "title": "Tajikistan and Malaysia sign number of documents on economic, energy, digital technology cooperation",
+     "url": "https://interfax.com/newsroom/top-stories/120323/",
+     "via": "",
+     "published": "2026-12-11T16:05+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -672,112 +940,77 @@
      "summary": ""
     }
    ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "ABC News (Australia)",
-    "Associated Press"
-   ],
-   "regions": [
-    "North America",
-    "Oceania"
-   ],
-   "latest": "2026-12-13T00:15+00:00",
-   "earliest": "2026-12-12T18:29+00:00",
-   "items": [
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Baby boy delivered by C-section after mother killed in Israeli air strike",
-     "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866",
-     "via": "",
-     "published": "2026-12-13T00:15+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "A baby in Gaza is delivered alive but in critical condition after an Israeli strike kills his mother",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObktnRkZ1RllheTVUdE1hVl9Ec0xDb2VzVkNESm1wQkhZYnFPX1J6d01SZEV1RFd6dmd3S0dIOTBxeDBwa3BHVjhPRnpFM0RxVlZwZWhzVmVMZ0x5bkFtRDlGaFI3RHFHd3UzVjNjR3I4SHNlWnliMC1tOS1MY20wakZwX1RKd2V5RHpXSVRRczZFSXUwc0lqMFBsTXI5bzlGNkgzdzNlTWJlWnFMUkV6dE1PYw?oc=5",
-     "via": "Google News",
-     "published": "2026-12-12T18:29+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 12
+   "id": 18
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
     "Reuters",
-    "The Straits Times"
+    "Nikkei Asia"
    ],
    "regions": [
-    "Europe",
-    "Southeast Asia"
+    "East Asia",
+    "Europe"
    ],
-   "latest": "2026-12-12T20:00+00:00",
-   "earliest": "2026-12-12T18:13+00:00",
+   "latest": "2026-12-12T21:33+00:00",
+   "earliest": "2026-12-12T17:12+00:00",
    "items": [
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
-     "url": "https://www.reuters.com/world/china/trump-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-2026-12-12/",
+     "title": "North Korea warns Japan's missile deployments will become targets for its strategic weapons",
+     "url": "https://www.reuters.com/business/aerospace-defense/north-korea-warns-japans-missile-deployments-will-become-targets-its-strategic-2026-12-12/",
      "via": "",
-     "published": "2026-12-12T20:00+00:00",
+     "published": "2026-12-12T21:33+00:00",
      "summary": ""
     },
     {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Trump to sign trade deal with Vietnam during G-20 summit, White House says",
-     "url": "https://www.straitstimes.com/asia/se-asia/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says",
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "North Korea threatens to target Japan's new missile sites",
+     "url": "https://asia.nikkei.com/spotlight/north-korea-tensions/north-korea-threatens-to-target-japan-s-new-missile-sites",
      "via": "",
-     "published": "2026-12-12T18:13+00:00",
-     "summary": "US negotiators are making progress on a similar deal with India, US officials said."
+     "published": "2026-12-12T17:12+00:00",
+     "summary": ""
     }
    ],
-   "id": 13
+   "id": 19
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Euronews",
-    "Africanews"
+    "Reuters",
+    "Times of Israel"
    ],
    "regions": [
-    "Africa",
-    "Europe"
+    "Europe",
+    "Middle East"
    ],
-   "latest": "2026-12-12T18:15+00:00",
-   "earliest": "2026-12-12T10:15+00:00",
+   "latest": "2026-12-12T18:34+00:00",
+   "earliest": "2026-12-12T10:49+00:00",
    "items": [
     {
-     "outlet": "Euronews",
+     "outlet": "Reuters",
      "region": "Europe",
-     "title": "Footage shows huge fireball at Serbian explosives factory",
-     "url": "https://www.euronews.com/video/2026/12/12/footage-shows-huge-fireball-at-serbian-explosives-factory",
+     "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+     "url": "https://www.reuters.com/world/middle-east/houthi-run-media-says-55-killed-saudi-strikes-yemens-saada-2026-12-12/",
      "via": "",
-     "published": "2026-12-12T18:15+00:00",
-     "summary": "Footage filmed by residents shows a huge fireball and a loud blast at an explosives factory near Belgrade, where explosions killed 11 people and left more than 1,700 seeking medical help."
+     "published": "2026-12-12T18:34+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
-     "url": "http://www.africanews.com/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory/",
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Houthis say at least 41 killed in Saudi strike on prison run by the Iran-backed rebels in north Yemen",
+     "url": "https://www.timesofisrael.com/liveblog_entry/houthis-say-41-killed-in-saudi-strike-on-prison-run-by-the-iran-backed-rebels-in-north-yemen/",
      "via": "",
-     "published": "2026-12-12T10:15+00:00",
-     "summary": "A series of explosions at an explosives factory near Belgrade damaged much of the surrounding town and forced residents to evacuate, with officials reporting many injured and fearing deaths."
+     "published": "2026-12-12T10:49+00:00",
+     "summary": ""
     }
    ],
-   "id": 14
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -812,145 +1045,7 @@
      "summary": ""
     }
    ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "Europe"
-   ],
-   "latest": "2026-12-11T11:21+00:00",
-   "earliest": "2026-12-11T06:46+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "South Africa says ambassador lacked mandate for reported US trade offer",
-     "url": "https://www.reuters.com/business/energy/south-africa-offers-us-minerals-deal-lng-buys-reset-ties-ft-reports-2026-12-11/",
-     "via": "",
-     "published": "2026-12-11T11:21+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "South Africa offers US minerals deal, LNG buys to reset ties, FT reports",
-     "url": "https://www.miningweekly.com/article/south-africa-offers-us-minerals-deal-lng-buys-to-reset-ties-ft-reports-2026-12-11",
-     "via": "",
-     "published": "2026-12-11T06:46+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Korea Herald",
-    "Business Standard"
-   ],
-   "regions": [
-    "East Asia",
-    "South Asia"
-   ],
-   "latest": "2026-12-11T09:44+00:00",
-   "earliest": "2026-12-11T05:57+00:00",
-   "items": [
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "Seoul stocks open sharply lower on AI funding, rate hike fears",
-     "url": "https://www.koreaherald.com/article/10966434",
-     "via": "",
-     "published": "2026-12-11T09:44+00:00",
-     "summary": "Seoul stocks opened sharply lower Friday, tracking overnight losses on Wall Street weighed down by artificial intelligence funding fears and more rate hikes by the Federal Reserve. The benchmark Korea Composite Stock Price Index was down 214.64 points, or 4.01 percent, at 5,136.45, as of 9:15 a.m. The sharp drop triggered the Korea Exchange to suspend program trading for five minutes. Overnight, m"
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Gold, silver slide sharply on fears of further US interest rate hikes",
-     "url": "https://www.business-standard.com/markets/commodities/gold-silver-slide-sharply-on-fears-of-further-us-interest-rate-hikes-126121100331_1.html",
-     "via": "",
-     "published": "2026-12-11T05:57+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 17
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Deutsche Welle",
-    "Euronews"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "latest": "2026-12-13T19:29+00:00",
-   "earliest": "2026-12-13T06:52+00:00",
-   "items": [
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Serbian prosecutors probe deadly blast at explosives factory",
-     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-13T19:29+00:00",
-     "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister."
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Serbia begins national mourning after deadly factory blast",
-     "url": "https://www.euronews.com/2026/12/13/serbia-begins-national-mourning-after-deadly-factory-blast",
-     "via": "",
-     "published": "2026-12-13T06:52+00:00",
-     "summary": "The cause of the explosion has yet to be determined. Caretaker Defence Minister Bratislav Gašić said he had not ruled out the \"possibility of sabotage.\""
-    }
-   ],
-   "id": 18
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-13T11:00+00:00",
-   "earliest": "2026-12-13T10:50+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Authorities cut gas supply to Iran’s largest shopping mall amid shortages",
-     "url": "https://www.timesofisrael.com/liveblog_entry/authorities-cut-gas-supply-to-irans-largest-shopping-mall-amid-shortages/",
-     "via": "",
-     "published": "2026-12-13T11:00+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Gas supply cut to Iran’s largest shopping mall amid shortages",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/gas-supply-cut-to-iran-s-largest-shopping-mall-amid-shortages",
-     "via": "",
-     "published": "2026-12-13T10:50+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 19
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -981,74 +1076,6 @@
      "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d",
      "via": "",
      "published": "2026-12-12T04:56+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 20
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-12T21:50+00:00",
-   "earliest": "2026-12-12T06:52+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "At least 11 killed, over 1,600 injured in massive blast at Serbian explosives factory",
-     "url": "https://www.timesofisrael.com/at-least-7-killed-over-1300-injured-in-massive-blast-at-serbian-explosives-factory/",
-     "via": "",
-     "published": "2026-12-12T21:50+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Serbia factory blasts killed 11, injured over 1600: Head of emergency services",
-     "url": "https://english.alarabiya.net/News/world/2026/12/12/about-300-injured-in-serbian-explosives-factory-blast-doctor-says",
-     "via": "",
-     "published": "2026-12-12T06:52+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 21
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-12T14:57+00:00",
-   "earliest": "2026-12-12T12:08+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Yemeni government says four people killed in Houthi strike on coast guard headquarters in Aden",
-     "url": "https://www.timesofisrael.com/liveblog_entry/yemeni-government-says-four-people-killed-in-houthi-strike-on-coast-guard-headquarters-in-aden/",
-     "via": "",
-     "published": "2026-12-12T14:57+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Houthi missile attack targets coast guard headquarters in Yemen’s Aden",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/12/houthi-missile-attack-targets-coast-guard-headquarters-in-yemen-s-aden",
-     "via": "",
-     "published": "2026-12-12T12:08+00:00",
      "summary": ""
     }
    ],
