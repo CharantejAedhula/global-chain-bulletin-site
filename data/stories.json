@@ -1,19 +1,21 @@
 {
- "fetched_at": "2026-12-14T08:45:42+00:00",
+ "fetched_at": "2026-12-14T09:11:01+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 41,
- "items_read": 554,
+ "outlets_read": 42,
+ "items_read": 594,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 14,
+   "items": 15,
    "errors": []
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 3,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -22,7 +24,7 @@
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 24,
+   "items": 23,
    "errors": []
   },
   "Caixin Global": {
@@ -32,7 +34,7 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 28,
+   "items": 26,
    "errors": []
   },
   "Yicai Global": {
@@ -42,7 +44,7 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 56,
+   "items": 58,
    "errors": []
   },
   "Nikkei Asia": {
@@ -62,12 +64,12 @@
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 41,
+   "items": 44,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 27,
+   "items": 26,
    "errors": []
   },
   "Financial Times": {
@@ -77,12 +79,12 @@
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "Euronews": {
    "region": "Europe",
-   "items": 16,
+   "items": 18,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -92,24 +94,22 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 11,
+   "items": 9,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 6,
+   "items": 5,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 0,
-   "errors": [
-    "https://news.google.com/rss/search?q=site%3Aenglish.alarabiya.net%20when%3A3d&hl: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 28,
+   "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 16,
+   "items": 17,
    "errors": []
   },
   "Amwaj.media": {
@@ -120,7 +120,9 @@
   "MEED": {
    "region": "Middle East",
    "items": 0,
-   "errors": []
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ameed.com%20when%3A3d&hl=en-US&gl=US&: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Associated Press": {
    "region": "North America",
@@ -129,7 +131,7 @@
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 15,
+   "items": 17,
    "errors": []
   },
   "Axios": {
@@ -139,7 +141,7 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 11,
+   "items": 12,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
@@ -156,17 +158,17 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 16,
+   "items": 17,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 8,
+   "items": 7,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 15,
+   "items": 16,
    "errors": []
   },
   "RNZ": {
@@ -176,7 +178,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "PortNews": {
@@ -201,24 +203,22 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 3,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 14,
+   "items": 15,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 10,
+   "items": 11,
    "errors": []
   },
   "MercoPress": {
@@ -257,7 +257,7 @@
     "Oceania",
     "South Asia"
    ],
-   "latest": "2026-12-14T08:39+00:00",
+   "latest": "2026-12-14T08:52+00:00",
    "earliest": "2026-12-14T05:13+00:00",
    "items": [
     {
@@ -266,7 +266,7 @@
      "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
      "url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/",
      "via": "",
-     "published": "2026-12-14T08:39+00:00",
+     "published": "2026-12-14T08:52+00:00",
      "summary": ""
     },
     {
@@ -275,7 +275,7 @@
      "title": "Meta investigates after global outage takes down Facebook and Instagram",
      "url": "https://www.abc.net.au/news/2026-12-14/global-meta-outage-affects-instagram-facebook-messenger/107498944",
      "via": "",
-     "published": "2026-12-14T07:37+00:00",
+     "published": "2026-12-14T07:33+00:00",
      "summary": ""
     },
     {
@@ -298,6 +298,62 @@
     }
    ],
    "id": 1
+  },
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
+    "ABC News (Australia)",
+    "Australian Financial Review",
+    "Times of Israel",
+    "Associated Press"
+   ],
+   "regions": [
+    "Middle East",
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-14T08:00+00:00",
+   "earliest": "2026-12-14T04:22+00:00",
+   "items": [
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Australia remembers Bondi terror attack",
+     "url": "https://www.abc.net.au/listen/programs/pm/australia-remembers-bondi-terror-attack-/107499278",
+     "via": "",
+     "published": "2026-12-14T08:00+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Australian Financial Review",
+     "region": "Oceania",
+     "title": "Australia pauses to remember the victims of the Bondi terror attack",
+     "url": "https://www.afr.com/politics/federal/death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause-20261214-p61m4c?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "via": "",
+     "published": "2026-12-14T07:47+00:00",
+     "summary": "A memorial at The Great Synagogue in Sydney has remembered those lost in Bondi last year; Users around the world report outages on Meta platforms. Follow live updates."
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "On 1st anniversary of Bondi terror attack, Lapid calls for ‘zero tolerance’ for antisemitism",
+     "url": "https://www.timesofisrael.com/liveblog_entry/on-1st-anniversary-of-bondi-terror-attack-lapid-calls-for-zero-tolerance-for-antisemitism/",
+     "via": "",
+     "published": "2026-12-14T05:55+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Australia marks first Bondi attack anniversary as fear and trauma linger for Jews",
+     "url": "https://apnews.com/article/australia-bondi-beach-shooting-hanukkah-attack-jewish-1e00367e488287f66246493a0c4ef631",
+     "via": "",
+     "published": "2026-12-14T04:22+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 2
   },
   {
    "independent_outlets": 3,
@@ -343,7 +399,7 @@
      "summary": "Rescue efforts are underway to reach around 40 miners feared trapped following powerful explosion at a coal mine near Asansol in West Bengal, India."
     }
    ],
-   "id": 2
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -389,7 +445,7 @@
      "summary": ""
     }
    ],
-   "id": 3
+   "id": 4
   },
   {
    "independent_outlets": 3,
@@ -434,7 +490,7 @@
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 5
   },
   {
    "independent_outlets": 2,
@@ -485,7 +541,7 @@
      "summary": ""
     }
    ],
-   "id": 5
+   "id": 6
   },
   {
    "independent_outlets": 2,
@@ -520,7 +576,42 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 7
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Interfax",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Russia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-14T09:03+00:00",
+   "earliest": "2026-12-14T07:26+00:00",
+   "items": [
+    {
+     "outlet": "Interfax",
+     "region": "Russia",
+     "title": "Azerbaijan's State Oil Company to acquire stake in BP's U.S. gas project",
+     "url": "https://interfax.com/newsroom/top-stories/120339/",
+     "via": "",
+     "published": "2026-12-14T09:03+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Sembcorp to acquire minority stake in Thai energy company B Grimm Power for $441 million",
+     "url": "https://www.straitstimes.com/business/sembcorp-to-acquire-minority-stake-in-thai-energy-company-b-grimm-power-for-441-million",
+     "via": "",
+     "published": "2026-12-14T07:26+00:00",
+     "summary": "According to a company statement, the deal will likely be completed in the first half of 2027."
+    }
+   ],
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -555,7 +646,7 @@
      "summary": "The world oil market is likely to see a smaller surplus in 2027, says the International Energy Agency."
     }
    ],
-   "id": 7
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -590,42 +681,42 @@
      "summary": "A deadly explosion has triggered a large-scale rescue operation involving India's air force as well as teams from the national ⁠disaster response agency."
     }
    ],
-   "id": 8
+   "id": 10
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Straits Times",
-    "Reuters"
+    "Seatrade Maritime",
+    "The Indian Express"
    ],
    "regions": [
     "Europe",
-    "Southeast Asia"
+    "South Asia"
    ],
-   "latest": "2026-12-14T06:21+00:00",
-   "earliest": "2026-12-14T06:05+00:00",
+   "latest": "2026-12-14T07:04+00:00",
+   "earliest": "2026-12-12T23:50+00:00",
    "items": [
     {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade pact",
-     "url": "https://www.straitstimes.com/asia/se-asia/vietnam-announces-boeing-deals-approval-of-trump-tower-ahead-of-us-trade-agreement",
+     "outlet": "Seatrade Maritime",
+     "region": "Europe",
+     "title": "Ship recycling breakthrough as Indian yards win EU approval",
+     "url": "https://www.seatrade-maritime.com/regulations/ship-recycling-breakthrough-as-indian-yards-win-eu-approval",
      "via": "",
-     "published": "2026-12-14T06:21+00:00",
-     "summary": "It is one of three Trump-branded projects in the works in Vietnam."
+     "published": "2026-12-14T07:04+00:00",
+     "summary": "The first Sub-continent recycling yards have been added to the European approved list along with 41 in the EU, Türkiye and the US"
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Vietnam announces Boeing deals, approval of Trump Tower ahead of US trade agreement",
-     "url": "https://www.reuters.com/business/aerospace-defense/vietnam-announces-boeing-deals-approval-trump-tower-ahead-us-trade-agreement-2026-12-14/",
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "Ahead of trade pact, EU approves two ship recycling yards in Gujarat’s Alang",
+     "url": "https://indianexpress.com/article/business/european-union-approves-indian-alang-ship-recycling-yards-free-trade-agreement-11003288/",
      "via": "",
-     "published": "2026-12-14T06:05+00:00",
+     "published": "2026-12-12T23:50+00:00",
      "summary": ""
     }
    ],
-   "id": 9
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -660,7 +751,7 @@
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -695,7 +786,7 @@
      "summary": ""
     }
    ],
-   "id": 11
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -730,42 +821,7 @@
      "summary": ""
     }
    ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Axios"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-14T00:05+00:00",
-   "earliest": "2026-12-13T18:37+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-     "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-14T00:05+00:00",
-     "summary": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny."
-    },
-    {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
-     "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
-     "via": "",
-     "published": "2026-12-13T18:37+00:00",
-     "summary": "President Trump is planning to meet new Israeli Prime Minister Gadi Eisenkot next week at Mar-a-Lago for the first time, according to U.S. and Israeli officials. Why it matters: Trump has said a new Israeli government must be in place before he would resume major combat operations against Iran. Any such offensive would likely be a joint U.S.–Israeli operation. Driving the news: Trump has said repe"
-    }
-   ],
-   "id": 13
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -800,7 +856,7 @@
      "summary": ""
     }
    ],
-   "id": 14
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -835,7 +891,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -870,7 +926,42 @@
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 17
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "gCaptain",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-13T16:07+00:00",
+   "earliest": "2026-12-13T09:06+00:00",
+   "items": [
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Update: Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz, US Denies Any Ships Hit",
+     "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+     "via": "",
+     "published": "2026-12-13T16:07+00:00",
+     "summary": "DUBAI, Dec 13 (Reuters) – Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran’s Revolutionary Guards navy said in two separate statements,..."
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Iran says three tankers struck mines, caught fire in Strait of Hormuz",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz",
+     "via": "",
+     "published": "2026-12-13T09:06+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -905,7 +996,7 @@
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -940,7 +1031,7 @@
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -975,77 +1066,75 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 21
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
+    "Al Arabiya",
     "Times of Israel"
    ],
    "regions": [
-    "Europe",
     "Middle East"
    ],
-   "latest": "2026-12-12T18:34+00:00",
-   "earliest": "2026-12-12T10:49+00:00",
+   "latest": "2026-12-13T17:41+00:00",
+   "earliest": "2026-12-13T11:25+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
-     "url": "https://www.reuters.com/world/middle-east/houthi-run-media-says-55-killed-saudi-strikes-yemens-saada-2026-12-12/",
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Israeli Foreign Minister Yair Lapid condemns attacks on Palestinians in",
+     "url": "https://english.alarabiya.net/webtv/media/2026/12/13/israeli-foreign-minister-yair-lapid-condemns-attacks-on-palestinians-in",
      "via": "",
-     "published": "2026-12-12T18:34+00:00",
+     "published": "2026-12-13T17:41+00:00",
      "summary": ""
     },
     {
      "outlet": "Times of Israel",
      "region": "Middle East",
-     "title": "Houthis say at least 41 killed in Saudi strike on prison run by the Iran-backed rebels in north Yemen",
-     "url": "https://www.timesofisrael.com/liveblog_entry/houthis-say-41-killed-in-saudi-strike-on-prison-run-by-the-iran-backed-rebels-in-north-yemen/",
+     "title": "Lapid: Suffering of Gazans doesn't make Israel any safer, those who attack Palestinians in West Bank are ‘terrorists’",
+     "url": "https://www.timesofisrael.com/liveblog_entry/lapid-suffering-of-gazans-doesnt-make-israel-any-safer-those-who-attack-palestinians-in-west-bank-are-terrorists/",
      "via": "",
-     "published": "2026-12-12T10:49+00:00",
+     "published": "2026-12-13T11:25+00:00",
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 22
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "MINING.COM",
-    "Mining Weekly"
+    "Times of Israel",
+    "Al Arabiya"
    ],
    "regions": [
-    "Africa",
-    "North America"
+    "Middle East"
    ],
-   "latest": "2026-12-11T11:59+00:00",
-   "earliest": "2026-12-11T08:52+00:00",
+   "latest": "2026-12-13T11:00+00:00",
+   "earliest": "2026-12-13T10:50+00:00",
    "items": [
     {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Glencore sells New Caledonia nickel stake for just $1",
-     "url": "https://www.mining.com/glencore-sells-new-caledonia-nickel-stake-for-just-1/",
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Authorities cut gas supply to Iran’s largest shopping mall amid shortages",
+     "url": "https://www.timesofisrael.com/liveblog_entry/authorities-cut-gas-supply-to-irans-largest-shopping-mall-amid-shortages/",
      "via": "",
-     "published": "2026-12-11T11:59+00:00",
-     "summary": "The Swiss mining giant also wiped out $16 billion in debt as local partner SMSP seeks to revive the idled Koniambo operation."
+     "published": "2026-12-13T11:00+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Glencore cedes stake in idled New Caledonia nickel plant to partner SMSP",
-     "url": "https://www.miningweekly.com/article/glencore-cedes-stake-in-idled-new-caledonia-nickel-plant-to-partner-smsp-2026-12-11",
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Gas supply cut to Iran’s largest shopping mall amid shortages",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/gas-supply-cut-to-iran-s-largest-shopping-mall-amid-shortages",
      "via": "",
-     "published": "2026-12-11T08:52+00:00",
+     "published": "2026-12-13T10:50+00:00",
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1079,7 +1168,75 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 24
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Times of Israel",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East"
+   ],
+   "latest": "2026-12-12T21:50+00:00",
+   "earliest": "2026-12-12T06:52+00:00",
+   "items": [
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "At least 11 killed, over 1,600 injured in massive blast at Serbian explosives factory",
+     "url": "https://www.timesofisrael.com/at-least-7-killed-over-1300-injured-in-massive-blast-at-serbian-explosives-factory/",
+     "via": "",
+     "published": "2026-12-12T21:50+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Serbia factory blasts killed 11, injured over 1600: Head of emergency services",
+     "url": "https://english.alarabiya.net/News/world/2026/12/12/about-300-injured-in-serbian-explosives-factory-blast-doctor-says",
+     "via": "",
+     "published": "2026-12-12T06:52+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 25
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Times of Israel",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East"
+   ],
+   "latest": "2026-12-12T14:57+00:00",
+   "earliest": "2026-12-12T12:08+00:00",
+   "items": [
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Yemeni government says four people killed in Houthi strike on coast guard headquarters in Aden",
+     "url": "https://www.timesofisrael.com/liveblog_entry/yemeni-government-says-four-people-killed-in-houthi-strike-on-coast-guard-headquarters-in-aden/",
+     "via": "",
+     "published": "2026-12-12T14:57+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Houthi missile attack targets coast guard headquarters in Yemen’s Aden",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/12/houthi-missile-attack-targets-coast-guard-headquarters-in-yemen-s-aden",
+     "via": "",
+     "published": "2026-12-12T12:08+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1113,7 +1270,7 @@
      "summary": "SK hynix plans to build a memory chip packaging and testing plant in Malaysia, as it seeks to diversify its overseas manufacturing base for conventional memory chips. According to industry sources Friday, the chipmaker's board recently approved plans to establish a back-end production facility in the Southeast Asian country. The company has yet to finalize the location of the plant, the size of th"
     }
    ],
-   "id": 23
+   "id": 27
   }
  ]
 }
