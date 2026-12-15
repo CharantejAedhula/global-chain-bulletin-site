@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-15T14:49:27+00:00",
+ "fetched_at": "2026-12-15T15:07:48+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 42,
- "items_read": 732,
+ "outlets_read": 41,
+ "items_read": 691,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -42,7 +42,7 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 62,
+   "items": 59,
    "errors": []
   },
   "Nikkei Asia": {
@@ -67,7 +67,7 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 40,
+   "items": 39,
    "errors": []
   },
   "Financial Times": {
@@ -82,7 +82,7 @@
   },
   "Euronews": {
    "region": "Europe",
-   "items": 5,
+   "items": 7,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -102,12 +102,12 @@
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 24,
+   "items": 22,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 22,
+   "items": 21,
    "errors": []
   },
   "Amwaj.media": {
@@ -137,7 +137,7 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 12,
+   "items": 10,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
@@ -164,8 +164,10 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 20,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Amining.com.au%20when%3A3d&hl=en-US&g: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "RNZ": {
    "region": "Oceania",
@@ -189,7 +191,7 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 41,
+   "items": 28,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -226,12 +228,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 33,
+   "items": 34,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 5,
+   "items": 3,
    "errors": []
   },
   "Newsroom Panama": {
@@ -290,13 +292,69 @@
      "outlet": "ABC News (Australia)",
      "region": "Oceania",
      "title": "New Israeli government announces inquiry into October 7 attacks",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWlBjem9FQTlLNV9qOFFUSmZsYjAwQ2tUQzF5SHpsWkljVERfRkdkZ2s0ZzZFald2WXJTYmdYbDliNGViSTgtb2t5VUoyYWpOYUVXOXdZZWx5VDZ5UFF2MVdNUlhjT0ZhN2tVNGJZYXV1RHBGd3B1Q0Njam95MHdqdkIwZkdBTlRCT0ZlZ1hpT2FwaUJvdmdzcg?oc=5",
-     "via": "Google News",
+     "url": "https://www.abc.net.au/news/2026-12-15/israel-government-approves-october-7-inquiry/107499382",
+     "via": "",
      "published": "2026-12-14T15:22+00:00",
      "summary": ""
     }
    ],
    "id": 1
+  },
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
+    "CBC News",
+    "Deutsche Welle",
+    "Associated Press",
+    "Times of Israel"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-13T20:08+00:00",
+   "earliest": "2026-12-12T21:50+00:00",
+   "items": [
+    {
+     "outlet": "CBC News",
+     "region": "North America",
+     "title": "Homes rocked after deadly blasts at Serbian explosives factory",
+     "url": "https://www.cbc.ca/player/play/video/9.7460021",
+     "via": "",
+     "published": "2026-12-13T20:08+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Serbian prosecutors probe deadly blast at explosives factory",
+     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-13T19:29+00:00",
+     "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770",
+     "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
+     "via": "",
+     "published": "2026-12-13T01:03+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "At least 11 killed, over 1,600 injured in massive blast at Serbian explosives factory",
+     "url": "https://www.timesofisrael.com/at-least-7-killed-over-1300-injured-in-massive-blast-at-serbian-explosives-factory/",
+     "via": "",
+     "published": "2026-12-12T21:50+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 2
   },
   {
    "independent_outlets": 3,
@@ -318,8 +376,8 @@
      "outlet": "Associated Press",
      "region": "North America",
      "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5",
-     "via": "Google News",
+     "url": "https://apnews.com/article/britain-cyberattack-russia-a8646cad0806bb776a974cf14f9840ba",
+     "via": "",
      "published": "2026-12-14T18:37+00:00",
      "summary": ""
     },
@@ -327,8 +385,8 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "British leader says Russia behind cyberattack on the UK energy sector in June",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNODJRcV91d3ItNUhxOGlxUDBCZlRrNVkxWk9IN0lfLW1Qa05NeklDbW1iYmdYQURwcnJCNzJYRjVoNzg0anJHdUNFNTg0Qk9CMHZ5ckRVZUNZV1JnSzJaQ3ZSTE1lM2Z4Tm9NMjZhX0ZmSTl2NTRDRTF1MEFCZ1Z6TkFDb21zM000OVJuUDFhRGRfM3RweVpYa2RBbWRZYS1zLW1JcEdwcDk4WWNC0gGyAUFVX3lxTE8xcExBaE9jbDRXVThpYm05aHRsNkw1ZE5TOUpvSW1JYjR4a2VBZEdQdU1FSXd0RlRQYVNJQkxoTUNTRE82cEw2dV9ZbE01QnZ5YWoydmdxYk9aLTNJdjdUb0RYUjliRmMtTHlsbnZFR3VNZG1mZDA4T09iTzdBZWNlLWh6SnlJTTJtU0ViWFlScDI4ZG1fUHNRYmdvUG52SnpLSjMwVUhTdzNzUDIzMVVKMGc?oc=5",
-     "via": "Google News",
+     "url": "https://www.timesofisrael.com/british-leader-says-russia-behind-cyberattack-on-the-uk-energy-sector-in-june/",
+     "via": "",
      "published": "2026-12-14T09:50+00:00",
      "summary": ""
     },
@@ -342,52 +400,58 @@
      "summary": ""
     }
    ],
-   "id": 2
+   "id": 3
   },
   {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
+   "independent_outlets": 2,
+   "same_headline_groups": [
+    [
+     "Reuters",
+     "The Straits Times"
+    ]
+   ],
    "outlets": [
-    "Livemint / Economic Times",
-    "Business Standard",
-    "Al Arabiya"
+    "Al Jazeera",
+    "Reuters",
+    "The Straits Times"
    ],
    "regions": [
+    "Europe",
     "Middle East",
-    "South Asia"
+    "Southeast Asia"
    ],
-   "latest": "2026-12-15T02:50+00:00",
-   "earliest": "2026-12-14T14:14+00:00",
+   "latest": "2026-12-15T13:57+00:00",
+   "earliest": "2026-12-15T07:08+00:00",
    "items": [
     {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "NASA, US Energy Department, Patent Office among 80 govt bodies hit by AI-powered cyberattacks | What we know",
-     "url": "https://www.livemint.com/news/us-news/nasa-us-energy-department-patent-office-among-80-govt-bodies-hit-by-ai-powered-cyberattacks-what-we-know-11797302366186.html",
-     "via": "",
-     "published": "2026-12-15T02:50+00:00",
-     "summary": "A fresh wave of AI-powered cyberattacks has hit NASA, the US Department of Energy and the Patent Office, among nearly 80 government bodies. Hackers exploited a vulnerability in Microsoft's IIS software, while cybersecurity firms warn that AI is accelerating the scale and speed of attacks."
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "NASA, US energy and patent agencies hit by new AI-powered hacking wave",
-     "url": "https://www.business-standard.com/world-news/nasa-us-energy-and-patent-agencies-hit-by-new-ai-powered-hacking-wave-126121401581_1.html",
-     "via": "",
-     "published": "2026-12-14T18:24+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
+     "outlet": "Al Jazeera",
      "region": "Middle East",
-     "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
-     "url": "https://english.alarabiya.net/News/united-states/2026/12/14/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows",
+     "title": "G20 summit live: Trump–Xi talks among Day 2 highlights",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/g20-summit-live-trump-xi-talks-among-day-2?traffic_source=rss",
      "via": "",
-     "published": "2026-12-14T14:14+00:00",
+     "published": "2026-12-15T13:57+00:00",
+     "summary": "Trump and Xi will meet for ⁠⁠trade talks and a private dinner on Tuesday, their fourth meeting this year."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
+     "url": "https://www.reuters.com/world/china/trump-xi-take-centre-stage-g20-trade-truce-nears-expiry-2026-12-15/",
+     "via": "",
+     "published": "2026-12-15T12:49+00:00",
      "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Trump, Xi take centre stage at G20 as trade truce nears expiry",
+     "url": "https://www.straitstimes.com/asia/trump-xi-take-centre-stage-at-g20-as-trade-truce-nears-expiry",
+     "via": "",
+     "published": "2026-12-15T07:08+00:00",
+     "summary": "DORAL, Florida, Dec 15 - US President Donald Trump will host China's Xi Jinping for trade talks and a private dinner on Tuesday as the G20 summit in Florida draws to a close, their fourth meeting this year."
     }
    ],
-   "id": 3
+   "id": 4
   },
   {
    "independent_outlets": 2,
@@ -438,7 +502,7 @@
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 5
   },
   {
    "independent_outlets": 2,
@@ -500,7 +564,7 @@
      "summary": ""
     }
    ],
-   "id": 5
+   "id": 6
   },
   {
    "independent_outlets": 2,
@@ -551,7 +615,7 @@
      "summary": "A deadly explosion has triggered a large-scale rescue operation involving India's air force as well as teams from the national ⁠disaster response agency."
     }
    ],
-   "id": 6
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -586,42 +650,42 @@
      "summary": ""
     }
    ],
-   "id": 7
+   "id": 8
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Mining.com.au",
-    "Interfax"
+    "MINING.COM",
+    "Mysteel"
    ],
    "regions": [
-    "Oceania",
-    "Russia"
+    "China",
+    "North America"
    ],
-   "latest": "2026-12-15T12:28+00:00",
-   "earliest": "2026-12-15T08:05+00:00",
+   "latest": "2026-12-15T13:00+00:00",
+   "earliest": "2026-12-15T10:39+00:00",
    "items": [
     {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Kazatomprom signs uranium supply deal with Kairos Power at G20",
-     "url": "https://mining.com.au/kazatomprom-signs-uranium-supply-deal-with-kairos-power-at-g20/",
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Iron ore glut set to nearly double as Simandou ramps up",
+     "url": "https://www.mining.com/iron-ore-glut-set-to-nearly-double-as-simandou-ramps-up/",
      "via": "",
-     "published": "2026-12-15T12:28+00:00",
-     "summary": ""
+     "published": "2026-12-15T13:00+00:00",
+     "summary": "Falling Chinese steel output and rising shipments from Guinea have pushed prices to their lowest level in four years."
     },
     {
-     "outlet": "Interfax",
-     "region": "Russia",
-     "title": "Kazatomprom signs multi-year agreement to supply uranium for Kairos Power reactors in USA",
-     "url": "https://interfax.com/newsroom/top-stories/120356/",
+     "outlet": "Mysteel",
+     "region": "China",
+     "title": "Iron ore portside prices: Fangcheng...",
+     "url": "https://www.mysteel.net/daily-prices/7280899-iron-ore-portside-prices-fangchenggang-port",
      "via": "",
-     "published": "2026-12-15T08:05+00:00",
+     "published": "2026-12-15T10:39+00:00",
      "summary": ""
     }
    ],
-   "id": 8
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -650,13 +714,13 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm9BWEJoNEhTQncxWWlHMVFXSjVobWphMzRIbkZ1YnptWHpuM0VqQ1BFaDAtQUFnWllzRTdDdmlFUEwtSWhfM2JheVhSMmRDNG9HYnZQTHZVUlFDLVg0NWQwQ2hTam9kQnVyMXlvRFF6S1pGbWdzREllZFR2Y3AwS3g4YjNhNWY3QUtLUEZ1SkszLUo5dE5wTWpsYnlnVm81TVBSXy1uMnlrOWxWM29RaUhJSWRfVHRnWVk2WEIzXzVKcU5mNTZyRDVEM1A?oc=5",
-     "via": "Google News",
+     "url": "https://www.reuters.com/world/middle-east/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says-2026-12-14/",
+     "via": "",
      "published": "2026-12-14T20:17+00:00",
      "summary": ""
     }
    ],
-   "id": 9
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -691,7 +755,7 @@
      "summary": "Shao will no longer hold any role at Jiangsu Lettall Electronic, but will remain a controlling shareholder."
     }
    ],
-   "id": 10
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -726,7 +790,7 @@
      "summary": ""
     }
    ],
-   "id": 11
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -759,41 +823,6 @@
      "via": "",
      "published": "2026-12-15T08:56+00:00",
      "summary": "Samsung and SK Hynix expect shortages to last longer, with SK Hynix seeing tight supply through 2030."
-    }
-   ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining Weekly",
-    "Mining.com.au"
-   ],
-   "regions": [
-    "Africa",
-    "Oceania"
-   ],
-   "latest": "2026-12-15T08:58+00:00",
-   "earliest": "2026-12-15T04:08+00:00",
-   "items": [
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Scoping study shows low-cost development potential at American Uranium's Lo Herma project",
-     "url": "https://www.miningweekly.com/article/american-uranium-provides-scoping-study-results-for-us-uranium-project-2026-12-15",
-     "via": "",
-     "published": "2026-12-15T08:58+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Lo Herma Scoping Study reveals strong Wyoming uranium economics",
-     "url": "https://mining.com.au/american-uranium-lo-herma-project-scoping-study/",
-     "via": "",
-     "published": "2026-12-15T04:08+00:00",
-     "summary": ""
     }
    ],
    "id": 13
@@ -905,41 +934,6 @@
   },
   {
    "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "MINING.COM"
-   ],
-   "regions": [
-    "North America",
-    "Oceania"
-   ],
-   "latest": "2026-12-15T03:30+00:00",
-   "earliest": "2026-12-14T20:21+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "OceanaGold taps mine water for rare earths in South Carolina, US",
-     "url": "https://mining.com.au/oceanagold-advances-rare-earths-recovery-haile-mine/",
-     "via": "",
-     "published": "2026-12-15T03:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "OceanaGold targets rare earth recovery from South Carolina mine water",
-     "url": "https://www.mining.com/oceanagold-targets-rare-earth-recovery-from-south-carolina-mine-water/",
-     "via": "",
-     "published": "2026-12-14T20:21+00:00",
-     "summary": "Gold producer is aiming to transform a water-treatment liability into a possible critical-minerals royalty."
-    }
-   ],
-   "id": 17
-  },
-  {
-   "independent_outlets": 2,
    "same_headline_groups": [
     [
      "The Straits Times",
@@ -980,13 +974,13 @@
      "outlet": "The Jakarta Post",
      "region": "Southeast Asia",
      "title": "Trump, Vietnamese President Lam sign trade agreement at G20 summit - Economy",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZkpZWktUdkQwUXdZZDdETmpDalFMem5OaTVCTXJ0R1VNNVptUTBoVXBSSXJXN1BBMlN2eUJSei1Vd0tBY2F5VVBNTnN3ZkxmRHMxcklTdDZtRTZzS0VsZmVwR2hINzRmcHdscVhHTTAwMEprdEtla0RmdmxnN2pYNFFBN1FYSExsd2Jtcm1pbm1jOFFWWVFYYUhiX1k5N1B6NnBOcnBRXzRaaWYteXREbjg5TVowMWc?oc=5",
-     "via": "Google News",
+     "url": "https://www.thejakartapost.com/business/2026/12/15/trump-vietnamese-president-lam-sign-trade-agreement-at-g20-summit",
+     "via": "",
      "published": "2026-12-15T00:08+00:00",
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1021,42 +1015,7 @@
      "summary": ""
     }
    ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "Oceania"
-   ],
-   "latest": "2026-12-14T22:33+00:00",
-   "earliest": "2026-12-14T22:00+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "USA Rare Earth raises $464.8 million, avoids government funding",
-     "url": "https://mining.com.au/usa-rare-earth-raises-464-8-million-avoids-government-funding/",
-     "via": "",
-     "published": "2026-12-14T22:33+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "USA Rare Earth raises $300m in share offering, avoids government funding",
-     "url": "https://www.miningweekly.com/article/usa-rare-earth-raises-300m-in-share-offering-avoids-government-funding-2026-12-15",
-     "via": "",
-     "published": "2026-12-14T22:00+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 20
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1076,8 +1035,8 @@
      "outlet": "BNamericas",
      "region": "Latin America",
      "title": "No more extensions: Peru Senate votes to close informal miners' registry",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcWcwbnk5emJpVWp0QWpmNDRFeVl1RXlkTUV2ekZvTmtOVjRWandWVHRtWG4xelNsLXp1R0Y1X3FyUjZmTnd2b29jb1lKU3Fvc0NLR3J3NlMxb2dVTjIyQV9qaXd4dEc2LVd1UkkxUE1JYzhOZmJ6TmtUR0JYLXlqNEdGcFl5MWV5ZmdLeUYxMGk0LTdHRHZZdTd1a1JteXE2WnVEREI0dzA?oc=5",
-     "via": "Google News",
+     "url": "https://www.bnamericas.com/en/news/no-more-extensions-peru-senate-votes-to-close-informal-miners-registry",
+     "via": "",
      "published": "2026-12-14T20:11+00:00",
      "summary": ""
     },
@@ -1091,7 +1050,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1126,7 +1085,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1161,42 +1120,7 @@
      "summary": ""
     }
    ],
-   "id": 23
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-13T01:03+00:00",
-   "earliest": "2026-12-12T21:50+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770",
-     "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
-     "via": "",
-     "published": "2026-12-13T01:03+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "At least 11 killed, over 1,600 injured in massive blast at Serbian explosives factory",
-     "url": "https://www.timesofisrael.com/at-least-7-killed-over-1300-injured-in-massive-blast-at-serbian-explosives-factory/",
-     "via": "",
-     "published": "2026-12-12T21:50+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 24
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1230,7 +1154,7 @@
      "summary": "SK Hynix is considering building a semiconductor packaging and testing plant in Japan's Miyagi Prefecture as rising demand for AI memory drives investment in overseas back-end manufacturing."
     }
    ],
-   "id": 25
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1242,29 +1166,29 @@
    "regions": [
     "South Asia"
    ],
-   "latest": "2026-12-15T11:15+00:00",
-   "earliest": "2026-12-15T01:37+00:00",
+   "latest": "2026-12-15T02:50+00:00",
+   "earliest": "2026-12-14T18:24+00:00",
    "items": [
     {
      "outlet": "Livemint / Economic Times",
      "region": "South Asia",
-     "title": "India-US trade deal: Which dairy, farm products are protected and which Indian exports get better US market access?",
-     "url": "https://www.livemint.com/news/india/indiaus-trade-deal-which-farm-products-are-protected-and-which-indian-exports-get-better-us-market-access-11797330911355.html",
+     "title": "NASA, US Energy Department, Patent Office among 80 govt bodies hit by AI-powered cyberattacks | What we know",
+     "url": "https://www.livemint.com/news/us-news/nasa-us-energy-department-patent-office-among-80-govt-bodies-hit-by-ai-powered-cyberattacks-what-we-know-11797302366186.html",
      "via": "",
-     "published": "2026-12-15T11:15+00:00",
-     "summary": "India's relatively lower tariff rate compared with several competing economies would offer exporters a competitive advantage and support sustained growth over the coming years."
+     "published": "2026-12-15T02:50+00:00",
+     "summary": "A fresh wave of AI-powered cyberattacks has hit NASA, the US Department of Energy and the Patent Office, among nearly 80 government bodies. Hackers exploited a vulnerability in Microsoft's IIS software, while cybersecurity firms warn that AI is accelerating the scale and speed of attacks."
     },
     {
      "outlet": "Business Standard",
      "region": "South Asia",
-     "title": "India secures 17% US tariff, protects sensitive farm and dairy sectors",
-     "url": "https://www.business-standard.com/economy/news/india-us-interim-trade-deal-17-percent-tariff-indian-exports-benefits-modi-trump-dairy-pharma-126121500110_1.html",
+     "title": "NASA, US energy and patent agencies hit by new AI-powered hacking wave",
+     "url": "https://www.business-standard.com/world-news/nasa-us-energy-and-patent-agencies-hit-by-new-ai-powered-hacking-wave-126121401581_1.html",
      "via": "",
-     "published": "2026-12-15T01:37+00:00",
+     "published": "2026-12-14T18:24+00:00",
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1298,7 +1222,7 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1332,7 +1256,7 @@
      "summary": ""
     }
    ],
-   "id": 28
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1366,7 +1290,7 @@
      "summary": ""
     }
    ],
-   "id": 29
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1400,7 +1324,7 @@
      "summary": ""
     }
    ],
-   "id": 30
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1434,7 +1358,7 @@
      "summary": ""
     }
    ],
-   "id": 31
+   "id": 28
   }
  ]
 }
