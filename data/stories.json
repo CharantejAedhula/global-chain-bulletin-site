@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-15T16:34:38+00:00",
+ "fetched_at": "2026-12-15T19:32:07+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 42,
- "items_read": 712,
+ "outlets_read": 40,
+ "items_read": 694,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -17,22 +17,22 @@
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 28,
+   "items": 30,
    "errors": []
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 26,
+   "items": 24,
    "errors": []
   },
   "Caixin Global": {
    "region": "China",
-   "items": 7,
+   "items": 9,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 31,
+   "items": 33,
    "errors": []
   },
   "Yicai Global": {
@@ -42,13 +42,15 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 58,
+   "items": 56,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 21,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com%20when%3A3d&hl=en-US: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Kyodo News": {
    "region": "East Asia",
@@ -57,7 +59,7 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 36,
+   "items": 41,
    "errors": []
   },
   "DigiTimes": {
@@ -67,12 +69,12 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 38,
+   "items": 34,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 2,
+   "items": 3,
    "errors": []
   },
   "Deutsche Welle": {
@@ -82,12 +84,12 @@
   },
   "Euronews": {
    "region": "Europe",
-   "items": 8,
+   "items": 7,
    "errors": []
   },
   "Hellenic Shipping News": {
    "region": "Europe",
-   "items": 18,
+   "items": 16,
    "errors": []
   },
   "Seatrade Maritime": {
@@ -97,17 +99,17 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 6,
+   "items": 4,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 22,
+   "items": 26,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 21,
+   "items": 22,
    "errors": []
   },
   "Amwaj.media": {
@@ -122,13 +124,15 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 18,
+   "items": 17,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 24,
-   "errors": []
+   "items": 18,
+   "errors": [
+    "https://feeds.bloomberg.com/markets/news.rss: URLError: <urlopen error timed out>"
+   ]
   },
   "Axios": {
    "region": "North America",
@@ -137,39 +141,39 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 12,
+   "items": 13,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 15,
+   "items": 17,
    "errors": []
   },
   "gCaptain": {
    "region": "North America",
-   "items": 10,
+   "items": 11,
    "errors": []
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 20,
+   "items": 21,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 21,
+   "items": 23,
    "errors": []
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "Interfax": {
@@ -189,12 +193,12 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 26,
+   "items": 24,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 14,
+   "items": 13,
    "errors": []
   },
   "The Indian Express": {
@@ -226,12 +230,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 39,
+   "items": 43,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 4,
+   "items": 0,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,47 +246,32 @@
  },
  "clusters": [
   {
-   "independent_outlets": 4,
-   "same_headline_groups": [
-    [
-     "Mining Weekly",
-     "The Straits Times"
-    ]
-   ],
+   "independent_outlets": 5,
+   "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Mining Weekly",
+    "Al Jazeera",
     "The Straits Times",
     "ABC News (Australia)",
+    "Mining Weekly",
     "Al Arabiya"
    ],
    "regions": [
     "Africa",
-    "Europe",
     "Middle East",
     "Oceania",
     "Southeast Asia"
    ],
-   "latest": "2026-12-15T11:53+00:00",
+   "latest": "2026-12-15T17:10+00:00",
    "earliest": "2026-12-13T22:00+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "No contact with 50 miners trapped in India coal mine over 40 hours after blast",
-     "url": "https://www.reuters.com/world/india/least-50-remain-trapped-indian-coal-mine-after-sunday-explosion-2026-12-15/",
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss",
      "via": "",
-     "published": "2026-12-15T11:53+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Rescue teams struggle to reach 50 workers trapped in Indian coal mine",
-     "url": "https://www.miningweekly.com/article/rescue-teams-struggle-to-reach-50-workers-trapped-in-indian-coal-mine-2026-12-15",
-     "via": "",
-     "published": "2026-12-15T07:26+00:00",
-     "summary": ""
+     "published": "2026-12-15T17:10+00:00",
+     "summary": "Rescuers are struggling to reach at least 50 miners trapped underground in eastern India."
     },
     {
      "outlet": "The Straits Times",
@@ -303,6 +292,15 @@
      "summary": "A deadly explosion has triggered a large-scale rescue operation involving India's air force as well as teams from the national ⁠disaster response agency."
     },
     {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Rescue teams race to reach 50 miners feared trapped after coal mine explosion in eastern India",
+     "url": "https://www.miningweekly.com/article/one-dead-50-feared-trapped-after-coal-mine-explosion-in-eastern-india-2026-12-14",
+     "via": "",
+     "published": "2026-12-14T06:26+00:00",
+     "summary": ""
+    },
+    {
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Around 40 miners are feared trapped after an explosion at a coal mine near",
@@ -313,63 +311,6 @@
     }
    ],
    "id": 1
-  },
-  {
-   "independent_outlets": 4,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Korea Herald",
-    "Deutsche Welle",
-    "Associated Press",
-    "ABC News (Australia)"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe",
-    "North America",
-    "Oceania"
-   ],
-   "latest": "2026-12-15T14:20+00:00",
-   "earliest": "2026-12-14T15:22+00:00",
-   "items": [
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "New Israel government approves state inquiry into Oct. 7 failures",
-     "url": "https://www.koreaherald.com/article/10970067",
-     "via": "",
-     "published": "2026-12-15T14:20+00:00",
-     "summary": "Israel's new government on Monday unanimously approved the establishment of a state commission of inquiry into Hamas' Oct. 7, 2023 attack, after years of refusal to set up such a probe by former leader Benjamin Netanyahu. Prime Minister Gadi Eisenkot, an ex-general who brought together a broad right-to-left coalition to oust Netanyahu, had made establishing the independent inquiry a key campaign p"
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Israel's new government approves inquiry into October 7 Hamas attacks",
-     "url": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-15T06:26+00:00",
-     "summary": "Israel's new prime minister, Gadi Eisenkot, has fulfilled a key campaign promise after years of resistance from his predecessor, Benjamin Netanyahu. The inquiry could scrutinize members of the new government, as well."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
-     "url": "https://apnews.com/article/israel-eisenkot-gaza-inquiry-netanyahu-hamas-679d844b65bd7cd4eee5a5364dcd658c",
-     "via": "",
-     "published": "2026-12-14T22:11+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "New Israeli government announces inquiry into October 7 attacks",
-     "url": "https://www.abc.net.au/news/2026-12-15/israel-government-approves-october-7-inquiry/107499382",
-     "via": "",
-     "published": "2026-12-14T15:22+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 2
   },
   {
    "independent_outlets": 4,
@@ -425,49 +366,95 @@
      "summary": ""
     }
    ],
+   "id": 2
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Korea Herald",
+    "Al Arabiya",
+    "The Straits Times"
+   ],
+   "regions": [
+    "East Asia",
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-15T20:30+00:00",
+   "earliest": "2026-12-14T22:22+00:00",
+   "items": [
+    {
+     "outlet": "The Korea Herald",
+     "region": "East Asia",
+     "title": "North Korea says will bolster nuclear posture due to threats",
+     "url": "https://www.koreaherald.com/article/10970457",
+     "via": "",
+     "published": "2026-12-15T20:30+00:00",
+     "summary": "North Korea said on Tuesday it plans to bolster its nuclear posture in response to what it described as growing military threats from the United States, South Korea and Japan. Pyongyang has pursued the development of nuclear weapons, despite long-running UN sanctions and has repeatedly declared its nuclear-armed status permanent and irreversible. The North's announcement Tuesday came days after sa"
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "North Korea says resetting nuclear defense posture due to threats",
+     "url": "https://english.alarabiya.net/News/world/2026/12/15/north-korea-says-resetting-nuclear-defense-posture-due-to-threats",
+     "via": "",
+     "published": "2026-12-15T07:36+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "North Korea says it is resetting nuclear defence posture due to threats",
+     "url": "https://www.straitstimes.com/asia/east-asia/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target",
+     "via": "",
+     "published": "2026-12-14T22:22+00:00",
+     "summary": "The issue will feature prominently on the agenda of a key plenary meeting at the end of 2026."
+    }
+   ],
    "id": 3
   },
   {
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "BNamericas",
-    "MINING.COM",
-    "Nikkei Asia"
+    "The Korea Herald",
+    "Deutsche Welle",
+    "Associated Press"
    ],
    "regions": [
     "East Asia",
-    "Latin America",
+    "Europe",
     "North America"
    ],
-   "latest": "2026-12-15T16:15+00:00",
-   "earliest": "2026-12-14T09:18+00:00",
+   "latest": "2026-12-15T14:20+00:00",
+   "earliest": "2026-12-14T22:11+00:00",
    "items": [
     {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Rio Tinto doubles down on Argentine copper at Los Azules: what's behind its jump to 34% of McEwen Copper",
-     "url": "https://www.bnamericas.com/en/features/rio-tinto-doubles-down-on-argentine-copper-at-los-azules-whats-behind-its-jump-to-34-of-mcewen-copper",
-     "via": "",
-     "published": "2026-12-15T16:15+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up",
-     "url": "https://www.mining.com/rio-tinto-bets-4-billion-on-copper-growth-in-12-billion-shake-up/",
-     "via": "",
-     "published": "2026-12-14T12:49+00:00",
-     "summary": "The mining giant aims to produce 1 million tonnes of copper a year by 2030 and plans to return $2 billion to shareholders."
-    },
-    {
-     "outlet": "Nikkei Asia",
+     "outlet": "The Korea Herald",
      "region": "East Asia",
-     "title": "Rio Tinto plans $4bn copper push, unlocks $12bn in capital",
-     "url": "https://asia.nikkei.com/business/materials/rio-tinto-plans-4bn-copper-push-unlocks-12bn-in-capital",
+     "title": "New Israel government approves state inquiry into Oct. 7 failures",
+     "url": "https://www.koreaherald.com/article/10970067",
      "via": "",
-     "published": "2026-12-14T09:18+00:00",
+     "published": "2026-12-15T14:20+00:00",
+     "summary": "Israel's new government on Monday unanimously approved the establishment of a state commission of inquiry into Hamas' Oct. 7, 2023 attack, after years of refusal to set up such a probe by former leader Benjamin Netanyahu. Prime Minister Gadi Eisenkot, an ex-general who brought together a broad right-to-left coalition to oust Netanyahu, had made establishing the independent inquiry a key campaign p"
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Israel's new government approves inquiry into October 7 Hamas attacks",
+     "url": "https://www.dw.com/en/israel-s-new-government-approves-inquiry-into-october-7-hamas-attacks/a-80225193?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-15T06:26+00:00",
+     "summary": "Israel's new prime minister, Gadi Eisenkot, has fulfilled a key campaign promise after years of resistance from his predecessor, Benjamin Netanyahu. The inquiry could scrutinize members of the new government, as well."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Israel's new government approves powerful state inquiry into failures around the Oct. 7 attack",
+     "url": "https://apnews.com/article/israel-eisenkot-gaza-inquiry-netanyahu-hamas-679d844b65bd7cd4eee5a5364dcd658c",
+     "via": "",
+     "published": "2026-12-14T22:11+00:00",
      "summary": ""
     }
    ],
@@ -477,89 +464,94 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Business Standard",
-    "Nikkei Asia",
-    "The Jakarta Post"
+    "MINING.COM",
+    "Mining.com.au",
+    "Mysteel"
    ],
    "regions": [
-    "East Asia",
-    "South Asia",
-    "Southeast Asia"
+    "China",
+    "North America",
+    "Oceania"
    ],
-   "latest": "2026-12-15T15:04+00:00",
-   "earliest": "2026-12-13T02:11+00:00",
+   "latest": "2026-12-15T13:00+00:00",
+   "earliest": "2026-12-15T10:26+00:00",
    "items": [
     {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Opposition questions India-US trade deal, seeks clarity on farm concessions",
-     "url": "https://www.business-standard.com/india-news/opposition-questions-india-us-trade-deal-seeks-clarity-on-farm-concessions-126121501405_1.html",
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Iron ore glut set to nearly double as Simandou ramps up",
+     "url": "https://www.mining.com/iron-ore-glut-set-to-nearly-double-as-simandou-ramps-up/",
      "via": "",
-     "published": "2026-12-15T15:04+00:00",
+     "published": "2026-12-15T13:00+00:00",
+     "summary": "Falling Chinese steel output and rising shipments from Guinea have pushed prices to their lowest level in four years."
+    },
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Simandou ramp-up weighs on iron ore prices",
+     "url": "https://mining.com.au/simandou-ramp-up-weighs-on-iron-ore-prices/",
+     "via": "",
+     "published": "2026-12-15T12:28+00:00",
      "summary": ""
     },
     {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Canada and India clinch trade deal with farm tariff concessions",
-     "url": "https://asia.nikkei.com/economy/canada-and-india-clinch-trade-deal-with-farm-tariff-concessions",
+     "outlet": "Mysteel",
+     "region": "China",
+     "title": "Iron ore portside prices: Jiangyin port (Dec 15, 2026 02:07)",
+     "url": "https://www.mysteel.net/daily-prices/7280886-iron-ore-portside-prices-jiangyin-port",
      "via": "",
-     "published": "2026-12-13T06:16+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Canada clinches India trade deal with tariff concessions, investment pledges - Economy",
-     "url": "https://www.thejakartapost.com/business/2026/12/13/canada-clinches-india-trade-deal-with-tariff-concessions-investment-pledges",
-     "via": "",
-     "published": "2026-12-13T02:11+00:00",
+     "published": "2026-12-15T10:26+00:00",
      "summary": ""
     }
    ],
    "id": 5
   },
   {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
+   "independent_outlets": 2,
+   "same_headline_groups": [
+    [
+     "Hellenic Shipping News",
+     "Al Arabiya"
+    ]
+   ],
    "outlets": [
-    "Associated Press",
-    "Times of Israel",
-    "ABC News (Australia)"
+    "Hellenic Shipping News",
+    "gCaptain",
+    "Al Arabiya"
    ],
    "regions": [
+    "Europe",
     "Middle East",
-    "North America",
-    "Oceania"
+    "North America"
    ],
-   "latest": "2026-12-14T18:37+00:00",
-   "earliest": "2026-12-14T09:46+00:00",
+   "latest": "2026-12-15T18:00+00:00",
+   "earliest": "2026-12-15T07:24+00:00",
    "items": [
     {
-     "outlet": "Associated Press",
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "Qatari LNG tanker damaged after being struck by unidentified object in Hormuz",
+     "url": "https://www.hellenicshippingnews.com/qatari-lng-tanker-damaged-after-being-struck-by-unidentified-object-in-hormuz/",
+     "via": "",
+     "published": "2026-12-15T18:00+00:00",
+     "summary": "Qatari shipping company Nakilat said on Tuesday that one of its liquefied natural gas (LNG) tankers sustained damage after being struck by an unidentified object while sailing through the Strait of Hormuz, adding that no crew members were injured. In a statement to the Qatar Stock Exchange, Nakilat said the jointly owned LNG tanker al-Kharsaah ..."
+    },
+    {
+     "outlet": "gCaptain",
      "region": "North America",
-     "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-     "url": "https://apnews.com/article/britain-cyberattack-russia-a8646cad0806bb776a974cf14f9840ba",
+     "title": "Qatari LNG Tanker Damaged as Fresh Attacks Hit Hormuz Shipping",
+     "url": "https://gcaptain.com/qatari-lng-tanker-damaged-as-fresh-attacks-hit-hormuz-shipping/",
      "via": "",
-     "published": "2026-12-14T18:37+00:00",
-     "summary": ""
+     "published": "2026-12-15T17:03+00:00",
+     "summary": "A Qatari liquefied natural gas carrier has been damaged in the Strait of Hormuz as UK maritime authorities reported attacks involving an LNG tanker, another tanker and a bulk carrier..."
     },
     {
-     "outlet": "Times of Israel",
+     "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "British leader says Russia behind cyberattack on the UK energy sector in June",
-     "url": "https://www.timesofisrael.com/british-leader-says-russia-behind-cyberattack-on-the-uk-energy-sector-in-june/",
+     "title": "Qatari LNG tanker damaged after being struck by unidentified object in Hormuz",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/15/qatari-lng-tanker-damaged-after-being-struck-by-unidentified-object-in-hormuz",
      "via": "",
-     "published": "2026-12-14T09:50+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "British PM accuses Russia of cyber attack on the UK's energy infrastructure",
-     "url": "https://www.abc.net.au/news/2026-12-14/uk-accuses-russia-of-energy-cyber-attack/107499214",
-     "via": "",
-     "published": "2026-12-14T09:46+00:00",
+     "published": "2026-12-15T07:24+00:00",
      "summary": ""
     }
    ],
@@ -682,36 +674,141 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Bloomberg",
-    "Rio Times"
+    "Livemint / Economic Times",
+    "Caixin Global"
    ],
    "regions": [
-    "Latin America",
-    "North America"
+    "China",
+    "South Asia"
    ],
-   "latest": "2026-12-15T15:52+00:00",
-   "earliest": "2026-12-15T15:27+00:00",
+   "latest": "2026-12-15T18:36+00:00",
+   "earliest": "2026-12-15T08:21+00:00",
    "items": [
     {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Peru Growth Slows More Than Expected as El Niño Takes Toll",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-15/peru-growth-slows-more-than-expected-as-el-nino-takes-toll",
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Explained: Why is US tightening quantum and semiconductor tech export control but plans to exempt India from curbs?",
+     "url": "https://www.livemint.com/news/world/explained-why-is-us-tightening-quantum-and-semiconductor-tech-export-control-but-plans-to-exempt-india-from-curbs-11797357727532.html",
      "via": "",
-     "published": "2026-12-15T15:52+00:00",
-     "summary": "Peru’s economy grew less than expected in October, as unusual weather hit agriculture and fishing, and mining output fell for a third straight month."
+     "published": "2026-12-15T18:36+00:00",
+     "summary": "The US is tightening export controls on critical quantum and semiconductor technologies over national security concerns and competition with China.&nbsp;"
     },
     {
-     "outlet": "Rio Times",
-     "region": "Latin America",
-     "title": "Peru October Growth Slows to 1.58%",
-     "url": "https://www.riotimesonline.com/peru-gdp-growth-rate-october-2026/",
+     "outlet": "Caixin Global",
+     "region": "China",
+     "title": "China Opposes Expanded U.S. Export Curbs on Quantum, Chip Technology",
+     "url": "https://www.caixinglobal.com/2026-12-15/china-opposes-expanded-us-export-curbs-on-quantum-chip-technology-102515717.html",
      "via": "",
-     "published": "2026-12-15T15:27+00:00",
-     "summary": "Peru's economy grew 1.58% in October 2026, slower than September's 2.43%, as El Niño hit farming and fishing and metal mining fell 9.12%. The post Peru October Growth Slows to 1.58% appeared first on The Rio Times ."
+     "published": "2026-12-15T08:21+00:00",
+     "summary": ""
     }
    ],
    "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Arabiya",
+    "Euronews"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-15T17:30+00:00",
+   "earliest": "2026-12-15T15:38+00:00",
+   "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Drone Attack Hits Village Festival in Colombia",
+     "url": "https://english.alarabiya.net/webtv/media/2026/12/15/drone-attack-hits-village-festival-in-colombia",
+     "via": "",
+     "published": "2026-12-15T17:30+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "More than 50 injured in explosion during village festival in Colombia",
+     "url": "https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia",
+     "via": "",
+     "published": "2026-12-15T15:38+00:00",
+     "summary": "Colombian President Abelardo De La Espriella has vowed to wage war on drug traffickers since taking office in August and has received the backing of US President Donald Trump."
+    }
+   ],
+   "id": 10
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Associated Press",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-15T17:29+00:00",
+   "earliest": "2026-12-15T01:35+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+     "url": "https://apnews.com/article/saudi-arabia-yemen-houthis-strait-hormuz-december-15-2026-eb82c77adf0e1bda46ce251a1779ed60",
+     "via": "",
+     "published": "2026-12-15T17:29+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
+     "url": "https://www.reuters.com/world/middle-east/boom-heard-riyadh-saudi-coalition-says-it-intercepted-houthi-ballistic-missile-2026-12-15/",
+     "via": "",
+     "published": "2026-12-15T01:35+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "gCaptain",
+    "Seatrade Maritime"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-15T15:44+00:00",
+   "earliest": "2026-12-15T09:55+00:00",
+   "items": [
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Hazardous Container Removed From Maersk Ship After Chemical Release at Port of Los Angeles",
+     "url": "https://gcaptain.com/hazardous-container-removed-from-maersk-ship-after-chemical-release-at-port-of-los-angeles/",
+     "via": "",
+     "published": "2026-12-15T15:44+00:00",
+     "summary": "Responders removed a container involved in a methyl bromide release from the Maersk Yosemite at the Port of Los Angeles Monday, moving it to a secure location for further mitigation, the U.S...."
+    },
+    {
+     "outlet": "Seatrade Maritime",
+     "region": "Europe",
+     "title": "Hazardous container removed from Maersk ship in LA port",
+     "url": "https://www.seatrade-maritime.com/accidents/hazardous-container-removed-from-maersk-ship-in-la-port",
+     "via": "",
+     "published": "2026-12-15T09:55+00:00",
+     "summary": "Crew evacuated and exclusion zone put in place around the Maersk Yosemite after methyl bromide release in Port of Los Angeles"
+    }
+   ],
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -746,42 +843,7 @@
      "summary": "Some deals were removed under a new US rule on remote access to advanced AI chips."
     }
    ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-15T13:42+00:00",
-   "earliest": "2026-12-15T01:35+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
-     "url": "https://apnews.com/article/saudi-arabia-yemen-houthis-strait-hormuz-december-15-2026-eb82c77adf0e1bda46ce251a1779ed60",
-     "via": "",
-     "published": "2026-12-15T13:42+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
-     "url": "https://www.reuters.com/world/middle-east/boom-heard-riyadh-saudi-coalition-says-it-intercepted-houthi-ballistic-missile-2026-12-15/",
-     "via": "",
-     "published": "2026-12-15T01:35+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 11
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -816,7 +878,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -851,7 +913,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -886,7 +948,7 @@
      "summary": "Shao will no longer hold any role at Jiangsu Lettall Electronic, but will remain a controlling shareholder."
     }
    ],
-   "id": 14
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -921,7 +983,7 @@
      "summary": "Samsung and SK Hynix expect shortages to last longer, with SK Hynix seeing tight supply through 2030."
     }
    ],
-   "id": 15
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -956,7 +1018,7 @@
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -985,48 +1047,13 @@
      "outlet": "Associated Press",
      "region": "North America",
      "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1g0Wl9JNVpCcFpuUTR2SEgyTGtoSXQ0NEhLSzdBWUdtcmEwdjd2LWh3bTY3MnhCSUIxN1pNZzlMVklsajNJdnc5TnZwOVFqTURMYVIzQ0syLV92RHNzQjFZV04tWHBXTFhXcmVfNlZhbmdOdlNpQ3VNZU1IZGV6bkFVZGRBTUVBZllKcVozc0dXR1J4enc?oc=5",
-     "via": "Google News",
+     "url": "https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193",
+     "via": "",
      "published": "2026-12-15T02:00+00:00",
      "summary": ""
     }
    ],
-   "id": 17
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Middle East",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-15T07:36+00:00",
-   "earliest": "2026-12-14T22:22+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "North Korea says resetting nuclear defense posture due to threats",
-     "url": "https://english.alarabiya.net/News/world/2026/12/15/north-korea-says-resetting-nuclear-defense-posture-due-to-threats",
-     "via": "",
-     "published": "2026-12-15T07:36+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "North Korea says it is resetting nuclear defence posture due to threats",
-     "url": "https://www.straitstimes.com/asia/east-asia/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target",
-     "via": "",
-     "published": "2026-12-14T22:22+00:00",
-     "summary": "The issue will feature prominently on the agenda of a key plenary meeting at the end of 2026."
-    }
-   ],
-   "id": 18
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1061,7 +1088,7 @@
      "summary": "Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy"
     }
    ],
-   "id": 19
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1096,7 +1123,7 @@
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1131,7 +1158,7 @@
      "summary": "Gold producer is aiming to transform a water-treatment liability into a possible critical-minerals royalty."
     }
    ],
-   "id": 21
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1179,41 +1206,6 @@
      "via": "",
      "published": "2026-12-15T00:08+00:00",
      "summary": ""
-    }
-   ],
-   "id": 22
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "The Korea Herald"
-   ],
-   "regions": [
-    "East Asia",
-    "Oceania"
-   ],
-   "latest": "2026-12-15T00:02+00:00",
-   "earliest": "2026-12-14T19:20+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "South Korea resumes gold purchases after 13-year hiatus",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTeTcxRzNjYndaUTFRQUtLcnhjb0VLRkJaTkpZQlJNX2wyR0lYQTM0VTVySUpZc2M1cVJ3bk42Szg4TEYxTGxJNEJINHZ3LUd4cHowbVNKYXUtUnRKY18wTVFIVk9zOHljdjVJYV84YzVJaFl0aVFWb2hpR3U?oc=5",
-     "via": "Google News",
-     "published": "2026-12-15T00:02+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "BOK resumes gold purchases for first time in 13 years, buys 350 kg domestically",
-     "url": "https://www.koreaherald.com/article/10969196",
-     "via": "",
-     "published": "2026-12-14T19:20+00:00",
-     "summary": "The Bank of Korea purchased 350 kilograms of domestically produced gold Monday, marking its first physical gold purchase since 2013 and bringing its total gold holdings to 104.75 metric tons. The transaction follows a cooperation framework established last August with domestic gold producers, the Korea Exchange and the Korea Securities Depository, along with the necessary systems and infrastructur"
     }
    ],
    "id": 23
@@ -1271,8 +1263,8 @@
      "outlet": "BNamericas",
      "region": "Latin America",
      "title": "No more extensions: Peru Senate votes to close informal miners' registry",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcWcwbnk5emJpVWp0QWpmNDRFeVl1RXlkTUV2ekZvTmtOVjRWandWVHRtWG4xelNsLXp1R0Y1X3FyUjZmTnd2b29jb1lKU3Fvc0NLR3J3NlMxb2dVTjIyQV9qaXd4dEc2LVd1UkkxUE1JYzhOZmJ6TmtUR0JYLXlqNEdGcFl5MWV5ZmdLeUYxMGk0LTdHRHZZdTd1a1JteXE2WnVEREI0dzA?oc=5",
-     "via": "Google News",
+     "url": "https://www.bnamericas.com/en/news/no-more-extensions-peru-senate-votes-to-close-informal-miners-registry",
+     "via": "",
      "published": "2026-12-14T20:11+00:00",
      "summary": ""
     },
@@ -1292,32 +1284,32 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Al Arabiya",
-    "Associated Press"
+    "Associated Press",
+    "Times of Israel"
    ],
    "regions": [
     "Middle East",
     "North America"
    ],
-   "latest": "2026-12-14T08:34+00:00",
-   "earliest": "2026-12-12T18:29+00:00",
+   "latest": "2026-12-14T18:37+00:00",
+   "earliest": "2026-12-14T09:50+00:00",
    "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Israeli strikes kill seven in Gaza, including a young girl",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWl9GVkxZTWtyNFYwOHRLXzZSUUQ2Q05BRWhfb0YxMDl0T0lSOXlabjRBVTdtMlVaN0ZFMmZ3N05OT1IxaGRQN2JMTTFZS3JMQ256ejZPdWNucm4wdXBuWEVQUzJZbFJrTHhwMzdNd2FqZ1E0enBsR2FJT012SU9PWmN0WVM5UW9wY2ZrYU9VNnFxYmJPTW5NOFNocExjTkNOZUZEbmdMandCMDVaVGZQNXJ0NUt3X1pPNzY2NlZsVUJWSVhLS2swMtIBzgFBVV95cUxQSHNuTDhJdWJaSWJOalNiNmJDQWJCVkt1TDF2bFBvVVM0LXMtZnBDUkNmd0ZBd1YwMFpIc2t0NjV4RHhCSTh1Y2JoaDlCbDhnM2NIQlYxTXA1aHpvdzFXSk9IbE43dlRDNTVuOEpCdXJZaGc1MjRIV2FsTFU2SGFKT1VDdTd5cVZEUGtSNVNKLW9FQVB2VXltV0dBRFpQWGk4dzlHeHRDMDdrdmhYelVqeHlhekhXNDdjUzVHbkZTbHlEVmZ6TW5vMmJVZ1B2Zw?oc=5",
-     "via": "Google News",
-     "published": "2026-12-14T08:34+00:00",
-     "summary": ""
-    },
     {
      "outlet": "Associated Press",
      "region": "North America",
-     "title": "A baby in Gaza is delivered alive but in critical condition after an Israeli strike kills his mother",
-     "url": "https://apnews.com/article/israel-gaza-newborn-baby-strike-palestinians-eisenkot-6bdfbc70bacaa5632eebc0f22beaee94",
+     "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+     "url": "https://apnews.com/article/britain-cyberattack-russia-a8646cad0806bb776a974cf14f9840ba",
      "via": "",
-     "published": "2026-12-12T18:29+00:00",
+     "published": "2026-12-14T18:37+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "British leader says Russia behind cyberattack on the UK energy sector in June",
+     "url": "https://www.timesofisrael.com/british-leader-says-russia-behind-cyberattack-on-the-uk-energy-sector-in-june/",
+     "via": "",
+     "published": "2026-12-14T09:50+00:00",
      "summary": ""
     }
    ],
@@ -1362,35 +1354,70 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Hindu",
-    "Livemint / Economic Times"
+    "ABC News (Australia)",
+    "Associated Press"
    ],
    "regions": [
-    "South Asia"
+    "North America",
+    "Oceania"
    ],
-   "latest": "2026-12-15T15:26+00:00",
-   "earliest": "2026-12-15T00:42+00:00",
+   "latest": "2026-12-13T09:26+00:00",
+   "earliest": "2026-12-13T02:18+00:00",
    "items": [
     {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
-     "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "US rallies honour Chinese chef killed in NYC subway attack",
+     "url": "https://www.abc.net.au/news/2026-12-13/us-rallies-honour-immigrant-jie-cai-liang-nyc-subway-attack/107494450",
      "via": "",
-     "published": "2026-12-15T15:26+00:00",
-     "summary": "“The FTA represents more than 20% of the world’s GDP, two billion people, the biggest FTA we have ever had, either India or Europe” said the Ambassador of the European Union to India Jean Eric Pacquet"
+     "published": "2026-12-13T09:26+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "India, US sign historic trade deal: Trump calls it ‘one of the biggest ever’, targets $500 billion by 2030",
-     "url": "https://www.livemint.com/news/india/indiaus-sign-trade-deal-on-the-sidelines-of-g20-weeks-after-washington-offered-discounted-tariff-rate-what-we-know-11797294810790.html",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack",
+     "url": "https://apnews.com/article/liang-jiecai-subway-beating-death-nyc-612cd5e5255642b4eec070f0ac06e8a7",
      "via": "",
-     "published": "2026-12-15T00:42+00:00",
-     "summary": "The US and India signed a trade deal on Monday on the sidelines of the G20 Summit in Miami, Florida. The agreement will boost bilateral trade."
+     "published": "2026-12-13T02:18+00:00",
+     "summary": ""
     }
    ],
    "id": 28
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Caixin Global",
+    "South China Morning Post"
+   ],
+   "regions": [
+    "China"
+   ],
+   "latest": "2026-12-15T17:21+00:00",
+   "earliest": "2026-12-15T10:30+00:00",
+   "items": [
+    {
+     "outlet": "Caixin Global",
+     "region": "China",
+     "title": "ICC to Set Up Global Trade Finance Center in Hong Kong",
+     "url": "https://www.caixinglobal.com/2026-12-16/icc-to-set-up-global-trade-finance-center-in-hong-kong-102515842.html",
+     "via": "",
+     "published": "2026-12-15T17:21+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "ICC partners with HKMA to set up trade finance hub in Hong Kong",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378180/icc-partners-hkma-set-trade-finance-hub-hong-kong",
+     "via": "",
+     "published": "2026-12-15T10:30+00:00",
+     "summary": "The Hong Kong Monetary Authority (HKMA) has signed an agreement with one of the world’s largest business organisations to establish an international trade finance hub in the city to promote global trade and further enhance Hong Kong’s role as an international financial centre. Under the agreement signed on Tuesday, the HKMA and the International Chamber of Commerce (ICC) will set up an ICC Global "
+    }
+   ],
+   "id": 29
   },
   {
    "independent_outlets": 2,
@@ -1424,7 +1451,7 @@
      "summary": "SK Hynix is considering building a semiconductor packaging and testing plant in Japan's Miyagi Prefecture as rising demand for AI memory drives investment in overseas back-end manufacturing."
     }
    ],
-   "id": 29
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1455,40 +1482,6 @@
      "url": "https://www.business-standard.com/world-news/nasa-us-energy-and-patent-agencies-hit-by-new-ai-powered-hacking-wave-126121401581_1.html",
      "via": "",
      "published": "2026-12-14T18:24+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 30
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "DigiTimes",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia"
-   ],
-   "latest": "2026-12-15T02:22+00:00",
-   "earliest": "2026-12-14T15:16+00:00",
-   "items": [
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Panasonic abandons Blue Yonder IPO to prioritize AI integration, profitability",
-     "url": "https://www.digitimes.com/news/a20261215PD201/panasonic-supply-chain-business-software-equipment.html",
-     "via": "",
-     "published": "2026-12-15T02:22+00:00",
-     "summary": "Panasonic Holdings withdrew plans on December 14 to publicly list its US-based supply chain software subsidiary Blue Yonder, choosing instead to focus on integrating the business with its equipment and services and improving profitability. Blue Yonder provides AI-powered demand forecasting, inventory management, and logistics optimization software primarily to manufacturers and retailers."
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Panasonic scraps planned listing by US supply chain unit Blue Yonder",
-     "url": "https://asia.nikkei.com/business/markets/ipo/panasonic-scraps-planned-listing-by-us-supply-chain-unit-blue-yonder",
-     "via": "",
-     "published": "2026-12-14T15:16+00:00",
      "summary": ""
     }
    ],
