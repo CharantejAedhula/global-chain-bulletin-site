@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-16T10:08:02+00:00",
+ "fetched_at": "2026-12-16T11:44:44+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 42,
- "items_read": 714,
+ "items_read": 704,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,7 +12,7 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Mining Weekly": {
@@ -22,22 +22,22 @@
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 30,
+   "items": 31,
    "errors": []
   },
   "Caixin Global": {
    "region": "China",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 37,
+   "items": 36,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 9,
+   "items": 11,
    "errors": []
   },
   "Mysteel": {
@@ -57,24 +57,24 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 23,
+   "items": 21,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
    "items": 0,
    "errors": [
-    "https://www.digitimes.com/rss/daily.xml: ParseError: not well-formed (invalid token): line 336, column 64"
+    "https://www.digitimes.com/rss/daily.xml: ParseError: not well-formed (invalid token): line 39, column 49"
    ]
   },
   "Reuters": {
    "region": "Europe",
-   "items": 29,
+   "items": 28,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "Deutsche Welle": {
@@ -84,12 +84,12 @@
   },
   "Euronews": {
    "region": "Europe",
-   "items": 17,
+   "items": 19,
    "errors": []
   },
   "Hellenic Shipping News": {
    "region": "Europe",
-   "items": 20,
+   "items": 19,
    "errors": []
   },
   "Seatrade Maritime": {
@@ -99,17 +99,17 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 26,
+   "items": 27,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 21,
+   "items": 19,
    "errors": []
   },
   "Amwaj.media": {
@@ -119,7 +119,7 @@
   },
   "MEED": {
    "region": "Middle East",
-   "items": 1,
+   "items": 2,
    "errors": []
   },
   "Associated Press": {
@@ -129,12 +129,12 @@
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 24,
+   "items": 22,
    "errors": []
   },
   "Axios": {
    "region": "North America",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "CBC News": {
@@ -151,12 +151,12 @@
   },
   "gCaptain": {
    "region": "North America",
-   "items": 12,
+   "items": 11,
    "errors": []
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 17,
+   "items": 18,
    "errors": []
   },
   "Australian Financial Review": {
@@ -166,7 +166,7 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 15,
+   "items": 17,
    "errors": []
   },
   "RNZ": {
@@ -191,12 +191,12 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 41,
+   "items": 30,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 13,
+   "items": 14,
    "errors": []
   },
   "The Indian Express": {
@@ -208,7 +208,7 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 33,
+   "items": 31,
    "errors": []
   },
   "The Jakarta Post": {
@@ -228,12 +228,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 37,
+   "items": 38,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 5,
+   "items": 1,
    "errors": []
   },
   "Newsroom Panama": {
@@ -243,6 +243,83 @@
   }
  },
  "clusters": [
+  {
+   "independent_outlets": 6,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "The Hindu",
+    "Euronews",
+    "Reuters",
+    "Business Standard",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "South Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-16T10:50+00:00",
+   "earliest": "2026-12-15T23:25+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Jensen Huang admits to yet more affairs: Are Nvidia’s troubles mounting?",
+     "url": "https://www.aljazeera.com/news/2026/12/16/jensen-huang-admits-to-yet-more-affairs-are-nvidias-troubles-mounting?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-16T10:50+00:00",
+     "summary": "The Nvidia CEO has admitted to having a sexual relationship with a woman in Taiwan and at least one other foreign woman."
+    },
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Nvidia shares down 50%, or almost $2.9 tn, from peak",
+     "url": "https://www.thehindu.com/business/nvidia-shares-down-50-or-almost-29-tn-from-peak/article71820037.ece",
+     "via": "",
+     "published": "2026-12-16T08:36+00:00",
+     "summary": "Shares of the chip company fell 3.6% to $119.18, or less than half the level it reached at its peak period in early October"
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
+     "url": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge",
+     "via": "",
+     "published": "2026-12-16T08:06+00:00",
+     "summary": "Nvidia shares fell a further 3.6% on Tuesday, bringing the company's losses to half its market value since October's record high. CEO Jensen Huang reportedly admitted to multiple affairs with foreign nationals at a closed-door congressional hearing last week."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+     "url": "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/",
+     "via": "",
+     "published": "2026-12-16T05:50+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Nvidia CEO Jensen Huang acknowledges more affairs with foreigners",
+     "url": "https://www.business-standard.com/world-news/nvidia-ceo-jensen-huang-acknowledges-more-affairs-with-foreigners-126121600118_1.html",
+     "via": "",
+     "published": "2026-12-16T02:48+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Nvidia’s stock swings wildly as Jensen Huang scrutiny lingers over firm",
+     "url": "https://www.straitstimes.com/business/companies-markets/nvidias-stock-swings-wildly-as-jensen-huang-scrutiny-lingers-over-firm",
+     "via": "",
+     "published": "2026-12-15T23:25+00:00",
+     "summary": "The leading AI chipmaker continues to be rocked by revelations about its CEO’s extramarital affairs."
+    }
+   ],
+   "id": 1
+  },
   {
    "independent_outlets": 5,
    "same_headline_groups": [],
@@ -308,76 +385,66 @@
      "summary": ""
     }
    ],
-   "id": 1
-  },
-  {
-   "independent_outlets": 5,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Hindu",
-    "Euronews",
-    "Reuters",
-    "Business Standard",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-16T08:36+00:00",
-   "earliest": "2026-12-15T23:25+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Nvidia shares down 50%, or almost $2.9 tn, from peak",
-     "url": "https://www.thehindu.com/business/nvidia-shares-down-50-or-almost-29-tn-from-peak/article71820037.ece",
-     "via": "",
-     "published": "2026-12-16T08:36+00:00",
-     "summary": "Shares of the chip company fell 3.6% to $119.18, or less than half the level it reached at its peak period in early October"
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Nvidia shares down 50% from peak as reports of further Huang affairs emerge",
-     "url": "https://www.euronews.com/2026/12/16/nvidia-shares-down-50-from-peak-as-reports-of-further-huang-affairs-emerge",
-     "via": "",
-     "published": "2026-12-16T08:06+00:00",
-     "summary": "Nvidia shares fell a further 3.6% on Tuesday, bringing the company's losses to half its market value since October's record high. CEO Jensen Huang reportedly admitted to multiple affairs with foreign nationals at a closed-door congressional hearing last week."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-     "url": "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/",
-     "via": "",
-     "published": "2026-12-16T05:50+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Nvidia CEO Jensen Huang acknowledges more affairs with foreigners",
-     "url": "https://www.business-standard.com/world-news/nvidia-ceo-jensen-huang-acknowledges-more-affairs-with-foreigners-126121600118_1.html",
-     "via": "",
-     "published": "2026-12-16T02:48+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Nvidia’s stock swings wildly as Jensen Huang scrutiny lingers over firm",
-     "url": "https://www.straitstimes.com/business/companies-markets/nvidias-stock-swings-wildly-as-jensen-huang-scrutiny-lingers-over-firm",
-     "via": "",
-     "published": "2026-12-15T23:25+00:00",
-     "summary": "The leading AI chipmaker continues to be rocked by revelations about its CEO’s extramarital affairs."
-    }
-   ],
    "id": 2
   },
   {
    "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Al Jazeera",
+    "Euronews",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-16T10:13+00:00",
+   "earliest": "2026-12-16T01:25+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
+     "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/",
+     "via": "",
+     "published": "2026-12-16T10:13+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "India coal mine blast death toll rises to 18",
+     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-16T06:55+00:00",
+     "summary": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors."
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "East India mine blast death toll rises to 18, as hopes fade for finding those missing",
+     "url": "https://www.euronews.com/2026/12/16/east-india-mine-blast-death-toll-rises-to-18-as-hopes-fade-for-finding-those-missing",
+     "via": "",
+     "published": "2026-12-16T06:36+00:00",
+     "summary": "The disaster has renewed concerns over safety in India's mining industry, where accidents are frequently blamed on poor enforcement of regulations."
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "India mine blast toll rises to 18, as hopes fade for dozens missing",
+     "url": "https://www.straitstimes.com/asia/south-asia/four-bodies-found-inside-indian-coal-mine-as-rescue-operations-continue",
+     "via": "",
+     "published": "2026-12-16T01:25+00:00",
+     "summary": "Rescue teams, including army personnel, have struggled to reach those trapped because of extreme heat and poisonous gases."
+    }
+   ],
+   "id": 3
+  },
+  {
+   "independent_outlets": 3,
    "same_headline_groups": [
     [
      "Reuters",
@@ -385,7 +452,6 @@
     ]
    ],
    "outlets": [
-    "Al Jazeera",
     "Associated Press",
     "ABC News (Australia)",
     "Reuters",
@@ -393,23 +459,13 @@
    ],
    "regions": [
     "Europe",
-    "Middle East",
     "North America",
     "Oceania",
     "Southeast Asia"
    ],
-   "latest": "2026-12-16T04:44+00:00",
+   "latest": "2026-12-16T04:33+00:00",
    "earliest": "2026-12-16T00:36+00:00",
    "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
-     "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-16T04:44+00:00",
-     "summary": "Police seek extradition of unnamed suspect arrested abroad on Tuesday."
-    },
     {
      "outlet": "Associated Press",
      "region": "North America",
@@ -447,71 +503,112 @@
      "summary": "The man was arrested overseas on Dec 15 and is awaiting extradition to New Zealand."
     }
    ],
-   "id": 3
-  },
-  {
-   "independent_outlets": 4,
-   "same_headline_groups": [],
-   "outlets": [
-    "BNamericas",
-    "MINING.COM",
-    "Nikkei Asia",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "East Asia",
-    "Latin America",
-    "North America"
-   ],
-   "latest": "2026-12-15T16:15+00:00",
-   "earliest": "2026-12-14T07:02+00:00",
-   "items": [
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Rio Tinto doubles down on Argentine copper at Los Azules: what's behind its jump to 34% of McEwen Copper",
-     "url": "https://www.bnamericas.com/en/features/rio-tinto-doubles-down-on-argentine-copper-at-los-azules-whats-behind-its-jump-to-34-of-mcewen-copper",
-     "via": "",
-     "published": "2026-12-15T16:15+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up",
-     "url": "https://www.mining.com/rio-tinto-bets-4-billion-on-copper-growth-in-12-billion-shake-up/",
-     "via": "",
-     "published": "2026-12-14T12:49+00:00",
-     "summary": "The mining giant aims to produce 1 million tonnes of copper a year by 2030 and plans to return $2 billion to shareholders."
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Rio Tinto plans $4bn copper push, unlocks $12bn in capital",
-     "url": "https://asia.nikkei.com/business/materials/rio-tinto-plans-4bn-copper-push-unlocks-12bn-in-capital",
-     "via": "",
-     "published": "2026-12-14T09:18+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Rio Tinto plans $4bn copper push, unlocks $12bn capital",
-     "url": "https://www.miningweekly.com/article/rio-tinto-announces-plans-to-unlock-12bn-in-capital-2026-12-14",
-     "via": "",
-     "published": "2026-12-14T07:02+00:00",
-     "summary": ""
-    }
-   ],
    "id": 4
   },
   {
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
+    "Hellenic Shipping News",
+    "Mysteel",
+    "MINING.COM"
+   ],
+   "regions": [
+    "China",
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-16T11:00+00:00",
+   "earliest": "2026-12-15T13:00+00:00",
+   "items": [
+    {
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "MMI Daily Iron Ore Index Report December 16 2026",
+     "url": "https://www.hellenicshippingnews.com/mmi-daily-iron-ore-index-report-december-16-2026/",
+     "via": "",
+     "published": "2026-12-16T11:00+00:00",
+     "summary": "Qingdao port spot and seaborne prices moved in different directions on Wednesday. The most-traded DCE I2705 contract gave back part of its morning gains in the afternoon, closing at 624.0 yuan/mt, up 1.5 yuan/mt (0.24%) from Tuesday’s close for the same contract. Seven Qingdao products gained 5 yuan/wmt and PB Lump rose 3 yuan/wmt. At ..."
+    },
+    {
+     "outlet": "Mysteel",
+     "region": "China",
+     "title": "Iron ore portside prices: Zhanjiang port (Dec 16, 2026 02:30)",
+     "url": "https://www.mysteel.net/daily-prices/7282658-iron-ore-portside-prices-zhanjiang-port",
+     "via": "",
+     "published": "2026-12-16T10:37+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Iron ore glut set to nearly double as Simandou ramps up",
+     "url": "https://www.mining.com/iron-ore-glut-set-to-nearly-double-as-simandou-ramps-up/",
+     "via": "",
+     "published": "2026-12-15T13:00+00:00",
+     "summary": "Falling Chinese steel output and rising shipments from Guinea have pushed prices to their lowest level in four years."
+    }
+   ],
+   "id": 5
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Arabiya",
+    "Reuters",
+    "Associated Press"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-16T10:33+00:00",
+   "earliest": "2026-12-15T20:58+00:00",
+   "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "‘We stand in solidarity with Saudi Arabia’ says EU Ambassador to Riyadh on Houthi attacks",
+     "url": "https://english.alarabiya.net/webtv/programs/gnt/2026/12/16/-we-stand-in-solidarity-with-saudi-arabia-says-eu-ambassador-to-riyadh-on-houthi-attacks",
+     "via": "",
+     "published": "2026-12-16T10:33+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh",
+     "url": "https://www.reuters.com/world/middle-east/saudi-arabia-intercepts-cruise-missile-launched-by-yemens-houthis-towards-riyadh-2026-12-16/",
+     "via": "",
+     "published": "2026-12-16T07:24+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
+     "url": "https://apnews.com/article/saudi-arabia-yemen-houthis-strait-hormuz-december-15-2026-eb82c77adf0e1bda46ce251a1779ed60",
+     "via": "",
+     "published": "2026-12-15T20:58+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 6
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [
+    [
+     "The Straits Times",
+     "Reuters"
+    ]
+   ],
+   "outlets": [
     "Nikkei Asia",
     "The Straits Times",
+    "Reuters",
     "Euronews"
    ],
    "regions": [
@@ -541,6 +638,15 @@
      "summary": "North Korea fired the missiles at around 4.20pm from the Jongju area in North Phyongan province."
     },
     {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "North Korea fires short-range ballistic missiles off its west coast, Seoul says",
+     "url": "https://www.reuters.com/world/asia-pacific/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says-2026-12-16/",
+     "via": "",
+     "published": "2026-12-16T09:19+00:00",
+     "summary": ""
+    },
+    {
      "outlet": "Euronews",
      "region": "Europe",
      "title": "North Korea fires multiple projectiles including ballistic missiles into sea, Seoul says",
@@ -550,7 +656,7 @@
      "summary": "Pyongyang has pursued the development of nuclear weapons despite long-running UN sanctions and has repeatedly declared its nuclear-armed status permanent and irreversible."
     }
    ],
-   "id": 5
+   "id": 7
   },
   {
    "independent_outlets": 3,
@@ -596,7 +702,7 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 8
   },
   {
    "independent_outlets": 3,
@@ -642,53 +748,244 @@
      "summary": ""
     }
    ],
-   "id": 7
+   "id": 9
   },
   {
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Deutsche Welle",
-    "CBC News",
-    "The Jakarta Post"
+    "MINING.COM",
+    "Nikkei Asia",
+    "Mining Weekly"
+   ],
+   "regions": [
+    "Africa",
+    "East Asia",
+    "North America"
+   ],
+   "latest": "2026-12-14T12:49+00:00",
+   "earliest": "2026-12-14T07:02+00:00",
+   "items": [
+    {
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Rio Tinto bets $4 billion on copper growth in $12 billion shake-up",
+     "url": "https://www.mining.com/rio-tinto-bets-4-billion-on-copper-growth-in-12-billion-shake-up/",
+     "via": "",
+     "published": "2026-12-14T12:49+00:00",
+     "summary": "The mining giant aims to produce 1 million tonnes of copper a year by 2030 and plans to return $2 billion to shareholders."
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Rio Tinto plans $4bn copper push, unlocks $12bn in capital",
+     "url": "https://asia.nikkei.com/business/materials/rio-tinto-plans-4bn-copper-push-unlocks-12bn-in-capital",
+     "via": "",
+     "published": "2026-12-14T09:18+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Rio Tinto plans $4bn copper push, unlocks $12bn capital",
+     "url": "https://www.miningweekly.com/article/rio-tinto-announces-plans-to-unlock-12bn-in-capital-2026-12-14",
+     "via": "",
+     "published": "2026-12-14T07:02+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 10
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [
+    [
+     "The Straits Times",
+     "Reuters"
+    ]
+   ],
+   "outlets": [
+    "The Straits Times",
+    "Reuters",
+    "Bloomberg"
    ],
    "regions": [
     "Europe",
     "North America",
     "Southeast Asia"
    ],
-   "latest": "2026-12-13T19:29+00:00",
-   "earliest": "2026-12-13T10:53+00:00",
+   "latest": "2026-12-16T10:15+00:00",
+   "earliest": "2026-12-16T07:19+00:00",
    "items": [
     {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Serbian prosecutors probe deadly blast at explosives factory",
-     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Indonesia central bank surprises with rate hike to defend ‘too cheap’ rupiah",
+     "url": "https://www.straitstimes.com/business/indonesia-central-bank-surprises-with-rate-hike-to-defend-too-cheap-rupiah",
      "via": "",
-     "published": "2026-12-13T19:29+00:00",
-     "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister."
+     "published": "2026-12-16T10:15+00:00",
+     "summary": "Indonesia’s central bank has raised the benchmark rate by 150 basis points since May."
     },
     {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "Serbian rescuers recover more bodies after deadly factory explosion",
-     "url": "https://www.cbc.ca/player/play/video/9.7459751",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah",
+     "url": "https://www.reuters.com/world/asia-pacific/indonesia-central-bank-hikes-rates-again-support-rupiah-2026-12-16/",
      "via": "",
-     "published": "2026-12-13T15:33+00:00",
+     "published": "2026-12-16T09:12+00:00",
      "summary": ""
     },
     {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Three Indonesians missing, seven hospitalized after deadly Serbia factory blasts",
-     "url": "https://www.thejakartapost.com/world/2026/12/13/three-indonesians-missing-seven-hospitalized-after-deadly-serbia-factory-blasts?utm_source",
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Indonesia Raises Rate, Signals More Hikes to Boost Rupiah",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/indonesia-hikes-key-rate-to-6-25-after-rupiah-tests-record-lows",
      "via": "",
-     "published": "2026-12-13T10:53+00:00",
+     "published": "2026-12-16T07:19+00:00",
+     "summary": "Indonesia’s central bank raised its benchmark interest rate for a second straight month and signaled it is ready to hike further as a more hawkish Federal Reserve threatens to pressure a currency already at fresh record lows."
+    }
+   ],
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "gCaptain"
+   ],
+   "regions": [
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-16T11:28+00:00",
+   "earliest": "2026-12-15T22:04+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "US certifies Metals Company’s deep-sea mining application",
+     "url": "https://mining.com.au/us-certifies-metals-companys-deep-sea-mining-application/",
+     "via": "",
+     "published": "2026-12-16T11:28+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "The Metals Company Says Deep-Sea Mining Bid Clears NOAA Certification",
+     "url": "https://gcaptain.com/the-metals-company-says-deep-sea-mining-bid-clears-noaa-certification/",
+     "via": "",
+     "published": "2026-12-15T22:04+00:00",
+     "summary": "The Metals Company said Tuesday that NOAA has certified its application to explore and commercially recover mineral-rich nodules from the Pacific seabed, moving the project into environmental review. The decision..."
+    }
+   ],
+   "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "Bloomberg"
+   ],
+   "regions": [
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-16T11:26+00:00",
+   "earliest": "2026-12-16T10:48+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Rio Tinto, Hindalco weigh Indian aluminium smelter expansion",
+     "url": "https://mining.com.au/rio-tinto-hindalco-weigh-indian-aluminium-smelter-expansion/",
+     "via": "",
+     "published": "2026-12-16T11:26+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Rio Tinto Teams Up With Hindalco for India Aluminum Smelter",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/rio-tinto-teams-up-with-hindalco-for-india-aluminum-smelter",
+     "via": "",
+     "published": "2026-12-16T10:48+00:00",
+     "summary": "Rio Tinto Group has signed a preliminary agreement with Hindalco Industries Ltd. to explore the construction of an aluminum smelter in India, in what could be the mining giant’s first major operation in the country."
+    }
+   ],
+   "id": 13
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Bloomberg",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-16T11:03+00:00",
+   "earliest": "2026-12-16T10:23+00:00",
+   "items": [
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Norway’s Inflation Worry to Keep Interest Rates on Hold",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/norway-s-inflation-worry-to-keep-rates-on-hold-decision-guide",
+     "via": "",
+     "published": "2026-12-16T11:03+00:00",
+     "summary": "Norwegian officials worrying about inflation are this week set to reaffirm the need for one of the highest interest rates among advanced economies."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus",
+     "url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/",
+     "via": "",
+     "published": "2026-12-16T10:23+00:00",
      "summary": ""
     }
    ],
-   "id": 8
+   "id": 14
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "MINING.COM"
+   ],
+   "regions": [
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-16T10:31+00:00",
+   "earliest": "2026-12-15T15:21+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Viridis and Meteoric face rare earths licence delays in Brazil",
+     "url": "https://mining.com.au/viridis-and-meteoric-face-rare-earths-licence-delays-in-brazil/",
+     "via": "",
+     "published": "2026-12-16T10:31+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Brazil court orders halt to almost $1 billion in rare earths projects",
+     "url": "https://www.mining.com/brazil-court-orders-halt-to-almost-1-billion-in-rare-earths-projects/",
+     "via": "",
+     "published": "2026-12-15T15:21+00:00",
+     "summary": "The projects owned by Viridis Mining and Meteoric Resources now face delays."
+    }
+   ],
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -723,77 +1020,7 @@
      "summary": ""
     }
    ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Euronews",
-    "gCaptain"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-16T09:30+00:00",
-   "earliest": "2026-12-15T09:45+00:00",
-   "items": [
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Qatar appears to restart nearly all undamaged LNG units as another tanker is hit in Hormuz",
-     "url": "https://www.euronews.com/2026/12/16/qatar-appears-to-restart-nearly-all-undamaged-lng-units-as-another-tanker-is-hit-in-hormuz",
-     "via": "",
-     "published": "2026-12-16T09:30+00:00",
-     "summary": "Qatar is gradually restoring gas exports after months of disruption. But shipments remain below pre-war levels, repairs to damaged facilities will take years, and tankers still face risks passing through the Strait of Hormuz to reach buyers in Europe and Asia."
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Qatar Appears to Resume Nearly All Operable LNG Production Units",
-     "url": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/",
-     "via": "",
-     "published": "2026-12-15T09:45+00:00",
-     "summary": "Qatar appears to have now restarted operations at nearly all of the undamaged production units at its liquefied natural gas export facility, according to a Bloomberg analysis of satellite data, at a time when shipments have also increased."
-    }
-   ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Associated Press"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-16T08:05+00:00",
-   "earliest": "2026-12-15T20:58+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Saudi air defenses intercept Houthi cruise missile launched toward Riyadh region",
-     "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/16/saudi-air-defenses-intercept-houthi-cruise-missile-launched-toward-riyadh-region",
-     "via": "",
-     "published": "2026-12-16T08:05+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh, and other Mideast news",
-     "url": "https://apnews.com/article/saudi-arabia-yemen-houthis-strait-hormuz-december-15-2026-eb82c77adf0e1bda46ce251a1779ed60",
-     "via": "",
-     "published": "2026-12-15T20:58+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 11
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -828,77 +1055,7 @@
      "summary": ""
     }
    ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Bloomberg"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-16T07:36+00:00",
-   "earliest": "2026-12-16T07:19+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Indonesia central bank hikes rates again to defend rupiah",
-     "url": "https://www.reuters.com/world/asia-pacific/indonesia-central-bank-hikes-rates-again-support-rupiah-2026-12-16/",
-     "via": "",
-     "published": "2026-12-16T07:36+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Indonesia Raises Rate, Signals More Hikes to Boost Rupiah",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-16/indonesia-hikes-key-rate-to-6-25-after-rupiah-tests-record-lows",
-     "via": "",
-     "published": "2026-12-16T07:19+00:00",
-     "summary": "Indonesia’s central bank raised its benchmark interest rate for a second straight month and signaled it is ready to hike further as a more hawkish Federal Reserve threatens to pressure a currency already at fresh record lows."
-    }
-   ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Middle East",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-16T06:55+00:00",
-   "earliest": "2026-12-16T01:25+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "India coal mine blast death toll rises to 18",
-     "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-16T06:55+00:00",
-     "summary": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors."
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "India mine blast toll rises to 18, as hopes fade for dozens missing",
-     "url": "https://www.straitstimes.com/asia/south-asia/four-bodies-found-inside-indian-coal-mine-as-rescue-operations-continue",
-     "via": "",
-     "published": "2026-12-16T01:25+00:00",
-     "summary": "Rescue teams, including army personnel, have struggled to reach those trapped because of extreme heat and poisonous gases."
-    }
-   ],
-   "id": 14
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -933,7 +1090,7 @@
      "summary": "Vindaloo Deeps could boost output and extend mine life, with a maiden reserve estimate due in the first quarter of 2027."
     }
    ],
-   "id": 15
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -968,7 +1125,7 @@
      "summary": "DORAL, Florida, Dec 15 - US President Donald Trump will host Chinese President Xi Jinping for trade talks and a private dinner on Tuesday as the G20 summit in Florida draws to a close, their fourth meeting this year."
     }
    ],
-   "id": 16
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1003,42 +1160,7 @@
      "summary": ""
     }
    ],
-   "id": 17
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Euronews"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-15T17:30+00:00",
-   "earliest": "2026-12-15T15:38+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Drone Attack Hits Village Festival in Colombia",
-     "url": "https://english.alarabiya.net/webtv/media/2026/12/15/drone-attack-hits-village-festival-in-colombia",
-     "via": "",
-     "published": "2026-12-15T17:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "More than 50 injured in explosion during village festival in Colombia",
-     "url": "https://www.euronews.com/2026/12/15/more-than-50-injured-in-explosion-at-village-festival-in-colombia",
-     "via": "",
-     "published": "2026-12-15T15:38+00:00",
-     "summary": "Colombian President Abelardo De La Espriella has vowed to wage war on drug traffickers since taking office in August and has received the backing of US President Donald Trump."
-    }
-   ],
-   "id": 18
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1073,7 +1195,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1108,7 +1230,7 @@
      "summary": "Crew evacuated and exclusion zone put in place around the Maersk Yosemite after methyl bromide release in Port of Los Angeles"
     }
    ],
-   "id": 20
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1143,42 +1265,7 @@
      "summary": "Some deals were removed under a new US rule on remote access to advanced AI chips."
     }
    ],
-   "id": 21
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "Interfax"
-   ],
-   "regions": [
-    "Oceania",
-    "Russia"
-   ],
-   "latest": "2026-12-15T12:28+00:00",
-   "earliest": "2026-12-15T08:05+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Kazatomprom signs uranium supply deal with Kairos Power at G20",
-     "url": "https://mining.com.au/kazatomprom-signs-uranium-supply-deal-with-kairos-power-at-g20/",
-     "via": "",
-     "published": "2026-12-15T12:28+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Interfax",
-     "region": "Russia",
-     "title": "Kazatomprom signs multi-year agreement to supply uranium for Kairos Power reactors in USA",
-     "url": "https://interfax.com/newsroom/top-stories/120356/",
-     "via": "",
-     "published": "2026-12-15T08:05+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 22
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1213,77 +1300,7 @@
      "summary": ""
     }
    ],
-   "id": 23
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-15T09:09+00:00",
-   "earliest": "2026-12-15T08:56+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
-     "url": "https://www.reuters.com/technology/memory-chip-prices-set-slide-2028-supply-outpaces-demand-2026-12-15/",
-     "via": "",
-     "published": "2026-12-15T09:09+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Memory chip prices could fall from 2028 as supply overtakes demand",
-     "url": "https://www.straitstimes.com/business/memory-chip-prices-could-fall-from-2028-as-supply-overtakes-demand",
-     "via": "",
-     "published": "2026-12-15T08:56+00:00",
-     "summary": "Samsung and SK Hynix expect shortages to last longer, with SK Hynix seeing tight supply through 2030."
-    }
-   ],
    "id": 24
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Hindu",
-    "Associated Press"
-   ],
-   "regions": [
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-15T07:41+00:00",
-   "earliest": "2026-12-14T20:57+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "U.S., Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on U.S. goods",
-     "url": "https://www.thehindu.com/news/international/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/article71817018.ece",
-     "via": "",
-     "published": "2026-12-15T07:41+00:00",
-     "summary": "Vietnam has emerged in the past decade as a major trading partner for the U.S."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
-     "url": "https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193",
-     "via": "",
-     "published": "2026-12-14T20:57+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1333,7 +1350,7 @@
      "summary": "Australia's central bank said it had sold 36 metric tons, or nearly half, of its gold reserves, in its first ​sale in nearly 30 years to boost foreign currency holdings."
     }
    ],
-   "id": 26
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1368,7 +1385,7 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1403,38 +1420,72 @@
      "summary": ""
     }
    ],
+   "id": 27
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Deutsche Welle",
+    "CBC News"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-13T19:29+00:00",
+   "earliest": "2026-12-13T15:33+00:00",
+   "items": [
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Serbian prosecutors probe deadly blast at explosives factory",
+     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-13T19:29+00:00",
+     "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister."
+    },
+    {
+     "outlet": "CBC News",
+     "region": "North America",
+     "title": "Serbian rescuers recover more bodies after deadly factory explosion",
+     "url": "https://www.cbc.ca/player/play/video/9.7459751",
+     "via": "",
+     "published": "2026-12-13T15:33+00:00",
+     "summary": ""
+    }
+   ],
    "id": 28
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Business Standard",
-    "Al Arabiya"
+    "Hellenic Shipping News",
+    "Reuters"
    ],
    "regions": [
-    "Middle East",
-    "South Asia"
+    "Europe"
    ],
-   "latest": "2026-12-14T18:24+00:00",
-   "earliest": "2026-12-14T14:14+00:00",
+   "latest": "2026-12-16T11:00+00:00",
+   "earliest": "2026-12-16T10:50+00:00",
    "items": [
     {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "NASA, US energy and patent agencies hit by new AI-powered hacking wave",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaXEyRFNJcFZNeU9NWDZibGVuaHNhRDFlZXZ1QTJadnRjbUdFLWFDNkMzYURDWkN0eTZ0MkVHelI3MkJzakZGbnZlbnM1Y2hoME9sR1lhUEtDNGx0RmFNTUttTHlkdkRGUGszeHFHaWY2NzNwazMzd0lwYlhhZzlpaVhBd2QyMHJYb1FESFN4WkFCNDdRUnNUcFB4eElkYV83WWRLbHBfV2xEYWhPakp6bjF1djY1Q1dnQUFXd0hRbVM3Y3luS1U1QWJPeTVYRVHSAdQBQVVfeXFMUEhqbWV6anVHRkNhVm9KaGVPUFJOejdhM2hDNXZQNGpNYVJWYTVuTGVBT1NUT1lqV1BlTndJWXRBa2RXSDRfd1pKc0NxNXpETUhMSm8xMHc4ZUl4LVMyaThIaWJwSzJnNHV1bTNsRXRZa1JXMXZiMUo2UHdZcm9OSVJYTkxtX0dFRVVsUFo2aU5fdU5XMVhqT2RLQWRnbHIzODRvTER3SmE2YUVidnVhMFM5TWVmTFpISnZ1NHZUbHliRU5UcTdOV0IzbklwZ1B6Mmo4WTY?oc=5",
-     "via": "Google News",
-     "published": "2026-12-14T18:24+00:00",
-     "summary": ""
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "Oil holds near 4-mth lows amid supply glut concerns; U.S. inventory in focus",
+     "url": "https://www.hellenicshippingnews.com/oil-holds-near-4-mth-lows-amid-supply-glut-concerns-u-s-inventory-in-focus/",
+     "via": "",
+     "published": "2026-12-16T11:00+00:00",
+     "summary": "Oil prices edged higher in Asian trading on Wednesday, but remained near four-month lows touched in the previous session, as investors weighed a looming global supply surplus and assessed U.S. inventory figures. As of 02:08 ET (07:08 GMT), Brent Oil Futures expiring in February rose 0.6% to $83.63 per barrel, while West Texas Intermediate (WTI) ..."
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
-     "url": "https://english.alarabiya.net/News/united-states/2026/12/14/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Oil rebounds slightly but remains near four-month lows",
+     "url": "https://www.reuters.com/business/energy/oil-prices-edge-higher-us-inventory-draw-2026-12-16/",
      "via": "",
-     "published": "2026-12-14T14:14+00:00",
+     "published": "2026-12-16T10:50+00:00",
      "summary": ""
     }
    ],
@@ -1546,6 +1597,40 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
+    "Kyodo News",
+    "Nikkei Asia"
+   ],
+   "regions": [
+    "East Asia"
+   ],
+   "latest": "2026-12-15T07:09+00:00",
+   "earliest": "2026-12-14T23:44+00:00",
+   "items": [
+    {
+     "outlet": "Kyodo News",
+     "region": "East Asia",
+     "title": "North Korea suggests \"revised\" nuke policy after Japan missile deployment",
+     "url": "https://english.kyodonews.net/articles/-/94525",
+     "via": "",
+     "published": "2026-12-15T07:09+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "North Korea signals nuclear policy shift after Japan missile deployment",
+     "url": "https://asia.nikkei.com/spotlight/north-korea-tensions/north-korea-signals-nuclear-policy-shift-after-japan-missile-deployment",
+     "via": "",
+     "published": "2026-12-14T23:44+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 33
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
     "Al Arabiya",
     "Times of Israel"
    ],
@@ -1574,7 +1659,7 @@
      "summary": ""
     }
    ],
-   "id": 33
+   "id": 34
   },
   {
    "independent_outlets": 2,
@@ -1605,40 +1690,6 @@
      "url": "https://www.business-standard.com/economy/news/india-wpi-wholesale-inflation-november-2026-fuel-food-manufactured-products-126121400389_1.html",
      "via": "",
      "published": "2026-12-14T06:45+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 34
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-13T11:00+00:00",
-   "earliest": "2026-12-13T10:50+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Authorities cut gas supply to Iran’s largest shopping mall amid shortages",
-     "url": "https://www.timesofisrael.com/liveblog_entry/authorities-cut-gas-supply-to-irans-largest-shopping-mall-amid-shortages/",
-     "via": "",
-     "published": "2026-12-13T11:00+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Gas supply cut to Iran’s largest shopping mall amid shortages",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/gas-supply-cut-to-iran-s-largest-shopping-mall-amid-shortages",
-     "via": "",
-     "published": "2026-12-13T10:50+00:00",
      "summary": ""
     }
    ],
