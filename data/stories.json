@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-16T08:59:15+00:00",
+ "fetched_at": "2026-12-16T09:20:55+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 42,
- "items_read": 691,
+ "outlets_read": 38,
+ "items_read": 597,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -17,7 +17,7 @@
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 33,
+   "items": 32,
    "errors": []
   },
   "Ecofin Agency": {
@@ -27,12 +27,14 @@
   },
   "Caixin Global": {
    "region": "China",
-   "items": 9,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Acaixinglobal.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 34,
+   "items": 35,
    "errors": []
   },
   "Yicai Global": {
@@ -42,13 +44,17 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 50,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Amysteel.net%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 27,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com%20when%3A3d&hl=en-US: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Kyodo News": {
    "region": "East Asia",
@@ -57,14 +63,14 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 17,
+   "items": 18,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
    "items": 0,
    "errors": [
-    "https://www.digitimes.com/rss/daily.xml: ParseError: not well-formed (invalid token): line 248, column 64"
+    "https://www.digitimes.com/rss/daily.xml: ParseError: not well-formed (invalid token): line 303, column 64"
    ]
   },
   "Reuters": {
@@ -99,12 +105,12 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 7,
+   "items": 8,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 26,
+   "items": 25,
    "errors": []
   },
   "Times of Israel": {
@@ -129,19 +135,20 @@
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 26,
+   "items": 25,
    "errors": []
   },
   "Axios": {
    "region": "North America",
-   "items": 4,
+   "items": 5,
    "errors": []
   },
   "CBC News": {
    "region": "North America",
-   "items": 9,
+   "items": 0,
    "errors": [
-    "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
+    "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out",
+    "https://news.google.com/rss/search?q=site%3Acbc.ca%20when%3A3d&hl=en-US&gl=US&ce: HTTPError: HTTP Error 429: Too Many Requests"
    ]
   },
   "MINING.COM": {
@@ -161,12 +168,12 @@
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 5,
+   "items": 2,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 17,
+   "items": 16,
    "errors": []
   },
   "RNZ": {
@@ -176,7 +183,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 19,
+   "items": 21,
    "errors": []
   },
   "PortNews": {
@@ -191,7 +198,7 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 27,
+   "items": 28,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -228,7 +235,7 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 38,
+   "items": 37,
    "errors": []
   },
   "Rio Times": {
@@ -302,8 +309,8 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Around 40 miners are feared trapped after an explosion at a coal mine near",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc3NqQll1MndiekZaNjczbWliZUtzM0NpcERvWkNZZTJsWWMtU2FMZ21ZUXU1ZDNuTmYxYlk0Z1NxUlF2d2tfOGptLWV4Si1HQ25JaVFsdmV2OXlYMFFDa1RYdjU5bDl3UmFBREtwaFczTEhpQXEtZ3VsMzg5MTRZbFBrRW5wWGhRR3J3eEpCc20zR3l5NndaeHNnMnpLMC1mblg0b1NzQUFRekxXNXEyRHF6V3JyVnh4cGhydU9nclN3UWcyR3fSAcsBQVVfeXFMTVh4LVhrZGFOUkxBZGhCSnVaeldzNzA4akwxcGFMVHZGamYxZHZwdGRTVGxrRjh5Y2MwMFF0WXY1MzYyYnItS3BGOGtHaVIzdkhFX0FvUnlmdG5PVHBrRXdpYV91bWszUi13X2FURFpIanA0MnVFd2xjUDFWMGNfTkwxdXBtRjFwX3hPdEljSTFkZjlNb1g3cFF1Y0tGaDhlMDBDVjY0a3lrd2ZlaWtLcGhTVDlINGF3dVh6blFLa0ZCXzdXNkF6dlVudFE?oc=5",
-     "via": "Google News",
+     "url": "https://english.alarabiya.net/webtv/media/2026/12/14/around-40-miners-are-feared-trapped-after-an-explosion-at-a-coal-mine-near",
+     "via": "",
      "published": "2026-12-13T22:00+00:00",
      "summary": ""
     }
@@ -341,8 +348,8 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
-     "via": "Google News",
+     "url": "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/",
+     "via": "",
      "published": "2026-12-16T05:50+00:00",
      "summary": ""
     },
@@ -350,8 +357,8 @@
      "outlet": "Business Standard",
      "region": "South Asia",
      "title": "Nvidia CEO Jensen Huang acknowledges more affairs with foreigners",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNDIwcGlGa3JoMlZER1dVbE5leEVMVUNlX01sVUt2eXRpamhGUWdQbGYxQVlISVd1OVh3QXh1Vm82TFdoOF83UzktSDdDc08xb19IWXpJdVBUM0QtQ2VtSG53ZWVzWkdsX1JGOWdDeEdmOWRnQU9aeE1sZXYtVVQ4RkZWdm1jaEYwUkgyNklBeDFDaTdINUdZVkJsMUl3X0lyb1dYTjcwWVJvT3RNQUtydUx1RjI3LUVqZjFEN182WnZRMlVsc0l4dGhn0gHPAUFVX3lxTE5UaW9wa3NRRzBDbGpPaFpmeGhQMEQ2ZGNhT1I0UjRXN0pZazZLdTUxOGRDLVpESS1tSzZoMTljZFZwMGUxcVJiUEhoOUhlNW0yUS1hWWJqMTV6UENMcnpEdnUybzlBQ3dnbG8zQTVZS21hWkU5MmdyOTVwRDlLWWc0S01Nc1hGOG5xSGdZTEZIUnBnUWtnQVdQTzZVSXNmbEhzWW51RmRESGNFRjlQWUt6UTY0cmNXeGtKZVJlTzctbDFMZ2ltOFBsMnNfdFhhZw?oc=5",
-     "via": "Google News",
+     "url": "https://www.business-standard.com/world-news/nvidia-ceo-jensen-huang-acknowledges-more-affairs-with-foreigners-126121600118_1.html",
+     "via": "",
      "published": "2026-12-16T02:48+00:00",
      "summary": ""
     },
@@ -387,8 +394,8 @@
    "outlets": [
     "Al Jazeera",
     "Associated Press",
-    "ABC News (Australia)",
     "Reuters",
+    "ABC News (Australia)",
     "The Straits Times"
    ],
    "regions": [
@@ -420,21 +427,21 @@
      "summary": ""
     },
     {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Man to face manslaughter charges over one of NZ's worst industrial disasters",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa2ZMbWxMRHcyTjNZVGpEbUNmdlluZ3RVamoyMjN6aVR0MU85VFVqODMwSXI0Z1BSLTNDQVBpRWVGTFprZHVhclB3U3RmTXAzbXVjOVpldG5FaXhNd0FMQ3IwX2syWlJ4OEI3c1E2ckFmZDk5RHl0OHd4d1FjOVJvejI4cl9wVlFLSm9NZHN6U2FsQUNJZ29LQ2pvNmZ6YXE0T2JBUlluQU43Y2FV?oc=5",
-     "via": "Google News",
-     "published": "2026-12-16T04:03+00:00",
-     "summary": ""
-    },
-    {
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Man faces 29 counts of manslaughter over 2010 New Zealand mining disaster",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOXFpTGp2ckJBQnlycUJoZmZFRlNMaklzRUEwRmVyNVNXT2NtSDBOd3Zjdk5McFQ0Y3V2N0padTZMVHRzRElnV1ZxWmlmNTROZGxyNHhaRHhKUnM3MVJHVmJxRFhPV19SQzBoSUY4UmdJWHJuWnp0bVRZS29DQUY5U0lreklYanRSTzV3RUlneTd4dWdYZUQtcnhQTEpDYnRsdmpRT1J5RlZiNU03Z0ZjNnBKVUVqdE9vaE96eERUYVdzOWY0?oc=5",
-     "via": "Google News",
+     "url": "https://www.reuters.com/world/asia-pacific/man-faces-29-manslaughter-charges-over-2010-new-zealand-mining-disaster-2026-12-16/",
+     "via": "",
      "published": "2026-12-16T03:13+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Man to face manslaughter charges over one of NZ's worst industrial disasters",
+     "url": "https://www.abc.net.au/news/2026-12-16/manslaughter-charges-new-zealand-pike-river-mining-disaster/107506394",
+     "via": "",
+     "published": "2026-12-16T01:47+00:00",
      "summary": ""
     },
     {
@@ -450,17 +457,15 @@
    "id": 3
   },
   {
-   "independent_outlets": 4,
+   "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
     "BNamericas",
     "MINING.COM",
-    "Nikkei Asia",
     "Mining Weekly"
    ],
    "regions": [
     "Africa",
-    "East Asia",
     "Latin America",
     "North America"
    ],
@@ -471,8 +476,8 @@
      "outlet": "BNamericas",
      "region": "Latin America",
      "title": "Rio Tinto doubles down on Argentine copper at Los Azules: what's behind its jump to 34% of McEwen Copper",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNWZobDU0Zk40WTNwNXlOYjlidk9XaW5kVnVudjRuaVZXNUx5eHFvZjdYUmZSVThQV05yWEpCOXJJcDZKazFEM21OWTFnaWRZRFVJVUU4Njl5dGMxUkxSeXdKRkFwSTl1QXNmQzNsUmJaZkZLNWkxQnBHdlVFajlVdGpabXluWERQOG5zLURtNjBLMktibDRBeVB6VllQY1cyS1ZMQlpBLXhDNVRmcnhIaTRSS1o0b1pKRk1KeUMweWhVbjF0WE9MNTR4emh2UDg3aDdJU3lVaw?oc=5",
-     "via": "Google News",
+     "url": "https://www.bnamericas.com/en/features/rio-tinto-doubles-down-on-argentine-copper-at-los-azules-whats-behind-its-jump-to-34-of-mcewen-copper",
+     "via": "",
      "published": "2026-12-15T16:15+00:00",
      "summary": ""
     },
@@ -486,117 +491,16 @@
      "summary": "The mining giant aims to produce 1 million tonnes of copper a year by 2030 and plans to return $2 billion to shareholders."
     },
     {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Rio Tinto plans $4bn copper push, unlocks $12bn in capital",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNngySmZ2djh5TEtObG1zMUhoUXpoRlZCNVBXdVJwdkVQOUZrUXRGYzFPOTd5NW9WV1hBZ0YzaUdBdWFGQnYzWWlVMWlIVlFWbkhmNk0wMGpuSml4WjJia1daeXdLZ1ZpTkRpY0tzY1hMQm5nWFVwSnExc0xDZ1hGQjcxSnotTnpCWWxIYS11LV9iVkZYdHVMUlVJUno2cFk?oc=5",
-     "via": "Google News",
-     "published": "2026-12-14T09:18+00:00",
-     "summary": ""
-    },
-    {
      "outlet": "Mining Weekly",
      "region": "Africa",
      "title": "Rio Tinto plans $4bn copper push, unlocks $12bn capital",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYl8xNjBTal9vaFlHRDJndXJPQ3pXb1Iza01GUDRnYW1sWk1MdFVVd1Z0cjZFZ0hwYzRwTVZab3VPcElHV3d5dlJnR1o3QzdnOXFsN3Y3WWZ0bjgzQ3BXaDBhY0w2VHh3c2duakhKeUo0bzNpWkZ6WlRkdGljWjlKYTFUZzFoY1VpUDVVWGRUbTQwM3ZycG1VdjBVSmVxQmZC?oc=5",
-     "via": "Google News",
+     "url": "https://www.miningweekly.com/article/rio-tinto-announces-plans-to-unlock-12bn-in-capital-2026-12-14",
+     "via": "",
      "published": "2026-12-14T07:02+00:00",
      "summary": ""
     }
    ],
    "id": 4
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Nikkei Asia",
-    "The Straits Times",
-    "Reuters"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-16T04:51+00:00",
-   "earliest": "2026-12-16T03:32+00:00",
-   "items": [
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "TSMC picks Texas for new $22.6bn chip campus, governor says",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-picks-texas-for-new-22.6bn-chip-campus-governor-says",
-     "via": "",
-     "published": "2026-12-16T04:51+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Taiwan’s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
-     "url": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
-     "via": "",
-     "published": "2026-12-16T04:45+00:00",
-     "summary": "The state will provide grants of more than US$260 million to the Asian firm."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
-     "via": "Google News",
-     "published": "2026-12-16T03:32+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Deutsche Welle",
-    "CBC News",
-    "The Jakarta Post"
-   ],
-   "regions": [
-    "Europe",
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-13T19:29+00:00",
-   "earliest": "2026-12-13T09:18+00:00",
-   "items": [
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Serbian prosecutors probe deadly blast at explosives factory",
-     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-13T19:29+00:00",
-     "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister."
-    },
-    {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "Serbian rescuers recover more bodies after deadly factory explosion",
-     "url": "https://www.cbc.ca/player/play/video/9.7459751",
-     "via": "",
-     "published": "2026-12-13T15:33+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Three Indonesians missing, seven hospitalized after deadly Serbia factory blasts - Europe",
-     "url": "https://www.thejakartapost.com/world/2026/12/13/three-indonesians-missing-seven-hospitalized-after-deadly-serbia-factory-blasts",
-     "via": "",
-     "published": "2026-12-13T09:18+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 6
   },
   {
    "independent_outlets": 2,
@@ -631,7 +535,42 @@
      "summary": "Rescue teams, including army personnel, have struggled to reach those trapped because of extreme heat and poisonous gases."
     }
    ],
-   "id": 7
+   "id": 5
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Straits Times",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-16T04:45+00:00",
+   "earliest": "2026-12-16T03:32+00:00",
+   "items": [
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Taiwan’s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
+     "url": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
+     "via": "",
+     "published": "2026-12-16T04:45+00:00",
+     "summary": "The state will provide grants of more than US$260 million to the Asian firm."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
+     "url": "https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/",
+     "via": "",
+     "published": "2026-12-16T03:32+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 6
   },
   {
    "independent_outlets": 2,
@@ -651,8 +590,8 @@
      "outlet": "Ecofin Agency",
      "region": "Africa",
      "title": "Burkina Faso Could Gain More From Endeavour Mining's New Gold Discovery",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1E1R3NRaEREYlAzdGFKLVV0cG9hVWc2eGstZG5FQmR1eE1zRXI5eVB1QUtySVN1ZGdlNW0wS3d1dlpuRFgxVkNYY24xenU5Yk1pVDFSUTBkd2JvUTk0NjJiQmRrQWdDRWZDenlhOW5MdkdMazFrNlJMRXBtaERQLVY5RVJsUmR2ekVaVDVZTkRoc1NONlptTWpVaUNuVWtZazZXcVhiMEVfbFRfc0xlb2swaGJBZmxYQ1hfRGJfMkw3dw?oc=5",
-     "via": "Google News",
+     "url": "https://www.ecofinagency.com/news-industry/1612-61890-burkina-faso-could-gain-more-from-endeavour-minings-new-gold-discovery",
+     "via": "",
      "published": "2026-12-16T03:53+00:00",
      "summary": ""
     },
@@ -666,7 +605,7 @@
      "summary": "Vindaloo Deeps could boost output and extend mine life, with a maiden reserve estimate due in the first quarter of 2027."
     }
    ],
-   "id": 8
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -701,42 +640,7 @@
      "summary": "DORAL, Florida, Dec 15 - US President Donald Trump will host Chinese President Xi Jinping for trade talks and a private dinner on Tuesday as the G20 summit in Florida draws to a close, their fourth meeting this year."
     }
    ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Livemint / Economic Times",
-    "Caixin Global"
-   ],
-   "regions": [
-    "China",
-    "South Asia"
-   ],
-   "latest": "2026-12-15T18:36+00:00",
-   "earliest": "2026-12-15T08:21+00:00",
-   "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Explained: Why is US tightening quantum and semiconductor tech export control but plans to exempt India from curbs?",
-     "url": "https://www.livemint.com/news/world/explained-why-is-us-tightening-quantum-and-semiconductor-tech-export-control-but-plans-to-exempt-india-from-curbs-11797357727532.html",
-     "via": "",
-     "published": "2026-12-15T18:36+00:00",
-     "summary": "The US is tightening export controls on critical quantum and semiconductor technologies over national security concerns and competition with China.&nbsp;"
-    },
-    {
-     "outlet": "Caixin Global",
-     "region": "China",
-     "title": "China Opposes Expanded U.S. Export Curbs on Quantum, Chip Technology",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3pjVkZ5bDB4LTN0TVI1TnlFem5OcmZjTWNaX2JvQVh3eTNyM0xsYmhvVlJEem1TX001SE14aGNWaktsTlp2cTktTjVxVDBfR2ZDdTRnV0lTcktPYUMxWlllbXhIblY3ZVVSOE1ydUJlWklBdGNwMmI5YV9TdXlvOFNGMVFGZjFrVExJUXFybG5veDM4a1d1VEdZNnZVemMyREVkQmE3dG03NGdQTlQ0S1loT0dIVGJFMGx3MA?oc=5",
-     "via": "Google News",
-     "published": "2026-12-15T08:21+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 10
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -756,8 +660,8 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Drone Attack Hits Village Festival in Colombia",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOUV1dlBsV0JVN2ZWR0ZZem1ucl9FYkJ0MzN6cXJiMFZXWXhUY0VRRVU1WG9fd2lneXpLVXZ2RVJMZ19TWi03MUtIejJneDFvak95ZURlemd5UEhxenAwR3JNekg2SkUtMjlQV2FzZVpPTDFyLVN3X0xTTTdGX2FQYm5JT2x4aV9BMlgxX0hEWGRiZzNhWTk4aERVbVFBeFdF0gGmAUFVX3lxTE95c3h4YkJUcWpwOUlPZURIWG5KVkpSVk1QbmNFcjVaS2FYQzNtcFhGNzM4VU5zZG9zOWpSajgzWngyejh4MHhWODM4eDBVcjRPTmlOTEZRR2RMSXNoTVFBUW1VWmFxSlhFVkdCUjNBdzlQTzZDM09INXZLNlkzSDB5V0pxXzRkVDhfVHBQa2x1c2tBR2lnRXlIaVBWN1Bmc3AyanpzZHc?oc=5",
-     "via": "Google News",
+     "url": "https://english.alarabiya.net/webtv/media/2026/12/15/drone-attack-hits-village-festival-in-colombia",
+     "via": "",
      "published": "2026-12-15T17:30+00:00",
      "summary": ""
     },
@@ -771,7 +675,7 @@
      "summary": "Colombian President Abelardo De La Espriella has vowed to wage war on drug traffickers since taking office in August and has received the backing of US President Donald Trump."
     }
    ],
-   "id": 11
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -806,7 +710,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -841,7 +745,7 @@
      "summary": "Crew evacuated and exclusion zone put in place around the Maersk Yosemite after methyl bromide release in Port of Los Angeles"
     }
    ],
-   "id": 13
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -861,8 +765,8 @@
      "outlet": "BNamericas",
      "region": "Latin America",
      "title": "Oracle removes contracts under US chip rule that also covers Brazil",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTzZIVVZUV0NISFB3SE1EMXhXdG0yZF9nRkVUanBCXzZHUWdyZlFpR09QQVJHN2hUMVZCdWw4OGtuWm1SYWJKSGFKaEtlU0RpeG5nSlAzTGxrWk91YUsxLVJFeDdKNDFzcC1DUW9HVGlWOUlrakRneWZpa0RhRHVINWtPQ3BLSERyX00zOTlhMGlPQlpLTmkyVGQ4XzlUa1BOcmhhN2swQkRoZw?oc=5",
-     "via": "Google News",
+     "url": "https://www.bnamericas.com/en/analysis/oracle-removes-contracts-under-us-chip-rule-that-also-covers-brazil",
+     "via": "",
      "published": "2026-12-15T15:13+00:00",
      "summary": ""
     },
@@ -876,7 +780,7 @@
      "summary": "Some deals were removed under a new US rule on remote access to advanced AI chips."
     }
    ],
-   "id": 14
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -911,7 +815,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -931,8 +835,8 @@
      "outlet": "The Jakarta Post",
      "region": "Southeast Asia",
      "title": "Trump says Türkiye made a deal to get rid of Russian S-400 missile defenses - Middle East and Africa",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1lUakREdWZVOFRRM1F3SldTSWN2MkN5ZkoxVWFPYTVpek5OV2xNby03Q0RocmtlczJhQ2NaNV9pdmdaRVRXZnVnUDRfMmR6cTc0aWNQMjJrWFBrc1BuOUQ2c3d5Qk9kcm5YV1pQQ1p3eE1lMHdXeV82MERTTTVPa2p4SEZ2akhJbEYtV25NWHRxNDE3WUxvdk5FMDJWTDVOU1lXb3VxZkpCRUl4cmlpYjV4MmllVi1lbUZtbkx1RQ?oc=5",
-     "via": "Google News",
+     "url": "https://www.thejakartapost.com/world/2026/12/15/trump-says-trkiye-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses",
+     "via": "",
      "published": "2026-12-15T11:02+00:00",
      "summary": ""
     },
@@ -940,13 +844,13 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb252QjdZOHhNWS10SEVxTTF2U2RqVElNUnA0NVdHWWRoSlVId0NFeTJ1UDJWRndrbjZxS1VJWFRLWHQ5S0huTk55WVF6ZTNiME1JMnpqY2hLZzlMUUVaSDNXVXh3T0c5NTMwQ0ttNXFfSjBqWW5KbE9oQXhwZmNGVy1KRm8tUWk1R21kVktJNlh2VTJ4eWVCRG1xUkRyMjVjX1hvcDljc3pIWW9aMGZNSnEyWkg2YW5TeXA5Z2xNMzA0RHU1b3J1bGlhQdIB0AFBVV95cUxOT1FvR19CWXdRX3hvRkkzcGtRNVNGZUNmUkZIYWVON0tBeWdYcUhoZFFab2dnb0NoRE5hZlU2UFUxRFFlb2sxNS1jUGR3THEtQUdKQUREeVZBWFlDYVh2aEhVQUhMbUtBOEx0ejJ4NnlRSWJGUTFPVllIVm9YU2FXRXIxQndreTcxX3Vsa2V5NDhRbGpPRTlDVzhXWF9heWtpTkZRbThHb2l5SWVHTjlHUTQ2WmFqTndSUFNDSUhTZXBtVzJkckpoLVY0RWVtYmNV?oc=5",
-     "via": "Google News",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s400-missile-defenses",
+     "via": "",
      "published": "2026-12-15T07:54+00:00",
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -966,8 +870,8 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMExJOE55VEhzNkNYVFpPekJaaDd3SlVvSFNJekl4ZXZsN1BRd3RLUW5uYklEd3gyemJ0anJjSWRJbkV0WkdsWDltTEw3NzdzdTk2Z1JFX3VPaDNJVy1mazJDRG5WTDNGRW5meFdlNWNNMnkzaGN2bWZzMXEwZ1pBS09BRFQxMDVWWmc5NHAtMzlVRTRiS05JMGdEdWFNeTZ6MTlmV3VR?oc=5",
-     "via": "Google News",
+     "url": "https://www.reuters.com/technology/memory-chip-prices-set-slide-2028-supply-outpaces-demand-2026-12-15/",
+     "via": "",
      "published": "2026-12-15T09:09+00:00",
      "summary": ""
     },
@@ -981,7 +885,7 @@
      "summary": "Samsung and SK Hynix expect shortages to last longer, with SK Hynix seeing tight supply through 2030."
     }
    ],
-   "id": 17
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -1016,7 +920,7 @@
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1042,8 +946,8 @@
      "outlet": "Mining Weekly",
      "region": "Africa",
      "title": "In rare move, Australia's central bank pares gold reserves as others buy",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQnJwQmZzbl9VMmFtNklPMnpwc1dJLVdhZzdoS3ZOVnpCcVRxRlN4THQwTVo0czRzMEs1RHpfWV9IVXhnR29JcGRUQjk4SlhBWmd4ajNtbnh2TXdsUWw4Y292VUlLcGNoSXBfOHFTSWZUQnB0c3hjdXBNcmcwRkpMX1Zna1RLOFd1QjdLVTM0V0VsanBwZHY5dXpfZFFDWkd3TU9GeEZIVFFaa08xZUVpbGtObWQ2c05EdlE?oc=5",
-     "via": "Google News",
+     "url": "https://www.miningweekly.com/article/in-rare-move-australias-central-bank-pares-gold-reserves-as-others-buy-2026-12-15",
+     "via": "",
      "published": "2026-12-15T07:32+00:00",
      "summary": ""
     },
@@ -1051,8 +955,8 @@
      "outlet": "The Jakarta Post",
      "region": "Southeast Asia",
      "title": "In rare move, Australia's central bank pares gold reserves as others buy",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaUF0MTJ4RVJzQlhSNzhOd3FnNmNwTGczZGhBWGNhVVBlUU43dzZoanNKeFpqMXFacmVid2QzYWljTldvd1NtMW91dW5PTk1Ua2x5NlpzYU5MR1Z2RFVMYkVVWFY5UG9mY0RWMjh5T09tcS1raUcydm94cjNadTNpNXQtS1VCOWR3QjJJcmRJRFZ4TU1QOFNhdER1cV9zamJWa3VTbzMwVGdGemROeU44TW4zOEplenFtWVk3ZnV3?oc=5",
-     "via": "Google News",
+     "url": "https://www.thejakartapost.com/business/2026/12/15/in-rare-move-australias-central-bank-pares-gold-reserves-as-others-buy",
+     "via": "",
      "published": "2026-12-15T04:04+00:00",
      "summary": ""
     },
@@ -1066,7 +970,7 @@
      "summary": "Australia's central bank said it had sold 36 metric tons, or nearly half, of its gold reserves, in its first ​sale in nearly 30 years to boost foreign currency holdings."
     }
    ],
-   "id": 19
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1095,13 +999,13 @@
      "outlet": "Mining Weekly",
      "region": "Africa",
      "title": "Peruvian Senate votes to end informal mining scheme despite protests",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMXlack9Sc1k2NHFoYjhhWDNsbzctUW5wdVprb3J5bFlyWnpOOUVsS2E1WWZFQ001eWVZTTFrdENVZUpaekZWcmctYUYtZkxMSWhnc0xxcEdXVkR1Y1hBcjNWUjZPOEJIS2tsejZ3OVVpNFlkdy1BY0x5NjkyQXV5YmNqcWtwWkstQWROQTJZVjc2Y1RqOHprcmlpWWIxZUFCcmVlS3oweW5VOU14T2ZVUC1qcWVCNVE?oc=5",
-     "via": "Google News",
+     "url": "https://www.miningweekly.com/article/peruvian-senate-votes-to-end-informal-mining-scheme-despite-protests-2026-12-14",
+     "via": "",
      "published": "2026-12-14T02:16+00:00",
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1121,8 +1025,8 @@
      "outlet": "Associated Press",
      "region": "North America",
      "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5",
-     "via": "Google News",
+     "url": "https://apnews.com/article/britain-cyberattack-russia-a8646cad0806bb776a974cf14f9840ba",
+     "via": "",
      "published": "2026-12-14T18:37+00:00",
      "summary": ""
     },
@@ -1136,7 +1040,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1165,13 +1069,48 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQWM0YzFSSmVGel9ZZnRxREstQ0M1dHd2dXZYSnlyX05jRXhnT0ZteUV4OTJVTlhHaENyaFIxaXhuYWZlSzRNbzZIbDBzT1pzX3dYRndxWG5oWVVIZFpzTnBqZWUzdXYxaWRvX3FUNHN6OUUtUXJPdVk2NEhWWW5BdlZtNXV4NVZXTW9aRllOVWdDaFhNX2Jxc0xaS2pCaldFdWxLVENNTWVsVEhoZm1RaXAtUFNqeUNhTEh4UVFCa1duTm13U240Y3paTmxYQdIB0wFBVV95cUxQT0FtUmQ3d1lXLW1UNC1TV2Jfd0pfWGhpYXBWZ01CNHZQZmJxVmQ4bWdGUWI0dXNEemhDajY3Wm83R0RoTUdSQ1hoVEVNQlRfTWJiTFZ0NF92VDRoSkFBTFZEWGNETW0yOHZ6cmIySnRXX1F3a2FIT2tNMC1kUUtkRHhubGs3S0U5b1RiWVRqcjVDb3JNZXNpX2poN3k2V1dTdG80a3VWbkNfMUZvLS1RYXpoSFV5N0htb1Vab0xneG56emctRUtxbGNpcGZneDNGZVQw?oc=5",
-     "via": "Google News",
+     "url": "https://english.alarabiya.net/News/united-states/2026/12/14/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows",
+     "via": "",
      "published": "2026-12-14T14:14+00:00",
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 20
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Deutsche Welle",
+    "The Jakarta Post"
+   ],
+   "regions": [
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-13T19:29+00:00",
+   "earliest": "2026-12-13T10:53+00:00",
+   "items": [
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Serbian prosecutors probe deadly blast at explosives factory",
+     "url": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-13T19:29+00:00",
+     "summary": "As Serbia begins three days of mourning for victims, criminal prosecutors are looking for causes of Saturday's disaster. Possible sabotage cannot be ruled out, according to the country's caretaker defense minister."
+    },
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Three Indonesians missing, seven hospitalized after deadly Serbia factory blasts",
+     "url": "https://www.thejakartapost.com/world/2026/12/13/three-indonesians-missing-seven-hospitalized-after-deadly-serbia-factory-blasts?utm_source",
+     "via": "",
+     "published": "2026-12-13T10:53+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1200,13 +1139,13 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Putin says Russia has put Sarmat nuclear missile into operational service",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMFRtU2J1c2E2Tjk5Vm1hNnNFVVFzb0w0Z2t6aTdiN3dvUDhBR2d1YTd0b0xrLW85WHRxY1hreV9Eci1UdEppUzAwaUtXWWt3aHBjNDZ3dlB0VFRoMGRsb2dmakc2UTJEd1p6NmlEZFptel9fYlRwRmxmRDFRTnlZS3VKSlJuYmk4UjEyWlJ3eEU4V29uRl9uSXdad1pDMkxhcnljVEtFRXlpMXpFamxPYWxjMUhfazM2MVdOdTlZa0V6Q2sz0gHKAUFVX3lxTE82VjByc0lQTzBrazlDeXVIdXh0ank0eFBxcEdmUHlSUE8tcGI0YUxxblRkOGtCN3Q3d1ZORmhFa2tHd1pnVVBTNHRtMkVZRVZtUERKMU1uT0lhdVZPWC1EbklQLTFhUGNzdHRidXd1X3ZlNWFJY2g1SmJHU1RTVmFqNVpUYXVScFBUY3ZFNW9aY0VnUHhZVzhlQ1RJWVFJV0NUOGk4SGxmZTZyOXRPckwtZ2dSOGtlUHpHX29WTXdmNmdKYXJZbldNTlE?oc=5",
-     "via": "Google News",
+     "url": "https://english.alarabiya.net/News/world/2026/12/13/putin-says-russia-has-put-sarmat-nuclear-missile-into-operational-service-",
+     "via": "",
      "published": "2026-12-13T09:54+00:00",
      "summary": ""
     }
    ],
-   "id": 23
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1240,41 +1179,41 @@
      "summary": "The supermarket chain has been offline for more than a week after being hit with cyber attacks."
     }
    ],
-   "id": 24
+   "id": 23
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Caixin Global",
-    "South China Morning Post"
+    "Reuters",
+    "Hellenic Shipping News"
    ],
    "regions": [
-    "China"
+    "Europe"
    ],
-   "latest": "2026-12-15T17:21+00:00",
-   "earliest": "2026-12-15T10:30+00:00",
+   "latest": "2026-12-16T01:17+00:00",
+   "earliest": "2026-12-15T22:00+00:00",
    "items": [
     {
-     "outlet": "Caixin Global",
-     "region": "China",
-     "title": "ICC to Set Up Global Trade Finance Center in Hong Kong",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONHpLTDhLblFyZ2NBckdyWjREallzYTRUNkxXajlGcmxsNnpacGJHSXJSN2ZiM2lneUFXM0o1eDJpcFUzcG92eGRyNGx1M2hwa1FycmNYWjlJTEpCQjYxQVhHVTZCV01wNFdZcUktank4bXY4RHFUWXRhd3lBNWsxSHhMOWpFSnE4ZGF2a2lsUFZkbEN1bExPX3JqaGJhWGNuVnNILWREMGR3WGdkYWc?oc=5",
-     "via": "Google News",
-     "published": "2026-12-15T17:21+00:00",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
+     "url": "https://www.reuters.com/world/americas/brazil-canada-mexico-agree-deepen-cooperation-after-g20-talks-2026-12-15/",
+     "via": "",
+     "published": "2026-12-16T01:17+00:00",
      "summary": ""
     },
     {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "ICC partners with HKMA to set up trade finance hub in Hong Kong",
-     "url": "https://www.scmp.com/business/banking-finance/article/3378180/icc-partners-hkma-set-trade-finance-hub-hong-kong",
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "India eyes Canada for increased crude diversification as trade deal set to deepen energy ties",
+     "url": "https://www.hellenicshippingnews.com/india-eyes-canada-for-increased-crude-diversification-as-trade-deal-set-to-deepen-energy-ties/",
      "via": "",
-     "published": "2026-12-15T10:30+00:00",
-     "summary": "The Hong Kong Monetary Authority (HKMA) has signed an agreement with one of the world’s largest business organisations to establish an international trade finance hub in the city to promote global trade and further enhance Hong Kong’s role as an international financial centre. Under the agreement signed on Tuesday, the HKMA and the International Chamber of Commerce (ICC) will set up an ICC Global "
+     "published": "2026-12-15T22:00+00:00",
+     "summary": "India’s new trade agreement with Canada is expected to create opportunities for higher Canadian crude flows to the country as both sides explore long-term supply arrangements, but a significant increase in imports will depend on delivered economics, industry officials and analysts said Dec. 14. Negotiations for the India-Canada Comprehensive Economic Partnership Agreement, or CEPA, concluded ..."
     }
    ],
-   "id": 25
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1293,8 +1232,8 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Kuwait slams ‘dangerous escalation’ after Iranian drone attack",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWWpjM0I5RmFETjBnNWFMTTlldml6bXNBaVBhX1o0dEdqUUd6aFIweU42QnEyRDVOaEM1aVFNVzE5ZlE2VjdmUnFIQmJ0aDY3Rmlud1dCVWRPc0VYaUNfV3ZvS0NFcVhGV0JBUlFTYldLZGFOQzVPbjdJZW5Mb3dYLThuQXQ5NVdKenV4cjZxRFJCQmQ1NWM5OTRLalFWZUluX0lxTEZ1eldMT0Jzc21oY0VpeUtyVm44M0HSAb8BQVVfeXFMUEI3WHNFaUxyQ0ZmaVZwenNyQVowcDJkZ2tzbnBzSmp0T3NnbDBDTm5qOFRuemJfUEhqY2dsM0NmUllfR185OENGTVBPXzZRZkYtQmpzVUVMUm1HU25qSjNHZDVZZXZBREg0TFVuTHM2WXlBLVRLcEdETmJoRTRCZUR3NE5MT3FkZFVRVUl1ZlJIRER5VlU0dmlTaGdtcEFxYUplTE1XMmFWVjVOYWtmekh5VG50S0pNQ0sxMFNkZWs?oc=5",
-     "via": "Google News",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/kuwait-slams-dangerous-escalation-after-iranian-drone-attack",
+     "via": "",
      "published": "2026-12-14T07:28+00:00",
      "summary": ""
     },
@@ -1302,13 +1241,13 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "‘Dangerous escalation’: Kuwait slams Iranian drone attack",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdUxMczFDdmJ2NW10dVR2cXgtSXVxVUVEQ0w1Y2xHYS1ORWxKc1ZrOTJpR3ptNVRIb29PSEFLUnFwbERROFljSHRzNlNXNE5ZRE83U1pRVTl2c1d6TURXQjREdGM3VmZNOUZnTk9Md2YyeEVjYmhKQlV2Z01VaVVWMWFoZ3NXT1A5Qi1aUGhFSjFUWWw0U29zdXVHeUZUb0JDSEE?oc=5",
-     "via": "Google News",
+     "url": "https://www.timesofisrael.com/liveblog_entry/dangerous-escalation-kuwait-slams-iranian-drone-attack/",
+     "via": "",
      "published": "2026-12-14T06:50+00:00",
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1336,13 +1275,13 @@
      "outlet": "Business Standard",
      "region": "South Asia",
      "title": "Wholesale inflation eases to 11.92% in Nov as food, fuel prices moderate",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdGNKbk9SQjV4a3dCRTllTjBudF9FbnRhV3JHd2lOQWdxZEtOVGhYdWtNMEU3Sk5xckpxc0Y2OGFfa3JYd0xqcWFBYS1LenVwQXRrQXBkY0pDcUs1ajl3Rk1WRzVxd1dScWRaSUtfTzNrNWtUUjFoaVV2UnA5X2tHZUpHMmZrNnVtOUxDWHhlU2Y4V3JzWm1lUlQyYnpJemVWUUgyVUpsa3JmT1J6VVdaSjgyZW5HSHg0RG9OdjlHMnV0NUlSTzZuQ0NZaUdCQm9MLUI1alNnRXJBUdIB3wFBVV95cUxOc21jNmFtdU51elEwaG9WY1l6VncyUnc5bGZvTExpVENWYUtqSUJuRVprLW10TURaV3pXZ1FGdW9ESERBVEsxUjViT0ZWN0ZIc3pJRmZuMnIzaFZQWDFncS1BMmxfWHpyWlF1SDFCU0VMZmgtenB6SmpYcUk1NE9sZGRHQmNIRnNpVTdyQjZYSHV2NzY3OE9kT2JMdUY2dkFEZHBRaG9Ha1JqdDhaeS1RMVNhQTUwSWxhVFFjeXNYbDdsMF81c09HVWVtTV93SGh0TkUzdU1jMWN1Q3JCQWJj?oc=5",
-     "via": "Google News",
+     "url": "https://www.business-standard.com/economy/news/india-wpi-wholesale-inflation-november-2026-fuel-food-manufactured-products-126121400389_1.html",
+     "via": "",
      "published": "2026-12-14T06:45+00:00",
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1361,8 +1300,8 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "Authorities cut gas supply to Iran’s largest shopping mall amid shortages",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMFNvcHhmelJOYjlTQUFWTlMzczB5SVJDUzhMM3k0aXRvbUxrNkI4ZGhoY3VnZW5jWGxGbzdNbTA0aENWWnNSZzdYMHRzYUtaY0tGRjRpUkVLVVJibzdFeGt0ZzNEMktrMlFQbVRzVTdNaUFRVVk3VE01RnFoRE9haDktUjRXZUhHNTZRX2Y3bi1xclo5UFpZZ2Z2TllUYzAtXzQwTVlWV2hmYmdJMEljclQ3ZXVuWW5POHc?oc=5",
-     "via": "Google News",
+     "url": "https://www.timesofisrael.com/liveblog_entry/authorities-cut-gas-supply-to-irans-largest-shopping-mall-amid-shortages/",
+     "via": "",
      "published": "2026-12-13T11:00+00:00",
      "summary": ""
     },
@@ -1376,7 +1315,7 @@
      "summary": ""
     }
    ],
-   "id": 28
+   "id": 27
   }
  ]
 }
