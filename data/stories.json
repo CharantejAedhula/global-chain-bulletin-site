@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-16T21:56:00+00:00",
+ "fetched_at": "2026-12-17T01:04:49+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 42,
- "items_read": 768,
+ "outlets_read": 41,
+ "items_read": 737,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -32,7 +32,7 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 36,
+   "items": 34,
    "errors": []
   },
   "Yicai Global": {
@@ -42,12 +42,12 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 50,
+   "items": 48,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 31,
+   "items": 30,
    "errors": []
   },
   "Kyodo News": {
@@ -57,29 +57,29 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 34,
+   "items": 27,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
    "items": 0,
    "errors": [
-    "https://www.digitimes.com/rss/daily.xml: ParseError: not well-formed (invalid token): line 105, column 49"
+    "https://www.digitimes.com/rss/daily.xml: ParseError: not well-formed (invalid token): line 226, column 49"
    ]
   },
   "Reuters": {
    "region": "Europe",
-   "items": 29,
+   "items": 30,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 6,
+   "items": 4,
    "errors": []
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 8,
+   "items": 10,
    "errors": []
   },
   "Euronews": {
@@ -99,17 +99,17 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 5,
+   "items": 9,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 29,
+   "items": 28,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 20,
+   "items": 18,
    "errors": []
   },
   "Amwaj.media": {
@@ -124,12 +124,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 15,
+   "items": 16,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 22,
+   "items": 27,
    "errors": []
   },
   "Axios": {
@@ -146,7 +146,7 @@
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 31,
+   "items": 32,
    "errors": []
   },
   "gCaptain": {
@@ -156,12 +156,12 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 20,
+   "items": 21,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "Mining.com.au": {
@@ -171,12 +171,12 @@
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 4,
+   "items": 5,
    "errors": []
   },
   "Interfax": {
    "region": "Russia",
-   "items": 31,
+   "items": 30,
    "errors": []
   },
   "PortNews": {
@@ -191,12 +191,12 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 32,
+   "items": 20,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 20,
+   "items": 19,
    "errors": []
   },
   "The Indian Express": {
@@ -208,13 +208,15 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 31,
+   "items": 28,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 16,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Athejakartapost.com%20when%3A3d&hl=en: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "VnExpress International": {
    "region": "Southeast Asia",
@@ -228,7 +230,7 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 33,
+   "items": 32,
    "errors": []
   },
   "Rio Times": {
@@ -247,64 +249,66 @@
    "independent_outlets": 5,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
     "Al Jazeera",
-    "Euronews",
     "ABC News (Australia)",
-    "Deutsche Welle"
+    "Business Standard",
+    "Reuters",
+    "The Straits Times"
    ],
    "regions": [
     "Europe",
     "Middle East",
-    "Oceania"
+    "Oceania",
+    "South Asia",
+    "Southeast Asia"
    ],
-   "latest": "2026-12-16T20:34+00:00",
-   "earliest": "2026-12-16T16:30+00:00",
+   "latest": "2026-12-16T19:24+00:00",
+   "earliest": "2026-12-15T23:25+00:00",
    "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
-     "url": "https://www.reuters.com/world/middle-east/israeli-military-strike-kills-two-un-peacekeepers-un-facility-syria-israeli-2026-12-16/",
-     "via": "",
-     "published": "2026-12-16T20:34+00:00",
-     "summary": ""
-    },
     {
      "outlet": "Al Jazeera",
      "region": "Middle East",
-     "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+     "title": "New York AG probes Nvidia board on CEO’s affair",
+     "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
      "via": "",
-     "published": "2026-12-16T20:08+00:00",
-     "summary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government."
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Israeli strike on UN site in Syria kills three Nepalese peacekeepers and injures a dozen others",
-     "url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
-     "via": "",
-     "published": "2026-12-16T18:54+00:00",
-     "summary": "The attack comes amid a wider dispute over Israel's military presence in a UN-monitored buffer zone, established under a 1974 agreement with Syria."
+     "published": "2026-12-16T19:24+00:00",
+     "summary": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs."
     },
     {
      "outlet": "ABC News (Australia)",
      "region": "Oceania",
-     "title": "Israeli strike on UN facility in Syria kills four peacekeepers",
-     "url": "https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646",
+     "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners, multiple sources say",
+     "url": "https://www.abc.net.au/news/2026-12-17/jensen-huang-multiple-affairs-nvidia/107509628",
      "via": "",
-     "published": "2026-12-16T17:24+00:00",
+     "published": "2026-12-16T16:08+00:00",
      "summary": ""
     },
     {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
-     "url": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Nvidia CEO Jensen Huang acknowledges more affairs with foreigners",
+     "url": "https://www.business-standard.com/world-news/nvidia-ceo-jensen-huang-acknowledges-more-affairs-with-foreigners-126121600118_1.html",
      "via": "",
-     "published": "2026-12-16T16:30+00:00",
-     "summary": "Israel's military confirmed that an artillery shell hit a UN facility in southern Syria, expressing regret over the \"unintended hit\" that it says killed four people. Syria has called the strike a \"blatant attack.\""
+     "published": "2026-12-16T02:48+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+     "url": "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/",
+     "via": "",
+     "published": "2026-12-16T00:46+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Nvidia’s stock swings wildly as Jensen Huang scrutiny lingers over firm",
+     "url": "https://www.straitstimes.com/business/companies-markets/nvidias-stock-swings-wildly-as-jensen-huang-scrutiny-lingers-over-firm",
+     "via": "",
+     "published": "2026-12-15T23:25+00:00",
+     "summary": "The leading AI chipmaker continues to be rocked by revelations about its CEO’s extramarital affairs."
     }
    ],
    "id": 1
@@ -323,17 +327,17 @@
     "Oceania",
     "Southeast Asia"
    ],
-   "latest": "2026-12-16T21:02+00:00",
+   "latest": "2026-12-16T15:01+00:00",
    "earliest": "2026-12-16T00:36+00:00",
    "items": [
     {
      "outlet": "MINING.COM",
      "region": "North America",
      "title": "New Zealand seeks extradition over 2010 coal mine blast that killed 29",
-     "url": "https://www.mining.com/new-zealand-seeks-extradition-over-2010-coal-mine-blast-that-killed-29-2/",
+     "url": "https://www.mining.com/new-zealand-seeks-extradition-over-2010-coal-mine-blast-that-killed-29/",
      "via": "",
-     "published": "2026-12-16T21:02+00:00",
-     "summary": "A man arrested overseas faces 29 counts of manslaughter over the Pike River coal mine disaster 16 years ago."
+     "published": "2026-12-16T15:01+00:00",
+     "summary": "The first police inquiry into the explosion found insufficient evidence; a second revealed new insights."
     },
     {
      "outlet": "Associated Press",
@@ -369,44 +373,44 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
+    "Associated Press",
     "Reuters",
-    "ABC News (Australia)",
-    "Business Standard"
+    "Livemint / Economic Times"
    ],
    "regions": [
     "Europe",
-    "Oceania",
+    "North America",
     "South Asia"
    ],
-   "latest": "2026-12-16T18:34+00:00",
-   "earliest": "2026-12-16T02:48+00:00",
+   "latest": "2026-12-17T00:34+00:00",
+   "earliest": "2026-12-16T16:07+00:00",
    "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+     "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
+     "via": "",
+     "published": "2026-12-17T00:34+00:00",
+     "summary": ""
+    },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-     "url": "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/",
+     "title": "California police nab more than $200 million in stolen Nvidia chips",
+     "url": "https://www.reuters.com/world/us/california-police-nab-more-than-200-million-stolen-nvidia-chips-2026-12-16/",
      "via": "",
-     "published": "2026-12-16T18:34+00:00",
+     "published": "2026-12-16T21:19+00:00",
      "summary": ""
     },
     {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Nvidia CEO Jensen Huang acknowledged more affairs with foreigners, multiple sources say",
-     "url": "https://www.abc.net.au/news/2026-12-17/jensen-huang-multiple-affairs-nvidia/107509628",
-     "via": "",
-     "published": "2026-12-16T16:08+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Business Standard",
+     "outlet": "Livemint / Economic Times",
      "region": "South Asia",
-     "title": "Nvidia CEO Jensen Huang acknowledges more affairs with foreigners",
-     "url": "https://www.business-standard.com/world-news/nvidia-ceo-jensen-huang-acknowledges-more-affairs-with-foreigners-126121600118_1.html",
+     "title": "Nvidia chips worth $200 million stolen in US: How 2 Indian-origin men were arrested in California",
+     "url": "https://www.livemint.com/news/india/nvidia-chips-worth-200-million-stolen-in-us-how-2-indian-origin-men-were-arrested-in-california-11797435308271.html",
      "via": "",
-     "published": "2026-12-16T02:48+00:00",
-     "summary": ""
+     "published": "2026-12-16T16:07+00:00",
+     "summary": "Two Indian-origin men have been arrested in California after police recovered stolen Nvidia chips worth over $200 million from two hijacked trailers."
     }
    ],
    "id": 3
@@ -461,52 +465,6 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Nikkei Asia",
-    "The Straits Times",
-    "Reuters"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-16T04:51+00:00",
-   "earliest": "2026-12-16T03:32+00:00",
-   "items": [
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "TSMC picks Texas for new $22.6bn chip campus, governor says",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-picks-texas-for-new-22.6bn-chip-campus-governor-says",
-     "via": "",
-     "published": "2026-12-16T04:51+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Taiwan’s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
-     "url": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
-     "via": "",
-     "published": "2026-12-16T04:45+00:00",
-     "summary": "The state will provide grants of more than US$260 million to the Asian firm."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says",
-     "url": "https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/",
-     "via": "",
-     "published": "2026-12-16T03:32+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
     "MINING.COM",
     "Nikkei Asia",
     "Mining Weekly"
@@ -547,7 +505,97 @@
      "summary": ""
     }
    ],
+   "id": 5
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "Al Arabiya",
+    "gCaptain"
+   ],
+   "regions": [
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-16T23:57+00:00",
+   "earliest": "2026-12-16T17:29+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-16T23:57+00:00",
+     "summary": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway."
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Tanker sank off Djibouti in ‘likely’ Houthi attack",
+     "url": "https://english.alarabiya.net/News/world/2026/12/16/tanker-sank-off-djibouti-in-likely-houthi-attack",
+     "via": "",
+     "published": "2026-12-16T19:09+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+     "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+     "via": "",
+     "published": "2026-12-16T17:29+00:00",
+     "summary": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified..."
+    }
+   ],
    "id": 6
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Financial Times",
+    "Business Standard"
+   ],
+   "regions": [
+    "Europe",
+    "South Asia"
+   ],
+   "latest": "2026-12-16T22:58+00:00",
+   "earliest": "2026-12-16T17:46+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+     "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
+     "via": "",
+     "published": "2026-12-16T22:58+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+     "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
+     "via": "",
+     "published": "2026-12-16T19:06+00:00",
+     "summary": "Deal would be the first part of an agreement Jensen Huang inked with Apollo Global, Blackstone, Goldman Sachs and others"
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Anthropic in talks for $17bn financing to purchase Nvidia AI chips",
+     "url": "https://www.business-standard.com/companies/news/anthropic-in-talks-for-17bn-financing-to-purchase-nvidia-ai-chips-126121601675_1.html",
+     "via": "",
+     "published": "2026-12-16T17:46+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 7
   },
   {
    "independent_outlets": 3,
@@ -592,58 +640,112 @@
      "summary": "North Korea fired the missiles at around 4.20pm from the Jongju area in North Phyongan province."
     }
    ],
-   "id": 7
+   "id": 8
   },
   {
    "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "Africanews",
-     "Euronews"
-    ]
-   ],
+   "same_headline_groups": [],
    "outlets": [
-    "Africanews",
-    "Euronews",
-    "The Jakarta Post"
+    "Livemint / Economic Times",
+    "Bloomberg"
    ],
    "regions": [
-    "Africa",
-    "Europe",
-    "Southeast Asia"
+    "North America",
+    "South Asia"
    ],
-   "latest": "2026-12-16T19:09+00:00",
-   "earliest": "2026-12-14T14:14+00:00",
+   "latest": "2026-12-17T00:53+00:00",
+   "earliest": "2026-12-16T22:13+00:00",
    "items": [
     {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
-     "url": "http://www.africanews.com/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts/",
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms",
      "via": "",
-     "published": "2026-12-16T19:09+00:00",
-     "summary": "Rescuers continue to search devastated homes in Serbia following factory explosions that killed at least 14 people. With winter approaching, survivors face homelessness and uncertainty. The disaster killed at least 14 people and injured more than 1,800, devastating much of the small town."
+     "published": "2026-12-17T00:53+00:00",
+     "summary": "Asian markets rallied as gains in US chip stocks revived optimism about artificial intelligence, lifting South Korean tech shares. Japan's shares advanced, and the Kospi climbed 2.1%, led by SK Hynix and Samsung. Investors feared Federal Reserve hikes, volatility and doubts about AI spending's durability. Oil rose on Middle East tensions, Treasuries steadied and Bitcoin hovered near $44,000 as dea"
     },
     {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
-     "url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Asian Stocks Rise as AI Optimism Builds, Oil Gains: Markets Wrap",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
      "via": "",
-     "published": "2026-12-16T19:09+00:00",
-     "summary": "Rescuers continue to search devastated homes in Serbia following factory explosions that killed at least 14 people. With winter approaching, survivors face homelessness and uncertainty. The disaster killed at least 14 people and injured more than 1,800, devastating much of the small town."
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Indonesian among 14 killed in Serbia factory blast",
-     "url": "https://www.thejakartapost.com/world/2026/12/15/indonesian-among-14-killed-in-serbia-factory-blast",
-     "via": "",
-     "published": "2026-12-14T14:14+00:00",
-     "summary": ""
+     "published": "2026-12-16T22:13+00:00",
+     "summary": "Asian stocks climbed as a rally in US chipmakers revived optimism over the artificial intelligence trade, outweighing concerns over further Federal Reserve interest-rate hikes. Oil advanced."
     }
    ],
-   "id": 8
+   "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Livemint / Economic Times"
+   ],
+   "regions": [
+    "Europe",
+    "South Asia"
+   ],
+   "latest": "2026-12-17T00:15+00:00",
+   "earliest": "2026-12-16T02:49+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+     "url": "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/",
+     "via": "",
+     "published": "2026-12-17T00:15+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Trump, Xi meet for private dinner after G20: 5 key takeaways on trade truce, AI safeguards and US-China tensions",
+     "url": "https://www.livemint.com/news/world/trump-xi-meet-for-private-dinner-after-g20-5-key-takeaways-on-trade-truce-ai-safeguards-and-us-china-tensions-11797388536543.html",
+     "via": "",
+     "published": "2026-12-16T02:49+00:00",
+     "summary": "Donald Trump hosted Chinese President Xi Jinping for a private dinner after the G20 summit in Florida. The discussions came amid continuing differences over tariffs, AI safeguards, rare earth exports and a possible extension of the US-China trade truce."
+    }
+   ],
+   "id": 10
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Hellenic Shipping News",
+    "gCaptain"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-16T22:00+00:00",
+   "earliest": "2026-12-16T17:05+00:00",
+   "items": [
+    {
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "TotalEnergies and Sembcorp Partner to Develop LNG Bunkering in Singapore",
+     "url": "https://www.hellenicshippingnews.com/totalenergies-and-sembcorp-partner-to-develop-lng-bunkering-in-singapore/",
+     "via": "",
+     "published": "2026-12-16T22:00+00:00",
+     "summary": "TotalEnergies and Sembcorp Fuels[1] have signed an agreement for the establishment of a 50:50 joint venture (JV), Sembcorp TotalEnergies LNG Bunkering Pte. Ltd., to provide liquefied natural gas (LNG) bunkering solutions in Singapore. The LNG will be supplied by Sembcorp, backed by volumes from TotalEnergies. Singapore, a major hub for bunkering LNG This follows the ..."
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "TotalEnergies, Sembcorp Plan Singapore LNG Bunkering Venture With New Vessel",
+     "url": "https://gcaptain.com/totalenergies-sembcorp-plan-singapore-lng-bunkering-venture-with-new-vessel/",
+     "via": "",
+     "published": "2026-12-16T17:05+00:00",
+     "summary": "TotalEnergies and Sembcorp Fuels have agreed to establish a 50:50 LNG bunkering joint venture in Singapore, with a new 18,600-cubic-meter bunker vessel scheduled to begin operating in January 2027. The..."
+    }
+   ],
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -678,7 +780,7 @@
      "summary": "The acquisition would give the Canadian miner six producing mines in Mexico and a foothold in Peru through the Kolpa mine."
     }
    ],
-   "id": 9
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -711,111 +813,6 @@
      "via": "",
      "published": "2026-12-16T16:33+00:00",
      "summary": ""
-    }
-   ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-16T19:24+00:00",
-   "earliest": "2026-12-16T19:15+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "New York AG probes Nvidia board on CEO’s affair",
-     "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-16T19:24+00:00",
-     "summary": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "New York AG probes Nvidia board's knowledge of Huang affairs, source says",
-     "url": "https://www.reuters.com/technology/new-york-ag-probes-nvidia-boards-knowledge-huang-affairs-customer-dealings-wsj-2026-12-16/",
-     "via": "",
-     "published": "2026-12-16T19:15+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "gCaptain"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-16T19:09+00:00",
-   "earliest": "2026-12-16T17:29+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Tanker sank off Djibouti in ‘likely’ Houthi attack",
-     "url": "https://english.alarabiya.net/News/world/2026/12/16/tanker-sank-off-djibouti-in-likely-houthi-attack",
-     "via": "",
-     "published": "2026-12-16T19:09+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
-     "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
-     "via": "",
-     "published": "2026-12-16T17:29+00:00",
-     "summary": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified..."
-    }
-   ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Livemint / Economic Times"
-   ],
-   "regions": [
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-16T18:33+00:00",
-   "earliest": "2026-12-16T16:07+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
-     "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
-     "via": "",
-     "published": "2026-12-16T18:33+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Nvidia chips worth $200 million stolen in US: How 2 Indian-origin men were arrested in California",
-     "url": "https://www.livemint.com/news/india/nvidia-chips-worth-200-million-stolen-in-us-how-2-indian-origin-men-were-arrested-in-california-11797435308271.html",
-     "via": "",
-     "published": "2026-12-16T16:07+00:00",
-     "summary": "Two Indian-origin men have been arrested in California after police recovered stolen Nvidia chips worth over $200 million from two hijacked trailers."
     }
    ],
    "id": 13
@@ -859,41 +856,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Jakarta Post",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-16T12:22+00:00",
-   "earliest": "2026-12-15T07:54+00:00",
-   "items": [
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Indonesia denies plan to buy Russian S-400 missile systems from Turkey - Politics",
-     "url": "https://www.thejakartapost.com/indonesia/2026/12/16/indonesia-denies-plan-to-buy-russian-s-400-missile-systems-from-turkey",
-     "via": "",
-     "published": "2026-12-16T12:22+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s400-missile-defenses",
-     "via": "",
-     "published": "2026-12-15T07:54+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "MINING.COM",
     "Nikkei Asia"
    ],
@@ -923,42 +885,7 @@
      "summary": ""
     }
    ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "MINING.COM"
-   ],
-   "regions": [
-    "North America",
-    "Oceania"
-   ],
-   "latest": "2026-12-16T11:28+00:00",
-   "earliest": "2026-12-16T09:33+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Rio Tinto, Hindalco weigh Indian aluminium smelter expansion",
-     "url": "https://mining.com.au/rio-tinto-hindalco-weigh-indian-aluminium-smelter-expansion/",
-     "via": "",
-     "published": "2026-12-16T11:28+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Rio Tinto, Hindalco tie up for Indian aluminum smelter expansion",
-     "url": "https://www.mining.com/rio-tinto-hindalco-tie-up-for-indian-aluminum-smelter-expansion/",
-     "via": "",
-     "published": "2026-12-16T09:33+00:00",
-     "summary": "The proposed joint venture would more than double the annual capacity at Mahan in central India to about 746,000 tonnes."
-    }
-   ],
-   "id": 17
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -993,7 +920,7 @@
      "summary": "The projects owned by Viridis Mining and Meteoric Resources now face delays."
     }
    ],
-   "id": 18
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1028,7 +955,7 @@
      "summary": "China and the United States agreed to cooperate in the chip sector “to achieve mutual benefit and win-win results”, Chinese state media reported after Presidents Xi Jinping and Donald Trump met for the fourth time this year. The US was willing to export more chips to China, Xinhua cited Trump as saying, following a two-and-a-half-hour dinner in Miami on Tuesday. The report did not say which chips "
     }
    ],
-   "id": 19
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1041,16 +968,16 @@
     "China",
     "North America"
    ],
-   "latest": "2026-12-16T11:21+00:00",
+   "latest": "2026-12-16T10:27+00:00",
    "earliest": "2026-12-15T13:00+00:00",
    "items": [
     {
      "outlet": "Mysteel",
      "region": "China",
-     "title": "Iron ore portside prices: Fangcheng...",
-     "url": "https://www.mysteel.net/daily-prices/7282657-iron-ore-portside-prices-fangchenggang-port",
+     "title": "Iron ore portside prices: Tianjin p...",
+     "url": "https://www.mysteel.net/daily-prices/7282645-iron-ore-portside-prices-tianjin-port",
      "via": "",
-     "published": "2026-12-16T11:21+00:00",
+     "published": "2026-12-16T10:27+00:00",
      "summary": ""
     },
     {
@@ -1063,7 +990,7 @@
      "summary": "Falling Chinese steel output and rising shipments from Guinea have pushed prices to their lowest level in four years."
     }
    ],
-   "id": 20
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1077,7 +1004,7 @@
     "Middle East"
    ],
    "latest": "2026-12-16T09:44+00:00",
-   "earliest": "2026-12-16T06:39+00:00",
+   "earliest": "2026-12-16T06:36+00:00",
    "items": [
     {
      "outlet": "Deutsche Welle",
@@ -1094,8 +1021,78 @@
      "title": "Eisenkot: Attacks on Arabs during protest last night crossed red line; we will not allow anarchy in the streets",
      "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-attacks-on-arabs-during-protest-last-night-crossed-red-line-we-will-not-allow-anarchy-in-the-streets/",
      "via": "",
-     "published": "2026-12-16T06:39+00:00",
+     "published": "2026-12-16T06:36+00:00",
      "summary": ""
+    }
+   ],
+   "id": 19
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Associated Press"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-16T07:45+00:00",
+   "earliest": "2026-12-14T22:29+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Police release video of educator shot by off-duty customs officer in San Francisco",
+     "url": "https://www.reuters.com/world/police-release-video-educator-shot-by-off-duty-customs-officer-san-francisco-2026-12-16/",
+     "via": "",
+     "published": "2026-12-16T07:45+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "San Francisco police are investigating a fatal shooting by an off-duty border patrol officer",
+     "url": "https://apnews.com/article/san-francisco-border-patrol-officer-shooting-driver-a9e41261ebb10e21f17f355aa9eb5985",
+     "via": "",
+     "published": "2026-12-14T22:29+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 20
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Nikkei Asia",
+    "The Straits Times"
+   ],
+   "regions": [
+    "East Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-16T04:51+00:00",
+   "earliest": "2026-12-16T04:45+00:00",
+   "items": [
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "TSMC picks Texas for new $22.6bn chip campus, governor says",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-picks-texas-for-new-22.6bn-chip-campus-governor-says",
+     "via": "",
+     "published": "2026-12-16T04:51+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Taiwan’s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
+     "url": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
+     "via": "",
+     "published": "2026-12-16T04:45+00:00",
+     "summary": "The state will provide grants of more than US$260 million to the Asian firm."
     }
    ],
    "id": 21
@@ -1174,41 +1171,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "BNamericas",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Latin America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-15T15:13+00:00",
-   "earliest": "2026-12-15T00:00+00:00",
-   "items": [
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Oracle removes contracts under US chip rule that also covers Brazil",
-     "url": "https://www.bnamericas.com/en/analysis/oracle-removes-contracts-under-us-chip-rule-that-also-covers-brazil",
-     "via": "",
-     "published": "2026-12-15T15:13+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Oracle’s contracted backlog falls despite US$42 billion in new deals",
-     "url": "https://www.straitstimes.com/business/oracles-contracted-backlog-falls-despite-us42-billion-in-new-deals",
-     "via": "",
-     "published": "2026-12-15T00:00+00:00",
-     "summary": "Some deals were removed under a new US rule on remote access to advanced AI chips."
-    }
-   ],
-   "id": 24
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Mining Weekly",
     "Mining.com.au"
    ],
@@ -1238,19 +1200,13 @@
      "summary": ""
     }
    ],
-   "id": 25
+   "id": 24
   },
   {
    "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "Mining Weekly",
-     "The Jakarta Post"
-    ]
-   ],
+   "same_headline_groups": [],
    "outlets": [
     "Mining Weekly",
-    "The Jakarta Post",
     "VnExpress International"
    ],
    "regions": [
@@ -1270,15 +1226,6 @@
      "summary": ""
     },
     {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "In rare move, Australia's central bank pares gold reserves as others buy",
-     "url": "https://www.thejakartapost.com/business/2026/12/15/in-rare-move-australias-central-bank-pares-gold-reserves-as-others-buy",
-     "via": "",
-     "published": "2026-12-15T04:04+00:00",
-     "summary": ""
-    },
-    {
      "outlet": "VnExpress International",
      "region": "Southeast Asia",
      "title": "Australia's central bank sells 36 tons of gold reserves for foreign currency",
@@ -1288,7 +1235,7 @@
      "summary": "Australia's central bank said it had sold 36 metric tons, or nearly half, of its gold reserves, in its first ​sale in nearly 30 years to boost foreign currency holdings."
     }
    ],
-   "id": 26
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1323,7 +1270,7 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1358,75 +1305,75 @@
      "summary": ""
     }
    ],
+   "id": 27
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Deutsche Welle",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "latest": "2026-12-16T22:42+00:00",
+   "earliest": "2026-12-16T22:15+00:00",
+   "items": [
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "France's top court rejects Marine Le Pen appeal in embezzlement case",
+     "url": "https://www.dw.com/en/france-s-top-court-rejects-marine-le-pen-appeal-in-embezzlement-case/a-80246171?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-16T22:42+00:00",
+     "summary": "The decision is a setback for the far-right presidential front-runner ahead of next year's election. Le Pen wants her conviction last year over a fake jobs scam in the European Parliament overturned."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Top French court sets stage for Le Pen appeal ruling before election",
+     "url": "https://www.reuters.com/world/top-french-court-sets-stage-ruling-le-pen-appeal-before-election-2026-12-16/",
+     "via": "",
+     "published": "2026-12-16T22:15+00:00",
+     "summary": ""
+    }
+   ],
    "id": 28
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Rio Times",
-    "BNamericas"
+    "RNZ",
+    "ABC News (Australia)"
    ],
    "regions": [
-    "Latin America"
+    "Oceania"
    ],
-   "latest": "2026-12-16T21:23+00:00",
-   "earliest": "2026-12-14T22:06+00:00",
+   "latest": "2026-12-16T22:39+00:00",
+   "earliest": "2026-12-16T06:35+00:00",
    "items": [
     {
-     "outlet": "Rio Times",
-     "region": "Latin America",
-     "title": "Colombia Jails Fifth Suspect in Drone Attack",
-     "url": "https://www.riotimesonline.com/colombia-fifth-suspect-jailed-pasto-drone-attack/",
+     "outlet": "RNZ",
+     "region": "Oceania",
+     "title": "Woolworths NZ announces DoorDash delivery partnership as cyber attack disruptions drag on",
+     "url": "https://www.rnz.co.nz/news/business/3248393/woolworths-nz-announces-doordash-delivery-partnership-as-cyber-attack-disruptions-drag-on",
      "via": "",
-     "published": "2026-12-16T21:23+00:00",
-     "summary": "A judge jailed Andrés Felipe Benavides Figueroa, alias Crosty, over the 9 December Pasto drone attack; prosecutors detail his alleged role in the plot. The post Colombia Jails Fifth Suspect in Drone Attack appeared first on The Rio Times ."
+     "published": "2026-12-16T22:39+00:00",
+     "summary": "Managing director Sally Copland said the partnership was the fastest way to relieve pressure on online systems as it deals with the \"complex, criminal\" attack."
     },
     {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Colombia moves to extradite four attack suspects",
-     "url": "https://www.bnamericas.com/en/news/colombia-moves-to-extradite-four-attack-suspects",
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Woolworths delays online shopping restart until 2027 after cyber attacks",
+     "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
      "via": "",
-     "published": "2026-12-14T22:06+00:00",
+     "published": "2026-12-16T06:35+00:00",
      "summary": ""
     }
    ],
    "id": 29
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Financial Times"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "latest": "2026-12-16T19:52+00:00",
-   "earliest": "2026-12-16T19:06+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
-     "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
-     "via": "",
-     "published": "2026-12-16T19:52+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Financial Times",
-     "region": "Europe",
-     "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
-     "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
-     "via": "",
-     "published": "2026-12-16T19:06+00:00",
-     "summary": "Deal would be the first part of an agreement Jensen Huang inked with Apollo Global, Blackstone, Goldman Sachs and others"
-    }
-   ],
-   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1438,7 +1385,7 @@
    "regions": [
     "Africa"
    ],
-   "latest": "2026-12-16T17:18+00:00",
+   "latest": "2026-12-16T17:19+00:00",
    "earliest": "2026-12-16T09:45+00:00",
    "items": [
     {
@@ -1447,7 +1394,7 @@
      "title": "Chad Avoids Bulk of Savannah Energy’s $1.1 Billion in Oil Dispute Claims",
      "url": "https://www.ecofinagency.com/news-industry/1612-61930-chad-avoids-bulk-of-savannah-energy-s-1-1-billion-in-oil-dispute-claims",
      "via": "",
-     "published": "2026-12-16T17:18+00:00",
+     "published": "2026-12-16T17:19+00:00",
      "summary": ""
     },
     {
@@ -1460,109 +1407,7 @@
      "summary": "The ruling, nearly four years after the company was ousted, leaves N’Djamena’s nationalisation of the oil assets intact, and both sides are already spinning the verdict"
     }
    ],
-   "id": 31
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-16T16:15+00:00",
-   "earliest": "2026-12-14T08:34+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Jerusalem Daily: Israel strikes near Gaza girls’ school",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/jerusalem-daily-israel-strikes-near-gaza-girls-school?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-16T16:15+00:00",
-     "summary": "An Israeli strike hit a charity kitchen right outside a girls’ school in Gaza"
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Israeli strikes kill seven in Gaza, including a young girl",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/14/gaza-civil-defense-says-israeli-strikes-kill-seven-including-young-girl",
-     "via": "",
-     "published": "2026-12-14T08:34+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 32
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-16T14:43+00:00",
-   "earliest": "2026-12-16T10:44+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Hamas source says official’s son killed in Israeli strike",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/16/hamas-source-says-official-s-son-killed-in-israeli-strike",
-     "via": "",
-     "published": "2026-12-16T14:43+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Son of senior Hamas official killed in Israeli strike in central Gaza — Palestinian media",
-     "url": "https://www.timesofisrael.com/liveblog_entry/son-of-senior-hamas-official-killed-in-israeli-strike-in-central-gaza-palestinian-media/",
-     "via": "",
-     "published": "2026-12-16T10:44+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 33
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Livemint / Economic Times",
-    "Business Standard"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-16T14:30+00:00",
-   "earliest": "2026-12-16T13:28+00:00",
-   "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Auto part exports to North America grow at a four-year high despite tariff turmoil",
-     "url": "https://www.livemint.com/news/india/auto-component-exports-north-america-us-trump-tariffs-11797425919623.html",
-     "via": "",
-     "published": "2026-12-16T14:30+00:00",
-     "summary": "India’s auto parts exports to North America rose 11.8% to $4.07 billion in April-September, the fastest growth in four years despite the US tariff hit. The resilience comes ahead of a trade agreement that is likely to bring greater tariff certainty for Indian suppliers."
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Auto component exports to North America rise nearly 12% despite US tariffs",
-     "url": "https://www.business-standard.com/economy/news/auto-component-exports-to-north-america-rise-nearly-12-despite-us-tariffs-126121601174_1.html",
-     "via": "",
-     "published": "2026-12-16T13:28+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 34
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1596,41 +1441,7 @@
      "summary": "Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?"
     }
    ],
-   "id": 35
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Hindu",
-    "Business Standard"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-16T10:56+00:00",
-   "earliest": "2026-12-16T04:53+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Rupee sheds 12 paise to settle at 92.11 against U.S. dollar",
-     "url": "https://www.thehindu.com/business/rupee-sheds-12-paise-to-settle-at-9211-against-us-dollar/article71822251.ece",
-     "via": "",
-     "published": "2026-12-16T10:56+00:00",
-     "summary": "Higher crude oil prices, a stronger dollar and weak equity markets weighed on the rupee, though optimism over the India-U.S. interim trade deal and foreign fund inflows limited the fall"
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Rupee falls by 11 paise to 92.10 against US dollar during early trade",
-     "url": "https://www.business-standard.com/finance/news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-during-early-trade-126121600231_1.html",
-     "via": "",
-     "published": "2026-12-16T04:53+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 36
+   "id": 31
   },
   {
    "independent_outlets": 2,
@@ -1664,41 +1475,7 @@
      "summary": "Shares in companies linked to Chinese solar energy tycoon Zhu Gongshan tumbled on Wednesday after China’s securities regulator launched an investigation into him and his company GCL System Integration Technology over suspected information disclosure violations. GCL System Integration said in a filing with the Shenzhen Stock Exchange on Tuesday that it had received a notice from the China Securitie"
     }
    ],
-   "id": 37
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "RNZ",
-    "ABC News (Australia)"
-   ],
-   "regions": [
-    "Oceania"
-   ],
-   "latest": "2026-12-16T07:15+00:00",
-   "earliest": "2026-12-16T06:35+00:00",
-   "items": [
-    {
-     "outlet": "RNZ",
-     "region": "Oceania",
-     "title": "Woolworths online shopping to remain unavailable until new year",
-     "url": "https://www.rnz.co.nz/news/business/3235771/woolworths-online-shopping-to-remain-unavailable-until-new-year",
-     "via": "",
-     "published": "2026-12-16T07:15+00:00",
-     "summary": "The supermarket chain has been offline for more than a week after being hit with cyber attacks."
-    },
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Woolworths delays online shopping restart until 2027 after cyber attacks",
-     "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
-     "via": "",
-     "published": "2026-12-16T06:35+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 38
+   "id": 32
   },
   {
    "independent_outlets": 2,
@@ -1732,7 +1509,7 @@
      "summary": "The Hong Kong Monetary Authority (HKMA) has signed an agreement with one of the world’s largest business organisations to establish an international trade finance hub in the city to promote global trade and further enhance Hong Kong’s role as an international financial centre. Under the agreement signed on Tuesday, the HKMA and the International Chamber of Commerce (ICC) will set up an ICC Global "
     }
    ],
-   "id": 39
+   "id": 33
   },
   {
    "independent_outlets": 2,
@@ -1766,7 +1543,7 @@
      "summary": ""
     }
    ],
-   "id": 40
+   "id": 34
   }
  ]
 }
