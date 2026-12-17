@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-17T03:07:17+00:00",
+ "fetched_at": "2026-12-17T05:53:28+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 42,
- "items_read": 748,
+ "outlets_read": 44,
+ "items_read": 754,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,12 +12,14 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 3,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 27,
+   "items": 28,
    "errors": []
   },
   "Ecofin Agency": {
@@ -27,7 +29,7 @@
   },
   "Caixin Global": {
    "region": "China",
-   "items": 11,
+   "items": 12,
    "errors": []
   },
   "South China Morning Post": {
@@ -37,12 +39,12 @@
   },
   "Yicai Global": {
    "region": "China",
-   "items": 12,
+   "items": 11,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 50,
+   "items": 52,
    "errors": []
   },
   "Nikkei Asia": {
@@ -52,34 +54,32 @@
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 4,
+   "items": 5,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 20,
+   "items": 13,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 0,
-   "errors": [
-    "https://www.digitimes.com/rss/daily.xml: ParseError: not well-formed (invalid token): line 292, column 49"
-   ]
+   "items": 21,
+   "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 31,
+   "items": 30,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 3,
+   "items": 2,
    "errors": []
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 10,
+   "items": 11,
    "errors": []
   },
   "Euronews": {
@@ -94,7 +94,7 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 18,
+   "items": 17,
    "errors": []
   },
   "Al Jazeera": {
@@ -109,22 +109,22 @@
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 18,
+   "items": 16,
    "errors": []
   },
   "Amwaj.media": {
    "region": "Middle East",
-   "items": 0,
+   "items": 1,
    "errors": []
   },
   "MEED": {
    "region": "Middle East",
-   "items": 2,
+   "items": 3,
    "errors": []
   },
   "Associated Press": {
    "region": "North America",
-   "items": 16,
+   "items": 14,
    "errors": []
   },
   "Bloomberg": {
@@ -139,7 +139,7 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 7,
+   "items": 8,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
@@ -156,12 +156,12 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 20,
+   "items": 21,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 8,
+   "items": 4,
    "errors": []
   },
   "Mining.com.au": {
@@ -171,12 +171,12 @@
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "Interfax": {
    "region": "Russia",
-   "items": 29,
+   "items": 28,
    "errors": []
   },
   "PortNews": {
@@ -186,54 +186,52 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 32,
+   "items": 33,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 30,
+   "items": 29,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 20,
+   "items": 18,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 8,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 30,
+   "items": 29,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 17,
+   "items": 16,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 15,
+   "items": 12,
    "errors": []
   },
   "MercoPress": {
    "region": "Latin America",
-   "items": 5,
+   "items": 8,
    "errors": []
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 31,
+   "items": 34,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 6,
+   "items": 3,
    "errors": []
   },
   "Newsroom Panama": {
@@ -248,29 +246,94 @@
    "same_headline_groups": [],
    "outlets": [
     "Al Jazeera",
-    "ABC News (Australia)",
-    "Business Standard",
     "Reuters",
-    "The Straits Times"
+    "Deutsche Welle",
+    "Associated Press",
+    "Livemint / Economic Times"
    ],
    "regions": [
     "Europe",
     "Middle East",
-    "Oceania",
-    "South Asia",
-    "Southeast Asia"
+    "North America",
+    "South Asia"
    ],
-   "latest": "2026-12-16T19:24+00:00",
-   "earliest": "2026-12-15T23:25+00:00",
+   "latest": "2026-12-17T05:01+00:00",
+   "earliest": "2026-12-16T16:07+00:00",
    "items": [
     {
      "outlet": "Al Jazeera",
      "region": "Middle East",
-     "title": "New York AG probes Nvidia board on CEO’s affair",
-     "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+     "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
+     "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
      "via": "",
-     "published": "2026-12-16T19:24+00:00",
-     "summary": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs."
+     "published": "2026-12-17T05:01+00:00",
+     "summary": "Police say they are investigating if cases of Nvidia chips going missing in California are related."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "California police nab more than $200 million in stolen Nvidia chips",
+     "url": "https://www.reuters.com/world/us/california-police-nab-more-than-200-million-stolen-nvidia-chips-2026-12-16/",
+     "via": "",
+     "published": "2026-12-17T04:41+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "$200 million of Nvidia chips found in stolen trucks in California",
+     "url": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-17T04:07+00:00",
+     "summary": "Two men have been arrested in connection with the haul uncovered near Los Angeles earlier in December. It's not the first time an Nvidia chip shipment has gone missing in California."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+     "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
+     "via": "",
+     "published": "2026-12-17T01:38+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Nvidia chips worth $200 million stolen in US: How 2 Indian-origin men were arrested in California",
+     "url": "https://www.livemint.com/news/india/nvidia-chips-worth-200-million-stolen-in-us-how-2-indian-origin-men-were-arrested-in-california-11797435308271.html",
+     "via": "",
+     "published": "2026-12-16T16:07+00:00",
+     "summary": "Two Indian-origin men have been arrested in California after police recovered stolen Nvidia chips worth over $200 million from two hijacked trailers."
+    }
+   ],
+   "id": 1
+  },
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
+    "MercoPress",
+    "ABC News (Australia)",
+    "Business Standard",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Latin America",
+    "Oceania",
+    "South Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-17T05:39+00:00",
+   "earliest": "2026-12-15T23:25+00:00",
+   "items": [
+    {
+     "outlet": "MercoPress",
+     "region": "Latin America",
+     "title": "Huang told Congress of more relationships with foreigners than previously disclosed",
+     "url": "https://en.mercopress.com/2026/12/17/huang-told-congress-of-more-relationships-with-foreigners-than-previously-disclosed?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "via": "",
+     "published": "2026-12-17T05:39+00:00",
+     "summary": "Nvidia chief executive Jensen Huang acknowledged during a classified US congressional hearing having had relations with more foreign nationals than he had previously admitted, the BBC reported, after a source confirmed information first published by The New York Times."
     },
     {
      "outlet": "ABC News (Australia)",
@@ -291,15 +354,6 @@
      "summary": ""
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-     "url": "https://www.reuters.com/world/china/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-2026-12-16/",
-     "via": "",
-     "published": "2026-12-16T00:46+00:00",
-     "summary": ""
-    },
-    {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
      "title": "Nvidia’s stock swings wildly as Jensen Huang scrutiny lingers over firm",
@@ -309,7 +363,63 @@
      "summary": "The leading AI chipmaker continues to be rocked by revelations about its CEO’s extramarital affairs."
     }
    ],
-   "id": 1
+   "id": 2
+  },
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "DigiTimes",
+    "Nikkei Asia",
+    "The Straits Times"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-17T01:37+00:00",
+   "earliest": "2026-12-16T04:45+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "TSMC confirms new $22.6 billion factory in Texas",
+     "url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/",
+     "via": "",
+     "published": "2026-12-17T01:37+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "TSMC's Texas bet shows electricity now shapes where leading-edge chips get made",
+     "url": "https://www.digitimes.com/news/a20261217PD209/tsmc-texas-electricity-taiwan-chips.html",
+     "via": "",
+     "published": "2026-12-16T23:49+00:00",
+     "summary": "TSMC has picked Brazos County, Texas, for a new semiconductor manufacturing campus worth US$22.6 billion, extending a US expansion that began in Arizona and now totals nearly US$300 billion. Industry watchers say electricity supply is the key factor behind the chipmaker's expanding investment."
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "TSMC picks Texas for new $22.6bn chip campus, governor says",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-picks-texas-for-new-22.6bn-chip-campus-governor-says",
+     "via": "",
+     "published": "2026-12-16T04:51+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Taiwan’s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
+     "url": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
+     "via": "",
+     "published": "2026-12-16T04:45+00:00",
+     "summary": "The state will provide grants of more than US$260 million to the Asian firm."
+    }
+   ],
+   "id": 3
   },
   {
    "independent_outlets": 4,
@@ -365,7 +475,7 @@
      "summary": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified..."
     }
    ],
-   "id": 2
+   "id": 4
   },
   {
    "independent_outlets": 4,
@@ -421,99 +531,69 @@
      "summary": "The man was arrested overseas on Dec 15 and is awaiting extradition to New Zealand."
     }
    ],
-   "id": 3
+   "id": 5
   },
   {
    "independent_outlets": 3,
-   "same_headline_groups": [],
+   "same_headline_groups": [
+    [
+     "Reuters",
+     "The Straits Times"
+    ]
+   ],
    "outlets": [
-    "Associated Press",
     "Reuters",
-    "Livemint / Economic Times"
+    "The Straits Times",
+    "Associated Press",
+    "Mining Weekly"
    ],
    "regions": [
+    "Africa",
     "Europe",
     "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-17T01:38+00:00",
-   "earliest": "2026-12-16T16:07+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
-     "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
-     "via": "",
-     "published": "2026-12-17T01:38+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "California police nab more than $200 million in stolen Nvidia chips",
-     "url": "https://www.reuters.com/world/us/california-police-nab-more-than-200-million-stolen-nvidia-chips-2026-12-16/",
-     "via": "",
-     "published": "2026-12-16T21:19+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Nvidia chips worth $200 million stolen in US: How 2 Indian-origin men were arrested in California",
-     "url": "https://www.livemint.com/news/india/nvidia-chips-worth-200-million-stolen-in-us-how-2-indian-origin-men-were-arrested-in-california-11797435308271.html",
-     "via": "",
-     "published": "2026-12-16T16:07+00:00",
-     "summary": "Two Indian-origin men have been arrested in California after police recovered stolen Nvidia chips worth over $200 million from two hijacked trailers."
-    }
-   ],
-   "id": 4
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Nikkei Asia",
-    "The Straits Times"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe",
     "Southeast Asia"
    ],
-   "latest": "2026-12-16T23:34+00:00",
-   "earliest": "2026-12-16T04:45+00:00",
+   "latest": "2026-12-17T04:13+00:00",
+   "earliest": "2026-12-14T06:26+00:00",
    "items": [
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "TSMC confirms new $22.6 billion factory in Texas",
-     "url": "https://www.reuters.com/world/asia-pacific/tsmc-confirms-new-226-billion-factory-texas-2026-12-16/",
+     "title": "India coal mine rescue hampered by toxic gas; 18 dead, dozens still missing",
+     "url": "https://www.reuters.com/world/india/india-coal-mine-rescue-hampered-by-toxic-gas-18-dead-dozens-still-missing-2026-12-17/",
      "via": "",
-     "published": "2026-12-16T23:34+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "TSMC picks Texas for new $22.6bn chip campus, governor says",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-picks-texas-for-new-22.6bn-chip-campus-governor-says",
-     "via": "",
-     "published": "2026-12-16T04:51+00:00",
+     "published": "2026-12-17T04:13+00:00",
      "summary": ""
     },
     {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
-     "title": "Taiwan’s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
-     "url": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
+     "title": "India coal mine rescue hampered by toxic gas; 18 dead, dozens still missing",
+     "url": "https://www.straitstimes.com/asia/south-asia/india-coal-mine-rescue-hampered-by-toxic-gas-18-dead-dozens-still-missing",
      "via": "",
-     "published": "2026-12-16T04:45+00:00",
-     "summary": "The state will provide grants of more than US$260 million to the Asian firm."
+     "published": "2026-12-17T03:18+00:00",
+     "summary": "Carbon monoxide levels in several sections of the mine crossed 40 times the permissible limit."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Rescuers in India race to reach dozens of workers trapped underground after coal mine explosion",
+     "url": "https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-663ea8e596690cf77f04656b5598c39f",
+     "via": "",
+     "published": "2026-12-15T12:08+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Mining Weekly",
+     "region": "Africa",
+     "title": "Rescue teams race to reach 50 miners feared trapped after coal mine explosion in eastern India",
+     "url": "https://www.miningweekly.com/article/one-dead-50-feared-trapped-after-coal-mine-explosion-in-eastern-india-2026-12-14",
+     "via": "",
+     "published": "2026-12-14T06:26+00:00",
+     "summary": ""
     }
    ],
-   "id": 5
+   "id": 6
   },
   {
    "independent_outlets": 3,
@@ -559,7 +639,7 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 7
   },
   {
    "independent_outlets": 3,
@@ -605,119 +685,106 @@
      "summary": ""
     }
    ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Korea Herald",
-    "Nikkei Asia",
-    "The Straits Times"
-   ],
-   "regions": [
-    "East Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-16T18:50+00:00",
-   "earliest": "2026-12-16T09:21+00:00",
-   "items": [
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS",
-     "url": "https://www.koreaherald.com/article/10971836",
-     "via": "",
-     "published": "2026-12-16T18:50+00:00",
-     "summary": "North Korea fired multiple projectiles, including close-range ballistic missiles, toward the Yellow Sea on Wednesday, the South Korean military said, ahead of a planned summit between President Lee Jae Myung and US President Donald Trump this week. The Joint Chiefs of Staff said it detected the missiles launched from the Jongju area of North Phyongan Province at around 4:20 p.m., without providing"
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "North Korea fires ballistic missiles for second straight week",
-     "url": "https://asia.nikkei.com/politics/defense/north-korea-fires-ballistic-missiles-for-second-straight-week",
-     "via": "",
-     "published": "2026-12-16T10:00+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "North Korea fires short-range ballistic missiles off its west coast, Seoul says",
-     "url": "https://www.straitstimes.com/asia/east-asia/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says",
-     "via": "",
-     "published": "2026-12-16T09:21+00:00",
-     "summary": "North Korea fired the missiles at around 4.20pm from the Jongju area in North Phyongan province."
-    }
-   ],
    "id": 8
   },
   {
    "independent_outlets": 2,
-   "same_headline_groups": [],
+   "same_headline_groups": [
+    [
+     "Reuters",
+     "The Straits Times"
+    ]
+   ],
    "outlets": [
-    "The Straits Times",
-    "Reuters"
+    "Reuters",
+    "DigiTimes",
+    "The Straits Times"
    ],
    "regions": [
+    "East Asia",
     "Europe",
     "Southeast Asia"
    ],
-   "latest": "2026-12-17T01:29+00:00",
-   "earliest": "2026-12-16T22:28+00:00",
+   "latest": "2026-12-17T01:42+00:00",
+   "earliest": "2026-12-16T12:53+00:00",
    "items": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
-     "url": "https://www.straitstimes.com/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
-     "via": "",
-     "published": "2026-12-17T01:29+00:00",
-     "summary": "SpaceX plans to produce the chip as early as mid-2028."
-    },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
-     "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
+     "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says",
+     "url": "https://www.reuters.com/world/china/china-jails-south-korean-chip-engineer-8-years-espionage-charges-daughter-says-2026-12-16/",
      "via": "",
-     "published": "2026-12-16T22:28+00:00",
+     "published": "2026-12-17T01:42+00:00",
      "summary": ""
+    },
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "China jails ex-Samsung engineer for eight years as Korean courts punish leaks to CXMT",
+     "url": "https://www.digitimes.com/news/a20261217VL203/cxmt-samsung-technology-dram-2026.html",
+     "via": "",
+     "published": "2026-12-16T23:54+00:00",
+     "summary": "A Chinese court has jailed a South Korean engineer who reportedly told Seoul about chip technology flowing to ChangXin Memory Technologies (CXMT). At the same time, South Korean courts are sending former Samsung Electronics staff to prison for leaking DRAM know-how to the same Chinese memory maker. The cases show the contest over memory-chip technology now playing out in both countries' courtrooms"
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says",
+     "url": "https://www.straitstimes.com/asia/east-asia/china-jails-south-korean-chip-engineer-for-8-years-on-espionage-charges-daughter-says",
+     "via": "",
+     "published": "2026-12-16T12:53+00:00",
+     "summary": "The ruling comes amid intensifying competition between South Korea and China in semiconductors."
     }
    ],
    "id": 9
   },
   {
    "independent_outlets": 2,
-   "same_headline_groups": [],
+   "same_headline_groups": [
+    [
+     "Africanews",
+     "Euronews"
+    ]
+   ],
    "outlets": [
-    "Bloomberg",
-    "Deutsche Welle"
+    "Africanews",
+    "Euronews",
+    "Associated Press"
    ],
    "regions": [
+    "Africa",
     "Europe",
     "North America"
    ],
-   "latest": "2026-12-17T01:03+00:00",
-   "earliest": "2026-12-16T16:12+00:00",
+   "latest": "2026-12-16T19:09+00:00",
+   "earliest": "2026-12-16T16:19+00:00",
    "items": [
     {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "India, EU Sign Landmark Trade Agreement",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
+     "url": "http://www.africanews.com/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts/",
      "via": "",
-     "published": "2026-12-17T01:03+00:00",
-     "summary": "India and the European Union inked a trade agreement reached earlier this year, cementing their economic partnership as mounting uncertainty in global commerce drives both to diversify their ties. Both the EU and India are keen to broaden their trade relationships after feeling the brunt of President Donald Trump’s tariff war. Bloomberg's Rosalind Mathieson has more. (Source: Bloomberg)"
+     "published": "2026-12-16T19:09+00:00",
+     "summary": "Rescuers continue to search devastated homes in Serbia following factory explosions that killed at least 14 people. With winter approaching, survivors face homelessness and uncertainty. The disaster killed at least 14 people and injured more than 1,800, devastating much of the small town."
     },
     {
-     "outlet": "Deutsche Welle",
+     "outlet": "Euronews",
      "region": "Europe",
-     "title": "European Union and India sign 'landmark' trade deal",
-     "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
+     "url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
      "via": "",
-     "published": "2026-12-16T16:12+00:00",
-     "summary": "The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP."
+     "published": "2026-12-16T19:09+00:00",
+     "summary": "Rescuers continue to search devastated homes in Serbia following factory explosions that killed at least 14 people. With winter approaching, survivors face homelessness and uncertainty. The disaster killed at least 14 people and injured more than 1,800, devastating much of the small town."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Rescuers continue searching site of Serbian arms factory blast as EU sends help",
+     "url": "https://apnews.com/article/serbia-blasts-explosives-factors-1fa03b4fedd85b65eb5958dd4bf7bd3b",
+     "via": "",
+     "published": "2026-12-16T16:19+00:00",
+     "summary": ""
     }
    ],
    "id": 10
@@ -727,32 +794,32 @@
    "same_headline_groups": [],
    "outlets": [
     "Reuters",
-    "Livemint / Economic Times"
+    "The Straits Times"
    ],
    "regions": [
     "Europe",
-    "South Asia"
+    "Southeast Asia"
    ],
-   "latest": "2026-12-17T00:15+00:00",
-   "earliest": "2026-12-16T02:49+00:00",
+   "latest": "2026-12-17T03:08+00:00",
+   "earliest": "2026-12-17T01:29+00:00",
    "items": [
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
-     "url": "https://www.reuters.com/world/trump-tells-reuters-that-he-xi-discussed-ai-guardrails-2026-12-16/",
+     "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
+     "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
      "via": "",
-     "published": "2026-12-17T00:15+00:00",
+     "published": "2026-12-17T03:08+00:00",
      "summary": ""
     },
     {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Trump, Xi meet for private dinner after G20: 5 key takeaways on trade truce, AI safeguards and US-China tensions",
-     "url": "https://www.livemint.com/news/world/trump-xi-meet-for-private-dinner-after-g20-5-key-takeaways-on-trade-truce-ai-safeguards-and-us-china-tensions-11797388536543.html",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
+     "url": "https://www.straitstimes.com/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
      "via": "",
-     "published": "2026-12-16T02:49+00:00",
-     "summary": "Donald Trump hosted Chinese President Xi Jinping for a private dinner after the G20 summit in Florida. The discussions came amid continuing differences over tariffs, AI safeguards, rare earth exports and a possible extension of the US-China trade truce."
+     "published": "2026-12-17T01:29+00:00",
+     "summary": "SpaceX plans to produce the chip as early as mid-2028."
     }
    ],
    "id": 11
@@ -845,8 +912,8 @@
      "outlet": "The Jakarta Post",
      "region": "Southeast Asia",
      "title": "Indonesia denies plan to buy Russian S-400 missile systems from Turkey - Politics",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOXMydnMxMlVOSkc1VlR5LU8xc2thUlpJR2MxY3JLSHBRY1VkMFBEdkJMa3JHMm13TGpBb2h5QndTUHhfSFJ5THpIODBBbU5oZ25GOHVtNUJ2YWNBOXZXLUduQWRLV0ZLaGEwSWhFVG1iUzFjNVhwMVcxb0h0S2Zwb2VQc1VkbTZiM0pna2hEcE1Ua2h3c1hJcm9PZzA4TGlzY09TbVozdnVqeFlLZFdPbkZ3TjI3UVI1TVZNZUVyYw?oc=5",
-     "via": "Google News",
+     "url": "https://www.thejakartapost.com/indonesia/2026/12/16/indonesia-denies-plan-to-buy-russian-s-400-missile-systems-from-turkey",
+     "via": "",
      "published": "2026-12-16T12:22+00:00",
      "summary": ""
     },
@@ -901,41 +968,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Mining.com.au",
-    "MINING.COM"
-   ],
-   "regions": [
-    "North America",
-    "Oceania"
-   ],
-   "latest": "2026-12-16T11:28+00:00",
-   "earliest": "2026-12-15T15:21+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Viridis and Meteoric face rare earths licence delays in Brazil",
-     "url": "https://mining.com.au/viridis-and-meteoric-face-rare-earths-licence-delays-in-brazil/",
-     "via": "",
-     "published": "2026-12-16T11:28+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Brazil court orders halt to almost $1 billion in rare earths projects",
-     "url": "https://www.mining.com/brazil-court-orders-halt-to-almost-1-billion-in-rare-earths-projects/",
-     "via": "",
-     "published": "2026-12-15T15:21+00:00",
-     "summary": "The projects owned by Viridis Mining and Meteoric Resources now face delays."
-    }
-   ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Kyodo News",
     "South China Morning Post"
    ],
@@ -963,6 +995,41 @@
      "via": "",
      "published": "2026-12-16T09:27+00:00",
      "summary": "China and the United States agreed to cooperate in the chip sector “to achieve mutual benefit and win-win results”, Chinese state media reported after Presidents Xi Jinping and Donald Trump met for the fourth time this year. The US was willing to export more chips to China, Xinhua cited Trump as saying, following a two-and-a-half-hour dinner in Miami on Tuesday. The report did not say which chips "
+    }
+   ],
+   "id": 16
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Nikkei Asia",
+    "The Straits Times"
+   ],
+   "regions": [
+    "East Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-16T10:00+00:00",
+   "earliest": "2026-12-16T09:21+00:00",
+   "items": [
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "North Korea fires ballistic missiles for second straight week",
+     "url": "https://asia.nikkei.com/politics/defense/north-korea-fires-ballistic-missiles-for-second-straight-week",
+     "via": "",
+     "published": "2026-12-16T10:00+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "North Korea fires short-range ballistic missiles off its west coast, Seoul says",
+     "url": "https://www.straitstimes.com/asia/east-asia/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says",
+     "via": "",
+     "published": "2026-12-16T09:21+00:00",
+     "summary": "North Korea fired the missiles at around 4.20pm from the Jongju area in North Phyongan province."
     }
    ],
    "id": 17
@@ -1006,41 +1073,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Associated Press"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-16T07:45+00:00",
-   "earliest": "2026-12-14T22:29+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Police release video of educator shot by off-duty customs officer in San Francisco",
-     "url": "https://www.reuters.com/world/police-release-video-educator-shot-by-off-duty-customs-officer-san-francisco-2026-12-16/",
-     "via": "",
-     "published": "2026-12-16T07:45+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "San Francisco police are investigating a fatal shooting by an off-duty border patrol officer",
-     "url": "https://apnews.com/article/san-francisco-border-patrol-officer-shooting-driver-a9e41261ebb10e21f17f355aa9eb5985",
-     "via": "",
-     "published": "2026-12-14T22:29+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Ecofin Agency",
     "MINING.COM"
    ],
@@ -1070,42 +1102,7 @@
      "summary": "Vindaloo Deeps could boost output and extend mine life, with a maiden reserve estimate due in the first quarter of 2027."
     }
    ],
-   "id": 20
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Straits Times",
-    "Mining Weekly"
-   ],
-   "regions": [
-    "Africa",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-16T02:08+00:00",
-   "earliest": "2026-12-14T06:26+00:00",
-   "items": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
-     "url": "https://www.straitstimes.com/asia/india-coal-mine-blast-death-toll-rises-to-8-army-joins-rescue-effort",
-     "via": "",
-     "published": "2026-12-16T02:08+00:00",
-     "summary": "ASANSOL, India, Dec 16 - The death toll from an explosion in eastern India that trapped at least 50 miners underground rose to 18 on Wednesday, officials said, in what could be the country's worst coal mine tragedy in two decades."
-    },
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "Rescue teams race to reach 50 miners feared trapped after coal mine explosion in eastern India",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnZVSlViZlUzSFVpN3luZHoybzJ1UDZXcGluU09OenZUMVE1cEJiQkFmWUdVWFhmYkhweXkxWjh1VnkyaGZoNE00M2Z3TWwwbjlnNFZyZVB4UEZ1S2czXzhlbVhkVDl4Q0E0TVRCS1JRZVpkcTc1cktGS3l1SmFuR2JOOVVodHhUcDlMM3lQYXBaV0dHNHlNeDNUZ2o0cnVhS3FPT1E0QmVBdEF3MkZnWTJJcUFZODdC?oc=5",
-     "via": "Google News",
-     "published": "2026-12-14T06:26+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 21
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1140,7 +1137,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1190,7 +1187,7 @@
      "summary": "Australia's central bank said it had sold 36 metric tons, or nearly half, of its gold reserves, in its first ​sale in nearly 30 years to boost foreign currency holdings."
     }
    ],
-   "id": 23
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1225,110 +1222,7 @@
      "summary": ""
     }
    ],
-   "id": 24
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-14T11:52+00:00",
-   "earliest": "2026-12-14T11:40+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "EU slaps sanctions on Iranian state actors linked to cyberattacks on supermarkets",
-     "url": "https://apnews.com/article/eu-sanctions-iran-cyberattack-supermarkets-4e74c668627d8426e7344949f1326181",
-     "via": "",
-     "published": "2026-12-14T11:52+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "EU sanctions Iran Guards cyber unit over October cyberattacks on supermarkets",
-     "url": "https://www.timesofisrael.com/eu-sanctions-iran-guards-cyber-unit-over-october-cyberattacks-on-supermarkets/",
-     "via": "",
-     "published": "2026-12-14T11:40+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 25
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Rio Times",
-    "BNamericas"
-   ],
-   "regions": [
-    "Latin America"
-   ],
-   "latest": "2026-12-17T02:33+00:00",
-   "earliest": "2026-12-14T20:11+00:00",
-   "items": [
-    {
-     "outlet": "Rio Times",
-     "region": "Latin America",
-     "title": "Peru Doubts 31,000 Miners Can Legalise",
-     "url": "https://www.riotimesonline.com/peru-reinfo-ley-mape-31000-miners-formalise-doubts/",
-     "via": "",
-     "published": "2026-12-17T02:33+00:00",
-     "summary": "Peru's Senate voted on 12 December to close the Reinfo registry and give about 31,000 small miners a year to formalise, but senators question the state's capacity. The post Peru Doubts 31,000 Miners Can Legalise appeared first on The Rio Times ."
-    },
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "No more extensions: Peru Senate votes to close informal miners' registry",
-     "url": "https://www.bnamericas.com/en/news/no-more-extensions-peru-senate-votes-to-close-informal-miners-registry",
-     "via": "",
-     "published": "2026-12-14T20:11+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 26
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Financial Times"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "latest": "2026-12-16T22:58+00:00",
-   "earliest": "2026-12-16T19:06+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
-     "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
-     "via": "",
-     "published": "2026-12-16T22:58+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Financial Times",
-     "region": "Europe",
-     "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
-     "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
-     "via": "",
-     "published": "2026-12-16T19:06+00:00",
-     "summary": "Deal would be the first part of an agreement Jensen Huang inked with Apollo Global, Blackstone, Goldman Sachs and others"
-    }
-   ],
-   "id": 27
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1356,13 +1250,13 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Top French court sets stage for Le Pen appeal ruling before election",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNW9IRWhkWlRIYUxwUzJqTHBYMXRFMlJUM2dmUnR0TmhvbmU3dmlSV3A2clVfRTVpVFdwNURrZEJPNElDY2lXekZaaUZDZlNabE9Nd3FkSEFGR096Rlkzc2NzOFUxemV0M0JWVEhJWTdqMXN6amVEc3c2amx1TENoX3VZVmJOaVdOeG5UZUExV3g3alZvMHVaS2FaWDlGcDJ4dTA3bkVwSjVNZw?oc=5",
-     "via": "Google News",
+     "url": "https://www.reuters.com/world/top-french-court-sets-stage-ruling-le-pen-appeal-before-election-2026-12-16/",
+     "via": "",
      "published": "2026-12-16T22:15+00:00",
      "summary": ""
     }
    ],
-   "id": 28
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1396,41 +1290,7 @@
      "summary": ""
     }
    ],
-   "id": 29
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Ecofin Agency",
-    "The Africa Report"
-   ],
-   "regions": [
-    "Africa"
-   ],
-   "latest": "2026-12-16T17:19+00:00",
-   "earliest": "2026-12-16T09:45+00:00",
-   "items": [
-    {
-     "outlet": "Ecofin Agency",
-     "region": "Africa",
-     "title": "Chad Avoids Bulk of Savannah Energy’s $1.1 Billion in Oil Dispute Claims",
-     "url": "https://www.ecofinagency.com/news-industry/1612-61930-chad-avoids-bulk-of-savannah-energy-s-1-1-billion-in-oil-dispute-claims",
-     "via": "",
-     "published": "2026-12-16T17:19+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Africa Report",
-     "region": "Africa",
-     "title": "Chad claims victory as tribunal slashes Savannah Energy’s $1bn ExxonMobil claim to $184m",
-     "url": "https://www.theafricareport.com/439709/chad-claims-victory-as-tribunal-slashes-savannah-energys-1bn-exxonmobil-claim-to-184m/",
-     "via": "",
-     "published": "2026-12-16T09:45+00:00",
-     "summary": "The ruling, nearly four years after the company was ousted, leaves N’Djamena’s nationalisation of the oil assets intact, and both sides are already spinning the verdict"
-    }
-   ],
-   "id": 30
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1464,7 +1324,7 @@
      "summary": ""
     }
    ],
-   "id": 31
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1498,41 +1358,7 @@
      "summary": "Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?"
     }
    ],
-   "id": 32
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Hindu",
-    "Business Standard"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-16T10:56+00:00",
-   "earliest": "2026-12-16T04:53+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Rupee sheds 12 paise to settle at 92.11 against U.S. dollar",
-     "url": "https://www.thehindu.com/business/rupee-sheds-12-paise-to-settle-at-9211-against-us-dollar/article71822251.ece",
-     "via": "",
-     "published": "2026-12-16T10:56+00:00",
-     "summary": "Higher crude oil prices, a stronger dollar and weak equity markets weighed on the rupee, though optimism over the India-U.S. interim trade deal and foreign fund inflows limited the fall"
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Rupee falls by 11 paise to 92.10 against US dollar during early trade",
-     "url": "https://www.business-standard.com/finance/news/rupee-falls-by-11-paise-to-92-10-against-us-dollar-during-early-trade-126121600231_1.html",
-     "via": "",
-     "published": "2026-12-16T04:53+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 33
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1566,7 +1392,7 @@
      "summary": "Shares in companies linked to Chinese solar energy tycoon Zhu Gongshan tumbled on Wednesday after China’s securities regulator launched an investigation into him and his company GCL System Integration Technology over suspected information disclosure violations. GCL System Integration said in a filing with the Shenzhen Stock Exchange on Tuesday that it had received a notice from the China Securitie"
     }
    ],
-   "id": 34
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1585,8 +1411,8 @@
      "outlet": "Caixin Global",
      "region": "China",
      "title": "ICC to Set Up Global Trade Finance Center in Hong Kong",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONHpLTDhLblFyZ2NBckdyWjREallzYTRUNkxXajlGcmxsNnpacGJHSXJSN2ZiM2lneUFXM0o1eDJpcFUzcG92eGRyNGx1M2hwa1FycmNYWjlJTEpCQjYxQVhHVTZCV01wNFdZcUktank4bXY4RHFUWXRhd3lBNWsxSHhMOWpFSnE4ZGF2a2lsUFZkbEN1bExPX3JqaGJhWGNuVnNILWREMGR3WGdkYWc?oc=5",
-     "via": "Google News",
+     "url": "https://www.caixinglobal.com/2026-12-16/icc-to-set-up-global-trade-finance-center-in-hong-kong-102515842.html",
+     "via": "",
      "published": "2026-12-15T17:21+00:00",
      "summary": ""
     },
@@ -1600,7 +1426,41 @@
      "summary": "The Hong Kong Monetary Authority (HKMA) has signed an agreement with one of the world’s largest business organisations to establish an international trade finance hub in the city to promote global trade and further enhance Hong Kong’s role as an international financial centre. Under the agreement signed on Tuesday, the HKMA and the International Chamber of Commerce (ICC) will set up an ICC Global "
     }
    ],
-   "id": 35
+   "id": 28
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Business Standard",
+    "The Indian Express"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-14T11:24+00:00",
+   "earliest": "2026-12-14T10:34+00:00",
+   "items": [
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Retail inflation stays above RBI's 6% ceiling for 2nd month at 6.17% in Nov",
+     "url": "https://www.business-standard.com/economy/news/retail-inflation-stays-above-rbi-s-6-ceiling-for-2nd-month-at-6-17-in-nov-126121400876_1.html",
+     "via": "",
+     "published": "2026-12-14T11:24+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "Retail inflation stays over 6% in November, food prices rise 9%",
+     "url": "https://indianexpress.com/article/business/household-inflation-rises-to-6-17-percent-november-11005230/",
+     "via": "",
+     "published": "2026-12-14T10:34+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 29
   },
   {
    "independent_outlets": 2,
@@ -1634,7 +1494,7 @@
      "summary": ""
     }
    ],
-   "id": 36
+   "id": 30
   }
  ]
 }
