@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-17T01:04:49+00:00",
+ "fetched_at": "2026-12-17T01:37:47+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 41,
- "items_read": 737,
+ "outlets_read": 40,
+ "items_read": 732,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -37,12 +37,14 @@
   },
   "Yicai Global": {
    "region": "China",
-   "items": 12,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ayicaiglobal.com%20when%3A3d&hl=en-US: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mysteel": {
    "region": "China",
-   "items": 48,
+   "items": 40,
    "errors": []
   },
   "Nikkei Asia": {
@@ -52,12 +54,14 @@
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 5,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aenglish.kyodonews.net%20when%3A3d&hl: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 27,
+   "items": 23,
    "errors": []
   },
   "DigiTimes": {
@@ -69,12 +73,12 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 30,
+   "items": 29,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Deutsche Welle": {
@@ -94,12 +98,12 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 18,
+   "items": 19,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "Al Arabiya": {
@@ -124,12 +128,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 16,
+   "items": 15,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 27,
+   "items": 25,
    "errors": []
   },
   "Axios": {
@@ -156,12 +160,12 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 21,
+   "items": 20,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "Mining.com.au": {
@@ -176,7 +180,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 30,
+   "items": 29,
    "errors": []
   },
   "PortNews": {
@@ -191,12 +195,12 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 20,
+   "items": 31,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 19,
+   "items": 18,
    "errors": []
   },
   "The Indian Express": {
@@ -208,15 +212,13 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 28,
+   "items": 29,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 0,
-   "errors": [
-    "https://news.google.com/rss/search?q=site%3Athejakartapost.com%20when%3A3d&hl=en: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 17,
+   "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
@@ -230,12 +232,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 32,
+   "items": 31,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 4,
+   "items": 7,
    "errors": []
   },
   "Newsroom Panama": {
@@ -317,6 +319,62 @@
    "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
+    "Seatrade Maritime",
+    "Al Jazeera",
+    "Al Arabiya",
+    "gCaptain"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-17T01:11+00:00",
+   "earliest": "2026-12-16T17:29+00:00",
+   "items": [
+    {
+     "outlet": "Seatrade Maritime",
+     "region": "Europe",
+     "title": "Saudi operated tanker sunk in attack off Djibouti",
+     "url": "https://www.seatrade-maritime.com/security/saudi-operated-tanker-sunk-in-attack-off-djibouti",
+     "via": "",
+     "published": "2026-12-17T01:11+00:00",
+     "summary": "Four of 23 crew are missing and others injured are Dominica-flagged vessel struck by unknown projectile"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-16T23:57+00:00",
+     "summary": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway."
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Tanker sank off Djibouti in ‘likely’ Houthi attack",
+     "url": "https://english.alarabiya.net/News/world/2026/12/16/tanker-sank-off-djibouti-in-likely-houthi-attack",
+     "via": "",
+     "published": "2026-12-16T19:09+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
+     "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
+     "via": "",
+     "published": "2026-12-16T17:29+00:00",
+     "summary": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified..."
+    }
+   ],
+   "id": 2
+  },
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
     "MINING.COM",
     "Associated Press",
     "ABC News (Australia)",
@@ -367,7 +425,7 @@
      "summary": "The man was arrested overseas on Dec 15 and is awaiting extradition to New Zealand."
     }
    ],
-   "id": 2
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -413,7 +471,7 @@
      "summary": "Two Indian-origin men have been arrested in California after police recovered stolen Nvidia chips worth over $200 million from two hijacked trailers."
     }
    ],
-   "id": 3
+   "id": 4
   },
   {
    "independent_outlets": 3,
@@ -459,7 +517,7 @@
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 5
   },
   {
    "independent_outlets": 3,
@@ -505,97 +563,7 @@
      "summary": ""
     }
    ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Al Arabiya",
-    "gCaptain"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-16T23:57+00:00",
-   "earliest": "2026-12-16T17:29+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
-     "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-16T23:57+00:00",
-     "summary": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway."
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Tanker sank off Djibouti in ‘likely’ Houthi attack",
-     "url": "https://english.alarabiya.net/News/world/2026/12/16/tanker-sank-off-djibouti-in-likely-houthi-attack",
-     "via": "",
-     "published": "2026-12-16T19:09+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Tanker Sinks After Attack Off Djibouti, Multiple Casualties Reported",
-     "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/",
-     "via": "",
-     "published": "2026-12-16T17:29+00:00",
-     "summary": "A tanker sank after being struck by an unidentified projectile off Djibouti on Wednesday, with multiple casualties reported, the United Kingdom Maritime Trade Operations (UKMTO) said. UKMTO said a verified..."
-    }
-   ],
    "id": 6
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Financial Times",
-    "Business Standard"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia"
-   ],
-   "latest": "2026-12-16T22:58+00:00",
-   "earliest": "2026-12-16T17:46+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
-     "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
-     "via": "",
-     "published": "2026-12-16T22:58+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Financial Times",
-     "region": "Europe",
-     "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
-     "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
-     "via": "",
-     "published": "2026-12-16T19:06+00:00",
-     "summary": "Deal would be the first part of an agreement Jensen Huang inked with Apollo Global, Blackstone, Goldman Sachs and others"
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Anthropic in talks for $17bn financing to purchase Nvidia AI chips",
-     "url": "https://www.business-standard.com/companies/news/anthropic-in-talks-for-17bn-financing-to-purchase-nvidia-ai-chips-126121601675_1.html",
-     "via": "",
-     "published": "2026-12-16T17:46+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 7
   },
   {
    "independent_outlets": 3,
@@ -640,42 +608,128 @@
      "summary": "North Korea fired the missiles at around 4.20pm from the Jongju area in North Phyongan province."
     }
    ],
+   "id": 7
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [
+    [
+     "Africanews",
+     "Euronews"
+    ]
+   ],
+   "outlets": [
+    "Africanews",
+    "Euronews",
+    "The Jakarta Post"
+   ],
+   "regions": [
+    "Africa",
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-16T19:09+00:00",
+   "earliest": "2026-12-14T14:14+00:00",
+   "items": [
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
+     "url": "http://www.africanews.com/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts/",
+     "via": "",
+     "published": "2026-12-16T19:09+00:00",
+     "summary": "Rescuers continue to search devastated homes in Serbia following factory explosions that killed at least 14 people. With winter approaching, survivors face homelessness and uncertainty. The disaster killed at least 14 people and injured more than 1,800, devastating much of the small town."
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
+     "url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+     "via": "",
+     "published": "2026-12-16T19:09+00:00",
+     "summary": "Rescuers continue to search devastated homes in Serbia following factory explosions that killed at least 14 people. With winter approaching, survivors face homelessness and uncertainty. The disaster killed at least 14 people and injured more than 1,800, devastating much of the small town."
+    },
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Indonesian among 14 killed in Serbia factory blast",
+     "url": "https://www.thejakartapost.com/world/2026/12/15/indonesian-among-14-killed-in-serbia-factory-blast",
+     "via": "",
+     "published": "2026-12-14T14:14+00:00",
+     "summary": ""
+    }
+   ],
    "id": 8
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Livemint / Economic Times",
-    "Bloomberg"
+    "The Straits Times",
+    "Reuters"
    ],
    "regions": [
-    "North America",
-    "South Asia"
+    "Europe",
+    "Southeast Asia"
    ],
-   "latest": "2026-12-17T00:53+00:00",
-   "earliest": "2026-12-16T22:13+00:00",
+   "latest": "2026-12-17T01:29+00:00",
+   "earliest": "2026-12-16T22:28+00:00",
    "items": [
     {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "SpaceX developing in-house AI chip with Broadcom, sources say",
+     "url": "https://www.straitstimes.com/business/spacex-developing-in-house-ai-chip-with-broadcom-sources-say",
      "via": "",
-     "published": "2026-12-17T00:53+00:00",
-     "summary": "Asian markets rallied as gains in US chip stocks revived optimism about artificial intelligence, lifting South Korean tech shares. Japan's shares advanced, and the Kospi climbed 2.1%, led by SK Hynix and Samsung. Investors feared Federal Reserve hikes, volatility and doubts about AI spending's durability. Oil rose on Middle East tensions, Treasuries steadied and Bitcoin hovered near $44,000 as dea"
+     "published": "2026-12-17T01:29+00:00",
+     "summary": "SpaceX plans to produce the chip as early as mid-2028."
     },
     {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Asian Stocks Rise as AI Optimism Builds, Oil Gains: Markets Wrap",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
+     "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
      "via": "",
-     "published": "2026-12-16T22:13+00:00",
-     "summary": "Asian stocks climbed as a rally in US chipmakers revived optimism over the artificial intelligence trade, outweighing concerns over further Federal Reserve interest-rate hikes. Oil advanced."
+     "published": "2026-12-16T22:28+00:00",
+     "summary": ""
     }
    ],
    "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Bloomberg",
+    "Deutsche Welle"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-17T01:03+00:00",
+   "earliest": "2026-12-16T16:12+00:00",
+   "items": [
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "India, EU Sign Landmark Trade Agreement",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-17/india-eu-sign-landmark-trade-agreement-video",
+     "via": "",
+     "published": "2026-12-17T01:03+00:00",
+     "summary": "India and the European Union inked a trade agreement reached earlier this year, cementing their economic partnership as mounting uncertainty in global commerce drives both to diversify their ties. Both the EU and India are keen to broaden their trade relationships after feeling the brunt of President Donald Trump’s tariff war. Bloomberg's Rosalind Mathieson has more. (Source: Bloomberg)"
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "European Union and India sign 'landmark' trade deal",
+     "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-16T16:12+00:00",
+     "summary": "The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP."
+    }
+   ],
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -710,7 +764,42 @@
      "summary": "Donald Trump hosted Chinese President Xi Jinping for a private dinner after the G20 summit in Florida. The discussions came amid continuing differences over tariffs, AI safeguards, rare earth exports and a possible extension of the US-China trade truce."
     }
    ],
-   "id": 10
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Jakarta Post",
+    "BNamericas"
+   ],
+   "regions": [
+    "Latin America",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-16T23:36+00:00",
+   "earliest": "2026-12-15T19:15+00:00",
+   "items": [
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "EU-Indonesia trade deal clears final hurdle in European Parliament",
+     "url": "https://www.thejakartapost.com/business/2026/12/17/eu-indonesia-trade-deal-clears-final-hurdle-in-european-parliament",
+     "via": "",
+     "published": "2026-12-16T23:36+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Canada's Zacatecas Silver clears final hurdle to drill in Mexico's Sonora",
+     "url": "https://www.bnamericas.com/en/news/canadas-zacatecas-silver-clears-final-hurdle-to-drill-in-mexicos-sonora",
+     "via": "",
+     "published": "2026-12-15T19:15+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -745,7 +834,7 @@
      "summary": "TotalEnergies and Sembcorp Fuels have agreed to establish a 50:50 LNG bunkering joint venture in Singapore, with a new 18,600-cubic-meter bunker vessel scheduled to begin operating in January 2027. The..."
     }
    ],
-   "id": 11
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -780,7 +869,7 @@
      "summary": "The acquisition would give the Canadian miner six producing mines in Mexico and a foothold in Peru through the Kolpa mine."
     }
    ],
-   "id": 12
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -815,7 +904,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -850,7 +939,42 @@
      "summary": ""
     }
    ],
-   "id": 14
+   "id": 16
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Jakarta Post",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-16T12:22+00:00",
+   "earliest": "2026-12-15T07:54+00:00",
+   "items": [
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Indonesia denies plan to buy Russian S-400 missile systems from Turkey - Politics",
+     "url": "https://www.thejakartapost.com/indonesia/2026/12/16/indonesia-denies-plan-to-buy-russian-s-400-missile-systems-from-turkey",
+     "via": "",
+     "published": "2026-12-16T12:22+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s400-missile-defenses",
+     "via": "",
+     "published": "2026-12-15T07:54+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -885,7 +1009,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -920,77 +1044,7 @@
      "summary": "The projects owned by Viridis Mining and Meteoric Resources now face delays."
     }
    ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Kyodo News",
-    "South China Morning Post"
-   ],
-   "regions": [
-    "China",
-    "East Asia"
-   ],
-   "latest": "2026-12-16T11:23+00:00",
-   "earliest": "2026-12-16T09:27+00:00",
-   "items": [
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "China, U.S. agree to cooperate in chip sector for mutual benefit",
-     "url": "https://english.kyodonews.net/articles/-/94676",
-     "via": "",
-     "published": "2026-12-16T11:23+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Xi, Trump agree chip cooperation as AI risks hang over G20 summit",
-     "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378323/xi-trump-agree-chip-cooperation-ai-risks-hang-over-g20-summit",
-     "via": "",
-     "published": "2026-12-16T09:27+00:00",
-     "summary": "China and the United States agreed to cooperate in the chip sector “to achieve mutual benefit and win-win results”, Chinese state media reported after Presidents Xi Jinping and Donald Trump met for the fourth time this year. The US was willing to export more chips to China, Xinhua cited Trump as saying, following a two-and-a-half-hour dinner in Miami on Tuesday. The report did not say which chips "
-    }
-   ],
-   "id": 17
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mysteel",
-    "MINING.COM"
-   ],
-   "regions": [
-    "China",
-    "North America"
-   ],
-   "latest": "2026-12-16T10:27+00:00",
-   "earliest": "2026-12-15T13:00+00:00",
-   "items": [
-    {
-     "outlet": "Mysteel",
-     "region": "China",
-     "title": "Iron ore portside prices: Tianjin p...",
-     "url": "https://www.mysteel.net/daily-prices/7282645-iron-ore-portside-prices-tianjin-port",
-     "via": "",
-     "published": "2026-12-16T10:27+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Iron ore glut set to nearly double as Simandou ramps up",
-     "url": "https://www.mining.com/iron-ore-glut-set-to-nearly-double-as-simandou-ramps-up/",
-     "via": "",
-     "published": "2026-12-15T13:00+00:00",
-     "summary": "Falling Chinese steel output and rising shipments from Guinea have pushed prices to their lowest level in four years."
-    }
-   ],
-   "id": 18
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1025,7 +1079,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1060,7 +1114,7 @@
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1080,8 +1134,8 @@
      "outlet": "Nikkei Asia",
      "region": "East Asia",
      "title": "TSMC picks Texas for new $22.6bn chip campus, governor says",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-picks-texas-for-new-22.6bn-chip-campus-governor-says",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQktCazFwVTBodWtTeENjT3JCVThYMUxOWW9PcHdpX245cEYzSTZOSk4tNFlKMkg2NFBqcHhuT1lIXzZ6cC16WDQtQzcwSU85Z0hpVllTNnZodkp0cFhyUHFnZmI1Y1gzM3Q1cDRCMVJhbmRBUkhFcWd3TVoxVWFDTWdJS2ZNMldwUG04WDRRUVVEbFFaei1Mb1I4WVVwUnB2N3Q3RFEtcDZwU01BSWo4?oc=5",
+     "via": "Google News",
      "published": "2026-12-16T04:51+00:00",
      "summary": ""
     },
@@ -1095,7 +1149,7 @@
      "summary": "The state will provide grants of more than US$260 million to the Asian firm."
     }
    ],
-   "id": 21
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1130,7 +1184,7 @@
      "summary": "Vindaloo Deeps could boost output and extend mine life, with a maiden reserve estimate due in the first quarter of 2027."
     }
    ],
-   "id": 22
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1165,7 +1219,7 @@
      "summary": ""
     }
    ],
-   "id": 23
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1200,13 +1254,19 @@
      "summary": ""
     }
    ],
-   "id": 24
+   "id": 25
   },
   {
    "independent_outlets": 2,
-   "same_headline_groups": [],
+   "same_headline_groups": [
+    [
+     "Mining Weekly",
+     "The Jakarta Post"
+    ]
+   ],
    "outlets": [
     "Mining Weekly",
+    "The Jakarta Post",
     "VnExpress International"
    ],
    "regions": [
@@ -1226,6 +1286,15 @@
      "summary": ""
     },
     {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "In rare move, Australia's central bank pares gold reserves as others buy",
+     "url": "https://www.thejakartapost.com/business/2026/12/15/in-rare-move-australias-central-bank-pares-gold-reserves-as-others-buy",
+     "via": "",
+     "published": "2026-12-15T04:04+00:00",
+     "summary": ""
+    },
+    {
      "outlet": "VnExpress International",
      "region": "Southeast Asia",
      "title": "Australia's central bank sells 36 tons of gold reserves for foreign currency",
@@ -1235,7 +1304,7 @@
      "summary": "Australia's central bank said it had sold 36 metric tons, or nearly half, of its gold reserves, in its first ​sale in nearly 30 years to boost foreign currency holdings."
     }
    ],
-   "id": 25
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1270,7 +1339,42 @@
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 27
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Business Standard",
+    "Times of Israel"
+   ],
+   "regions": [
+    "Middle East",
+    "South Asia"
+   ],
+   "latest": "2026-12-14T18:08+00:00",
+   "earliest": "2026-12-14T09:41+00:00",
+   "items": [
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Russia behind June cyberattack on UK energy sector, says UK PM Andy Burnham",
+     "url": "https://www.business-standard.com/world-news/russia-behind-june-cyberattack-on-uk-energy-sector-says-uk-pm-andy-burnham-126121400527_1.html",
+     "via": "",
+     "published": "2026-12-14T18:08+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "British leader says Russia behind cyberattack on the UK energy sector in June",
+     "url": "https://www.timesofisrael.com/british-leader-says-russia-behind-cyberattack-on-the-uk-energy-sector-in-june/",
+     "via": "",
+     "published": "2026-12-14T09:41+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 28
   },
   {
    "independent_outlets": 2,
@@ -1305,7 +1409,41 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 29
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Financial Times"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "latest": "2026-12-16T22:58+00:00",
+   "earliest": "2026-12-16T19:06+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
+     "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
+     "via": "",
+     "published": "2026-12-16T22:58+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal",
+     "url": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
+     "via": "",
+     "published": "2026-12-16T19:06+00:00",
+     "summary": "Deal would be the first part of an agreement Jensen Huang inked with Apollo Global, Blackstone, Goldman Sachs and others"
+    }
+   ],
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1339,7 +1477,7 @@
      "summary": ""
     }
    ],
-   "id": 28
+   "id": 31
   },
   {
    "independent_outlets": 2,
@@ -1373,7 +1511,7 @@
      "summary": ""
     }
    ],
-   "id": 29
+   "id": 32
   },
   {
    "independent_outlets": 2,
@@ -1407,7 +1545,41 @@
      "summary": "The ruling, nearly four years after the company was ousted, leaves N’Djamena’s nationalisation of the oil assets intact, and both sides are already spinning the verdict"
     }
    ],
-   "id": 30
+   "id": 33
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Livemint / Economic Times",
+    "Business Standard"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-16T14:30+00:00",
+   "earliest": "2026-12-16T13:28+00:00",
+   "items": [
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Auto part exports to North America grow at a four-year high despite tariff turmoil",
+     "url": "https://www.livemint.com/news/india/auto-component-exports-north-america-us-trump-tariffs-11797425919623.html",
+     "via": "",
+     "published": "2026-12-16T14:30+00:00",
+     "summary": "India’s auto parts exports to North America rose 11.8% to $4.07 billion in April-September, the fastest growth in four years despite the US tariff hit. The resilience comes ahead of a trade agreement that is likely to bring greater tariff certainty for Indian suppliers."
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Auto component exports to North America rise nearly 12% despite US tariffs",
+     "url": "https://www.business-standard.com/economy/news/auto-component-exports-to-north-america-rise-nearly-12-despite-us-tariffs-126121601174_1.html",
+     "via": "",
+     "published": "2026-12-16T13:28+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 34
   },
   {
    "independent_outlets": 2,
@@ -1441,41 +1613,7 @@
      "summary": "Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27-nation EU that could transform how India and Europe do business. But can Indian businesses seize the opportunity?"
     }
    ],
-   "id": 31
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Yicai Global",
-    "South China Morning Post"
-   ],
-   "regions": [
-    "China"
-   ],
-   "latest": "2026-12-16T08:08+00:00",
-   "earliest": "2026-12-16T00:00+00:00",
-   "items": [
-    {
-     "outlet": "Yicai Global",
-     "region": "China",
-     "title": "China Probes Green Energy Giant GCL, Controller Over Disclosure Violations",
-     "url": "https://www.yicaiglobal.com/news/china-probes-green-energy-giant-gcl-controller-over-disclosure-violations",
-     "via": "",
-     "published": "2026-12-16T08:08+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "GCL Technology shares plunge 25% as China probes solar power tycoon Zhu Gongshan",
-     "url": "https://www.scmp.com/business/china-business/article/3378216/chinas-securities-regulator-launches-probe-solar-power-tycoon-zhu-gongshan",
-     "via": "",
-     "published": "2026-12-16T00:00+00:00",
-     "summary": "Shares in companies linked to Chinese solar energy tycoon Zhu Gongshan tumbled on Wednesday after China’s securities regulator launched an investigation into him and his company GCL System Integration Technology over suspected information disclosure violations. GCL System Integration said in a filing with the Shenzhen Stock Exchange on Tuesday that it had received a notice from the China Securitie"
-    }
-   ],
-   "id": 32
+   "id": 35
   },
   {
    "independent_outlets": 2,
@@ -1509,7 +1647,7 @@
      "summary": "The Hong Kong Monetary Authority (HKMA) has signed an agreement with one of the world’s largest business organisations to establish an international trade finance hub in the city to promote global trade and further enhance Hong Kong’s role as an international financial centre. Under the agreement signed on Tuesday, the HKMA and the International Chamber of Commerce (ICC) will set up an ICC Global "
     }
    ],
-   "id": 33
+   "id": 36
   },
   {
    "independent_outlets": 2,
@@ -1543,7 +1681,7 @@
      "summary": ""
     }
    ],
-   "id": 34
+   "id": 37
   }
  ]
 }
