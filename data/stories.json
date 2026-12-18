@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-17T23:54:02+00:00",
+ "fetched_at": "2026-12-18T00:41:00+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 724,
+ "outlets_read": 40,
+ "items_read": 651,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -17,13 +17,17 @@
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 15,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aminingweekly.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 41,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aecofinagency.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Caixin Global": {
    "region": "China",
@@ -47,8 +51,10 @@
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 29,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com%20when%3A3d&hl=en-US: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Kyodo News": {
    "region": "East Asia",
@@ -57,7 +63,7 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 26,
+   "items": 23,
    "errors": []
   },
   "DigiTimes": {
@@ -102,12 +108,12 @@
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 24,
+   "items": 28,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 11,
+   "items": 12,
    "errors": []
   },
   "Amwaj.media": {
@@ -122,12 +128,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 13,
+   "items": 12,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 21,
+   "items": 19,
    "errors": []
   },
   "Axios": {
@@ -144,7 +150,7 @@
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 31,
+   "items": 32,
    "errors": []
   },
   "gCaptain": {
@@ -159,12 +165,12 @@
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 3,
+   "items": 5,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 26,
+   "items": 27,
    "errors": []
   },
   "RNZ": {
@@ -174,7 +180,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 32,
+   "items": 31,
    "errors": []
   },
   "PortNews": {
@@ -189,12 +195,12 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 24,
+   "items": 23,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 13,
+   "items": 12,
    "errors": []
   },
   "The Indian Express": {
@@ -206,7 +212,7 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 25,
+   "items": 29,
    "errors": []
   },
   "The Jakarta Post": {
@@ -216,7 +222,7 @@
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 9,
+   "items": 11,
    "errors": []
   },
   "MercoPress": {
@@ -291,47 +297,132 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Ecofin Agency",
-    "MINING.COM",
-    "Nikkei Asia"
+    "Al Jazeera",
+    "Times of Israel",
+    "gCaptain"
    ],
    "regions": [
-    "Africa",
-    "East Asia",
+    "Middle East",
     "North America"
    ],
-   "latest": "2026-12-17T06:52+00:00",
-   "earliest": "2026-12-15T21:10+00:00",
+   "latest": "2026-12-18T00:00+00:00",
+   "earliest": "2026-12-17T16:37+00:00",
    "items": [
     {
-     "outlet": "Ecofin Agency",
-     "region": "Africa",
-     "title": "Japan's Sumitomo Opens New African Copper Front After Madagascar Exit",
-     "url": "https://www.ecofinagency.com/news-industry/1712-61934-japans-sumitomo-opens-new-african-copper-front-after-madagascar-exit",
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
      "via": "",
-     "published": "2026-12-17T06:52+00:00",
+     "published": "2026-12-18T00:00+00:00",
+     "summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began."
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Iran reportedly hits at least 8 oil tankers across Mideast within 24 hours",
+     "url": "https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/",
+     "via": "",
+     "published": "2026-12-17T17:19+00:00",
      "summary": ""
     },
     {
-     "outlet": "MINING.COM",
+     "outlet": "gCaptain",
      "region": "North America",
-     "title": "Sumitomo backs Appian’s $400 million Namibia copper project",
-     "url": "https://www.mining.com/sumitomo-backs-appians-400-million-namibia-copper-project/",
+     "title": "Iran Hits at Least Eight Oil Tankers in a Day",
+     "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
      "via": "",
-     "published": "2026-12-16T12:08+00:00",
-     "summary": "Sumitomo has taken a 5% stake and the companies have signed an MOU that sets out the basis for a framework for cooperation on future co-investments."
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Japan's Sumitomo teams with UK fund on Namibia copper mine project",
-     "url": "https://asia.nikkei.com/business/markets/commodities/japan-s-sumitomo-teams-with-uk-fund-on-namibia-copper-mine-project",
-     "via": "",
-     "published": "2026-12-15T21:10+00:00",
-     "summary": ""
+     "published": "2026-12-17T16:37+00:00",
+     "summary": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday."
     }
    ],
    "id": 2
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [
+    [
+     "Reuters",
+     "The Straits Times"
+    ]
+   ],
+   "outlets": [
+    "Times of Israel",
+    "Reuters",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-17T19:42+00:00",
+   "earliest": "2026-12-17T04:19+00:00",
+   "items": [
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Led by Russia and France, UN envoys demand Israel leave Syria after deadly strike on peacekeepers",
+     "url": "https://www.timesofisrael.com/led-by-russia-and-france-un-envoys-demand-israel-leave-syria-after-deadly-strike-on-peacekeepers/",
+     "via": "",
+     "published": "2026-12-17T19:42+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Envoys call on Israel to withdraw from Syria, UN-maintained buffer zone after deadly strike",
+     "url": "https://www.reuters.com/world/asia-pacific/nepal-calls-investigation-deadly-israeli-strike-un-peacekeepers-syria-2026-12-17/",
+     "via": "",
+     "published": "2026-12-17T17:00+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Envoys call on Israel to withdraw from Syria, UN-maintained buffer zone after deadly strike",
+     "url": "https://www.straitstimes.com/asia/nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria",
+     "via": "",
+     "published": "2026-12-17T04:19+00:00",
+     "summary": "GENEVA/BEIRUT, Dec 17 - United Nations envoys, including from Russia and France, called on Israel on Thursday to withdraw its forces from southern Syria and an adjacent buffer zone maintained by a UN force after an Israeli artillery strike killed four Nepalese peacekeepers."
+    }
+   ],
+   "id": 3
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Oceania",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-18T00:00+00:00",
+   "earliest": "2026-12-17T21:39+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Copper rallies hard as the Nasdaq surges",
+     "url": "https://mining.com.au/copper-rallies-hard-as-the-nasdaq-surges/",
+     "via": "",
+     "published": "2026-12-18T00:00+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally",
+     "url": "https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally",
+     "via": "",
+     "published": "2026-12-17T21:39+00:00",
+     "summary": "Nvidia shares surged about 12% for their biggest daily percentage gain since Nov 23."
+    }
+   ],
+   "id": 4
   },
   {
    "independent_outlets": 2,
@@ -366,42 +457,77 @@
      "summary": "Commerce Secretary Howard Lutnick attempted to deflect blame Thursday as senators pressed him over allegations that he delayed action to curb suspected Nvidia chip smuggling to China. Why it matters: Lutnick is fighting for his political life amid intense bipartisan criticism of his leadership — and senators are signaling that their investigation into the Trump administration's handling of chip ex"
     }
    ],
-   "id": 3
+   "id": 5
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Rio Times",
-    "Al Arabiya"
+    "Financial Times",
+    "Associated Press"
    ],
    "regions": [
-    "Latin America",
-    "Middle East"
+    "Europe",
+    "North America"
    ],
-   "latest": "2026-12-17T20:57+00:00",
-   "earliest": "2026-12-16T19:09+00:00",
+   "latest": "2026-12-17T21:13+00:00",
+   "earliest": "2026-12-16T21:44+00:00",
    "items": [
     {
-     "outlet": "Rio Times",
-     "region": "Latin America",
-     "title": "Tanker Sinks Off Djibouti After Attack",
-     "url": "https://www.riotimesonline.com/tanker-sinks-off-djibouti-gulf-of-aden-attack-2026/",
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+     "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
      "via": "",
-     "published": "2026-12-17T20:57+00:00",
-     "summary": "A tanker sank in the Gulf of Aden near Djibouti on 16 December 2026 after a projectile strike; no group has claimed it and the crew count is disputed. The post Tanker Sinks Off Djibouti After Attack appeared first on The Rio Times ."
+     "published": "2026-12-17T21:13+00:00",
+     "summary": "Nvidia leads way higher after weeks of volatile trading on Wall Street"
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Tanker sank off Djibouti in ‘likely’ Houthi attack",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSlQ0bUJBdlU5MExUMnBIa2NkZDVaejRuMGVTUzNDWDVtSjQycXpMUG1YdXdVckFULVpkdktlcWVzVjItaFJiWW5uMFVlcjJHOG5uQ0thVVVJc0ZKelc2T3FnOXA3QkVjMjdPNEE5R0Vnb2JaT0t1cEdBWE0tdkR3YzVGeFlsamtNMlh4QkZjZ3lWdjNnNi1vblV6R0JoWEtpTHfSAacBQVVfeXFMTUFrWnNCc3lxandrX0dHa3dIYjYzS05JNGl5V2RhWV9sbVotWkx4VmFyUUNBMmlldGlQb2lidmFoMWZiWUtQUkw3bnc1ZmtnajFsMEFyNGYyOG8zSGNDbGZqTENleWJMWU5pTHVxOURIaklZSEFmVVVTMEN4Qm4xdkFpTXAtSWxzVjF4d041bFRJWVhYX19mTHBxeTNRbm0xRF9Jc2xZSjg?oc=5",
-     "via": "Google News",
-     "published": "2026-12-16T19:09+00:00",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+     "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf",
+     "via": "",
+     "published": "2026-12-16T21:44+00:00",
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 6
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Axios",
+    "South China Morning Post"
+   ],
+   "regions": [
+    "China",
+    "North America"
+   ],
+   "latest": "2026-12-17T20:53+00:00",
+   "earliest": "2026-12-17T15:16+00:00",
+   "items": [
+    {
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "AG Blanche says he has no knowledge on Alice Huang indictment",
+     "url": "https://www.axios.com/2026/12/17/blanche-alice-huang-indictment-lutnick-testimony",
+     "via": "",
+     "published": "2026-12-17T20:53+00:00",
+     "summary": "Attorney General Todd Blanche distanced himself Thursday from Commerce Secretary Howard Lutnick's testimony that an indictment for Alice Huang, the suspected Chinese spy with whom Nvidia's CEO had an affair, was imminent, multiple outlets reported. Why it matters: During a bipartisan grilling, Lutnick made news when he said Alice Huang and her partner Kang Wei would be indicted \"very soon.\" Drivin"
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Lutnick expects Alice Huang indictment, defends chip controls in US Senate hearing",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
+     "via": "",
+     "published": "2026-12-17T15:16+00:00",
+     "summary": "US Commerce Secretary Howard Lutnick on Thursday said he expected Alice Huang, an alleged Chinese espionage asset who had an affair with Nvidia’s founder, to be indicted “very very soon”, as he defended American chip export controls during a combative Senate hearing. The revelation came as lawmakers from both parties pressed Lutnick on how advanced Nvidia technology had reached China, signalling t"
+    }
+   ],
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -421,8 +547,8 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Russian oil refining remains at post-Soviet lows, sources say",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSFY5M2pObmx6S0lFMlVSOFBtN19Gc3hYV2hDb2ZRQWtrTzRVblBUYXB3U0ljNEQ0MzdtNW5ja25reE5IYmRjQTRrRWwyUWE0MFZkaENqQUlUMkdJd0VVWk1wV3dxeVlaZDY4NWw1ZTFxTlQ5NVh5TG90NG9IVFVCWUg3SndBQWtHajFIcGdiNWxPYTdYNXgtQ3VBcmQxTkp2NnRVV3g5MktRbHNkc0twUdIBtgFBVV95cUxNbjNZeGtnMGpaX3N1MFI0UDlmRDU2VUpxRnAtZVRoQ3UyZEdQb0dteWNNeG8zN3Y0dEJLTDlUNk9Ha2V6RFN2Zi04UXVTQmpaT2V0SmM1ZVJBTXRkd1NLcFNaMlJsUWJsZGdtRDNkUVMtdUJDRzV2Q1V4QmtfSURidUUwWXc1MGpEdlZhZi1kUkZGUzBKWUtmN2hNUWJveUZXeGFhbnRpR1dWajNEWUZpWjBHZk1Ddw?oc=5",
-     "via": "Google News",
+     "url": "https://english.alarabiya.net/News/world/2026/12/18/russian-oil-refining-remains-at-postsoviet-lows-sources-say",
+     "via": "",
      "published": "2026-12-17T20:27+00:00",
      "summary": ""
     },
@@ -436,7 +562,7 @@
      "summary": ""
     }
    ],
-   "id": 5
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -456,8 +582,8 @@
      "outlet": "Mining.com.au",
      "region": "Oceania",
      "title": "Congo regulator orders cancellation of Kamoa-Kakula open-pit mining tender",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQlVRZWJEX0RtZ0FmZXIzb2FkLVJ4M3RTRmdGR1BYcU9RUDlsOWNFOGVlMS1Scm9ZdlFhdHBiMzg0Qm0ycUk1NzM5Nk5FNjRjRzlibnFzdGVLTi03bG5Yei1jcEg3ZnpxSVdYeHVoVkNNRkRicXNqVUwwRnNIVTVqYjNEVWV6alVhSWtWTVBuYU1QZ2NJaEE2M2E4NW5hdw?oc=5",
-     "via": "Google News",
+     "url": "https://mining.com.au/congo-regulator-orders-cancellation-of-kamoa-kakula-open-pit-mining-tender/",
+     "via": "",
      "published": "2026-12-17T19:40+00:00",
      "summary": ""
     },
@@ -471,7 +597,7 @@
      "summary": "Regulator suspects some bidders for open-pit mining contracts used front companies to get around Congolese ownership rules."
     }
    ],
-   "id": 6
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -506,7 +632,7 @@
      "summary": "Federal Reserve Bank of Cleveland President Beth Hammack said she expects policymakers will need to raise interest rates a few more times next year to cool persistent inflation."
     }
    ],
-   "id": 7
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -541,7 +667,7 @@
      "summary": ""
     }
    ],
-   "id": 8
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -576,42 +702,7 @@
      "summary": ""
     }
    ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "gCaptain"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-17T17:30+00:00",
-   "earliest": "2026-12-17T16:37+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Iran reportedly hits at least 8 oil tankers across Mideast within 24 hours",
-     "url": "https://www.timesofisrael.com/iran-reportedly-hits-at-least-8-oil-tankers-across-mideast-within-24-hours/",
-     "via": "",
-     "published": "2026-12-17T17:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Iran Hits at Least Eight Oil Tankers in a Day",
-     "url": "https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/",
-     "via": "",
-     "published": "2026-12-17T16:37+00:00",
-     "summary": "Iran hit at least eight oil tankers in incidents across the Middle East in the last 24 hours, marking the biggest number of strikes in a single day since the US-Israeli war with Iran began in February, maritime security sources said on Thursday."
-    }
-   ],
-   "id": 10
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -646,7 +737,7 @@
      "summary": "The European Central Bank raises borrowing costs for the third time this year at Christine Lagarde's final meeting as president. She leaves her successor an energy shock that refuses to fade, a weaker euro, and stubborn inflation rates."
     }
    ],
-   "id": 11
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -681,7 +772,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -716,7 +807,7 @@
      "summary": "A smiling yellow hot air balloon crashing into electricity pylons is the subject of Banksy's latest artwork. The mural, entitled 'The Office Party', appeared overnight on the side of a shop in the Welsh city of Newport, Wales."
     }
    ],
-   "id": 13
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -745,13 +836,13 @@
      "outlet": "Associated Press",
      "region": "North America",
      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
-     "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
+     "via": "Google News",
      "published": "2026-12-17T10:09+00:00",
      "summary": ""
     }
    ],
-   "id": 14
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -786,7 +877,77 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 17
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Jakarta Post",
+    "BNamericas"
+   ],
+   "regions": [
+    "Latin America",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-16T23:36+00:00",
+   "earliest": "2026-12-15T19:15+00:00",
+   "items": [
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "EU-Indonesia trade deal clears final hurdle in European Parliament",
+     "url": "https://www.thejakartapost.com/business/2026/12/17/eu-indonesia-trade-deal-clears-final-hurdle-in-european-parliament",
+     "via": "",
+     "published": "2026-12-16T23:36+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Canada's Zacatecas Silver clears final hurdle to drill in Mexico's Sonora",
+     "url": "https://www.bnamericas.com/en/news/canadas-zacatecas-silver-clears-final-hurdle-to-drill-in-mexicos-sonora",
+     "via": "",
+     "published": "2026-12-15T19:15+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 18
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Africanews",
+    "The Jakarta Post"
+   ],
+   "regions": [
+    "Africa",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-16T19:09+00:00",
+   "earliest": "2026-12-15T02:42+00:00",
+   "items": [
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
+     "url": "http://www.africanews.com/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts/",
+     "via": "",
+     "published": "2026-12-16T19:09+00:00",
+     "summary": "Rescuers continue to search devastated homes in Serbia following factory explosions that killed at least 14 people. With winter approaching, survivors face homelessness and uncertainty. The disaster killed at least 14 people and injured more than 1,800, devastating much of the small town."
+    },
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Indonesian among 14 killed in Serbia factory blast",
+     "url": "https://www.thejakartapost.com/world/2026/12/15/indonesian-among-14-killed-in-serbia-factory-blast?utm_source",
+     "via": "",
+     "published": "2026-12-15T02:42+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -821,7 +982,7 @@
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -856,127 +1017,7 @@
      "summary": "China and the United States agreed to cooperate in the chip sector “to achieve mutual benefit and win-win results”, Chinese state media reported after Presidents Xi Jinping and Donald Trump met for the fourth time this year. The US was willing to export more chips to China, Xinhua cited Trump as saying, following a two-and-a-half-hour dinner in Miami on Tuesday. The report did not say which chips "
     }
    ],
-   "id": 17
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Nikkei Asia",
-    "The Straits Times"
-   ],
-   "regions": [
-    "East Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-16T04:51+00:00",
-   "earliest": "2026-12-16T04:45+00:00",
-   "items": [
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "TSMC picks Texas for new $22.6bn chip campus, governor says",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-picks-texas-for-new-22.6bn-chip-campus-governor-says",
-     "via": "",
-     "published": "2026-12-16T04:51+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Taiwan’s TSMC picks site for US$22.6 billion chipmaking plant in Texas",
-     "url": "https://www.straitstimes.com/business/taiwans-tsmc-picks-site-for-us22-6-billion-chipmaking-plant-in-texas",
-     "via": "",
-     "published": "2026-12-16T04:45+00:00",
-     "summary": "The state will provide grants of more than US$260 million to the Asian firm."
-    }
-   ],
-   "id": 18
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Ecofin Agency",
-    "MINING.COM"
-   ],
-   "regions": [
-    "Africa",
-    "North America"
-   ],
-   "latest": "2026-12-16T03:53+00:00",
-   "earliest": "2026-12-15T09:30+00:00",
-   "items": [
-    {
-     "outlet": "Ecofin Agency",
-     "region": "Africa",
-     "title": "Burkina Faso Could Gain More From Endeavour Mining's New Gold Discovery",
-     "url": "https://www.ecofinagency.com/news-industry/1612-61890-burkina-faso-could-gain-more-from-endeavour-minings-new-gold-discovery",
-     "via": "",
-     "published": "2026-12-16T03:53+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Endeavour Mining lifts gold resources 50% at Burkina Faso mine",
-     "url": "https://www.mining.com/endeavour-mining-lifts-gold-resources-50-at-burkina-faso-mine/",
-     "via": "",
-     "published": "2026-12-15T09:30+00:00",
-     "summary": "Vindaloo Deeps could boost output and extend mine life, with a maiden reserve estimate due in the first quarter of 2027."
-    }
-   ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "Mining Weekly",
-     "The Jakarta Post"
-    ]
-   ],
-   "outlets": [
-    "Mining Weekly",
-    "The Jakarta Post",
-    "VnExpress International"
-   ],
-   "regions": [
-    "Africa",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-15T07:32+00:00",
-   "earliest": "2026-12-15T03:13+00:00",
-   "items": [
-    {
-     "outlet": "Mining Weekly",
-     "region": "Africa",
-     "title": "In rare move, Australia's central bank pares gold reserves as others buy",
-     "url": "https://www.miningweekly.com/article/in-rare-move-australias-central-bank-pares-gold-reserves-as-others-buy-2026-12-15",
-     "via": "",
-     "published": "2026-12-15T07:32+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "In rare move, Australia's central bank pares gold reserves as others buy",
-     "url": "https://www.thejakartapost.com/business/2026/12/15/in-rare-move-australias-central-bank-pares-gold-reserves-as-others-buy",
-     "via": "",
-     "published": "2026-12-15T04:04+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "VnExpress International",
-     "region": "Southeast Asia",
-     "title": "Australia's central bank sells 36 tons of gold reserves for foreign currency",
-     "url": "https://e.vnexpress.net/news/business/economy/australia-s-central-bank-sells-36-tons-of-gold-reserves-for-foreign-currency-5156228.html",
-     "via": "",
-     "published": "2026-12-15T03:13+00:00",
-     "summary": "Australia's central bank said it had sold 36 metric tons, or nearly half, of its gold reserves, in its first ​sale in nearly 30 years to boost foreign currency holdings."
-    }
-   ],
-   "id": 20
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1004,13 +1045,13 @@
      "outlet": "ABC News (Australia)",
      "region": "Oceania",
      "title": "Woolworths delays online shopping restart until 2027 after cyber attacks",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMzVhZS11aWdCc2R4ZXZyUEJsbDgtd0c4Ry05cmxzdVNuNU5WSVlwalBIRVBtRllHRDJVejFPSmVzX1BzUEpFVTRYc3hxY0RSV3FERWpQd0FsRnpuUzd4QzNoTFZGeWNOd0JBRlZ3bDdrZkl1Tmhhdmt3bUprbTNMR2F1eU1uMnpPV0Q2d0FmVVZUZG92M0lKdEJPLXIzZUk0cG1R?oc=5",
-     "via": "Google News",
+     "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
+     "via": "",
      "published": "2026-12-16T06:35+00:00",
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1044,7 +1085,7 @@
      "summary": "India cut the windfall tax on diesel exports to 50 paise per litre and scrapped it on aviation turbine fuel, citing an easing in global oil prices. The duties are reviewed every fortnight and were introduced to support domestic fuel availability during the West Asia conflict."
     }
    ],
-   "id": 22
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1078,7 +1119,7 @@
      "summary": "The European Central Bank raised interest rates for the third time this year, taking its deposit rate to 2.75%, as the Iran war's energy shock keeps inflation high. The move caps a year marked by a weak euro as Pablo Hernández de Cos is set to take over from Christine Lagarde in February."
     }
    ],
-   "id": 23
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1112,7 +1153,7 @@
      "summary": ""
     }
    ],
-   "id": 24
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1146,7 +1187,7 @@
      "summary": "Shares in companies linked to Chinese solar energy tycoon Zhu Gongshan tumbled on Wednesday after China’s securities regulator launched an investigation into him and his company GCL System Integration Technology over suspected information disclosure violations. GCL System Integration said in a filing with the Shenzhen Stock Exchange on Tuesday that it had received a notice from the China Securitie"
     }
    ],
-   "id": 25
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1180,7 +1221,7 @@
      "summary": "The Hong Kong Monetary Authority (HKMA) has signed an agreement with one of the world’s largest business organisations to establish an international trade finance hub in the city to promote global trade and further enhance Hong Kong’s role as an international financial centre. Under the agreement signed on Tuesday, the HKMA and the International Chamber of Commerce (ICC) will set up an ICC Global "
     }
    ],
-   "id": 26
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1214,7 +1255,41 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 28
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Jakarta Post",
+    "VnExpress International"
+   ],
+   "regions": [
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-15T04:04+00:00",
+   "earliest": "2026-12-15T03:13+00:00",
+   "items": [
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "In rare move, Australia's central bank pares gold reserves as others buy",
+     "url": "https://www.thejakartapost.com/business/2026/12/15/in-rare-move-australias-central-bank-pares-gold-reserves-as-others-buy",
+     "via": "",
+     "published": "2026-12-15T04:04+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "VnExpress International",
+     "region": "Southeast Asia",
+     "title": "Australia's central bank sells 36 tons of gold reserves for foreign currency",
+     "url": "https://e.vnexpress.net/news/business/economy/australia-s-central-bank-sells-36-tons-of-gold-reserves-for-foreign-currency-5156228.html",
+     "via": "",
+     "published": "2026-12-15T03:13+00:00",
+     "summary": "Australia's central bank said it had sold 36 metric tons, or nearly half, of its gold reserves, in its first ​sale in nearly 30 years to boost foreign currency holdings."
+    }
+   ],
+   "id": 29
   }
  ]
 }
