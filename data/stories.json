@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T22:51:17+00:00",
+ "fetched_at": "2026-12-20T23:52:12+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 44,
@@ -12,12 +12,14 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 2,
+   "items": 1,
    "errors": []
   },
   "Ecofin Agency": {
@@ -32,7 +34,7 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 22,
+   "items": 21,
    "errors": []
   },
   "Yicai Global": {
@@ -62,7 +64,7 @@
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 21,
+   "items": 23,
    "errors": []
   },
   "Reuters": {
@@ -122,12 +124,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 8,
+   "items": 10,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "Axios": {
@@ -159,17 +161,17 @@
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 11,
+   "items": 9,
    "errors": []
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Interfax": {
@@ -189,7 +191,7 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 26,
+   "items": 27,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -199,10 +201,8 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 5,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
@@ -216,7 +216,7 @@
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 6,
+   "items": 5,
    "errors": []
   },
   "MercoPress": {
@@ -242,11 +242,10 @@
  },
  "clusters": [
   {
-   "independent_outlets": 6,
+   "independent_outlets": 5,
    "same_headline_groups": [],
    "outlets": [
     "Al Jazeera",
-    "Mining.com.au",
     "Reuters",
     "Deutsche Welle",
     "BNamericas",
@@ -256,8 +255,7 @@
     "Europe",
     "Latin America",
     "Middle East",
-    "North America",
-    "Oceania"
+    "North America"
    ],
    "latest": "2026-12-20T18:09+00:00",
    "earliest": "2026-12-18T08:57+00:00",
@@ -270,15 +268,6 @@
      "via": "",
      "published": "2026-12-20T18:09+00:00",
      "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river."
-    },
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Chile orders suspension of Anglo American’s Los Bronces copper mine",
-     "url": "https://mining.com.au/chile-orders-suspension-of-anglo-americans-los-bronces-copper-mine/",
-     "via": "",
-     "published": "2026-12-20T01:21+00:00",
-     "summary": ""
     },
     {
      "outlet": "Reuters",
@@ -323,9 +312,9 @@
    "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
+    "Associated Press",
     "Reuters",
     "gCaptain",
-    "Associated Press",
     "Al Arabiya"
    ],
    "regions": [
@@ -333,9 +322,18 @@
     "Middle East",
     "North America"
    ],
-   "latest": "2026-12-20T03:17+00:00",
+   "latest": "2026-12-20T13:23+00:00",
    "earliest": "2026-12-18T08:00+00:00",
    "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
+     "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351",
+     "via": "",
+     "published": "2026-12-20T13:23+00:00",
+     "summary": ""
+    },
     {
      "outlet": "Reuters",
      "region": "Europe",
@@ -355,15 +353,6 @@
      "summary": "By Judy Lagrou Dec 19, 2026 (Bloomberg) –Three people were rescued alive after a US military strike on a suspected drug-smuggling boat in the eastern Pacific on Friday, an unusual outcome..."
     },
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
-     "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351",
-     "via": "",
-     "published": "2026-12-19T20:44+00:00",
-     "summary": ""
-    },
-    {
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Latest US strike on a boat accused of smuggling drugs in the Caribbean kills three",
@@ -376,11 +365,12 @@
    "id": 2
   },
   {
-   "independent_outlets": 3,
+   "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
     "Al Arabiya",
     "ABC News (Australia)",
+    "Australian Financial Review",
     "Reuters"
    ],
    "regions": [
@@ -410,6 +400,15 @@
      "summary": ""
     },
     {
+     "outlet": "Australian Financial Review",
+     "region": "Oceania",
+     "title": "Home Affairs latest to be hit by IT incident",
+     "url": "https://www.afr.com/politics/federal/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files-20261220-p61nqq?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "via": "",
+     "published": "2026-12-20T01:45+00:00",
+     "summary": "US military kills four in strike on alleged drug boat; Victoria ditches treaty, names First Nations head. Follow live."
+    },
+    {
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Australia’s Home Affairs hit by cyber attack on online services",
@@ -420,6 +419,52 @@
     }
    ],
    "id": 3
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-20T22:28+00:00",
+   "earliest": "2026-12-20T08:30+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+     "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-20T22:28+00:00",
+     "summary": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Families prepare for worst as India coal mine rescue enters final phase",
+     "url": "https://www.reuters.com/world/india/army-divers-join-india-coal-mine-rescue-scant-hope-survivors-week-2026-12-20/",
+     "via": "",
+     "published": "2026-12-20T12:33+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Families told to prepare for worst as India coal mine search enters final phase",
+     "url": "https://www.straitstimes.com/asia/south-asia/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on1",
+     "via": "",
+     "published": "2026-12-20T08:30+00:00",
+     "summary": "Army divers joined a search for eight missing miners as flooding hampered efforts to recover bodies."
+    }
+   ],
+   "id": 4
   },
   {
    "independent_outlets": 3,
@@ -465,7 +510,7 @@
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 5
   },
   {
    "independent_outlets": 3,
@@ -510,7 +555,7 @@
      "summary": ""
     }
    ],
-   "id": 5
+   "id": 6
   },
   {
    "independent_outlets": 3,
@@ -555,32 +600,23 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 7
   },
   {
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Times of Israel",
     "Reuters",
-    "Al Arabiya"
+    "Al Arabiya",
+    "Times of Israel"
    ],
    "regions": [
     "Europe",
     "Middle East"
    ],
-   "latest": "2026-12-20T16:50+00:00",
-   "earliest": "2026-12-20T08:56+00:00",
+   "latest": "2026-12-20T11:25+00:00",
+   "earliest": "2026-12-20T01:58+00:00",
    "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Jordan executes 3 men over deadly church attack, 6 others for separate terror offenses",
-     "url": "https://www.timesofisrael.com/jordan-to-execute-three-men-over-deadly-church-attack-state-media-says/",
-     "via": "",
-     "published": "2026-12-20T16:50+00:00",
-     "summary": ""
-    },
     {
      "outlet": "Reuters",
      "region": "Europe",
@@ -598,9 +634,18 @@
      "via": "",
      "published": "2026-12-20T08:56+00:00",
      "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Jordan executes 3 men over deadly church attack, 6 others for separate terror offenses",
+     "url": "https://www.timesofisrael.com/jordan-to-execute-three-men-over-deadly-church-attack-state-media-says/",
+     "via": "",
+     "published": "2026-12-20T01:58+00:00",
+     "summary": ""
     }
    ],
-   "id": 7
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -635,7 +680,7 @@
      "summary": ""
     }
    ],
-   "id": 8
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -670,7 +715,7 @@
      "summary": ""
     }
    ],
-   "id": 9
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -705,7 +750,7 @@
      "summary": "Tedros Adhanom Ghebreyesus, who was in Mabalako, North Kivu, on Sunday, said Ebola cases had \"doubled\" and deaths had \"tripled\" since two November attacks in the Democratic Republic of Congo."
     }
    ],
-   "id": 10
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -738,41 +783,6 @@
      "via": "",
      "published": "2026-12-19T15:26+00:00",
      "summary": ""
-    }
-   ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-20T12:33+00:00",
-   "earliest": "2026-12-20T08:30+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Families prepare for worst as India coal mine rescue enters final phase",
-     "url": "https://www.reuters.com/world/india/army-divers-join-india-coal-mine-rescue-scant-hope-survivors-week-2026-12-20/",
-     "via": "",
-     "published": "2026-12-20T12:33+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Families told to prepare for worst as India coal mine search enters final phase",
-     "url": "https://www.straitstimes.com/asia/south-asia/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on1",
-     "via": "",
-     "published": "2026-12-20T08:30+00:00",
-     "summary": "Army divers joined a search for eight missing miners as flooding hampered efforts to recover bodies."
     }
    ],
    "id": 12
@@ -1166,15 +1176,24 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Euronews",
-    "Reuters"
+    "Reuters",
+    "Euronews"
    ],
    "regions": [
     "Europe"
    ],
-   "latest": "2026-12-20T21:44+00:00",
-   "earliest": "2026-12-20T19:57+00:00",
+   "latest": "2026-12-20T22:33+00:00",
+   "earliest": "2026-12-20T21:44+00:00",
    "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "US Senate passes export-control legislation amid Nvidia concerns",
+     "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+     "via": "",
+     "published": "2026-12-20T22:33+00:00",
+     "summary": ""
+    },
     {
      "outlet": "Euronews",
      "region": "Europe",
@@ -1183,15 +1202,6 @@
      "via": "",
      "published": "2026-12-20T21:44+00:00",
      "summary": "The proposed restrictions have exposed divisions in Washington, with lawmakers pushing for tighter controls despite President Donald Trump's support for Nvidia president Jensen Huang."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "US Senate passes export-control legislation amid Nvidia concerns",
-     "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
-     "via": "",
-     "published": "2026-12-20T19:57+00:00",
-     "summary": ""
     }
    ],
    "id": 24
@@ -1234,35 +1244,69 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
+    "The Indian Express",
+    "Business Standard"
    ],
    "regions": [
-    "Middle East"
+    "South Asia"
    ],
-   "latest": "2026-12-19T14:19+00:00",
-   "earliest": "2026-12-19T10:14+00:00",
+   "latest": "2026-12-19T15:39+00:00",
+   "earliest": "2026-12-19T12:35+00:00",
    "items": [
     {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Three members of Gaza family said killed in IDF strike targeting Hamas operative",
-     "url": "https://www.timesofisrael.com/three-members-of-gaza-family-said-killed-in-idf-strike-targeting-hamas-operative/",
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "Essar Ports wins Rs 8,000-crore Dadri logistics hub project",
+     "url": "https://indianexpress.com/article/business/essar-ports-dadri-logistics-hub-greater-noida-11013048/",
      "via": "",
-     "published": "2026-12-19T14:19+00:00",
+     "published": "2026-12-19T15:39+00:00",
      "summary": ""
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Israel kills several members of Gaza family in strike: Hospital",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/19/israel-kills-several-members-of-gaza-family-in-strike-hospital",
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Essar Ports wins ₹8,000 crore multimodal logistics hub project in Dadri",
+     "url": "https://www.business-standard.com/companies/news/essar-ports-wins-rs-8000-crore-multimodal-logistics-hub-dadri-greater-noida-126121900661_1.html",
      "via": "",
-     "published": "2026-12-19T10:14+00:00",
+     "published": "2026-12-19T12:35+00:00",
      "summary": ""
     }
    ],
    "id": 26
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Hindu",
+    "The Indian Express"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-19T12:57+00:00",
+   "earliest": "2026-12-18T14:27+00:00",
+   "items": [
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+     "url": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece",
+     "via": "",
+     "published": "2026-12-19T12:57+00:00",
+     "summary": "In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance"
+    },
+    {
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "RBI Governor favours continued tightening as inflation risks persist: MPC minutes",
+     "url": "https://indianexpress.com/article/business/rbi-mpc-minutes-sanjay-malhotra-repo-rate-6-percent-inflation-tightening-11011856/",
+     "via": "",
+     "published": "2026-12-18T14:27+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1296,7 +1340,7 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 28
   }
  ]
 }
