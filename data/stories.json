@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-20T01:44:47+00:00",
+ "fetched_at": "2026-12-20T05:01:22+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 592,
+ "outlets_read": 38,
+ "items_read": 510,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -32,32 +32,34 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 32,
+   "items": 31,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 2,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ayicaiglobal.com%20when%3A3d&hl=en-US: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mysteel": {
    "region": "China",
-   "items": 42,
+   "items": 36,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 16,
+   "items": 15,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 6,
+   "items": 8,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 31,
+   "items": 25,
    "errors": []
   },
   "DigiTimes": {
@@ -67,8 +69,10 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 32,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Areuters.com%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Financial Times": {
    "region": "Europe",
@@ -77,7 +81,7 @@
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 10,
+   "items": 9,
    "errors": []
   },
   "Euronews": {
@@ -97,23 +101,27 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 10,
+   "items": 11,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 30,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aenglish.alarabiya.net%20when%3A3d&hl: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 20,
+   "items": 23,
    "errors": []
   },
   "Amwaj.media": {
    "region": "Middle East",
-   "items": 2,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aamwaj.media%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "MEED": {
    "region": "Middle East",
@@ -122,12 +130,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 12,
+   "items": 10,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "Axios": {
@@ -154,7 +162,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 14,
+   "items": 18,
    "errors": []
   },
   "Australian Financial Review": {
@@ -164,7 +172,7 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 13,
+   "items": 11,
    "errors": []
   },
   "RNZ": {
@@ -184,7 +192,7 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 24,
+   "items": 23,
    "errors": []
   },
   "Business Standard": {
@@ -206,12 +214,12 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 19,
+   "items": 15,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 9,
+   "items": 5,
    "errors": []
   },
   "VnExpress International": {
@@ -231,7 +239,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 2,
+   "items": 0,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,97 +250,89 @@
  },
  "clusters": [
   {
-   "independent_outlets": 6,
+   "independent_outlets": 5,
    "same_headline_groups": [],
    "outlets": [
-    "Business Standard",
-    "Al Arabiya",
-    "Livemint / Economic Times",
-    "Reuters",
-    "Euronews",
-    "The Straits Times"
+    "Mining.com.au",
+    "Deutsche Welle",
+    "Bloomberg",
+    "BNamericas",
+    "MINING.COM"
    ],
    "regions": [
     "Europe",
-    "Middle East",
-    "South Asia",
-    "Southeast Asia"
+    "Latin America",
+    "North America",
+    "Oceania"
    ],
-   "latest": "2026-12-19T07:42+00:00",
-   "earliest": "2026-12-18T08:46+00:00",
+   "latest": "2026-12-20T01:18+00:00",
+   "earliest": "2026-12-18T08:57+00:00",
    "items": [
     {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Hopes for Bengal coal mine blast survivors fade as flooding hampers rescue",
-     "url": "https://www.business-standard.com/india-news/hopes-for-bengal-coal-mine-blast-survivors-fade-as-flooding-hampers-rescue-126121900325_1.html",
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Chile orders suspension of Anglo American’s Los Bronces copper mine",
+     "url": "https://mining.com.au/chile-orders-suspension-of-anglo-americans-los-bronces-copper-mine/",
      "via": "",
-     "published": "2026-12-19T07:42+00:00",
+     "published": "2026-12-20T01:18+00:00",
      "summary": ""
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Hopes fade for survivors of India coal mine blast with 42 dead",
-     "url": "https://english.alarabiya.net/News/world/2026/12/19/hopes-fade-for-survivors-of-india-coal-mine-blast-with-42-dead",
-     "via": "",
-     "published": "2026-12-19T06:37+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Centre forms high level committee to probe Chinakuri mine explosion as death toll reaches 42",
-     "url": "https://www.livemint.com/news/chinakuri-mine-explosion-eastern-coalfields-coal-ministry-west-bengal-underground-mine-blast-mining-safety-11797605568482.html",
-     "via": "",
-     "published": "2026-12-19T05:39+00:00",
-     "summary": "The 15-day inquiry will examine the cause of the underground explosion, compliance with safety norms and the effectiveness of rescue operations."
-    },
-    {
-     "outlet": "Reuters",
+     "outlet": "Deutsche Welle",
      "region": "Europe",
-     "title": "India coal mine rescue resumes despite deadly gases, death toll hits 42",
-     "url": "https://www.reuters.com/world/india/rescuers-battle-toxic-gases-survival-hopes-fade-india-coal-mine-36-killed-2026-12-18/",
+     "title": "Chile suspends Anglo American copper mine after pollution spill",
+     "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-12-18T15:18+00:00",
+     "published": "2026-12-19T21:30+00:00",
+     "summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+     "via": "",
+     "published": "2026-12-19T14:01+00:00",
+     "summary": "Anglo American Plc’s Los Bronces copper mine in Chile was ordered to shut down for 10 days following a string of spills into sources of drinking water for the capital, Santiago."
+    },
+    {
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Copper at risk in Chile: snowmelt constrains Los Bronces as Anglo American faces fines or closure",
+     "url": "https://www.bnamericas.com/en/features/copper-at-risk-in-chile-snowmelt-constrains-los-bronces-as-anglo-american-faces-fines-or-closure",
+     "via": "",
+     "published": "2026-12-18T15:42+00:00",
      "summary": ""
     },
     {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
-     "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Anglo American keeps Chile mine open as spill strains drinking-water supply",
+     "url": "https://www.mining.com/anglo-american-keeps-chile-mine-open-as-spill-strains-drinking-water-supply/",
      "via": "",
-     "published": "2026-12-18T13:29+00:00",
-     "summary": "Rescuers had advanced about 2.9 kilometres into the mine by early Friday before operations were suspended due to a damaged ventilation system, the company said."
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "What is hampering India’s rescue effort after deadly coal mine blast?",
-     "url": "https://www.straitstimes.com/asia/south-asia/what-is-hampering-indias-rescue-effort-after-deadly-coal-mine-blast",
-     "via": "",
-     "published": "2026-12-18T08:46+00:00",
-     "summary": "With the death toll at 42 on Dec 18, rescuers are trying to clear poisonous gases without triggering another explosion."
+     "published": "2026-12-18T08:57+00:00",
+     "summary": "The miner faces up to $13.8 million in fines for river discharges and will assess the effect on copper output and costs."
     }
    ],
    "id": 1
   },
   {
-   "independent_outlets": 4,
+   "independent_outlets": 5,
    "same_headline_groups": [],
    "outlets": [
     "CBC News",
+    "ABC News (Australia)",
     "gCaptain",
     "Deutsche Welle",
-    "Reuters"
+    "Euronews"
    ],
    "regions": [
     "Europe",
-    "North America"
+    "North America",
+    "Oceania"
    ],
    "latest": "2026-12-19T21:53+00:00",
-   "earliest": "2026-12-18T20:28+00:00",
+   "earliest": "2026-12-19T08:51+00:00",
    "items": [
     {
      "outlet": "CBC News",
@@ -341,6 +341,15 @@
      "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000",
      "via": "",
      "published": "2026-12-19T21:53+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Romania blames Russia for Black Sea drone strikes on ships",
+     "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
+     "via": "",
+     "published": "2026-12-19T18:51+00:00",
      "summary": ""
     },
     {
@@ -362,13 +371,13 @@
      "summary": "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions."
     },
     {
-     "outlet": "Reuters",
+     "outlet": "Euronews",
      "region": "Europe",
-     "title": "Three Black Sea ships struck by drones, Romania says",
-     "url": "https://www.reuters.com/world/romania-searching-missing-captain-cargo-ship-2026-12-18/",
+     "title": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
+     "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
      "via": "",
-     "published": "2026-12-18T20:28+00:00",
-     "summary": ""
+     "published": "2026-12-19T08:51+00:00",
+     "summary": "European Council President António Costa condemned the \"reported Russian drone attacks\" in a post on X on Saturday, saying \"these reckless actions pose a serious threat to maritime security and freedom of navigation in the Black Sea.\""
     }
    ],
    "id": 2
@@ -377,63 +386,26 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
-    "Al Arabiya",
-    "Reuters"
+    "gCaptain",
+    "Al Jazeera",
+    "Associated Press"
    ],
    "regions": [
-    "Europe",
     "Middle East",
     "North America"
    ],
-   "latest": "2026-12-19T16:55+00:00",
-   "earliest": "2026-12-19T13:12+00:00",
+   "latest": "2026-12-20T02:58+00:00",
+   "earliest": "2026-12-19T20:44+00:00",
    "items": [
     {
-     "outlet": "Associated Press",
+     "outlet": "gCaptain",
      "region": "North America",
-     "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-     "url": "https://apnews.com/article/romania-russia-drones-black-sea-ukraine-1f1bd3bebc6cd421f1bbafe7d17d3b2b",
+     "title": "Three People Survive US Strike On Suspected Drug-Smuggling Boat",
+     "url": "https://gcaptain.com/three-people-survive-us-strike-on-suspected-drug-smuggling-boat/",
      "via": "",
-     "published": "2026-12-19T16:55+00:00",
-     "summary": ""
+     "published": "2026-12-20T02:58+00:00",
+     "summary": "By Judy Lagrou Dec 19, 2026 (Bloomberg) –Three people were rescued alive after a US military strike on a suspected drug-smuggling boat in the eastern Pacific on Friday, an unusual outcome..."
     },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Romanian president blames Russia for drone attacks against three ships in Black Sea",
-     "url": "https://english.alarabiya.net/News/world/2026/12/19/romanian-president-blames-russia-for-drone-attacks-against-three-ships-in-black-sea",
-     "via": "",
-     "published": "2026-12-19T14:50+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
-     "url": "https://www.reuters.com/world/romanian-president-blames-russia-drone-strikes-ships-black-sea-2026-12-19/",
-     "via": "",
-     "published": "2026-12-19T13:12+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 3
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Reuters",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-19T21:10+00:00",
-   "earliest": "2026-12-18T08:00+00:00",
-   "items": [
     {
      "outlet": "Al Jazeera",
      "region": "Middle East",
@@ -444,70 +416,16 @@
      "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters."
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Three people survive strike on drug boat in Pacific, US military says",
-     "url": "https://www.reuters.com/world/americas/three-people-rescued-after-us-strike-suspected-drug-boat-wsj-reports-2026-12-19/",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
+     "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351",
      "via": "",
-     "published": "2026-12-19T21:05+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Latest US strike on a boat accused of smuggling drugs in the Caribbean kills three",
-     "url": "https://english.alarabiya.net/News/world/2026/12/18/latest-us-strike-on-a-boat-accused-of-smuggling-drugs-in-the-caribbean-kills-three-",
-     "via": "",
-     "published": "2026-12-18T08:00+00:00",
+     "published": "2026-12-19T20:44+00:00",
      "summary": ""
     }
    ],
-   "id": 4
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Reuters",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-19T20:02+00:00",
-   "earliest": "2026-12-18T19:00+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-     "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-19T20:02+00:00",
-     "summary": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
-     "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-hit-three-power-stations-saudi-arabias-jazan-region-no-2026-12-19/",
-     "via": "",
-     "published": "2026-12-19T14:17+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Houthis attacked power distribution station in Jazan, Saudi-led coalition says",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/18/houthis-attacked-power-distribution-station-in-jazan-saudiled-coalition-says",
-     "via": "",
-     "published": "2026-12-18T19:00+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 5
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -552,144 +470,51 @@
      "summary": "US Commerce Secretary Howard Lutnick on Thursday said he expected Alice Huang, an alleged Chinese espionage asset who had an affair with Nvidia’s founder, to be indicted “very very soon”, as he defended American chip export controls during a combative Senate hearing. The revelation came as lawmakers from both parties pressed Lutnick on how advanced Nvidia technology had reached China, signalling t"
     }
    ],
-   "id": 6
+   "id": 4
   },
   {
-   "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "Al Arabiya",
-     "Reuters"
-    ]
-   ],
-   "outlets": [
-    "Al Arabiya",
-    "Reuters",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-18T15:15+00:00",
-   "earliest": "2026-12-18T07:32+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Japan’s biggest postwar military buildup reaches factories and homes",
-     "url": "https://english.alarabiya.net/News/world/2026/12/18/japan-s-biggest-postwar-military-buildup-reaches-factories-and-homes",
-     "via": "",
-     "published": "2026-12-18T15:15+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Japan's biggest postwar military buildup reaches factories and homes",
-     "url": "https://www.reuters.com/world/china/japans-biggest-postwar-military-buildup-reaches-factories-homes-2026-12-18/",
-     "via": "",
-     "published": "2026-12-18T15:10+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Japan’s biggest postwar military build-up reaches factories and homes",
-     "url": "https://www.straitstimes.com/asia/east-asia/japans-biggest-postwar-military-buildup-reaches-factories-and-homes",
-     "via": "",
-     "published": "2026-12-18T07:32+00:00",
-     "summary": "The latest plan marks a further retreat from postwar pacifism, placing greater emphasis on the country’s ability to keep fighting."
-    }
-   ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "gCaptain",
-     "Al Arabiya"
-    ]
-   ],
-   "outlets": [
-    "Reuters",
-    "gCaptain",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-18T13:59+00:00",
-   "earliest": "2026-12-18T11:42+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
-     "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
-     "via": "",
-     "published": "2026-12-18T13:59+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Eight Nations Discuss Shipping Security in Berlin",
-     "url": "https://gcaptain.com/eight-nations-discuss-shipping-security-in-berlin/",
-     "via": "",
-     "published": "2026-12-18T13:42+00:00",
-     "summary": "Foreign ministers from eight countries will meet in Berlin on Friday to discuss diplomatic efforts to end conflicts threatening vital shipping routes and driving up energy and food prices."
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Eight nations discuss shipping security in Berlin",
-     "url": "https://english.alarabiya.net/News/world/2026/12/18/eight-nations-meet-in-berlin-for-talks-on-securing-vital-global-shipping-routes",
-     "via": "",
-     "published": "2026-12-18T11:42+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 2,
+   "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Mining.com.au",
-    "Reuters"
+    "Livemint / Economic Times",
+    "Business Standard",
+    "The Hindu"
    ],
    "regions": [
-    "Europe",
-    "Oceania"
+    "South Asia"
    ],
-   "latest": "2026-12-20T01:18+00:00",
-   "earliest": "2026-12-19T22:42+00:00",
+   "latest": "2026-12-19T01:30+00:00",
+   "earliest": "2026-12-18T13:12+00:00",
    "items": [
     {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Chile orders suspension of Anglo American’s Los Bronces copper mine",
-     "url": "https://mining.com.au/chile-orders-suspension-of-anglo-americans-los-bronces-copper-mine/",
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "India’s chip design play gets a ₹24,000-cr war chest",
+     "url": "https://www.livemint.com/news/indias-startup-chip-incentives-to-exceed-24000-crore-11797601747748.html",
      "via": "",
-     "published": "2026-12-20T01:18+00:00",
+     "published": "2026-12-19T01:30+00:00",
+     "summary": "The government plans to offer up to ₹24,000 crore in incentives to 200 chip-design startups under Semicon 2.0, sharply increasing government support for domestic semiconductor technology.&nbsp;"
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "India eyes 40% of global chip design workforce, 200 startups under ISM 2.0",
+     "url": "https://www.business-standard.com/economy/news/india-eyes-40-of-global-chip-design-workforce-200-startups-under-ism-2-0-126121801202_1.html",
+     "via": "",
+     "published": "2026-12-18T14:36+00:00",
      "summary": ""
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
-     "url": "https://www.reuters.com/business/environment/chile-orders-suspension-anglo-americans-los-bronces-copper-mine-over-2026-12-19/",
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "India targets 200 semiconductor design firms by 2032, says Ashwini Vaishnaw",
+     "url": "https://www.thehindu.com/business/Industry/india-targets-200-semiconductor-design-firms-by-2032-says-ashwini-vaishnaw/article71831001.ece",
      "via": "",
-     "published": "2026-12-19T22:42+00:00",
-     "summary": ""
+     "published": "2026-12-18T13:12+00:00",
+     "summary": "Design firms and startups have raised ₹1,500 crore of VC funding, and this is the foundation that we are laying for Semicon 2.0. We will build on this foundation, and this figure will multiply by 10x or much more than that, says Additional Secretary Amitesh Kumar Sinha"
     }
    ],
-   "id": 9
+   "id": 5
   },
   {
    "independent_outlets": 2,
@@ -724,217 +549,7 @@
      "summary": "BYD has taken Jaguar Land Rover (JLR) to a British court over an intellectual property dispute that led to a sales ban on the Chinese carmaker’s premium new energy vehicle in Europe. The Shenzhen-based carmaker filed a case in the Patents Court, part of the United Kingdom’s High Court, as it sought to invalidate the design rights of JLR’s Defender sport-utility vehicle (SUV), BYD said in a stateme"
     }
    ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-20T00:54+00:00",
-   "earliest": "2026-12-19T22:07+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Jordan to execute three men for deadly church attack, state media say",
-     "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-20T00:54+00:00",
-     "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Jordan to execute three men over deadly church attack, state media says",
-     "url": "https://www.reuters.com/world/middle-east/jordan-execute-three-men-over-deadly-church-attack-state-media-says-2026-12-19/",
-     "via": "",
-     "published": "2026-12-19T22:07+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Deutsche Welle",
-    "Bloomberg"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-19T21:30+00:00",
-   "earliest": "2026-12-19T14:01+00:00",
-   "items": [
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Chile suspends Anglo American copper mine after pollution spill",
-     "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-19T21:30+00:00",
-     "summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation."
-    },
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
-     "via": "",
-     "published": "2026-12-19T14:01+00:00",
-     "summary": "Anglo American Plc’s Los Bronces copper mine in Chile was ordered to shut down for 10 days following a string of spills into sources of drinking water for the capital, Santiago."
-    }
-   ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "ABC News (Australia)",
-    "Euronews"
-   ],
-   "regions": [
-    "Europe",
-    "Oceania"
-   ],
-   "latest": "2026-12-19T18:51+00:00",
-   "earliest": "2026-12-19T08:51+00:00",
-   "items": [
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Romania blames Russia for Black Sea drone strikes on ships",
-     "url": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
-     "via": "",
-     "published": "2026-12-19T18:51+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
-     "url": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
-     "via": "",
-     "published": "2026-12-19T08:51+00:00",
-     "summary": "European Council President António Costa condemned the \"reported Russian drone attacks\" in a post on X on Saturday, saying \"these reckless actions pose a serious threat to maritime security and freedom of navigation in the Black Sea.\""
-    }
-   ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Australian Financial Review",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Oceania"
-   ],
-   "latest": "2026-12-19T09:39+00:00",
-   "earliest": "2026-12-19T08:52+00:00",
-   "items": [
-    {
-     "outlet": "Australian Financial Review",
-     "region": "Oceania",
-     "title": "Cambridge University chancellor steps back from duties",
-     "url": "https://www.afr.com/politics/federal/australia-news-live-updates-luigi-mangione-faces-us-sentencing-for-killing-healthcare-ceo-20261219-p61noa?ref=rss&utm_medium=rss&utm_source=rss_feed",
-     "via": "",
-     "published": "2026-12-19T09:39+00:00",
-     "summary": "The university says the move follows allegations of serious misconduct; Senior AI researcher Neel Nanda quits Google; Six killed on Australian roads. How the day unfolded."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
-     "url": "https://www.reuters.com/business/media-telecom/cambridge-university-chancellor-steps-back-duties-over-serious-misconduct-2026-12-19/",
-     "via": "",
-     "published": "2026-12-19T08:52+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-19T05:46+00:00",
-   "earliest": "2026-12-19T05:18+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "FAA officials push for AI to take some air traffic control duties: Report",
-     "url": "https://english.alarabiya.net/News/united-states/2026/12/19/faa-officials-push-for-ai-to-take-some-air-traffic-control-duties-report",
-     "via": "",
-     "published": "2026-12-19T05:46+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "FAA officials push for AI to take some air traffic control duties, NYT reports",
-     "url": "https://www.reuters.com/legal/government/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-2026-12-19/",
-     "via": "",
-     "published": "2026-12-19T05:18+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Deutsche Welle",
-    "South China Morning Post"
-   ],
-   "regions": [
-    "China",
-    "Europe"
-   ],
-   "latest": "2026-12-19T03:22+00:00",
-   "earliest": "2026-12-17T22:48+00:00",
-   "items": [
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
-     "url": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-19T03:22+00:00",
-     "summary": "Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform."
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Jacky Liang killing: US judge releases 15-year-old girl arrested in New York subway attack",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378536/jacky-liang-killing-us-judge-releases-15-year-old-girl-arrested-after-subway-beating",
-     "via": "",
-     "published": "2026-12-17T22:48+00:00",
-     "summary": "A teenage girl arrested after the beating on a New York City subway platform that killed Chinese immigrant chef Jacky Liang Jiecai – an attack that triggered worldwide outrage – was released into her mother’s custody on Thursday afternoon while she awaits trial. The 15-year-old girl is not accused of taking part in the beating that caused 42-year-old Liang’s death, but city lawyers argue she playe"
-    }
-   ],
-   "id": 16
+   "id": 6
   },
   {
    "independent_outlets": 2,
@@ -969,7 +584,7 @@
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -1004,7 +619,7 @@
      "summary": "The Commerce Department took steps on Friday to impose sweeping export restrictions on 47 foreign entities, signaling a broader crackdown on chip smuggling amid mounting criticism of its enforcement efforts. Why it matters: The move comes a day after Commerce Secretary Howard Lutnick faced a bipartisan grilling before the Senate Banking Committee over why he failed to prevent Singaporean firm Mega"
     }
    ],
-   "id": 18
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -1039,7 +654,7 @@
      "summary": "Interunity Management sentenced for APPS violations aboard tanker Symi after USCG found false oil record book"
     }
    ],
-   "id": 19
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -1074,110 +689,145 @@
      "summary": "With underground ore output at half the original target, the Chilean miner is weighing open-pit extensions through 2038."
     }
    ],
-   "id": 20
+   "id": 10
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Straits Times",
-    "Reuters"
+    "Associated Press",
+    "Africanews"
+   ],
+   "regions": [
+    "Africa",
+    "North America"
+   ],
+   "latest": "2026-12-18T15:21+00:00",
+   "earliest": "2026-12-17T16:22+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Death toll from Serbia’s explosives factory blasts rises to 16",
+     "url": "https://apnews.com/article/serbia-blast-victims-factory-explosives-death-toll-9aa2cfcf4601081ba53e9f8a0533304c",
+     "via": "",
+     "published": "2026-12-18T15:21+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Serbia: Residents return to devastated homes after deadly factory blasts",
+     "url": "http://www.africanews.com/2026/12/17/serbia-residents-return-to-devastated-homes-after-deadly-factory-blasts/",
+     "via": "",
+     "published": "2026-12-17T16:22+00:00",
+     "summary": "Five days after deadly factory explosions devastated Barič, residents returned on Thursday to find deserted streets, wrecked vehicles and badly damaged homes. Nearly 6,000 people were evacuated from the Serbian town and remain unable to return for good."
+    }
+   ],
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Euronews",
+    "The Straits Times"
    ],
    "regions": [
     "Europe",
     "Southeast Asia"
    ],
-   "latest": "2026-12-18T06:44+00:00",
-   "earliest": "2026-12-18T06:14+00:00",
+   "latest": "2026-12-18T13:29+00:00",
+   "earliest": "2026-12-18T08:46+00:00",
    "items": [
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
+     "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
+     "via": "",
+     "published": "2026-12-18T13:29+00:00",
+     "summary": "Rescuers had advanced about 2.9 kilometres into the mine by early Friday before operations were suspended due to a damaged ventilation system, the company said."
+    },
     {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
-     "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-     "url": "https://www.straitstimes.com/business/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
+     "title": "What is hampering India’s rescue effort after deadly coal mine blast?",
+     "url": "https://www.straitstimes.com/asia/south-asia/what-is-hampering-indias-rescue-effort-after-deadly-coal-mine-blast",
      "via": "",
-     "published": "2026-12-18T06:44+00:00",
-     "summary": "The previously unreported target shows its ambition to challenge Nvidia."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-     "url": "https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/",
-     "via": "",
-     "published": "2026-12-18T06:14+00:00",
-     "summary": ""
+     "published": "2026-12-18T08:46+00:00",
+     "summary": "With the death toll at 42 on Dec 18, rescuers are trying to clear poisonous gases without triggering another explosion."
     }
    ],
-   "id": 21
+   "id": 12
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
+    "Livemint / Economic Times",
+    "Business Standard"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-20T04:44+00:00",
+   "earliest": "2026-12-19T17:14+00:00",
+   "items": [
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Asansol mine blast: Firm operating mine signed contract just 53 days after incorporation; one more body recovered",
+     "url": "https://www.livemint.com/news/india/asansol-mine-blast-firm-operating-mine-signed-contract-just-53-days-after-incorporation-one-more-body-recovered-11797741001409.html",
+     "via": "",
+     "published": "2026-12-20T04:44+00:00",
+     "summary": "The Chinakuri mine blast has put BKB Transport under scrutiny over its contract and links to IMPPL, which operated the mine. Questions have emerged over how the 53-day-old firm secured the agreement with Eastern Coalfields."
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Rescuers battle to recover bodies as Chinakuri mine turns into watery grave",
+     "url": "https://www.business-standard.com/india-news/rescuers-battle-to-recover-bodies-as-chinakuri-mine-turns-into-watery-grave-126121900968_1.html",
+     "via": "",
+     "published": "2026-12-19T17:14+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 13
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "Times of Israel"
    ],
    "regions": [
     "Middle East"
    ],
-   "latest": "2026-12-19T14:19+00:00",
-   "earliest": "2026-12-19T10:14+00:00",
+   "latest": "2026-12-20T00:54+00:00",
+   "earliest": "2026-12-19T21:08+00:00",
    "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Jordan executes three men for deadly church attack",
+     "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-20T00:54+00:00",
+     "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November."
+    },
     {
      "outlet": "Times of Israel",
      "region": "Middle East",
-     "title": "Three members of Gaza family said killed in IDF strike targeting Hamas operative",
-     "url": "https://www.timesofisrael.com/three-members-of-gaza-family-said-killed-in-idf-strike-targeting-hamas-operative/",
+     "title": "Jordan says three men who carried out deadly church attack to be executed tonight",
+     "url": "https://www.timesofisrael.com/liveblog_entry/jordan-says-three-men-who-carried-out-deadly-church-attack-to-be-executed-tonight/",
      "via": "",
-     "published": "2026-12-19T14:19+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Israel kills several members of Gaza family in strike: Hospital",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/19/israel-kills-several-members-of-gaza-family-in-strike-hospital",
-     "via": "",
-     "published": "2026-12-19T10:14+00:00",
+     "published": "2026-12-19T21:08+00:00",
      "summary": ""
     }
    ],
-   "id": 22
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "DigiTimes",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia"
-   ],
-   "latest": "2026-12-18T07:30+00:00",
-   "earliest": "2026-12-17T02:31+00:00",
-   "items": [
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Vietnam opens advanced chip packaging lab to move beyond basic assembly",
-     "url": "https://www.digitimes.com/news/a20261218VL204/packaging-production-fc-bga-chips-testing.html",
-     "via": "",
-     "published": "2026-12-18T07:30+00:00",
-     "summary": "Vietnam has opened a facility for prototyping advanced chip packages, a step toward letting local chip designers develop and test packages at home rather than sending them overseas. The facility is also part of the country's push to move from low-value-added stages of the semiconductor supply chain to higher-value work. Prime Minister Le Minh Hung attended the inauguration of the first phase of VS"
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Vietnam moves up chip value chain with advanced packaging lab",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/vietnam-moves-up-chip-value-chain-with-advanced-packaging-lab",
-     "via": "",
-     "published": "2026-12-17T02:31+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 23
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -1211,7 +861,7 @@
      "summary": ""
     }
    ],
-   "id": 24
+   "id": 15
   }
  ]
 }
