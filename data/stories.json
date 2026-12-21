@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-21T01:55:56+00:00",
+ "fetched_at": "2026-12-21T05:41:20+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 44,
- "items_read": 484,
+ "outlets_read": 43,
+ "items_read": 508,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -17,7 +17,7 @@
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 1,
+   "items": 3,
    "errors": []
   },
   "Ecofin Agency": {
@@ -27,8 +27,10 @@
   },
   "Caixin Global": {
    "region": "China",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Acaixinglobal.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "South China Morning Post": {
    "region": "China",
@@ -37,42 +39,42 @@
   },
   "Yicai Global": {
    "region": "China",
-   "items": 1,
+   "items": 2,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 28,
+   "items": 49,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 23,
+   "items": 15,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 24,
+   "items": 22,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 28,
+   "items": 29,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 1,
+   "items": 3,
    "errors": []
   },
   "Deutsche Welle": {
@@ -92,17 +94,17 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 6,
+   "items": 5,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 30,
+   "items": 31,
    "errors": []
   },
   "Times of Israel": {
@@ -122,22 +124,22 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 11,
+   "items": 12,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 12,
+   "items": 11,
    "errors": []
   },
   "Axios": {
    "region": "North America",
-   "items": 5,
+   "items": 6,
    "errors": []
   },
   "CBC News": {
    "region": "North America",
-   "items": 8,
+   "items": 7,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
@@ -159,17 +161,17 @@
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 5,
+   "items": 9,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 10,
+   "items": 9,
    "errors": []
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 2,
+   "items": 1,
    "errors": []
   },
   "Interfax": {
@@ -189,12 +191,12 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 26,
+   "items": 24,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 11,
+   "items": 14,
    "errors": []
   },
   "The Indian Express": {
@@ -206,22 +208,22 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 7,
+   "items": 11,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 7,
+   "items": 8,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 6,
+   "items": 5,
    "errors": []
   },
   "MercoPress": {
    "region": "Latin America",
-   "items": 3,
+   "items": 5,
    "errors": []
   },
   "BNamericas": {
@@ -231,7 +233,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,76 +244,15 @@
  },
  "clusters": [
   {
-   "independent_outlets": 5,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Al Jazeera",
-    "Deutsche Welle",
-    "BNamericas",
-    "MINING.COM"
-   ],
-   "regions": [
-    "Europe",
-    "Latin America",
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-20T20:20+00:00",
-   "earliest": "2026-12-18T08:57+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "A copper mine is still spilling contaminated water into a Chilean river, official says",
-     "url": "https://apnews.com/article/chile-mine-copper-anglo-american-e6ee80b5ae3daa0015afeb1257081fa1",
-     "via": "",
-     "published": "2026-12-20T20:20+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Chile suspends Anglo American copper mine after toxic river spill",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-20T18:09+00:00",
-     "summary": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river."
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Chile suspends Anglo American copper mine after pollution spill",
-     "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-19T21:30+00:00",
-     "summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation."
-    },
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Copper at risk in Chile: snowmelt constrains Los Bronces as Anglo American faces fines or closure",
-     "url": "https://www.bnamericas.com/en/features/copper-at-risk-in-chile-snowmelt-constrains-los-bronces-as-anglo-american-faces-fines-or-closure",
-     "via": "",
-     "published": "2026-12-18T15:42+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Anglo American keeps Chile mine open as spill strains drinking-water supply",
-     "url": "https://www.mining.com/anglo-american-keeps-chile-mine-open-as-spill-strains-drinking-water-supply/",
-     "via": "",
-     "published": "2026-12-18T08:57+00:00",
-     "summary": "The miner faces up to $13.8 million in fines for river discharges and will assess the effect on copper output and costs."
-    }
-   ],
-   "id": 1
-  },
-  {
    "independent_outlets": 4,
-   "same_headline_groups": [],
+   "same_headline_groups": [
+    [
+     "MercoPress",
+     "Reuters"
+    ]
+   ],
    "outlets": [
+    "MercoPress",
     "Associated Press",
     "Reuters",
     "gCaptain",
@@ -319,12 +260,22 @@
    ],
    "regions": [
     "Europe",
+    "Latin America",
     "Middle East",
     "North America"
    ],
-   "latest": "2026-12-20T13:23+00:00",
+   "latest": "2026-12-21T03:15+00:00",
    "earliest": "2026-12-18T08:00+00:00",
    "items": [
+    {
+     "outlet": "MercoPress",
+     "region": "Latin America",
+     "title": "US strike on alleged drug boat in Caribbean kills four",
+     "url": "https://en.mercopress.com/2026/12/21/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "via": "",
+     "published": "2026-12-21T03:15+00:00",
+     "summary": "The United States reported that four people were killed in a strike on Saturday night against a vessel that, according to Washington, was carrying drugs in the Caribbean Sea. It was the second strike on a boat in less than 48 hours in the Donald Trump administration's military campaign against drug trafficking from Latin America."
+    },
     {
      "outlet": "Associated Press",
      "region": "North America",
@@ -362,50 +313,117 @@
      "summary": ""
     }
    ],
-   "id": 2
+   "id": 1
   },
   {
-   "independent_outlets": 3,
+   "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
     "Al Jazeera",
-    "DigiTimes",
-    "Euronews"
+    "Deutsche Welle",
+    "BNamericas",
+    "MINING.COM"
    ],
    "regions": [
-    "East Asia",
     "Europe",
-    "Middle East"
+    "Latin America",
+    "Middle East",
+    "North America"
    ],
-   "latest": "2026-12-21T01:46+00:00",
-   "earliest": "2026-12-20T21:44+00:00",
+   "latest": "2026-12-21T03:15+00:00",
+   "earliest": "2026-12-18T08:57+00:00",
    "items": [
     {
      "outlet": "Al Jazeera",
      "region": "Middle East",
-     "title": "US Senate passes chip export controls amid Nvidia scandal",
-     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+     "title": "Copper mine in Chile still spilling contaminated water into river",
+     "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
      "via": "",
-     "published": "2026-12-21T01:46+00:00",
-     "summary": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips."
+     "published": "2026-12-21T03:15+00:00",
+     "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes."
     },
     {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
-     "url": "https://www.digitimes.com/news/a20261221VL202/nvidia-sales-chips-equipment.html",
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Chile suspends Anglo American copper mine after pollution spill",
+     "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-12-20T23:33+00:00",
-     "summary": "A package of chip export controls that cleared the US Senate on December 20 would give Congress a direct say over which advanced AI chips leave the country. It would also require businesses to track where their chips end up and press allies such as the Netherlands to restrict more sales of chipmaking equipment to China. The bills were propelled by the Nvidia scandal, but their reach extends to all"
+     "published": "2026-12-19T21:30+00:00",
+     "summary": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation."
+    },
+    {
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Copper at risk in Chile: snowmelt constrains Los Bronces as Anglo American faces fines or closure",
+     "url": "https://www.bnamericas.com/en/features/copper-at-risk-in-chile-snowmelt-constrains-los-bronces-as-anglo-american-faces-fines-or-closure",
+     "via": "",
+     "published": "2026-12-18T15:42+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Anglo American keeps Chile mine open as spill strains drinking-water supply",
+     "url": "https://www.mining.com/anglo-american-keeps-chile-mine-open-as-spill-strains-drinking-water-supply/",
+     "via": "",
+     "published": "2026-12-18T08:57+00:00",
+     "summary": "The miner faces up to $13.8 million in fines for river discharges and will assess the effect on copper output and costs."
+    }
+   ],
+   "id": 2
+  },
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
+    "ABC News (Australia)",
+    "Deutsche Welle",
+    "Euronews",
+    "Associated Press"
+   ],
+   "regions": [
+    "Europe",
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-21T04:03+00:00",
+   "earliest": "2026-12-19T19:04+00:00",
+   "items": [
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Russia behind Serbia's deadly factory blasts, US intelligence finds",
+     "url": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
+     "via": "",
+     "published": "2026-12-21T04:03+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Serbia to seek international help over arms factory blast",
+     "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-20T21:28+00:00",
+     "summary": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage."
     },
     {
      "outlet": "Euronews",
      "region": "Europe",
-     "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
-     "url": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal",
+     "title": "US intelligence believes Russia was behind deadly Serbia explosives factory blast: report",
+     "url": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report",
      "via": "",
-     "published": "2026-12-20T21:44+00:00",
-     "summary": "The proposed restrictions have exposed divisions in Washington, with lawmakers pushing for tighter controls despite President Donald Trump's support for Nvidia president Jensen Huang."
+     "published": "2026-12-20T07:01+00:00",
+     "summary": "\"We believe that engaging in speculation and unscrupulous political rhetoric against the backdrop of human suffering is unacceptable,\" Russian foreign ministry spokesperson Maria Zakharova said in a briefing on Friday."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Serbia seeks international help to investigate blasts at an explosives factory",
+     "url": "https://apnews.com/article/serbia-blast-investigation-baric-international-prva-iskra-e3385e10545de7a929c7022408fab150",
+     "via": "",
+     "published": "2026-12-19T19:04+00:00",
+     "summary": ""
     }
    ],
    "id": 3
@@ -552,96 +570,6 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Deutsche Welle",
-    "Euronews",
-    "Associated Press"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-20T21:28+00:00",
-   "earliest": "2026-12-19T19:04+00:00",
-   "items": [
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Serbia to seek international help over arms factory blast",
-     "url": "https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-20T21:28+00:00",
-     "summary": "Serbia's national security council agreed to \"internationalize\" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage."
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "US intelligence believes Russia was behind deadly Serbia explosives factory blast: report",
-     "url": "https://www.euronews.com/2026/12/20/us-intelligence-believes-russia-was-behind-deadly-serbia-explosives-factory-blast-report",
-     "via": "",
-     "published": "2026-12-20T07:01+00:00",
-     "summary": "\"We believe that engaging in speculation and unscrupulous political rhetoric against the backdrop of human suffering is unacceptable,\" Russian foreign ministry spokesperson Maria Zakharova said in a briefing on Friday."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Serbia seeks international help to investigate blasts at an explosives factory",
-     "url": "https://apnews.com/article/serbia-blast-investigation-baric-international-prva-iskra-e3385e10545de7a929c7022408fab150",
-     "via": "",
-     "published": "2026-12-19T19:04+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Euronews",
-    "gCaptain",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-20T18:04+00:00",
-   "earliest": "2026-12-20T15:02+00:00",
-   "items": [
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
-     "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
-     "via": "",
-     "published": "2026-12-20T18:04+00:00",
-     "summary": "Crude oil pumping in Basra was temporarily suspended after a drone struck a tanker in Iraqi waters, with debris hitting a second vessel. Separately, Iran’s Revolutionary Guards reported explosions and fires on two other tankers in the Strait of Hormuz."
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
-     "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
-     "via": "",
-     "published": "2026-12-20T15:13+00:00",
-     "summary": "Dec 20 (Reuters) – Two oil tankers were struck by a drone in the ship-to-ship loading area at Iraq’s Basra ports, security and port sources said on Sunday. An unidentified drone hit the SHT2, a Marshall Islands-flagged..."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
-     "url": "https://www.reuters.com/world/middle-east/two-oil-tankers-struck-by-drone-iraqs-basra-ports-say-sources-2026-12-20/",
-     "via": "",
-     "published": "2026-12-20T15:02+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
     "Reuters",
     "Al Arabiya",
     "Times of Israel"
@@ -681,7 +609,42 @@
      "summary": ""
     }
    ],
-   "id": 9
+   "id": 7
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "DigiTimes"
+   ],
+   "regions": [
+    "East Asia",
+    "Middle East"
+   ],
+   "latest": "2026-12-21T01:46+00:00",
+   "earliest": "2026-12-20T23:33+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "US Senate passes chip export controls amid Nvidia scandal",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-21T01:46+00:00",
+     "summary": "The bills would give Congress power over advanced chip exports and impose new rules ⁠on businesses to track their chips."
+    },
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
+     "url": "https://www.digitimes.com/news/a20261221VL202/nvidia-sales-chips-equipment.html",
+     "via": "",
+     "published": "2026-12-20T23:33+00:00",
+     "summary": "A package of chip export controls that cleared the US Senate on December 20 would give Congress a direct say over which advanced AI chips leave the country. It would also require businesses to track where their chips end up and press allies such as the Netherlands to restrict more sales of chipmaking equipment to China. The bills were propelled by the Nvidia scandal, but their reach extends to all"
+    }
+   ],
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -709,14 +672,14 @@
     {
      "outlet": "Bloomberg",
      "region": "North America",
-     "title": "Asian Stocks Track US Peers Higher, Oil Advances: Markets Wrap",
+     "title": "Stocks Gain in Asia After US Rally, Oil Advances: Markets Wrap",
      "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
      "via": "",
      "published": "2026-12-20T22:04+00:00",
-     "summary": "Asian stocks rose, following Friday’s rally on Wall Street, as largely positive updates on artificial intelligence projects last week boosted sentiment. Investors shrugged off new US legislation aimed at curbing China’s access to AI technology."
+     "summary": "Asian stocks rose, following Friday’s rally on Wall Street, as positive news about artificial intelligence projects last week helped boost sentiment. Investors largely shrugged off new US legislation aimed at curbing China’s access to AI technology."
     }
    ],
-   "id": 10
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -751,7 +714,7 @@
      "summary": ""
     }
    ],
-   "id": 11
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -786,112 +749,42 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 11
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Al Jazeera",
-    "Euronews"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-20T17:39+00:00",
-   "earliest": "2026-12-20T14:20+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-20T17:39+00:00",
-     "summary": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC."
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "WHO chief visits Ebola-stricken eastern Congo as he calls for humanitarian truces",
-     "url": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces",
-     "via": "",
-     "published": "2026-12-20T14:20+00:00",
-     "summary": "Tedros Adhanom Ghebreyesus, who was in Mabalako, North Kivu, on Sunday, said Ebola cases had \"doubled\" and deaths had \"tripled\" since two November attacks in the Democratic Republic of Congo."
-    }
-   ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Korea Herald",
+    "gCaptain",
     "Reuters"
    ],
    "regions": [
-    "East Asia",
-    "Europe"
+    "Europe",
+    "North America"
    ],
-   "latest": "2026-12-20T13:46+00:00",
-   "earliest": "2026-12-19T15:26+00:00",
+   "latest": "2026-12-20T15:13+00:00",
+   "earliest": "2026-12-20T15:02+00:00",
    "items": [
     {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "US Senate will probe how Trump took US to war in Iran",
-     "url": "https://www.koreaherald.com/article/10975072",
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+     "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/",
      "via": "",
-     "published": "2026-12-20T13:46+00:00",
-     "summary": "Among the first actions US Sen. Chris Coons plans as the new chair of ‌the US Senate Foreign Relations Committee is a sharp, hard look at how US President Donald Trump got the country into the war with Iran, the Democratic lawmaker told Reuters Friday. During campaigning for what would be reelection by a comfortable margin last month, the Delaware senator said every family he spoke to brought up t"
+     "published": "2026-12-20T15:13+00:00",
+     "summary": "Dec 20 (Reuters) – Two oil tankers were struck by a drone in the ship-to-ship loading area at Iraq’s Basra ports, security and port sources said on Sunday. An unidentified drone hit the SHT2, a Marshall Islands-flagged..."
     },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-     "url": "https://www.reuters.com/world/us/us-senate-will-probe-how-trump-took-us-war-iran-senior-lawmaker-says-2026-12-19/",
+     "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
+     "url": "https://www.reuters.com/world/middle-east/two-oil-tankers-struck-by-drone-iraqs-basra-ports-say-sources-2026-12-20/",
      "via": "",
-     "published": "2026-12-19T15:26+00:00",
+     "published": "2026-12-20T15:02+00:00",
      "summary": ""
     }
    ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Euronews",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-20T08:35+00:00",
-   "earliest": "2026-12-20T07:25+00:00",
-   "items": [
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
-     "url": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
-     "via": "",
-     "published": "2026-12-20T08:35+00:00",
-     "summary": "On Sunday, the Saudi-led coalition forces said the Houthis had launched a drone attack on a gas storage facility in the port city of Jeddah. A coalition spokesperson vowed a \"firm response.\""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Houthi drone attack targets gas company in Saudi Arabia’s Jeddah, coalition says",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/20/houthi-drone-attack-targets-gas-company-in-saudi-arabia-s-jeddah-coalition-says",
-     "via": "",
-     "published": "2026-12-20T07:25+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -926,7 +819,7 @@
      "summary": "The authorities have scant hope of finding anyone alive."
     }
    ],
-   "id": 16
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -961,7 +854,7 @@
      "summary": "BYD has taken Jaguar Land Rover (JLR) to a British court over an intellectual property dispute that led to a sales ban on the Chinese carmaker’s premium new energy vehicle in Europe. The Shenzhen-based carmaker filed a case in the Patents Court, part of the United Kingdom’s High Court, as it sought to invalidate the design rights of JLR’s Defender sport-utility vehicle (SUV), BYD said in a stateme"
     }
    ],
-   "id": 17
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -996,7 +889,7 @@
      "summary": "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions."
     }
    ],
-   "id": 18
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -1031,7 +924,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1066,7 +959,7 @@
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1101,7 +994,7 @@
      "summary": "The Commerce Department took steps on Friday to impose sweeping export restrictions on 47 foreign entities, signaling a broader crackdown on chip smuggling amid mounting criticism of its enforcement efforts. Why it matters: The move comes a day after Commerce Secretary Howard Lutnick faced a bipartisan grilling before the Senate Banking Committee over why he failed to prevent Singaporean firm Mega"
     }
    ],
-   "id": 21
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1136,7 +1029,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1171,7 +1064,7 @@
      "summary": "Interunity Management sentenced for APPS violations aboard tanker Symi after USCG found false oil record book"
     }
    ],
-   "id": 23
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1191,8 +1084,8 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "EXCLUSIVE: GM decelerates effort to pull supply chains from China, sources say",
-     "url": "https://www.reuters.com/business/autos-transportation/gm-decelerates-effort-pull-supply-chains-china-sources-say-2026-12-18/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzh5VS1heGd6ajZYNTNWTW1BR1l0aGZjUUlHTmNqY0NpbnRVajk2UnFDSUtWR1JXbjJPTXV5bm9uT0NGNF9jZ1RNUnJIMVlSYXMzazVRYVpnYWZxUFJZZXVHS05uQzFvdmlWMTFQbFI0NmhCaHJXOUt3dEZFX2VyVEZoMWwwaUh1TVZ6cGR2aEtLYWpaMmtscklKVE5jY1AtYU5EOWxDV0FKZWJianVGZnVGU1FXNkpLa0pqc25fSVJ5QQ?oc=5",
+     "via": "Google News",
      "published": "2026-12-18T16:35+00:00",
      "summary": ""
     },
@@ -1206,7 +1099,41 @@
      "summary": ""
     }
    ],
-   "id": 24
+   "id": 21
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Livemint / Economic Times",
+    "Business Standard"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-20T04:44+00:00",
+   "earliest": "2026-12-19T17:14+00:00",
+   "items": [
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Asansol mine blast: Firm operating mine signed contract just 53 days after incorporation; one more body recovered",
+     "url": "https://www.livemint.com/news/india/asansol-mine-blast-firm-operating-mine-signed-contract-just-53-days-after-incorporation-one-more-body-recovered-11797741001409.html",
+     "via": "",
+     "published": "2026-12-20T04:44+00:00",
+     "summary": "The Chinakuri mine blast has put BKB Transport under scrutiny over its contract and links to IMPPL, which operated the mine. Questions have emerged over how the 53-day-old firm secured the agreement with Eastern Coalfields."
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Rescuers battle to recover bodies as Chinakuri mine turns into watery grave",
+     "url": "https://www.business-standard.com/india-news/rescuers-battle-to-recover-bodies-as-chinakuri-mine-turns-into-watery-grave-126121900968_1.html",
+     "via": "",
+     "published": "2026-12-19T17:14+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1240,41 +1167,7 @@
      "summary": ""
     }
    ],
-   "id": 25
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Hindu",
-    "Business Standard"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-18T04:59+00:00",
-   "earliest": "2026-12-18T04:26+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Rupee rises 12 paise to 92.15 against U.S. dollar in early trade",
-     "url": "https://www.thehindu.com/business/markets/rupee-rises-12-paise-to-9215-against-us-dollar-in-early-trade/article71829862.ece",
-     "via": "",
-     "published": "2026-12-18T04:59+00:00",
-     "summary": "Forex traders said stronger trade and investment flows could offer longer-term support, although the benefits will depend on how quickly the agreement translates into actual business activity."
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Rupee rises 12 paise to 92.15 against US dollar during early trade",
-     "url": "https://www.business-standard.com/finance/news/rupee-rises-12-paise-to-92-15-against-us-dollar-during-early-trade-126121800149_1.html",
-     "via": "",
-     "published": "2026-12-18T04:26+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 26
+   "id": 23
   }
  ]
 }
