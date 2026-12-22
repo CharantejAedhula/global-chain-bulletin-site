@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-22T03:44:23+00:00",
+ "fetched_at": "2026-12-22T06:44:24+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 521,
+ "outlets_read": 41,
+ "items_read": 525,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,10 +12,8 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 0,
-   "errors": [
-    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 2,
+   "errors": []
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -34,47 +32,47 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 22,
+   "items": 25,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 46,
+   "items": 56,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 8,
+   "items": 7,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 5,
+   "items": 6,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 23,
+   "items": 13,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 30,
+   "items": 46,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 27,
+   "items": 28,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 3,
+   "items": 5,
    "errors": []
   },
   "Deutsche Welle": {
@@ -94,23 +92,25 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 7,
+   "items": 8,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 7,
+   "items": 9,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 34,
+   "items": 33,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 25,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Atimesofisrael.com%20when%3A3d&hl=en-: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Amwaj.media": {
    "region": "Middle East",
@@ -119,17 +119,17 @@
   },
   "MEED": {
    "region": "Middle East",
-   "items": 2,
+   "items": 0,
    "errors": []
   },
   "Associated Press": {
    "region": "North America",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 16,
+   "items": 22,
    "errors": []
   },
   "Axios": {
@@ -139,7 +139,7 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 7,
+   "items": 6,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
@@ -161,12 +161,12 @@
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 15,
+   "items": 17,
    "errors": []
   },
   "RNZ": {
@@ -186,33 +186,37 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 19,
+   "items": 20,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 19,
+   "items": 18,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 14,
+   "items": 13,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 23,
+   "items": 26,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 10,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Athejakartapost.com%20when%3A3d&hl=en: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "VnExpress International": {
    "region": "Southeast Asia",
@@ -221,10 +225,8 @@
   },
   "MercoPress": {
    "region": "Latin America",
-   "items": 0,
-   "errors": [
-    "https://en.mercopress.com/rss/: URLError: <urlopen error timed out>"
-   ]
+   "items": 5,
+   "errors": []
   },
   "BNamericas": {
    "region": "Latin America",
@@ -233,7 +235,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 2,
+   "items": 5,
    "errors": []
   },
   "Newsroom Panama": {
@@ -256,7 +258,7 @@
     "East Asia",
     "Europe"
    ],
-   "latest": "2026-12-22T03:24+00:00",
+   "latest": "2026-12-22T06:24+00:00",
    "earliest": "2026-12-21T22:41+00:00",
    "items": [
     {
@@ -265,7 +267,7 @@
      "title": "US House approves broad chips export-control legislation, sends bill to Trump",
      "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
      "via": "",
-     "published": "2026-12-22T03:24+00:00",
+     "published": "2026-12-22T06:24+00:00",
      "summary": ""
     },
     {
@@ -339,18 +341,27 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
+    "Associated Press",
     "Deutsche Welle",
-    "Al Arabiya",
-    "Associated Press"
+    "Al Arabiya"
    ],
    "regions": [
     "Europe",
     "Middle East",
     "North America"
    ],
-   "latest": "2026-12-21T12:45+00:00",
-   "earliest": "2026-12-19T19:04+00:00",
+   "latest": "2026-12-21T15:48+00:00",
+   "earliest": "2026-12-20T10:22+00:00",
    "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+     "url": "https://apnews.com/article/serbia-blast-european-investigators-eb3a1ba59cf27137817f801964f90e32",
+     "via": "",
+     "published": "2026-12-21T15:48+00:00",
+     "summary": ""
+    },
     {
      "outlet": "Deutsche Welle",
      "region": "Europe",
@@ -368,59 +379,56 @@
      "via": "",
      "published": "2026-12-20T10:22+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Serbia seeks international help to investigate blasts at an explosives factory",
-     "url": "https://apnews.com/article/serbia-blast-investigation-baric-international-prva-iskra-e3385e10545de7a929c7022408fab150",
-     "via": "",
-     "published": "2026-12-19T19:04+00:00",
-     "summary": ""
     }
    ],
    "id": 3
   },
   {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
+   "independent_outlets": 2,
+   "same_headline_groups": [
+    [
+     "gCaptain",
+     "Al Arabiya"
+    ]
+   ],
    "outlets": [
     "Reuters",
-    "The Straits Times",
-    "The Jakarta Post"
+    "gCaptain",
+    "Al Arabiya"
    ],
    "regions": [
     "Europe",
-    "Southeast Asia"
+    "Middle East",
+    "North America"
    ],
-   "latest": "2026-12-21T20:26+00:00",
-   "earliest": "2026-12-21T02:40+00:00",
+   "latest": "2026-12-22T03:05+00:00",
+   "earliest": "2026-12-21T08:25+00:00",
    "items": [
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
-     "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+     "title": "Lebanese judge indicts former officials over deadly 2020 Beirut port blast",
+     "url": "https://www.reuters.com/world/middle-east/lebanese-judge-issues-new-arrest-warrants-over-2020-port-blast-including-former-2026-12-21/",
      "via": "",
-     "published": "2026-12-21T20:26+00:00",
+     "published": "2026-12-22T03:05+00:00",
      "summary": ""
     },
     {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
-     "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
+     "url": "https://gcaptain.com/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast/",
      "via": "",
-     "published": "2026-12-21T05:40+00:00",
-     "summary": "Analysts said the issue is “uncertainty surrounding their movement to global markets”."
+     "published": "2026-12-21T16:42+00:00",
+     "summary": "A Lebanese judge on Monday issued the long-awaited indictment over the devastating 2020 Beirut port blast, Lebanese media reported, in a major step towards accountability over the explosion that killed more than 220 people, wounded thousands and left swathes of the capital destroyed."
     },
     {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Oil prices rise on supply worries stoked by Middle East attacks",
-     "url": "https://www.thejakartapost.com/business/2026/12/21/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks?utm_source",
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Lebanese judge issues long-awaited indictment over 2020 port blast",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/21/lebanon-arrests-exarmy-chief-over-2020-beirut-port-blast",
      "via": "",
-     "published": "2026-12-21T02:40+00:00",
+     "published": "2026-12-21T08:25+00:00",
      "summary": ""
     }
    ],
@@ -430,35 +438,23 @@
    "independent_outlets": 2,
    "same_headline_groups": [
     [
-     "The Korea Herald",
      "The Straits Times",
      "Associated Press"
     ]
    ],
    "outlets": [
-    "The Korea Herald",
     "The Straits Times",
     "Associated Press",
     "South China Morning Post"
    ],
    "regions": [
     "China",
-    "East Asia",
     "North America",
     "Southeast Asia"
    ],
-   "latest": "2026-12-21T19:54+00:00",
+   "latest": "2026-12-21T12:26+00:00",
    "earliest": "2026-12-21T10:00+00:00",
    "items": [
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy",
-     "url": "https://www.koreaherald.com/article/10976433",
-     "via": "",
-     "published": "2026-12-21T19:54+00:00",
-     "summary": "US President Donald Trump described chips manufactured in Taiwan as “made in China .” His choice of words has left some wondering whether it was a slip of the tongue or a sign of a shift in how his administration views Taiwan , the self-governing island that China claims as its own. The distinction is important: Washington acknowledges Beijing’s position that Taiwan is part of China but does not e"
-    },
     {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
@@ -491,51 +487,35 @@
   },
   {
    "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "gCaptain",
-     "Al Arabiya"
-    ]
-   ],
+   "same_headline_groups": [],
    "outlets": [
     "Reuters",
-    "gCaptain",
-    "Al Arabiya"
+    "The Straits Times"
    ],
    "regions": [
     "Europe",
-    "Middle East",
-    "North America"
+    "Southeast Asia"
    ],
-   "latest": "2026-12-21T20:53+00:00",
-   "earliest": "2026-12-21T08:25+00:00",
+   "latest": "2026-12-22T04:51+00:00",
+   "earliest": "2026-12-21T05:40+00:00",
    "items": [
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "Lebanese judge indicts former officials over deadly 2020 Beirut port blast",
-     "url": "https://www.reuters.com/world/middle-east/lebanese-judge-issues-new-arrest-warrants-over-2020-port-blast-including-former-2026-12-21/",
+     "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
+     "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
      "via": "",
-     "published": "2026-12-21T20:53+00:00",
+     "published": "2026-12-22T04:51+00:00",
      "summary": ""
     },
     {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Lebanese Judge Issues Long-awaited Indictment over 2020 Port Blast",
-     "url": "https://gcaptain.com/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast/",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
+     "url": "https://www.straitstimes.com/business/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
      "via": "",
-     "published": "2026-12-21T16:42+00:00",
-     "summary": "A Lebanese judge on Monday issued the long-awaited indictment over the devastating 2020 Beirut port blast, Lebanese media reported, in a major step towards accountability over the explosion that killed more than 220 people, wounded thousands and left swathes of the capital destroyed."
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Lebanese judge issues long-awaited indictment over 2020 port blast",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/21/lebanon-arrests-exarmy-chief-over-2020-beirut-port-blast",
-     "via": "",
-     "published": "2026-12-21T08:25+00:00",
-     "summary": ""
+     "published": "2026-12-21T05:40+00:00",
+     "summary": "Analysts said the issue is “uncertainty surrounding their movement to global markets”."
     }
    ],
    "id": 6
@@ -551,7 +531,7 @@
     "Europe",
     "Oceania"
    ],
-   "latest": "2026-12-22T00:33+00:00",
+   "latest": "2026-12-22T00:35+00:00",
    "earliest": "2026-12-22T00:15+00:00",
    "items": [
     {
@@ -560,15 +540,15 @@
      "title": "Trump-linked Emirati firm’s bid for Venezuelan gold mine sparks White House rift",
      "url": "https://mining.com.au/trump-linked-emirati-firms-bid-for-venezuelan-gold-mine-sparks-white-house-rift/",
      "via": "",
-     "published": "2026-12-22T00:33+00:00",
+     "published": "2026-12-22T00:35+00:00",
      "summary": ""
     },
     {
      "outlet": "Reuters",
      "region": "Europe",
      "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
-     "url": "https://www.reuters.com/business/finance/an-emirati-firm-with-trump-family-ties-wanted-venezuela-gold-mine-white-houses-2026-12-21/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
+     "via": "Google News",
      "published": "2026-12-22T00:15+00:00",
      "summary": ""
     }
@@ -627,7 +607,7 @@
     {
      "outlet": "South China Morning Post",
      "region": "China",
-     "title": "Russia’s Putin praises giant Arctic gas field once intended for exports to China",
+     "title": "Putin hails Arctic gas field once eyed for exports to China",
      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3378901/russias-putin-praises-giant-arctic-gas-field-once-intended-exports-china",
      "via": "",
      "published": "2026-12-21T19:06+00:00",
@@ -644,41 +624,6 @@
     }
    ],
    "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Euronews",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-21T09:06+00:00",
-   "earliest": "2026-12-21T07:04+00:00",
-   "items": [
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "France's Barrot becomes first foreign minister to enter Gaza since war began",
-     "url": "https://www.euronews.com/video/2026/12/21/frances-barrot-becomes-first-foreign-minister-to-enter-gaza-since-war-began",
-     "via": "",
-     "published": "2026-12-21T09:06+00:00",
-     "summary": "French Foreign Minister Jean-Noël Barrot has briefly entered Gaza through the Kerem Shalom crossing, becoming the first foreign minister to visit the Palestinian territory since the war began."
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "France’s Barrot says enters Gaza briefly, first foreign minister since war",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/21/france-s-barrot-enters-gaza-briefly-first-for-a-foreign-minister-since-war",
-     "via": "",
-     "published": "2026-12-21T07:04+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -713,7 +658,7 @@
      "summary": "Newbuild programme of nine 11,000 ceu capacity vessels supports China’s booming auto export demand"
     }
    ],
-   "id": 11
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -748,7 +693,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -780,6 +725,41 @@
      "url": "https://www.business-standard.com/world-news/two-vessels-struck-by-projectiles-in-strait-of-hormuz-says-ukmto-126122100057_1.html",
      "via": "",
      "published": "2026-12-21T02:24+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "MercoPress",
+    "Associated Press"
+   ],
+   "regions": [
+    "Latin America",
+    "North America"
+   ],
+   "latest": "2026-12-21T03:15+00:00",
+   "earliest": "2026-12-20T13:23+00:00",
+   "items": [
+    {
+     "outlet": "MercoPress",
+     "region": "Latin America",
+     "title": "US strike on alleged drug boat in Caribbean kills four",
+     "url": "https://en.mercopress.com/2026/12/21/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "via": "",
+     "published": "2026-12-21T03:15+00:00",
+     "summary": "The United States reported that four people were killed in a strike on Saturday night against a vessel that, according to Washington, was carrying drugs in the Caribbean Sea. It was the second strike on a boat in less than 48 hours in the Donald Trump administration's military campaign against drug trafficking from Latin America."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
+     "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351",
+     "via": "",
+     "published": "2026-12-20T13:23+00:00",
      "summary": ""
     }
    ],
@@ -824,41 +804,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "CBC News",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-19T21:53+00:00",
-   "earliest": "2026-12-19T16:37+00:00",
-   "items": [
-    {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
-     "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000",
-     "via": "",
-     "published": "2026-12-19T21:53+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Romanian President Nicusor Dan accuses Russia of attacking commercial vessels",
-     "url": "https://english.alarabiya.net/webtv/media/2026/12/19/romanian-president-nicusor-dan-accuses-russia-of-attacking-commercial-vessels",
-     "via": "",
-     "published": "2026-12-19T16:37+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Deutsche Welle",
     "Euronews"
    ],
@@ -887,109 +832,7 @@
      "summary": "\"The nature of the incident is not yet known, and it has not been established that it was an airstrike,\" the state-run Iraqi News Agency, said, citing a local official. Iran's consul general in Iraq's Basra said three Iranian nationals were also killed."
     }
    ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-20T08:56+00:00",
-   "earliest": "2026-12-20T01:58+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Jordan executes nine convicted of terrorism, including three over church attack",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/20/jordan-executes-nine-convicted-of-terrorism-including-three-over-church-attack",
-     "via": "",
-     "published": "2026-12-20T08:56+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Jordan executes 3 men over deadly church attack, 6 others for separate terror offenses",
-     "url": "https://www.timesofisrael.com/jordan-to-execute-three-men-over-deadly-church-attack-state-media-says/",
-     "via": "",
-     "published": "2026-12-20T01:58+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 17
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-19T19:45+00:00",
-   "earliest": "2026-12-19T11:55+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Hamas official accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
-     "url": "https://www.timesofisrael.com/hamas-official-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/",
-     "via": "",
-     "published": "2026-12-19T19:45+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/19/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
-     "via": "",
-     "published": "2026-12-19T11:55+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 18
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Indian Express",
-    "Business Standard"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-19T15:39+00:00",
-   "earliest": "2026-12-19T12:35+00:00",
-   "items": [
-    {
-     "outlet": "The Indian Express",
-     "region": "South Asia",
-     "title": "Essar Ports wins Rs 8,000-crore Dadri logistics hub project",
-     "url": "https://indianexpress.com/article/business/essar-ports-dadri-logistics-hub-greater-noida-11013048/",
-     "via": "",
-     "published": "2026-12-19T15:39+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Essar Ports wins ₹8,000 crore multimodal logistics hub project in Dadri",
-     "url": "https://www.business-standard.com/companies/news/essar-ports-wins-rs-8000-crore-multimodal-logistics-hub-dadri-greater-noida-126121900661_1.html",
-     "via": "",
-     "published": "2026-12-19T12:35+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 19
+   "id": 15
   }
  ]
 }
