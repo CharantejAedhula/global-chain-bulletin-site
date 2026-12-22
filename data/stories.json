@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-22T01:52:38+00:00",
+ "fetched_at": "2026-12-22T02:25:31+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 522,
+ "outlets_read": 44,
+ "items_read": 529,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -17,7 +17,7 @@
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Ecofin Agency": {
@@ -42,7 +42,7 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 44,
+   "items": 45,
    "errors": []
   },
   "Nikkei Asia": {
@@ -57,7 +57,7 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 26,
+   "items": 24,
    "errors": []
   },
   "DigiTimes": {
@@ -102,12 +102,12 @@
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 33,
+   "items": 34,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 24,
+   "items": 25,
    "errors": []
   },
   "Amwaj.media": {
@@ -154,7 +154,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 25,
+   "items": 24,
    "errors": []
   },
   "Australian Financial Review": {
@@ -189,12 +189,12 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 23,
+   "items": 22,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 15,
+   "items": 14,
    "errors": []
   },
   "The Indian Express": {
@@ -206,7 +206,7 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 18,
+   "items": 20,
    "errors": []
   },
   "The Jakarta Post": {
@@ -221,10 +221,8 @@
   },
   "MercoPress": {
    "region": "Latin America",
-   "items": 0,
-   "errors": [
-    "https://en.mercopress.com/rss/: ParseError: syntax error: line 1, column 0"
-   ]
+   "items": 6,
+   "errors": []
   },
   "BNamericas": {
    "region": "Latin America",
@@ -243,6 +241,52 @@
   }
  },
  "clusters": [
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "DigiTimes",
+    "Reuters",
+    "South China Morning Post"
+   ],
+   "regions": [
+    "China",
+    "East Asia",
+    "Europe"
+   ],
+   "latest": "2026-12-22T00:33+00:00",
+   "earliest": "2026-12-21T22:41+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "US Congress sends chip export-control package to Trump, putting allied toolmakers on a 150-day clock",
+     "url": "https://www.digitimes.com/news/a20261222VL200/chips-sales-exports-netherlands.html",
+     "via": "",
+     "published": "2026-12-22T00:33+00:00",
+     "summary": "The US Congress has voted to take a direct hand in policing advanced chip exports to China, passing a package that would make the Trump administration's AI chip restrictions law, give lawmakers a review role over export licenses, and press allies such as the Netherlands and Japan to match US curbs on chipmaking equipment."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "US House approves broad chips export-control legislation, sends bill to Trump",
+     "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+     "via": "",
+     "published": "2026-12-22T00:16+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+     "via": "",
+     "published": "2026-12-21T22:41+00:00",
+     "summary": "The US Congress stepped up efforts to tighten Beijing’s access to advanced semiconductors by passing a sweeping export-control bill on Monday and sending it to President Donald Trump for his signature, amid heightened tensions over Nvidia and allegations of chip diversion to China. The package, known as the Export Controls Modernisation Act of 2026, was passed unanimously by the US House. The meas"
+    }
+   ],
+   "id": 1
+  },
   {
    "independent_outlets": 3,
    "same_headline_groups": [],
@@ -287,7 +331,7 @@
      "summary": ""
     }
    ],
-   "id": 1
+   "id": 2
   },
   {
    "independent_outlets": 3,
@@ -333,32 +377,23 @@
      "summary": ""
     }
    ],
-   "id": 2
+   "id": 3
   },
   {
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
     "The Straits Times",
-    "The Jakarta Post"
+    "The Jakarta Post",
+    "Reuters"
    ],
    "regions": [
     "Europe",
     "Southeast Asia"
    ],
-   "latest": "2026-12-21T20:26+00:00",
-   "earliest": "2026-12-21T02:40+00:00",
+   "latest": "2026-12-21T05:40+00:00",
+   "earliest": "2026-12-21T01:25+00:00",
    "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
-     "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
-     "via": "",
-     "published": "2026-12-21T20:26+00:00",
-     "summary": ""
-    },
     {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
@@ -376,9 +411,18 @@
      "via": "",
      "published": "2026-12-21T02:40+00:00",
      "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
+     "url": "https://www.reuters.com/business/energy/oil-prices-rise-supply-worries-stoked-by-middle-east-attacks-2026-12-21/",
+     "via": "",
+     "published": "2026-12-21T01:25+00:00",
+     "summary": ""
     }
    ],
-   "id": 3
+   "id": 4
   },
   {
    "independent_outlets": 2,
@@ -441,7 +485,7 @@
      "summary": "US President Donald Trump’s description of Taiwan-made chips as “made in China” has sent shock waves through the island, raising questions over whether it was a slip of the tongue or a conciliatory signal to Beijing. Uttered just days after Trump met Chinese President Xi Jinping in Miami, the remark has heightened concerns in Taipei that the island could become a bargaining chip as Washington seek"
     }
    ],
-   "id": 4
+   "id": 5
   },
   {
    "independent_outlets": 2,
@@ -492,7 +536,7 @@
      "summary": ""
     }
    ],
-   "id": 5
+   "id": 6
   },
   {
    "independent_outlets": 2,
@@ -527,7 +571,7 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -562,7 +606,7 @@
      "summary": ""
     }
    ],
-   "id": 7
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -597,77 +641,7 @@
      "summary": ""
     }
    ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Bloomberg",
-    "Business Standard"
-   ],
-   "regions": [
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-21T22:06+00:00",
-   "earliest": "2026-12-21T02:09+00:00",
-   "items": [
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Asian Chip Stocks Fall as AI Trade Doubts Remain: Markets Wrap",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-     "via": "",
-     "published": "2026-12-21T22:06+00:00",
-     "summary": "Asian chipmaker shares fell after losses in their US peers raised fresh doubts over the durability of the artificial intelligence rebound."
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Asian markets edge higher, but inflation, Nvidia concerns remain a risk",
-     "url": "https://www.business-standard.com/markets/news/asian-markets-edge-higher-but-inflation-nvidia-concerns-remain-a-risk-126122100048_1.html",
-     "via": "",
-     "published": "2026-12-21T02:09+00:00",
-     "summary": ""
-    }
-   ],
    "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "MINING.COM",
-    "BNamericas"
-   ],
-   "regions": [
-    "Latin America",
-    "North America"
-   ],
-   "latest": "2026-12-21T21:53+00:00",
-   "earliest": "2026-12-21T11:11+00:00",
-   "items": [
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Brazil court rulings divide rare earth developers",
-     "url": "https://www.mining.com/brazil-court-rulings-divide-rare-earth-developers/",
-     "via": "",
-     "published": "2026-12-21T21:53+00:00",
-     "summary": "Separate judges at the Minas Gerais Court of Justice ruled on challenges to the suspension of licence assessments for the projects."
-    },
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Argentine asset manager Integra targets mining company with rare earths project in Brazil",
-     "url": "https://www.bnamericas.com/en/news/argentine-asset-manager-integra-targets-mining-company-with-rare-earths-project-in-brazil",
-     "via": "",
-     "published": "2026-12-21T11:11+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -702,7 +676,7 @@
      "summary": ""
     }
    ],
-   "id": 11
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -737,7 +711,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -772,7 +746,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -807,7 +781,7 @@
      "summary": "Newbuild programme of nine 11,000 ceu capacity vessels supports China’s booming auto export demand"
     }
    ],
-   "id": 14
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -842,7 +816,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -874,6 +848,41 @@
      "url": "https://www.business-standard.com/world-news/two-vessels-struck-by-projectiles-in-strait-of-hormuz-says-ukmto-126122100057_1.html",
      "via": "",
      "published": "2026-12-21T02:24+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 15
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "MercoPress",
+    "Associated Press"
+   ],
+   "regions": [
+    "Latin America",
+    "North America"
+   ],
+   "latest": "2026-12-21T03:15+00:00",
+   "earliest": "2026-12-20T13:23+00:00",
+   "items": [
+    {
+     "outlet": "MercoPress",
+     "region": "Latin America",
+     "title": "US strike on alleged drug boat in Caribbean kills four",
+     "url": "https://en.mercopress.com/2026/12/21/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "via": "",
+     "published": "2026-12-21T03:15+00:00",
+     "summary": "The United States reported that four people were killed in a strike on Saturday night against a vessel that, according to Washington, was carrying drugs in the Caribbean Sea. It was the second strike on a boat in less than 48 hours in the Donald Trump administration's military campaign against drug trafficking from Latin America."
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
+     "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351",
+     "via": "",
+     "published": "2026-12-20T13:23+00:00",
      "summary": ""
     }
    ],
