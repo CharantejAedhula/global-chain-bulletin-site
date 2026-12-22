@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-22T02:42:05+00:00",
+ "fetched_at": "2026-12-22T03:44:23+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 44,
- "items_read": 530,
+ "outlets_read": 43,
+ "items_read": 521,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,8 +12,10 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 2,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -32,7 +34,7 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 23,
+   "items": 22,
    "errors": []
   },
   "Yicai Global": {
@@ -42,7 +44,7 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 52,
+   "items": 46,
    "errors": []
   },
   "Nikkei Asia": {
@@ -62,12 +64,12 @@
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 26,
+   "items": 30,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 25,
+   "items": 27,
    "errors": []
   },
   "Financial Times": {
@@ -82,7 +84,7 @@
   },
   "Euronews": {
    "region": "Europe",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -92,12 +94,12 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 9,
+   "items": 7,
    "errors": []
   },
   "Al Arabiya": {
@@ -154,12 +156,12 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 24,
+   "items": 25,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "Mining.com.au": {
@@ -189,7 +191,7 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 20,
+   "items": 19,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -199,14 +201,12 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 4,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 20,
+   "items": 23,
    "errors": []
   },
   "The Jakarta Post": {
@@ -221,8 +221,10 @@
   },
   "MercoPress": {
    "region": "Latin America",
-   "items": 5,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://en.mercopress.com/rss/: URLError: <urlopen error timed out>"
+   ]
   },
   "BNamericas": {
    "region": "Latin America",
@@ -231,7 +233,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 9,
+   "items": 2,
    "errors": []
   },
   "Newsroom Panama": {
@@ -245,8 +247,8 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "DigiTimes",
     "Reuters",
+    "DigiTimes",
     "South China Morning Post"
    ],
    "regions": [
@@ -254,9 +256,18 @@
     "East Asia",
     "Europe"
    ],
-   "latest": "2026-12-22T00:33+00:00",
+   "latest": "2026-12-22T03:24+00:00",
    "earliest": "2026-12-21T22:41+00:00",
    "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "US House approves broad chips export-control legislation, sends bill to Trump",
+     "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
+     "via": "",
+     "published": "2026-12-22T03:24+00:00",
+     "summary": ""
+    },
     {
      "outlet": "DigiTimes",
      "region": "East Asia",
@@ -265,15 +276,6 @@
      "via": "",
      "published": "2026-12-22T00:33+00:00",
      "summary": "The US Congress has voted to take a direct hand in policing advanced chip exports to China, passing a package that would make the Trump administration's AI chip restrictions law, give lawmakers a review role over export licenses, and press allies such as the Netherlands and Japan to match US curbs on chipmaking equipment."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "US House approves broad chips export-control legislation, sends bill to Trump",
-     "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/",
-     "via": "",
-     "published": "2026-12-22T00:16+00:00",
-     "summary": ""
     },
     {
      "outlet": "South China Morning Post",
@@ -291,18 +293,27 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
+    "Reuters",
     "Al Jazeera",
-    "The Straits Times",
-    "Reuters"
+    "The Straits Times"
    ],
    "regions": [
     "Europe",
     "Middle East",
     "Southeast Asia"
    ],
-   "latest": "2026-12-21T23:43+00:00",
-   "earliest": "2026-12-21T22:33+00:00",
+   "latest": "2026-12-22T02:55+00:00",
+   "earliest": "2026-12-21T22:40+00:00",
    "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "North Korea adopts new measures to bolster nuclear forces, Kim says",
+     "url": "https://www.reuters.com/world/asia-pacific/north-korea-adopts-new-measures-bolster-nuclear-forces-kim-says-2026-12-21/",
+     "via": "",
+     "published": "2026-12-22T02:55+00:00",
+     "summary": ""
+    },
     {
      "outlet": "Al Jazeera",
      "region": "Middle East",
@@ -320,15 +331,6 @@
      "via": "",
      "published": "2026-12-21T22:40+00:00",
      "summary": "Kim went on to reiterate the country’s stance that its nuclear arsenal was not up for negotiation."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "North Korea adopts new measures to bolster nuclear forces, Kim says",
-     "url": "https://www.reuters.com/world/asia-pacific/north-korea-adopts-new-measures-bolster-nuclear-forces-kim-says-2026-12-21/",
-     "via": "",
-     "published": "2026-12-21T22:33+00:00",
-     "summary": ""
     }
    ],
    "id": 2
@@ -542,41 +544,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "BNamericas",
-    "Mining.com.au"
-   ],
-   "regions": [
-    "Latin America",
-    "Oceania"
-   ],
-   "latest": "2026-12-22T01:15+00:00",
-   "earliest": "2026-12-22T00:33+00:00",
-   "items": [
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Rio Tinto pays US$228mn to raise stake in McEwen Copper, owner of Argentina's Los Azules project, to 35.4%",
-     "url": "https://www.bnamericas.com/en/news/rio-tinto-pays-us228mn-to-raise-stake-in-mcewen-copper-owner-of-argentinas-los-azules-project-to-354",
-     "via": "",
-     "published": "2026-12-22T01:15+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Rio Tinto lifts McEwen Copper stake in $351.3 million deal",
-     "url": "https://mining.com.au/rio-tinto-lifts-mcewen-copper-stake/",
-     "via": "",
-     "published": "2026-12-22T00:33+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Mining.com.au",
     "Reuters"
    ],
@@ -591,8 +558,8 @@
      "outlet": "Mining.com.au",
      "region": "Oceania",
      "title": "Trump-linked Emirati firm’s bid for Venezuelan gold mine sparks White House rift",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZHd4SlM0a3JpbjByX09RLUJoa3hMUjJKcG42bk1HdE8wZ0xTdVUyLUlVakcxUnY1WmJIZ2tOMmtDdkMtd1ZKamtYQmppLUQ3TllOSmRsYjdNSDJjM1BEeXdlY1h6VmdIemJRWTBKRnlzUlh2NnZKM3p4cHJtMXZENzQ3ODA0UEZDVEtYVnBLNVhQYXl3a0ZBVjc4UlNEbV9RSEJ3MA?oc=5",
-     "via": "Google News",
+     "url": "https://mining.com.au/trump-linked-emirati-firms-bid-for-venezuelan-gold-mine-sparks-white-house-rift/",
+     "via": "",
      "published": "2026-12-22T00:33+00:00",
      "summary": ""
     },
@@ -606,42 +573,7 @@
      "summary": ""
     }
    ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Business Standard"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia"
-   ],
-   "latest": "2026-12-21T23:16+00:00",
-   "earliest": "2026-12-20T04:29+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Wall Street and oil gain as investors eye AI, inflation risks",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-     "via": "Google News",
-     "published": "2026-12-21T23:16+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Wall Street eyes US inflation data, hopes for a year-end Santa rally",
-     "url": "https://www.business-standard.com/world-news/wall-street-eyes-us-inflation-data-hopes-for-a-year-end-santa-rally-126122000116_1.html",
-     "via": "",
-     "published": "2026-12-20T04:29+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 9
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -676,7 +608,7 @@
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -711,42 +643,7 @@
      "summary": ""
     }
    ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-21T17:32+00:00",
-   "earliest": "2026-12-21T15:00+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Sudan gold mine collapse kills at least 30 people",
-     "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-21T17:32+00:00",
-     "summary": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "More than 30 gold miners killed by collapse in eastern Sudan",
-     "url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/",
-     "via": "",
-     "published": "2026-12-21T15:00+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 12
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -781,7 +678,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -816,7 +713,7 @@
      "summary": "Newbuild programme of nine 11,000 ceu capacity vessels supports China’s booming auto export demand"
     }
    ],
-   "id": 14
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -851,7 +748,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -886,77 +783,7 @@
      "summary": ""
     }
    ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "MercoPress",
-    "Associated Press"
-   ],
-   "regions": [
-    "Latin America",
-    "North America"
-   ],
-   "latest": "2026-12-21T03:15+00:00",
-   "earliest": "2026-12-20T13:23+00:00",
-   "items": [
-    {
-     "outlet": "MercoPress",
-     "region": "Latin America",
-     "title": "US strike on alleged drug boat in Caribbean kills four",
-     "url": "https://en.mercopress.com/2026/12/21/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "via": "",
-     "published": "2026-12-21T03:15+00:00",
-     "summary": "The United States reported that four people were killed in a strike on Saturday night against a vessel that, according to Washington, was carrying drugs in the Caribbean Sea. It was the second strike on a boat in less than 48 hours in the Donald Trump administration's military campaign against drug trafficking from Latin America."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
-     "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351",
-     "via": "",
-     "published": "2026-12-20T13:23+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 17
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "ABC News (Australia)"
-   ],
-   "regions": [
-    "Middle East",
-    "Oceania"
-   ],
-   "latest": "2026-12-20T09:59+00:00",
-   "earliest": "2026-12-20T04:59+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Cyber attack hits Australia’s home affairs department",
-     "url": "https://english.alarabiya.net/News/world/2026/12/20/cyber-attack-hits-australia-s-home-affairs-department",
-     "via": "",
-     "published": "2026-12-20T09:59+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "No confirmation of which services hit by Home Affairs cyber attack",
-     "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-     "via": "",
-     "published": "2026-12-20T04:59+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 18
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -991,7 +818,42 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 14
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "CBC News",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-19T21:53+00:00",
+   "earliest": "2026-12-19T16:37+00:00",
+   "items": [
+    {
+     "outlet": "CBC News",
+     "region": "North America",
+     "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+     "url": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000",
+     "via": "",
+     "published": "2026-12-19T21:53+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Romanian President Nicusor Dan accuses Russia of attacking commercial vessels",
+     "url": "https://english.alarabiya.net/webtv/media/2026/12/19/romanian-president-nicusor-dan-accuses-russia-of-attacking-commercial-vessels",
+     "via": "",
+     "published": "2026-12-19T16:37+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -1025,7 +887,7 @@
      "summary": "\"The nature of the incident is not yet known, and it has not been established that it was an airstrike,\" the state-run Iraqi News Agency, said, citing a local official. Iran's consul general in Iraq's Basra said three Iranian nationals were also killed."
     }
    ],
-   "id": 20
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1059,7 +921,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1093,7 +955,41 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 18
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Indian Express",
+    "Business Standard"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-19T15:39+00:00",
+   "earliest": "2026-12-19T12:35+00:00",
+   "items": [
+    {
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "Essar Ports wins Rs 8,000-crore Dadri logistics hub project",
+     "url": "https://indianexpress.com/article/business/essar-ports-dadri-logistics-hub-greater-noida-11013048/",
+     "via": "",
+     "published": "2026-12-19T15:39+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Essar Ports wins ₹8,000 crore multimodal logistics hub project in Dadri",
+     "url": "https://www.business-standard.com/companies/news/essar-ports-wins-rs-8000-crore-multimodal-logistics-hub-dadri-greater-noida-126121900661_1.html",
+     "via": "",
+     "published": "2026-12-19T12:35+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 19
   }
  ]
 }
