@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-23T00:46:39+00:00",
+ "fetched_at": "2026-12-23T01:26:42+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 622,
+ "outlets_read": 42,
+ "items_read": 616,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -42,7 +42,7 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 52,
+   "items": 55,
    "errors": []
   },
   "Nikkei Asia": {
@@ -52,27 +52,27 @@
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 35,
+   "items": 33,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 24,
+   "items": 25,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 29,
+   "items": 27,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 3,
+   "items": 2,
    "errors": []
   },
   "Deutsche Welle": {
@@ -97,12 +97,12 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 29,
+   "items": 28,
    "errors": []
   },
   "Times of Israel": {
@@ -122,7 +122,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 14,
+   "items": 13,
    "errors": []
   },
   "Bloomberg": {
@@ -132,7 +132,7 @@
   },
   "Axios": {
    "region": "North America",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "CBC News": {
@@ -159,12 +159,12 @@
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 4,
+   "items": 5,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 16,
+   "items": 18,
    "errors": []
   },
   "RNZ": {
@@ -174,8 +174,10 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 12,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ainterfax.com%20when%3A3d&hl=en-US&gl: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "PortNews": {
    "region": "Russia",
@@ -189,7 +191,7 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 19,
+   "items": 21,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -206,17 +208,17 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 28,
+   "items": 29,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 19,
+   "items": 20,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 8,
+   "items": 7,
    "errors": []
   },
   "MercoPress": {
@@ -231,7 +233,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 4,
+   "items": 6,
    "errors": []
   },
   "Newsroom Panama": {
@@ -241,6 +243,63 @@
   }
  },
  "clusters": [
+  {
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
+    "DigiTimes",
+    "Livemint / Economic Times",
+    "Reuters",
+    "The Jakarta Post"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "South Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-23T00:32+00:00",
+   "earliest": "2026-12-22T10:05+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Intel reportedly lines up China AI chip commitments as Nvidia's shipments stall",
+     "url": "https://www.digitimes.com/news/a20261223VL201/intel-nvidia-shipments-profit-chips.html",
+     "via": "",
+     "published": "2026-12-23T00:32+00:00",
+     "summary": "Intel could become the first US chipmaker to profit from Nvidia's troubles in China, but the same tightening of export controls that sidelined its rival now hangs over any deal. Congress has just sent the president a package that would give lawmakers power to review and block individual chip export licenses."
+    },
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Intel wins $22 billion in China AI chip commitments: How Nvidia’s loss is turning into its rival’s gain | Explained",
+     "url": "https://www.livemint.com/news/world/intel-wins-22-billion-in-china-ai-chip-commitments-how-nvidia-s-loss-is-turning-into-its-rival-s-gain-explained-11797958805500.html",
+     "via": "",
+     "published": "2026-12-22T17:39+00:00",
+     "summary": "Intel has secured potential purchase commitments worth up to $22 billion from Chinese tech giants ByteDance, Alibaba and Tencent for its AI chips. The opportunity comes as US export restrictions disrupt Nvidia's shipments to China, opening the door for Intel to gain ground."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+     "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+     "via": "",
+     "published": "2026-12-22T16:00+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Intel wins major China AI chip commitments as Nvidia falters",
+     "url": "https://www.thejakartapost.com/business/2026/12/22/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters",
+     "via": "",
+     "published": "2026-12-22T10:05+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 1
+  },
   {
    "independent_outlets": 4,
    "same_headline_groups": [],
@@ -295,99 +354,7 @@
      "summary": ""
     }
    ],
-   "id": 1
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Nikkei Asia",
-    "Livemint / Economic Times"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe",
-    "South Asia"
-   ],
-   "latest": "2026-12-22T21:15+00:00",
-   "earliest": "2026-12-22T19:09+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
-     "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
-     "via": "",
-     "published": "2026-12-22T21:15+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "S&P downgrades Nvidia one notch amid governance concerns, export scrutiny",
-     "url": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny",
-     "via": "",
-     "published": "2026-12-22T19:17+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "S&P Global Ratings downgrades Nvidia as governance failures and export probes raise credit risks",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-downgrades-nvidia-as-governance-failures-and-export-probes-raise-credit-risks/articleshow/136961748.cms",
-     "via": "",
-     "published": "2026-12-22T19:09+00:00",
-     "summary": "S&P Global Ratings has downgraded Nvidia's long-term credit rating to AA- from AA, citing management oversight failures and weaknesses in internal controls. The agency retained a negative outlook as the chipmaker faces investigations into export compliance and governance concerns, raising questions about potential borrowing costs and future credit risks."
-    }
-   ],
    "id": 2
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Livemint / Economic Times",
-    "Reuters",
-    "The Jakarta Post"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-22T17:39+00:00",
-   "earliest": "2026-12-22T10:05+00:00",
-   "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Intel wins $22 billion in China AI chip commitments: How Nvidia’s loss is turning into its rival’s gain | Explained",
-     "url": "https://www.livemint.com/news/world/intel-wins-22-billion-in-china-ai-chip-commitments-how-nvidia-s-loss-is-turning-into-its-rival-s-gain-explained-11797958805500.html",
-     "via": "",
-     "published": "2026-12-22T17:39+00:00",
-     "summary": "Intel has secured potential purchase commitments worth up to $22 billion from Chinese tech giants ByteDance, Alibaba and Tencent for its AI chips. The opportunity comes as US export restrictions disrupt Nvidia's shipments to China, opening the door for Intel to gain ground."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
-     "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
-     "via": "",
-     "published": "2026-12-22T16:00+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Intel wins major China AI chip commitments as Nvidia falters",
-     "url": "https://www.thejakartapost.com/business/2026/12/22/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters",
-     "via": "",
-     "published": "2026-12-22T10:05+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -433,7 +400,7 @@
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -478,7 +445,7 @@
      "summary": ""
     }
    ],
-   "id": 5
+   "id": 4
   },
   {
    "independent_outlets": 3,
@@ -523,7 +490,7 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 5
   },
   {
    "independent_outlets": 3,
@@ -567,7 +534,77 @@
      "summary": ""
     }
    ],
+   "id": 6
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Axios",
+    "Deutsche Welle"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-23T00:52+00:00",
+   "earliest": "2026-12-22T22:22+00:00",
+   "items": [
+    {
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
+     "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+     "via": "",
+     "published": "2026-12-23T00:52+00:00",
+     "summary": "President Trump said after a two-hour meeting with new Israeli Prime Minister Gadi Eisenkot Tuesday that he doesn't have any \"immediate plan\" for dealing with Iran. \"We are not looking for anything immediate,\" Trump told reporters at Mar-a-Lago after his first face-to-face meeting with Eisenkot. \"Iran is doing very poorly. They have another week of oil left. And we are in a very strong position. W"
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Trump meets new Israeli PM Eisenkot for first time",
+     "url": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-22T22:22+00:00",
+     "summary": "The two leaders met for the first time since Eisenkot took over as Israel's leader. Trump said that \"there's no immediate plan\" for a new attack on Iran."
+    }
+   ],
    "id": 7
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Livemint / Economic Times",
+    "Bloomberg"
+   ],
+   "regions": [
+    "North America",
+    "South Asia"
+   ],
+   "latest": "2026-12-23T00:47+00:00",
+   "earliest": "2026-12-22T22:05+00:00",
+   "items": [
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Global Market Today: Asian stocks rise as Trump cautious on chip curbs",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-trump-cautious-on-chip-curbs/articleshow/136966119.cms",
+     "via": "",
+     "published": "2026-12-23T00:47+00:00",
+     "summary": "Asian shares and US futures climbed after Donald Trump questioned Congress’s chip export restrictions. South Korea’s Kospi rose 1.9%, while Nasdaq futures advanced, recovering from technology losses tied to Nvidia’s downgrade and fears of Chinese retaliation. Oil gained, Treasury yields stayed above 5%, and Japan’s inflation supported further Bank of Japan rate hikes. Falling US consumer confidenc"
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Asian Stocks Rise as Trump Cautious on Chip Curbs: Markets Wrap",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+     "via": "",
+     "published": "2026-12-22T22:05+00:00",
+     "summary": "Asian stocks opened higher and US equity futures rose after President Donald Trump signaled skepticism toward a congressional bill tightening US chip export controls."
+    }
+   ],
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -602,7 +639,7 @@
      "summary": ""
     }
    ],
-   "id": 8
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -637,7 +674,7 @@
      "summary": "Woodside Energy Group Ltd. shipped the first liquefied natural gas cargo from its $12.5 billion Scarborough project, a key part of the Australian producer’s plans to increase sales volumes by about a third by 2032."
     }
    ],
-   "id": 9
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -672,7 +709,42 @@
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Nikkei Asia"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe"
+   ],
+   "latest": "2026-12-22T21:15+00:00",
+   "earliest": "2026-12-22T19:17+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
+     "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
+     "via": "",
+     "published": "2026-12-22T21:15+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "S&P downgrades Nvidia one notch amid governance concerns, export scrutiny",
+     "url": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny",
+     "via": "",
+     "published": "2026-12-22T19:17+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -707,42 +779,42 @@
      "summary": "Jarrod Agen, the executive director of President Trump's energy council, was elevated to White House communications director, Axios has learned. Why it matters: Communications director is one of the most important jobs in a White House occupied by a former reality TV star and figure of New York tabloid fascination. Zoom in: Agen, 49, a top adviser to Interior Secretary Doug Burgum, rose to promine"
     }
    ],
-   "id": 11
+   "id": 13
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Al Jazeera"
+    "BNamericas",
+    "MINING.COM"
    ],
    "regions": [
-    "Europe",
-    "Middle East"
+    "Latin America",
+    "North America"
    ],
-   "latest": "2026-12-22T19:31+00:00",
-   "earliest": "2026-12-22T19:15+00:00",
+   "latest": "2026-12-22T16:30+00:00",
+   "earliest": "2026-12-21T21:53+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says",
-     "url": "https://www.reuters.com/business/finance/states-must-act-right-now-protect-icc-us-sanctions-top-court-official-says-2026-12-22/",
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Rare earth projects worth US$1 billion in Brazil resume the licensing process after court rulings",
+     "url": "https://www.bnamericas.com/en/news/rare-earth-projects-worth-us1-billion-in-brazil-resume-the-licensing-process-after-court-rulings",
      "via": "",
-     "published": "2026-12-22T19:31+00:00",
+     "published": "2026-12-22T16:30+00:00",
      "summary": ""
     },
     {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
-     "url": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Brazil court rulings divide rare earth developers",
+     "url": "https://www.mining.com/brazil-court-rulings-divide-rare-earth-developers/",
      "via": "",
-     "published": "2026-12-22T19:15+00:00",
-     "summary": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work."
+     "published": "2026-12-21T21:53+00:00",
+     "summary": "Separate judges at the Minas Gerais Court of Justice ruled on challenges to the suspension of licence assessments for the projects."
     }
    ],
-   "id": 12
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -777,7 +849,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -812,7 +884,7 @@
      "summary": ""
     }
    ],
-   "id": 14
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -847,7 +919,7 @@
      "summary": "Former Israeli Prime Minister Benjamin Netanyahu said Monday that a day before the new government was sworn in, he ordered the military to prepare for a massive unilateral strike against Iran to be carried out a few days later. He claimed the new government canceled the strike upon taking office, which Prime Minister Gadi Eisenkot denies. Why it matters: Netanyahu's remarks suggest he was willing "
     }
    ],
-   "id": 15
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -882,42 +954,7 @@
      "summary": ""
     }
    ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Yicai Global",
-    "Interfax"
-   ],
-   "regions": [
-    "China",
-    "Russia"
-   ],
-   "latest": "2026-12-21T15:15+00:00",
-   "earliest": "2026-12-21T11:11+00:00",
-   "items": [
-    {
-     "outlet": "Yicai Global",
-     "region": "China",
-     "title": "World Bank Raises China's 2026 GDP Growth Forecast to 4.5% on Strong Tech Exports",
-     "url": "https://www.yicaiglobal.com/news/world-bank-raises-chinas-2026-gdp-growth-forecast-to-45-on-strong-tech-exports",
-     "via": "",
-     "published": "2026-12-21T15:15+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Interfax",
-     "region": "Russia",
-     "title": "EFSR noticeably raises forecast for Kyrgyz GDP growth in 2026-2027",
-     "url": "https://interfax.com/newsroom/top-stories/120416/",
-     "via": "",
-     "published": "2026-12-21T11:11+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 17
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -952,7 +989,7 @@
      "summary": "US President Donald Trump’s description of Taiwan-made chips as “made in China” has sent shock waves through the island, raising questions over whether it was a slip of the tongue or a conciliatory signal to Beijing. Uttered just days after Trump met Chinese President Xi Jinping in Miami, the remark has heightened concerns in Taipei that the island could become a bargaining chip as Washington seek"
     }
    ],
-   "id": 18
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -987,7 +1024,7 @@
      "summary": "Newbuild programme of nine 11,000 ceu capacity vessels supports China’s booming auto export demand"
     }
    ],
-   "id": 19
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1022,7 +1059,7 @@
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1057,7 +1094,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1091,7 +1128,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1125,7 +1162,7 @@
      "summary": "SYDNEY, Dec 22 - Australian Prime Minister Anthony Albanese said on Tuesday his government was doing everything possible to protect consumers and businesses and keep supply chains running through Christmas and into the new year after a recent wave of cyberattacks."
     }
    ],
-   "id": 23
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1159,7 +1196,7 @@
      "summary": ""
     }
    ],
-   "id": 24
+   "id": 25
   }
  ]
 }
