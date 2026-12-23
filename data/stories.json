@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-23T03:12:01+00:00",
+ "fetched_at": "2026-12-23T06:01:19+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 620,
+ "outlets_read": 41,
+ "items_read": 565,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,8 +12,10 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 3,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -32,7 +34,7 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 29,
+   "items": 31,
    "errors": []
   },
   "Yicai Global": {
@@ -42,13 +44,17 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 54,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Amysteel.net%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 15,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com%20when%3A3d&hl=en-US: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Kyodo News": {
    "region": "East Asia",
@@ -57,17 +63,17 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 21,
+   "items": 17,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 23,
+   "items": 27,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 27,
+   "items": 33,
    "errors": []
   },
   "Financial Times": {
@@ -82,7 +88,7 @@
   },
   "Euronews": {
    "region": "Europe",
-   "items": 12,
+   "items": 9,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -92,22 +98,22 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 15,
+   "items": 17,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 4,
+   "items": 2,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 27,
+   "items": 29,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 23,
+   "items": 24,
    "errors": []
   },
   "Amwaj.media": {
@@ -122,7 +128,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 14,
+   "items": 13,
    "errors": []
   },
   "Bloomberg": {
@@ -137,7 +143,7 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 7,
+   "items": 6,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
@@ -154,17 +160,17 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 18,
+   "items": 20,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 6,
+   "items": 8,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 18,
+   "items": 21,
    "errors": []
   },
   "RNZ": {
@@ -184,7 +190,7 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 20,
+   "items": 23,
    "errors": []
   },
   "Business Standard": {
@@ -199,24 +205,22 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 5,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 29,
+   "items": 24,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 19,
+   "items": 20,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 7,
+   "items": 8,
    "errors": []
   },
   "MercoPress": {
@@ -231,7 +235,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 6,
+   "items": 4,
    "errors": []
   },
   "Newsroom Panama": {
@@ -302,6 +306,52 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
+    "Reuters",
+    "The Straits Times",
+    "Bloomberg"
+   ],
+   "regions": [
+    "Europe",
+    "North America",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-23T04:50+00:00",
+   "earliest": "2026-12-22T21:00+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "South Korean plan to move central bank out of Seoul sparks union protest",
+     "url": "https://www.reuters.com/markets/asia/south-korea-move-central-bank-outside-seoul-relocation-drive-2026-12-23/",
+     "via": "",
+     "published": "2026-12-23T04:50+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "South Korea to move central bank out of Seoul in regional push, sparking protest",
+     "url": "https://www.straitstimes.com/asia/south-korea-to-move-central-bank-out-of-seoul-in-regional-push-sparking-protest",
+     "via": "",
+     "published": "2026-12-23T03:35+00:00",
+     "summary": "SEOUL, Dec 23 - South Korea said on Wednesday it plans to move the Bank of Korea to the administrative city of Sejong as part of a relocation of 174 public institutions out of the capital region, angering the central bank's union."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/korea-to-unveil-financial-institutions-for-relocation-from-seoul",
+     "via": "",
+     "published": "2026-12-22T21:00+00:00",
+     "summary": "The Bank of Korea’s union will hold a head-shaving demonstration to protest the government’s plans to move the central bank away from Seoul as part of a broader relocation campaign meant to ease congestion in the capital."
+    }
+   ],
+   "id": 2
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
     "Euronews",
     "Associated Press",
     "Al Arabiya"
@@ -342,7 +392,7 @@
      "summary": ""
     }
    ],
-   "id": 2
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -387,7 +437,7 @@
      "summary": ""
     }
    ],
-   "id": 3
+   "id": 4
   },
   {
    "independent_outlets": 3,
@@ -432,51 +482,77 @@
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 5
   },
   {
-   "independent_outlets": 3,
+   "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Al Jazeera",
-    "Times of Israel",
-    "Al Arabiya"
+    "Reuters",
+    "Axios"
    ],
    "regions": [
-    "Middle East"
+    "Europe",
+    "North America"
    ],
-   "latest": "2026-12-22T20:57+00:00",
-   "earliest": "2026-12-22T17:34+00:00",
+   "latest": "2026-12-23T04:21+00:00",
+   "earliest": "2026-12-22T18:32+00:00",
    "items": [
     {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-     "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Trump names energy official Jarrod Agen as White House communications director",
+     "url": "https://www.reuters.com/world/us/trump-appoints-jarrod-agen-white-house-communications-director-2026-12-22/",
      "via": "",
-     "published": "2026-12-22T20:57+00:00",
-     "summary": "Incoming armed services committee chair calls on Pentagon chief to testify on shifting war rationales, civilian harm."
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Pentagon chief Hegseth summoned to testify before US Senate on Iran war",
-     "url": "https://www.timesofisrael.com/pentagon-chief-hegseth-summoned-to-testify-before-us-senate-on-iran-war/",
-     "via": "",
-     "published": "2026-12-22T17:55+00:00",
+     "published": "2026-12-23T04:21+00:00",
      "summary": ""
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Pentagon chief summoned to testify before US senate on Iran war",
-     "url": "https://english.alarabiya.net/News/united-states/2026/12/22/pentagon-chief-summoned-to-testify-before-us-senate-on-iran-war",
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Exclusive: Trump names Jarrod Agen as White House communications director",
+     "url": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
      "via": "",
-     "published": "2026-12-22T17:34+00:00",
-     "summary": ""
+     "published": "2026-12-22T18:32+00:00",
+     "summary": "Jarrod Agen, the executive director of President Trump's energy council, was elevated to White House communications director, Axios has learned. Why it matters: Communications director is one of the most important jobs in a White House occupied by a former reality TV star and figure of New York tabloid fascination. Zoom in: Agen, 49, a top adviser to Interior Secretary Doug Burgum, rose to promine"
     }
    ],
-   "id": 5
+   "id": 6
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Newsroom Panama",
+    "gCaptain"
+   ],
+   "regions": [
+    "Latin America",
+    "North America"
+   ],
+   "latest": "2026-12-23T03:30+00:00",
+   "earliest": "2026-12-22T21:26+00:00",
+   "items": [
+    {
+     "outlet": "Newsroom Panama",
+     "region": "Latin America",
+     "title": "A Panamanian-Flagged Ship in the Gulf of Oman was Attacked and Disabled by United States Forces.",
+     "url": "https://newsroompanama.com/2026/12/22/a-panamanian-flagged-ship-in-the-gulf-of-oman-was-attacked-and-disabled-by-united-states-forces/",
+     "via": "",
+     "published": "2026-12-23T03:30+00:00",
+     "summary": "A United States military aircraft disabled a Panamanian-flagged commercial vessel in the Gulf of Oman,... The post A Panamanian-Flagged Ship in the Gulf of Oman was Attacked and Disabled by United States Forces. appeared first on Newsroom Panama ."
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+     "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+     "via": "",
+     "published": "2026-12-22T21:26+00:00",
+     "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S...."
+    }
+   ],
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -511,7 +587,7 @@
      "summary": "The two leaders met for the first time since Eisenkot took over as Israel's leader. Trump said that \"there's no immediate plan\" for a new attack on Iran."
     }
    ],
-   "id": 6
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -546,42 +622,7 @@
      "summary": ""
     }
    ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Nikkei Asia",
-    "Reuters"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe"
-   ],
-   "latest": "2026-12-23T00:34+00:00",
-   "earliest": "2026-12-22T19:35+00:00",
-   "items": [
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Nvidia forms interim team to keep firm running in a crisis, Huang says",
-     "url": "https://asia.nikkei.com/business/companies/nvidia-forms-interim-team-to-keep-firm-running-in-a-crisis-huang-says",
-     "via": "",
-     "published": "2026-12-23T00:34+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
-     "url": "https://www.reuters.com/business/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-2026-12-22/",
-     "via": "",
-     "published": "2026-12-22T19:35+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 8
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -616,77 +657,7 @@
      "summary": "Woodside Energy Group Ltd. shipped the first liquefied natural gas cargo from its $12.5 billion Scarborough project, a key part of the Australian producer’s plans to increase sales volumes by about a third by 2032."
     }
    ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Deutsche Welle"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-23T00:00+00:00",
-   "earliest": "2026-12-22T10:48+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-23T00:00+00:00",
-     "summary": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'."
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Iran vows revenge over 'assassinations' in Iraq",
-     "url": "https://www.dw.com/en/iran-vows-revenge-over-assassinations-in-iraq/a-80273872?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-22T10:48+00:00",
-     "summary": "Iran's top security official vowed revenge on those responsible for strikes in Iraq that killed Iranian figures. The US was reportedly behind the latest drone strike in a southern Iraqi governorate."
-    }
-   ],
    "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "gCaptain"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-22T22:13+00:00",
-   "earliest": "2026-12-22T21:26+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "US Forces Disable Ship for Violating Iran Blockade",
-     "url": "https://english.alarabiya.net/webtv/media/2026/12/23/us-forces-disable-ship-for-violating-iran-blockade",
-     "via": "",
-     "published": "2026-12-22T22:13+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
-     "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
-     "via": "",
-     "published": "2026-12-22T21:26+00:00",
-     "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S...."
-    }
-   ],
-   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -721,77 +692,7 @@
      "summary": ""
     }
    ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe"
-   ],
-   "latest": "2026-12-22T21:15+00:00",
-   "earliest": "2026-12-22T19:17+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny",
-     "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/",
-     "via": "",
-     "published": "2026-12-22T21:15+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "S&P downgrades Nvidia one notch amid governance concerns, export scrutiny",
-     "url": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny",
-     "via": "",
-     "published": "2026-12-22T19:17+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Axios"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-22T20:57+00:00",
-   "earliest": "2026-12-22T18:32+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Trump picks energy official Jarrod Agen as new White House comms director",
-     "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-22T20:57+00:00",
-     "summary": "White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung."
-    },
-    {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "Exclusive: Trump names Jarrod Agen as White House communications director",
-     "url": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
-     "via": "",
-     "published": "2026-12-22T18:32+00:00",
-     "summary": "Jarrod Agen, the executive director of President Trump's energy council, was elevated to White House communications director, Axios has learned. Why it matters: Communications director is one of the most important jobs in a White House occupied by a former reality TV star and figure of New York tabloid fascination. Zoom in: Agen, 49, a top adviser to Interior Secretary Doug Burgum, rose to promine"
-    }
-   ],
-   "id": 14
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -826,42 +727,7 @@
      "summary": ""
     }
    ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Nikkei Asia",
-    "Yicai Global"
-   ],
-   "regions": [
-    "China",
-    "East Asia"
-   ],
-   "latest": "2026-12-22T08:21+00:00",
-   "earliest": "2026-12-22T07:20+00:00",
-   "items": [
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture",
-     "url": "https://asia.nikkei.com/business/markets/commodities/toyota-tsusho-joins-china-s-lizhong-in-thai-aluminum-recycling-venture2",
-     "via": "",
-     "published": "2026-12-22T08:21+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Yicai Global",
-     "region": "China",
-     "title": "China’s Lizhong Rises After Linking Arms With Toyota Tsusho to Form Recycled Cast Aluminum Alloy JV in Thailand",
-     "url": "https://www.yicaiglobal.com/news/chinas-lizhong-rises-after-linking-arms-with-toyota-tsusho-to-form-recycled-cast-aluminum-alloy-jv-in-thailand",
-     "via": "",
-     "published": "2026-12-22T07:20+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 16
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -896,7 +762,7 @@
      "summary": "Former Israeli Prime Minister Benjamin Netanyahu said Monday that a day before the new government was sworn in, he ordered the military to prepare for a massive unilateral strike against Iran to be carried out a few days later. He claimed the new government canceled the strike upon taking office, which Prime Minister Gadi Eisenkot denies. Why it matters: Netanyahu's remarks suggest he was willing "
     }
    ],
-   "id": 17
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -931,7 +797,7 @@
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -966,7 +832,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -1001,7 +867,7 @@
      "summary": "US President Donald Trump’s description of Taiwan-made chips as “made in China” has sent shock waves through the island, raising questions over whether it was a slip of the tongue or a conciliatory signal to Beijing. Uttered just days after Trump met Chinese President Xi Jinping in Miami, the remark has heightened concerns in Taipei that the island could become a bargaining chip as Washington seek"
     }
    ],
-   "id": 20
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1021,8 +887,8 @@
      "outlet": "Yicai Global",
      "region": "China",
      "title": "China Cosco Shipping’s Specialized Transport Unit Orders Nine 11,000-Car Carriers Worth USD1.2 Billion",
-     "url": "https://www.yicaiglobal.com/news/china-cosco-shippings-specialized-transport-unit-orders-nine-11000-car-carriers-worth-usd12-billion",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZDdMcDYwVGRWMDNxN3FkdEpNWHk2UFc1M1VPaFllS08tU3lNVjdvV2RDQ3FwUUV4Vi1ZZ3lkYTRpa2FveFVtOW5Yb1RpQlNqbjdyRUE4ak43cDlGNmhJUjBtQVVjbkt6N1pYUmp4VlZvb1p3SXk1cjF4Y0M1X2NGYzRpUEp5NjE4VFk3WndQSUFQS2VIQjZTTlIwMERvYkF0M0JFTHlqZ2ZTS3l1MkJxZVlocDFUUVR1ZS1DZ255ZS1JWmV0UjBXTzZPVDc?oc=5",
+     "via": "Google News",
      "published": "2026-12-21T07:13+00:00",
      "summary": ""
     },
@@ -1036,7 +902,7 @@
      "summary": "Newbuild programme of nine 11,000 ceu capacity vessels supports China’s booming auto export demand"
     }
    ],
-   "id": 21
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1071,110 +937,109 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 18
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Seatrade Maritime",
-    "Business Standard"
+    "The Hindu",
+    "The Indian Express"
    ],
    "regions": [
-    "Europe",
     "South Asia"
    ],
-   "latest": "2026-12-21T03:38+00:00",
-   "earliest": "2026-12-21T02:24+00:00",
+   "latest": "2026-12-23T05:03+00:00",
+   "earliest": "2026-12-22T13:22+00:00",
    "items": [
     {
-     "outlet": "Seatrade Maritime",
-     "region": "Europe",
-     "title": "Four vessels struck off Iraq and in Strait of Hormuz",
-     "url": "https://www.seatrade-maritime.com/security/four-vessels-struck-off-iraq-and-in-strait-of-hormuz",
-     "via": "",
-     "published": "2026-12-21T03:38+00:00",
-     "summary": "After a brief lull in attacks on commercial shipping resumed in the Strait of Hormuz and offshore Iraq on Sunday"
-    },
-    {
-     "outlet": "Business Standard",
+     "outlet": "The Hindu",
      "region": "South Asia",
-     "title": "Two vessels struck by projectiles in Strait of Hormuz, says UKMTO",
-     "url": "https://www.business-standard.com/world-news/two-vessels-struck-by-projectiles-in-strait-of-hormuz-says-ukmto-126122100057_1.html",
+     "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows",
+     "url": "https://www.thehindu.com/business/Industry/stock-markets-decline-in-early-trade-on-elevated-crude-oil-prices-foreign-fund-outflows/article71847747.ece",
      "via": "",
-     "published": "2026-12-21T02:24+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 23
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Euronews",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "latest": "2026-12-22T08:28+00:00",
-   "earliest": "2026-12-21T22:30+00:00",
-   "items": [
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "North Korea's leader Kim vows to bolster nuclear forces at year-end party meeting",
-     "url": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting",
-     "via": "",
-     "published": "2026-12-22T08:28+00:00",
-     "summary": "The remark suggests Pyongyang is not only unwilling to give up its nuclear weapons but also has no intention of halting the expansion of its arsenal."
+     "published": "2026-12-23T05:03+00:00",
+     "summary": "The 30-share BSE Sensex dropped 132.78 points to 82,709.92 during initial trading. The 50-share NSE Nifty dipped 36.60 points to 25,429"
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "North Korea adopts new measures to bolster nuclear forces, Kim says",
-     "url": "https://www.reuters.com/world/asia-pacific/north-korea-adopts-new-measures-bolster-nuclear-forces-kim-says-2026-12-21/",
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "Sensex falls 446 points, Nifty slips below 25,500 as crude oil prices stay above $90",
+     "url": "https://indianexpress.com/article/business/sensex-nifty-today-crude-oil-prices-11016748/",
      "via": "",
-     "published": "2026-12-21T22:30+00:00",
+     "published": "2026-12-22T13:22+00:00",
      "summary": ""
     }
    ],
-   "id": 24
+   "id": 19
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Jakarta Post",
+    "VnExpress International",
     "The Straits Times"
    ],
    "regions": [
     "Southeast Asia"
    ],
-   "latest": "2026-12-22T03:20+00:00",
-   "earliest": "2026-12-22T01:57+00:00",
+   "latest": "2026-12-23T04:19+00:00",
+   "earliest": "2026-12-23T01:50+00:00",
    "items": [
     {
-     "outlet": "The Jakarta Post",
+     "outlet": "VnExpress International",
      "region": "Southeast Asia",
-     "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks - Asia & Pacific",
-     "url": "https://www.thejakartapost.com/world/2026/12/22/australias-albanese-vows-to-protect-supply-chains-amid-wave-of-cyberattacks?utm_source",
+     "title": "Malaysia's durian exports to China surge 330% but still fall short of demand",
+     "url": "https://e.vnexpress.net/news/business/economy/malaysia-s-durian-exports-to-china-surge-330-but-still-fall-short-of-demand-5159175.html",
      "via": "",
-     "published": "2026-12-22T03:20+00:00",
-     "summary": ""
+     "published": "2026-12-23T04:19+00:00",
+     "summary": "China’s imports of durian from Malaysia jumped 330% in the first nine months of 2026, yet the supply remains insufficient to satiate demand there."
     },
     {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
-     "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
-     "url": "https://www.straitstimes.com/asia/australias-albanese-vows-to-protect-supply-chains-amid-wave-of-cyberattacks",
+     "title": "China wants more Malaysian durians to meet surging demand",
+     "url": "https://www.straitstimes.com/asia/se-asia/china-wants-more-malaysian-durians-to-meet-surging-demand",
      "via": "",
-     "published": "2026-12-22T01:57+00:00",
-     "summary": "SYDNEY, Dec 22 - Australian Prime Minister Anthony Albanese said on Tuesday his government was doing everything possible to protect consumers and businesses and keep supply chains running through Christmas and into the new year after a recent wave of cyberattacks."
+     "published": "2026-12-23T01:50+00:00",
+     "summary": "Imports of the fruit from Malaysia to China surged 330% in the first nine months of 2026."
     }
    ],
-   "id": 25
+   "id": 20
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Times of Israel",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East"
+   ],
+   "latest": "2026-12-22T17:55+00:00",
+   "earliest": "2026-12-22T17:34+00:00",
+   "items": [
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Pentagon chief Hegseth summoned to testify before US Senate on Iran war",
+     "url": "https://www.timesofisrael.com/pentagon-chief-hegseth-summoned-to-testify-before-us-senate-on-iran-war/",
+     "via": "",
+     "published": "2026-12-22T17:55+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Pentagon chief summoned to testify before US senate on Iran war",
+     "url": "https://english.alarabiya.net/News/united-states/2026/12/22/pentagon-chief-summoned-to-testify-before-us-senate-on-iran-war",
+     "via": "",
+     "published": "2026-12-22T17:34+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 21
   }
  ]
 }
