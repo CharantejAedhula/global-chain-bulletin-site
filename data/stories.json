@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-22T23:57:38+00:00",
+ "fetched_at": "2026-12-23T00:46:39+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 43,
- "items_read": 611,
+ "items_read": 622,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -42,22 +42,22 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 51,
+   "items": 52,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 12,
+   "items": 13,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 38,
+   "items": 35,
    "errors": []
   },
   "DigiTimes": {
@@ -77,7 +77,7 @@
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 7,
+   "items": 8,
    "errors": []
   },
   "Euronews": {
@@ -97,7 +97,7 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "Al Arabiya": {
@@ -122,7 +122,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 13,
+   "items": 14,
    "errors": []
   },
   "Bloomberg": {
@@ -154,19 +154,17 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 9,
-   "errors": [
-    "https://news.google.com/rss/search?q=site%3Aabc.net.au%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 20,
+   "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 15,
+   "items": 16,
    "errors": []
   },
   "RNZ": {
@@ -208,7 +206,7 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 27,
+   "items": 28,
    "errors": []
   },
   "The Jakarta Post": {
@@ -233,7 +231,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 6,
+   "items": 4,
    "errors": []
   },
   "Newsroom Panama": {
@@ -575,6 +573,76 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
+    "Nikkei Asia",
+    "Reuters"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe"
+   ],
+   "latest": "2026-12-23T00:34+00:00",
+   "earliest": "2026-12-22T19:35+00:00",
+   "items": [
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Nvidia forms interim team to keep firm running in a crisis, Huang says",
+     "url": "https://asia.nikkei.com/business/companies/nvidia-forms-interim-team-to-keep-firm-running-in-a-crisis-huang-says",
+     "via": "",
+     "published": "2026-12-23T00:34+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+     "url": "https://www.reuters.com/business/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-2026-12-22/",
+     "via": "",
+     "published": "2026-12-22T19:35+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 8
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "ABC News (Australia)",
+    "Bloomberg"
+   ],
+   "regions": [
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-23T00:02+00:00",
+   "earliest": "2026-12-22T23:20+00:00",
+   "items": [
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Woodside ships first gas from Scarborough project",
+     "url": "https://www.abc.net.au/news/2026-12-23/woodside-ships-first-gas-from-scarborough-project/107356588",
+     "via": "",
+     "published": "2026-12-23T00:02+00:00",
+     "summary": "Woodside's controversial Scarborough project sends its first shipment of liquefied natural gas to Japan."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
+     "via": "",
+     "published": "2026-12-22T23:20+00:00",
+     "summary": "Woodside Energy Group Ltd. shipped the first liquefied natural gas cargo from its $12.5 billion Scarborough project, a key part of the Australian producer’s plans to increase sales volumes by about a third by 2032."
+    }
+   ],
+   "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
     "Hellenic Shipping News",
     "Ecofin Agency"
    ],
@@ -604,7 +672,7 @@
      "summary": ""
     }
    ],
-   "id": 8
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -639,7 +707,7 @@
      "summary": "Jarrod Agen, the executive director of President Trump's energy council, was elevated to White House communications director, Axios has learned. Why it matters: Communications director is one of the most important jobs in a White House occupied by a former reality TV star and figure of New York tabloid fascination. Zoom in: Agen, 49, a top adviser to Interior Secretary Doug Burgum, rose to promine"
     }
    ],
-   "id": 9
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -674,42 +742,7 @@
      "summary": "The ICC pushes to shift financial systems away from the US dollar to protect the court's work."
     }
    ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Mining.com.au"
-   ],
-   "regions": [
-    "Europe",
-    "Oceania"
-   ],
-   "latest": "2026-12-22T17:04+00:00",
-   "earliest": "2026-12-22T00:35+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
-     "url": "https://www.reuters.com/business/finance/an-emirati-firm-with-trump-family-ties-wanted-venezuela-gold-mine-white-houses-2026-12-21/",
-     "via": "",
-     "published": "2026-12-22T17:04+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Trump-linked Emirati firm’s bid for Venezuelan gold mine sparks White House rift",
-     "url": "https://mining.com.au/trump-linked-emirati-firms-bid-for-venezuelan-gold-mine-sparks-white-house-rift/",
-     "via": "",
-     "published": "2026-12-22T00:35+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 11
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -744,7 +777,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -779,7 +812,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -814,7 +847,42 @@
      "summary": "Former Israeli Prime Minister Benjamin Netanyahu said Monday that a day before the new government was sworn in, he ordered the military to prepare for a massive unilateral strike against Iran to be carried out a few days later. He claimed the new government canceled the strike upon taking office, which Prime Minister Gadi Eisenkot denies. Why it matters: Netanyahu's remarks suggest he was willing "
     }
    ],
-   "id": 14
+   "id": 15
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "Oceania"
+   ],
+   "latest": "2026-12-22T00:35+00:00",
+   "earliest": "2026-12-21T21:50+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Trump-linked Emirati firm’s bid for Venezuelan gold mine sparks White House rift",
+     "url": "https://mining.com.au/trump-linked-emirati-firms-bid-for-venezuelan-gold-mine-sparks-white-house-rift/",
+     "via": "",
+     "published": "2026-12-22T00:35+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
+     "url": "https://www.reuters.com/business/finance/an-emirati-firm-with-trump-family-ties-wanted-venezuela-gold-mine-white-houses-2026-12-21/",
+     "via": "",
+     "published": "2026-12-21T21:50+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -849,7 +917,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -884,7 +952,7 @@
      "summary": "US President Donald Trump’s description of Taiwan-made chips as “made in China” has sent shock waves through the island, raising questions over whether it was a slip of the tongue or a conciliatory signal to Beijing. Uttered just days after Trump met Chinese President Xi Jinping in Miami, the remark has heightened concerns in Taipei that the island could become a bargaining chip as Washington seek"
     }
    ],
-   "id": 16
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -919,7 +987,7 @@
      "summary": "Newbuild programme of nine 11,000 ceu capacity vessels supports China’s booming auto export demand"
     }
    ],
-   "id": 17
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -954,7 +1022,42 @@
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 20
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Seatrade Maritime",
+    "Business Standard"
+   ],
+   "regions": [
+    "Europe",
+    "South Asia"
+   ],
+   "latest": "2026-12-21T03:38+00:00",
+   "earliest": "2026-12-21T02:24+00:00",
+   "items": [
+    {
+     "outlet": "Seatrade Maritime",
+     "region": "Europe",
+     "title": "Four vessels struck off Iraq and in Strait of Hormuz",
+     "url": "https://www.seatrade-maritime.com/security/four-vessels-struck-off-iraq-and-in-strait-of-hormuz",
+     "via": "",
+     "published": "2026-12-21T03:38+00:00",
+     "summary": "After a brief lull in attacks on commercial shipping resumed in the Strait of Hormuz and offshore Iraq on Sunday"
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Two vessels struck by projectiles in Strait of Hormuz, says UKMTO",
+     "url": "https://www.business-standard.com/world-news/two-vessels-struck-by-projectiles-in-strait-of-hormuz-says-ukmto-126122100057_1.html",
+     "via": "",
+     "published": "2026-12-21T02:24+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -988,7 +1091,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1022,7 +1125,7 @@
      "summary": "SYDNEY, Dec 22 - Australian Prime Minister Anthony Albanese said on Tuesday his government was doing everything possible to protect consumers and businesses and keep supply chains running through Christmas and into the new year after a recent wave of cyberattacks."
     }
    ],
-   "id": 20
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1056,7 +1159,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 24
   }
  ]
 }
