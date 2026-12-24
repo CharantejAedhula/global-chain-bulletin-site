@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-24T00:51:58+00:00",
+ "fetched_at": "2026-12-24T01:30:26+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 713,
+ "outlets_read": 42,
+ "items_read": 675,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,12 +12,14 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 5,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 3,
+   "items": 2,
    "errors": []
   },
   "Ecofin Agency": {
@@ -42,7 +44,7 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 55,
+   "items": 52,
    "errors": []
   },
   "Nikkei Asia": {
@@ -52,17 +54,17 @@
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 9,
+   "items": 8,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 44,
+   "items": 43,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 29,
+   "items": 25,
    "errors": []
   },
   "Reuters": {
@@ -72,7 +74,7 @@
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "Deutsche Welle": {
@@ -92,7 +94,7 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 21,
+   "items": 20,
    "errors": []
   },
   "Al Jazeera": {
@@ -107,8 +109,10 @@
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 30,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Atimesofisrael.com%20when%3A3d&hl=en-: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Amwaj.media": {
    "region": "Middle East",
@@ -154,22 +158,22 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 16,
+   "items": 15,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 10,
+   "items": 9,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 28,
+   "items": 27,
    "errors": []
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 4,
+   "items": 5,
    "errors": []
   },
   "Interfax": {
@@ -189,20 +193,18 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 17,
+   "items": 18,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 8,
+   "items": 10,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 4,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
@@ -211,7 +213,7 @@
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 22,
+   "items": 23,
    "errors": []
   },
   "VnExpress International": {
@@ -249,16 +251,17 @@
     "The Korea Herald",
     "Kyodo News",
     "The Straits Times",
-    "Nikkei Asia",
-    "DigiTimes"
+    "Associated Press",
+    "Nikkei Asia"
    ],
    "regions": [
     "East Asia",
+    "North America",
     "Oceania",
     "Southeast Asia"
    ],
    "latest": "2026-12-24T00:26+00:00",
-   "earliest": "2026-12-23T06:21+00:00",
+   "earliest": "2026-12-23T07:24+00:00",
    "items": [
     {
      "outlet": "Mining.com.au",
@@ -297,6 +300,15 @@
      "summary": "Gallium is used in semiconductors for smartphones and cars, as well as solar panels and military equipment."
     },
     {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "China fines Japanese companies over exports of critical mineral for military technology",
+     "url": "https://apnews.com/article/china-japan-companies-fines-export-minerals-export-8fa1e64f36344bad9ff340311be7bb66",
+     "via": "",
+     "published": "2026-12-23T09:37+00:00",
+     "summary": ""
+    },
+    {
      "outlet": "Nikkei Asia",
      "region": "East Asia",
      "title": "China fines Japanese rare-earth companies over export violations",
@@ -304,18 +316,55 @@
      "via": "",
      "published": "2026-12-23T07:24+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "China fines units of two Japanese rare earth groups over unlicensed gallium exports",
-     "url": "https://www.digitimes.com/news/a20261223VL215/rare-earth-exports-gallium-beijing-2026.html",
-     "via": "",
-     "published": "2026-12-23T06:21+00:00",
-     "summary": "China has fined the Chinese units of two Japanese rare earth materials groups more than half a billion yuan for exporting gallium without a license. The penalties come as both Washington and Beijing pursue export-control violators. US prosecutors have brought a series of cases over the smuggling of AI chips to China, while Beijing has been running a campaign against the smuggling of rare earths an"
     }
    ],
    "id": 1
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "DigiTimes",
+    "Reuters",
+    "The Straits Times"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-24T01:16+00:00",
+   "earliest": "2026-12-23T08:50+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "US-China truce extended to July, but rare earth threat hangs over chip bill",
+     "url": "https://www.digitimes.com/news/a20261224VL200/equipment-beijing-sales-exports.html?chid=10",
+     "via": "",
+     "published": "2026-12-24T01:16+00:00",
+     "summary": "A US bill designed to cut China off from advanced chipmaking equipment could end up squeezing the companies that build it. Beijing is considering broad new limits on rare earth exports, including a possible outright ban, if the legislation becomes law, Reuters reported on December 23, citing people familiar with the matter. It is also weighing whether to bring foreign-made chipmaking tools contain"
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+     "via": "",
+     "published": "2026-12-23T21:19+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
+     "url": "https://www.straitstimes.com/asia/east-asia/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say",
+     "via": "",
+     "published": "2026-12-23T08:50+00:00",
+     "summary": "Beijing may target foreign-made chipmaking equipment, disrupting supply chains in the US and beyond."
+    }
+   ],
+   "id": 2
   },
   {
    "independent_outlets": 3,
@@ -359,51 +408,6 @@
      "via": "",
      "published": "2026-12-22T21:26+00:00",
      "summary": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S...."
-    }
-   ],
-   "id": 2
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Euronews",
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-23T10:50+00:00",
-   "earliest": "2026-12-22T07:50+00:00",
-   "items": [
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
-     "url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu",
-     "via": "",
-     "published": "2026-12-23T10:50+00:00",
-     "summary": "The proposed sale comes as renewed fighting between Saudi Arabia and Yemen’s Houthis threatens energy infrastructure and shipping routes linking Asia and Europe."
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "US okays possible sale to Saudi Arabia of missile warning, satellite comms system for $12 billion",
-     "url": "https://www.timesofisrael.com/liveblog_entry/us-okays-possible-sale-to-saudi-arabia-of-missile-warning-satellite-comms-system-for-12-billion/",
-     "via": "",
-     "published": "2026-12-22T13:03+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "US approves possible $12 billion missile warning system sale to Saudi Arabia",
-     "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/22/us-approves-possible-12-billion-missile-warning-system-sale-to-saudi-arabia",
-     "via": "",
-     "published": "2026-12-22T07:50+00:00",
-     "summary": ""
     }
    ],
    "id": 3
@@ -463,32 +467,32 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Financial Times",
-    "Nikkei Asia"
+    "The Straits Times",
+    "Reuters"
    ],
    "regions": [
-    "East Asia",
-    "Europe"
+    "Europe",
+    "Southeast Asia"
    ],
-   "latest": "2026-12-23T23:07+00:00",
-   "earliest": "2026-12-23T22:43+00:00",
+   "latest": "2026-12-24T01:18+00:00",
+   "earliest": "2026-12-23T23:05+00:00",
    "items": [
     {
-     "outlet": "Financial Times",
-     "region": "Europe",
-     "title": "US and China agree 6-month extension to trade truce",
-     "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "SK Hynix says it will invest US$10 billion in AI, semiconductors",
+     "url": "https://www.straitstimes.com/business/sk-hynix-says-it-will-invest-us10-billion-in-ai-semiconductors",
      "via": "",
-     "published": "2026-12-23T23:07+00:00",
-     "summary": "Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July"
+     "published": "2026-12-24T01:18+00:00",
+     "summary": "SK Hynix did not disclose details on its investment plans, including where it plans to invest."
     },
     {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "US-China trade truce extended 6 months to July 10, Bessent says",
-     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-trade-truce-extended-6-months-to-july-10-bessent-says",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+     "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/",
      "via": "",
-     "published": "2026-12-23T22:43+00:00",
+     "published": "2026-12-23T23:05+00:00",
      "summary": ""
     }
    ],
@@ -498,36 +502,71 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
-    "South China Morning Post"
+    "Livemint / Economic Times",
+    "Bloomberg"
    ],
    "regions": [
-    "China",
-    "North America"
+    "North America",
+    "South Asia"
    ],
-   "latest": "2026-12-23T22:04+00:00",
-   "earliest": "2026-12-23T21:47+00:00",
+   "latest": "2026-12-24T00:49+00:00",
+   "earliest": "2026-12-23T22:23+00:00",
    "items": [
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
-     "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061",
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Global Market Today: Asian stocks gain on tech rebound, trade truce",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms",
      "via": "",
-     "published": "2026-12-23T22:04+00:00",
-     "summary": ""
+     "published": "2026-12-24T00:49+00:00",
+     "summary": "Asian markets advanced Thursday after Wall Street gains and a six-month truce between Washington and Beijing. The MSCI Asia Pacific Index climbed, with Japan, South Korea and Australia opening higher. Firm US growth and easing inflation supported sentiment, though traders still expected Federal Reserve rate hikes. Chip stocks rebounded, but export curbs and Chinese rare-earth controls unsettled in"
     },
     {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Asian Stocks Gain on Tech Rebound, Trade Truce: Markets Wrap",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
      "via": "",
-     "published": "2026-12-23T21:47+00:00",
-     "summary": "The US and China have agreed to extend their trade truce by half a year, US President Donald Trump said on Wednesday, days after he met with Chinese leader Xi Jinping in Miami. “The United States has just agreed on a six-month extension of our Busan Agreement on trade,” Trump said, adding that “people were worried about that”. “Both sides will avoid further escalation. That means tariffs,” Trump s"
+     "published": "2026-12-23T22:23+00:00",
+     "summary": "Asian stocks advanced as a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns about tighter chip export curbs."
     }
    ],
    "id": 6
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "Financial Times"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-24T00:30+00:00",
+   "earliest": "2026-12-23T23:07+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "US and China extend trade truce by 6 months, Trump administration says",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-24T00:30+00:00",
+     "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027."
+    },
+    {
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "US and China agree 6-month extension to trade truce",
+     "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+     "via": "",
+     "published": "2026-12-23T23:07+00:00",
+     "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July"
+    }
+   ],
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -560,41 +599,6 @@
      "via": "",
      "published": "2026-12-22T20:36+00:00",
      "summary": "The ASX made a solid gain of almost 1 per cent despite Wall Street's rally ending, weighed down by renewed tech worries and a jump in oil prices."
-    }
-   ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-23T21:19+00:00",
-   "earliest": "2026-12-23T08:50+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-     "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-     "via": "",
-     "published": "2026-12-23T21:19+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
-     "url": "https://www.straitstimes.com/asia/east-asia/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say",
-     "via": "",
-     "published": "2026-12-23T08:50+00:00",
-     "summary": "Beijing may target foreign-made chipmaking equipment, disrupting supply chains in the US and beyond."
     }
    ],
    "id": 8
@@ -673,41 +677,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Caixin Global",
-    "DigiTimes"
-   ],
-   "regions": [
-    "China",
-    "East Asia"
-   ],
-   "latest": "2026-12-23T15:42+00:00",
-   "earliest": "2026-12-23T04:23+00:00",
-   "items": [
-    {
-     "outlet": "Caixin Global",
-     "region": "China",
-     "title": "Japan Proposes Tighter Export Controls on Chips and Cloud Computing",
-     "url": "https://www.caixinglobal.com/2026-12-23/japan-proposes-tighter-export-controls-on-chips-and-cloud-computing-102518399.html",
-     "via": "",
-     "published": "2026-12-23T15:42+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Japan moves to bring overseas cloud access to AI computing under export controls",
-     "url": "https://www.digitimes.com/news/a20261223VL206/government-data-center-technology-2027-hardware.html",
-     "via": "",
-     "published": "2026-12-23T04:23+00:00",
-     "summary": "Data center operators in Japan could face government scrutiny over which overseas customers use their most powerful computers, and for what purpose, under a plan to extend export controls from hardware and technology to computing services."
-    }
-   ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Reuters",
     "Al Arabiya"
    ],
@@ -731,13 +700,13 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Gaza rescuers say five killed in Israeli strikes",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdExKaEN3UUxKcURkZ0swNVRiTlhjdUloSzZVMGVyZFJ2UWdPOUxkdXAtWFhmNFRaSWItU2dsOGdHNUVSYjNMRUlQeGVURUlhbzNQLXAyNDBGeEJlVG9XWXlSNGhHMHZ3blBSVVVPWVhSUFhTeDlIc2VqdkU1UHktb0xYTFVCWkFKLXVRUm1BclIzVVJtNlNmTGYtUmhHOTAzeDhGczQ5U3drd9IBrwFBVV95cUxOX1ZSSE9YU3N4NWYyU045MnhWOGZOWDBFakxOWWlDbGdsaDZhamF5SE5BaVNIM1kzM2VLZEFoRTR4VFBsSHhjUlhEY19oa1ZvZ0lBaVBJaUlEZUIyYWZDTXA3a09EREQyaTBhaGVsdUhGWjdqVHEtc0hEZ0FDWU1yMFVITDFEOFE2eFA4elU5Mkh4QjN6c19IZll4X0ZkZ2NOa09oRWNENjh4STFraUFB?oc=5",
-     "via": "Google News",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/22/gaza-rescuers-say-five-killed-in-israeli-strikes",
+     "via": "",
      "published": "2026-12-22T17:38+00:00",
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -770,6 +739,41 @@
      "via": "",
      "published": "2026-12-23T03:36+00:00",
      "summary": "58 people had been missing since the explosion on Dec 13, and 36 bodies had been recovered."
+    }
+   ],
+   "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Euronews",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-23T10:50+00:00",
+   "earliest": "2026-12-22T07:50+00:00",
+   "items": [
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
+     "url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu",
+     "via": "",
+     "published": "2026-12-23T10:50+00:00",
+     "summary": "The proposed sale comes as renewed fighting between Saudi Arabia and Yemen’s Houthis threatens energy infrastructure and shipping routes linking Asia and Europe."
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "US approves possible $12 billion missile warning system sale to Saudi Arabia",
+     "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/22/us-approves-possible-12-billion-missile-warning-system-sale-to-saudi-arabia",
+     "via": "",
+     "published": "2026-12-22T07:50+00:00",
+     "summary": ""
     }
    ],
    "id": 13
@@ -871,8 +875,8 @@
      "outlet": "Associated Press",
      "region": "North America",
      "title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTk2UWtlMWJnUUR2RlRlMXY4dnFLWGVkYVlEUzNMRkdDUks1cUtwellYU1ZheXc4aFNKWGJqNHpKMkd1Mk5jc1Z6Z1VPSUdnR3l6RFJOTnF6RVFrblJfWThOVmNKLUVWaWU4SkNxUWc4TS1WTmJQX1ZRRWpiZXZXR01abDVDYXhwSnRZaXVDNUxLQ2FYT3lTRnpPWFpCcFhhYlFuREQ1NmxDamc?oc=5",
-     "via": "Google News",
+     "url": "https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3",
+     "via": "",
      "published": "2026-12-22T23:02+00:00",
      "summary": ""
     }
@@ -967,8 +971,8 @@
      "outlet": "Nikkei Asia",
      "region": "East Asia",
      "title": "Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWNkUDF5a3Z3Sk5BZWptUXRkOXVjVHhBcWhneDNSZUN0N3BEN2RWUnJqODR2MXB0TXYxT0dkaW00bDRLWHhHNFRMaGFJTXJ5dk9EdXk4MmE4V0JiYko1UFhrcjRMa1dGdDAxR1dxbG4yTU1PZGxhLUM2T2dJQWZoaWFpLTlxUnFEbXRjREh0ekpqRWxXMVFOa1Bua1RPbnUxOXhtdjJ4TExsaU50WmV5ZHVNRFlxeW11R1dvcHd3M2xpdw?oc=5",
-     "via": "Google News",
+     "url": "https://asia.nikkei.com/business/markets/commodities/toyota-tsusho-joins-china-s-lizhong-in-thai-aluminum-recycling-venture2",
+     "via": "",
      "published": "2026-12-22T08:21+00:00",
      "summary": ""
     },
@@ -1093,74 +1097,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Euronews"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "latest": "2026-12-23T16:28+00:00",
-   "earliest": "2026-12-23T15:46+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "France advances 2027 presidential election by a week",
-     "url": "https://www.reuters.com/world/france-moves-presidential-election-rounds-forward-2026-12-23/",
-     "via": "",
-     "published": "2026-12-23T16:28+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "France reschedules 2027 presidential election following May Day concerns",
-     "url": "https://www.euronews.com/2026/12/23/france-reschedules-2027-presidential-election-following-may-day-concerns",
-     "via": "",
-     "published": "2026-12-23T15:46+00:00",
-     "summary": "France will hold its 2027 presidential election on 11 and 25 April after criticism over plans to stage the run-off a day after traditional May Day demonstrations."
-    }
-   ],
-   "id": 23
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "VnExpress International",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-23T04:19+00:00",
-   "earliest": "2026-12-23T01:50+00:00",
-   "items": [
-    {
-     "outlet": "VnExpress International",
-     "region": "Southeast Asia",
-     "title": "Malaysia's durian exports to China surge 330% but still fall short of demand",
-     "url": "https://e.vnexpress.net/news/business/economy/malaysia-s-durian-exports-to-china-surge-330-but-still-fall-short-of-demand-5159175.html",
-     "via": "",
-     "published": "2026-12-23T04:19+00:00",
-     "summary": "China’s imports of durian from Malaysia jumped 330% in the first nine months of 2026, yet the supply remains insufficient to satiate demand there."
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "China wants more Malaysian durians to meet surging demand",
-     "url": "https://www.straitstimes.com/asia/se-asia/china-wants-more-malaysian-durians-to-meet-surging-demand",
-     "via": "",
-     "published": "2026-12-23T01:50+00:00",
-     "summary": "Imports of the fruit from Malaysia to China surged 330% in the first nine months of 2026."
-    }
-   ],
-   "id": 24
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Associated Press",
     "CBC News"
    ],
@@ -1189,41 +1125,7 @@
      "summary": ""
     }
    ],
-   "id": 25
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-22T17:55+00:00",
-   "earliest": "2026-12-22T17:34+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Pentagon chief Hegseth summoned to testify before US Senate on Iran war",
-     "url": "https://www.timesofisrael.com/pentagon-chief-hegseth-summoned-to-testify-before-us-senate-on-iran-war/",
-     "via": "",
-     "published": "2026-12-22T17:55+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Pentagon chief summoned to testify before US senate on Iran war",
-     "url": "https://english.alarabiya.net/News/united-states/2026/12/22/pentagon-chief-summoned-to-testify-before-us-senate-on-iran-war",
-     "via": "",
-     "published": "2026-12-22T17:34+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 26
+   "id": 23
   }
  ]
 }
