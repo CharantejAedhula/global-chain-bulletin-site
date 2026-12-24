@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-24T19:40:44+00:00",
+ "fetched_at": "2026-12-24T23:47:18+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 41,
- "items_read": 655,
+ "outlets_read": 43,
+ "items_read": 663,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,17 +12,19 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 0,
+   "items": 1,
    "errors": []
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 21,
+   "items": 22,
    "errors": []
   },
   "Caixin Global": {
@@ -32,25 +34,23 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 33,
+   "items": 30,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 6,
+   "items": 5,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 52,
+   "items": 55,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 0,
-   "errors": [
-    "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com%20when%3A3d&hl=en-US: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 22,
+   "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
@@ -59,7 +59,7 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 37,
+   "items": 36,
    "errors": []
   },
   "DigiTimes": {
@@ -69,12 +69,12 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 27,
+   "items": 24,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 2,
+   "items": 6,
    "errors": []
   },
   "Deutsche Welle": {
@@ -99,17 +99,17 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 25,
+   "items": 26,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 32,
+   "items": 31,
    "errors": []
   },
   "Amwaj.media": {
@@ -124,7 +124,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 18,
+   "items": 16,
    "errors": []
   },
   "Bloomberg": {
@@ -134,7 +134,7 @@
   },
   "Axios": {
    "region": "North America",
-   "items": 10,
+   "items": 8,
    "errors": []
   },
   "CBC News": {
@@ -146,7 +146,7 @@
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 22,
+   "items": 19,
    "errors": []
   },
   "gCaptain": {
@@ -156,7 +156,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 20,
+   "items": 19,
    "errors": []
   },
   "Australian Financial Review": {
@@ -166,17 +166,17 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 26,
+   "items": 23,
    "errors": []
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 6,
+   "items": 5,
    "errors": []
   },
   "Interfax": {
    "region": "Russia",
-   "items": 23,
+   "items": 24,
    "errors": []
   },
   "PortNews": {
@@ -191,7 +191,7 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 23,
+   "items": 21,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -201,14 +201,12 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 2,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 26,
+   "items": 25,
    "errors": []
   },
   "The Jakarta Post": {
@@ -228,12 +226,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 35,
+   "items": 37,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 4,
+   "items": 1,
    "errors": []
   },
   "Newsroom Panama": {
@@ -244,14 +242,13 @@
  },
  "clusters": [
   {
-   "independent_outlets": 6,
+   "independent_outlets": 5,
    "same_headline_groups": [],
    "outlets": [
     "Yicai Global",
     "Mining.com.au",
     "Caixin Global",
     "The Korea Herald",
-    "Kyodo News",
     "The Straits Times"
    ],
    "regions": [
@@ -260,7 +257,7 @@
     "Oceania",
     "Southeast Asia"
    ],
-   "latest": "2026-12-24T10:23+00:00",
+   "latest": "2026-12-24T10:24+00:00",
    "earliest": "2026-12-23T10:55+00:00",
    "items": [
     {
@@ -269,7 +266,7 @@
      "title": "China Fines Two Japanese Firms USD74 Million for Unlicensed Gallium Exports",
      "url": "https://www.yicaiglobal.com/news/china-fines-two-japanese-owned-firms-usd74-million-over-unlicensed-gallium-exports",
      "via": "",
-     "published": "2026-12-24T10:23+00:00",
+     "published": "2026-12-24T10:24+00:00",
      "summary": ""
     },
     {
@@ -300,15 +297,6 @@
      "summary": "Beijing (Reuters) — China's commerce ministry said it fined two Japanese companies for exporting the critical mineral gallium from ‌the country without permits, but said the cases were company-specific and would not affect Beijing's trade ties with Tokyo. The companies, Shin-Etsu (Changting) Technology and Ganzhou Santoku ‌Rare Earth Industries, circumvented China's export control measures and exp"
     },
     {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "China fines 2 Japan-linked firms over unauthorized gallium exports",
-     "url": "https://english.kyodonews.net/articles/-/95417",
-     "via": "",
-     "published": "2026-12-23T15:38+00:00",
-     "summary": ""
-    },
-    {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
      "title": "China fines 2 Japanese-owned firms over unlicensed gallium exports",
@@ -319,52 +307,6 @@
     }
    ],
    "id": 1
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "MercoPress",
-    "Mining.com.au"
-   ],
-   "regions": [
-    "Latin America",
-    "Middle East",
-    "Oceania"
-   ],
-   "latest": "2026-12-24T16:36+00:00",
-   "earliest": "2026-12-23T17:38+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "26 miners rescued from flooded gold mine in northern Bolivia",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-24T16:36+00:00",
-     "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine."
-    },
-    {
-     "outlet": "MercoPress",
-     "region": "Latin America",
-     "title": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
-     "url": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "via": "",
-     "published": "2026-12-24T15:44+00:00",
-     "summary": "Bolivia's government is coordinating the rescue of 34 miners trapped by a flood in a gold mine in Sorata, La Paz."
-    },
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Deadly Bolivian floods trap 34 gold miners",
-     "url": "https://mining.com.au/deadly-bolivian-floods-trap-34-gold-miners/",
-     "via": "",
-     "published": "2026-12-23T17:38+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 2
   },
   {
    "independent_outlets": 3,
@@ -410,77 +352,87 @@
      "summary": "The military-backed leader of the Buddhist-majority country said the truce would not include actions of \"self-defense.\" Factions fighting the military have yet to declare their position on the ceasefire."
     }
    ],
+   "id": 2
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Arabiya",
+    "Al Jazeera",
+    "MercoPress"
+   ],
+   "regions": [
+    "Latin America",
+    "Middle East"
+   ],
+   "latest": "2026-12-24T18:16+00:00",
+   "earliest": "2026-12-24T15:44+00:00",
+   "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "At Least 25 Miners Rescued from Flooded Bolivian Gold Mine",
+     "url": "https://english.alarabiya.net/webtv/media/2026/12/24/at-least-25-miners-rescued-from-flooded-bolivian-gold-mine",
+     "via": "",
+     "published": "2026-12-24T18:16+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "26 miners rescued from flooded gold mine in northern Bolivia",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-24T16:36+00:00",
+     "summary": "26 miners were rescued in northern Bolivia after being trapped since Monday night in a flooded gold mine."
+    },
+    {
+     "outlet": "MercoPress",
+     "region": "Latin America",
+     "title": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
+     "url": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "via": "",
+     "published": "2026-12-24T15:44+00:00",
+     "summary": "Bolivia's government is coordinating the rescue of 34 miners trapped by a flood in a gold mine in Sorata, La Paz."
+    }
+   ],
    "id": 3
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Rio Times",
-    "Al Jazeera"
-   ],
-   "regions": [
-    "Latin America",
-    "Middle East"
-   ],
-   "latest": "2026-12-24T19:27+00:00",
-   "earliest": "2026-12-24T18:01+00:00",
-   "items": [
-    {
-     "outlet": "Rio Times",
-     "region": "Latin America",
-     "title": "Abiy Warns Sudan’s Paramilitary Off Border",
-     "url": "https://www.riotimesonline.com/abiy-warns-sudan-rsf-off-ethiopia-border/",
-     "via": "",
-     "published": "2026-12-24T19:27+00:00",
-     "summary": "Abiy Ahmed’s office pledged that no attack on Sudan will come from Ethiopian soil, hours after Sudan’s army reported seven drone-fired missiles. The post Abiy Warns Sudan’s Paramilitary Off Border appeared first on The Rio Times ."
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-     "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-24T18:01+00:00",
-     "summary": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict."
-    }
-   ],
-   "id": 4
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "Reuters"
+    "Financial Times",
+    "Axios"
    ],
    "regions": [
     "Europe",
-    "Oceania"
+    "North America"
    ],
-   "latest": "2026-12-24T16:41+00:00",
-   "earliest": "2026-12-24T16:33+00:00",
+   "latest": "2026-12-24T22:09+00:00",
+   "earliest": "2026-12-23T12:34+00:00",
    "items": [
     {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Gold price heads for third straight weekly loss",
-     "url": "https://mining.com.au/gold-price-third-weekly-loss/",
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "Trump set to impose export controls on AI chips to China",
+     "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
      "via": "",
-     "published": "2026-12-24T16:41+00:00",
-     "summary": ""
+     "published": "2026-12-24T22:09+00:00",
+     "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce"
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
-     "url": "https://www.reuters.com/world/india/gold-lacklustre-sticky-inflation-reinforces-fed-rate-hike-bets-2026-12-24/",
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Trump warns China chip curbs could force trade war, hinting at veto",
+     "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
      "via": "",
-     "published": "2026-12-24T16:33+00:00",
-     "summary": ""
+     "published": "2026-12-23T12:34+00:00",
+     "summary": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China , heavy hints that he might veto the bill in the coming days. Why it matters: The House and Senate passed the Export Controls Modernization Act unanimously this week, after months of controversy — and administration infighting — over chip sales to China. There were more t"
     }
    ],
-   "id": 5
+   "id": 4
   },
   {
    "independent_outlets": 2,
@@ -515,42 +467,7 @@
      "summary": "The US and China have extended their trade truce by six months until July 10, but tensions persist over proposed US curbs on AI chip exports and China's reported consideration of restrictions on rare earth shipments."
     }
    ],
-   "id": 6
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "gCaptain",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-24T13:12+00:00",
-   "earliest": "2026-12-24T12:22+00:00",
-   "items": [
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
-     "url": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
-     "via": "",
-     "published": "2026-12-24T13:12+00:00",
-     "summary": "The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "US plans $45 billion in LNG sales to Europe over next 13 years, FT says",
-     "url": "https://www.reuters.com/business/energy/us-plans-45-billion-lng-sales-europe-over-next-13-years-ft-reports-2026-12-24/",
-     "via": "",
-     "published": "2026-12-24T12:22+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 7
+   "id": 5
   },
   {
    "independent_outlets": 2,
@@ -585,7 +502,42 @@
      "summary": "Beijing may target foreign-made chipmaking equipment, disrupting supply chains in the US and beyond."
     }
    ],
-   "id": 8
+   "id": 6
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Nikkei Asia",
+    "Bloomberg"
+   ],
+   "regions": [
+    "East Asia",
+    "North America"
+   ],
+   "latest": "2026-12-24T07:40+00:00",
+   "earliest": "2026-12-24T04:17+00:00",
+   "items": [
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Japan's central bank chief flags AI as key factor in rate hike decisions",
+     "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-s-central-bank-chief-flags-ai-as-key-factor-in-rate-hike-decisions",
+     "via": "",
+     "published": "2026-12-24T07:40+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
+     "via": "",
+     "published": "2026-12-24T04:17+00:00",
+     "summary": "Bank of Japan Governor Kazuo Ueda identified the global artificial intelligence boom as a key factor in deciding the timing and pace of further rate hikes, after highlighting its impact on Japan’s economy and inflation."
+    }
+   ],
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -620,42 +572,7 @@
      "summary": ""
     }
    ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Hindu",
-    "Mining.com.au"
-   ],
-   "regions": [
-    "Oceania",
-    "South Asia"
-   ],
-   "latest": "2026-12-24T04:53+00:00",
-   "earliest": "2026-12-23T21:13+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Markets decline in early trade amid rate hike fears by U.S. Fed",
-     "url": "https://www.thehindu.com/business/Industry/markets-decline-in-early-trade-amid-rate-hike-fears-by-us-fed/article71851518.ece",
-     "via": "",
-     "published": "2026-12-24T04:53+00:00",
-     "summary": "The 30-share BSE Sensex was down 259.75 points to 82,705.58 during initial deals. The 50-share NSE Nifty declined 73.65 points to 25,452.35"
-    },
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Gold price extends decline as US data bolsters rate hike bets",
-     "url": "https://mining.com.au/gold-price-extends-decline-us-rate-hikes/",
-     "via": "",
-     "published": "2026-12-23T21:13+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 10
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -690,7 +607,7 @@
      "summary": ""
     }
    ],
-   "id": 11
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -725,7 +642,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -760,7 +677,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -795,7 +712,7 @@
      "summary": ""
     }
    ],
-   "id": 14
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -830,41 +747,7 @@
      "summary": ""
     }
    ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Livemint / Economic Times",
-    "Business Standard"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-24T15:41+00:00",
-   "earliest": "2026-12-23T12:28+00:00",
-   "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Gold purity testing: BIS has not approved GoldSense device to detect rhenium adulteration, govt clarifies",
-     "url": "https://www.livemint.com/news/india/untitlgold-purity-testing-bis-has-not-approved-goldsense-device-to-detect-rhenium-adulteration-government-clarifiesed-11798123046269.html",
-     "via": "",
-     "published": "2026-12-24T15:41+00:00",
-     "summary": "Consumer Affairs Secretary Nidhi Khare said gadgets promoted as a complete testing solution are unreliable, noting that BIS laboratories and hallmarking centres are upgrading their machines to detect rhenium."
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "BIS denies GoldSense gold purity certification; company clarifies claim",
-     "url": "https://www.business-standard.com/industry/news/bis-denies-goldsense-gold-purity-certification-company-clarifies-claim-126122300991_1.html",
-     "via": "",
-     "published": "2026-12-23T12:28+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 16
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -898,7 +781,7 @@
      "summary": "The Water Services Authority has contacted nearly 5300 people and organisations over a potential data breach."
     }
    ],
-   "id": 17
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -932,7 +815,41 @@
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 15
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Hindu",
+    "The Indian Express"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-23T05:03+00:00",
+   "earliest": "2026-12-22T13:22+00:00",
+   "items": [
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows",
+     "url": "https://www.thehindu.com/business/Industry/stock-markets-decline-in-early-trade-on-elevated-crude-oil-prices-foreign-fund-outflows/article71847747.ece",
+     "via": "",
+     "published": "2026-12-23T05:03+00:00",
+     "summary": "The 30-share BSE Sensex dropped 132.78 points to 82,709.92 during initial trading. The 50-share NSE Nifty dipped 36.60 points to 25,429"
+    },
+    {
+     "outlet": "The Indian Express",
+     "region": "South Asia",
+     "title": "Sensex falls 446 points, Nifty slips below 25,500 as crude oil prices stay above $90",
+     "url": "https://indianexpress.com/article/business/sensex-nifty-today-crude-oil-prices-11016748/",
+     "via": "",
+     "published": "2026-12-22T13:22+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -966,7 +883,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1000,7 +917,7 @@
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1034,7 +951,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 19
   }
  ]
 }
