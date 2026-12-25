@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-25T02:56:32+00:00",
+ "fetched_at": "2026-12-25T06:00:36+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 649,
+ "outlets_read": 42,
+ "items_read": 610,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -34,12 +34,12 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 28,
+   "items": 27,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 5,
+   "items": 8,
    "errors": []
   },
   "Mysteel": {
@@ -49,37 +49,37 @@
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 21,
+   "items": 23,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 7,
+   "items": 5,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 34,
+   "items": 33,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 28,
+   "items": 27,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 21,
+   "items": 20,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 2,
+   "items": 3,
    "errors": []
   },
   "Euronews": {
@@ -94,7 +94,7 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 14,
+   "items": 13,
    "errors": []
   },
   "Al Jazeera": {
@@ -104,12 +104,12 @@
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 25,
+   "items": 24,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 31,
+   "items": 34,
    "errors": []
   },
   "Amwaj.media": {
@@ -129,7 +129,7 @@
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 18,
+   "items": 16,
    "errors": []
   },
   "Axios": {
@@ -156,7 +156,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 20,
+   "items": 19,
    "errors": []
   },
   "Australian Financial Review": {
@@ -166,7 +166,7 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 20,
+   "items": 16,
    "errors": []
   },
   "RNZ": {
@@ -176,8 +176,10 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 24,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ainterfax.com%20when%3A3d&hl=en-US&gl: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "PortNews": {
    "region": "Russia",
@@ -186,37 +188,37 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 24,
+   "items": 22,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 21,
+   "items": 20,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 10,
+   "items": 8,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 2,
+   "items": 3,
    "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 23,
+   "items": 20,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 16,
+   "items": 14,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 8,
+   "items": 11,
    "errors": []
   },
   "MercoPress": {
@@ -226,12 +228,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 35,
+   "items": 36,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 8,
+   "items": 2,
    "errors": []
   },
   "Newsroom Panama": {
@@ -245,47 +247,82 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "The Straits Times",
-    "Associated Press",
-    "Deutsche Welle"
+    "Al Jazeera",
+    "Rio Times",
+    "South China Morning Post"
    ],
    "regions": [
-    "Europe",
-    "North America",
-    "Southeast Asia"
+    "China",
+    "Latin America",
+    "Middle East"
    ],
-   "latest": "2026-12-23T23:25+00:00",
-   "earliest": "2026-12-23T15:46+00:00",
+   "latest": "2026-12-25T04:52+00:00",
+   "earliest": "2026-12-24T21:07+00:00",
    "items": [
     {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Myanmar leader Min Aung Hlaing declares 36-hour Christmas ceasefire",
-     "url": "https://www.straitstimes.com/asia/se-asia/myanmar-leader-min-aung-hlaing-declares-36-hour-christmas-ceasefire",
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
      "via": "",
-     "published": "2026-12-23T23:25+00:00",
-     "summary": "The ceasefire will last from 6pm on Dec 24 until 6am on Dec 26."
+     "published": "2026-12-25T04:52+00:00",
+     "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China."
     },
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Myanmar’s military-backed leader announces 36-hour unilateral ceasefire for Christmas",
-     "url": "https://apnews.com/article/myanmar-ceasefire-civil-war-president-c5b60b7011517c03617dc274fab1e07c",
+     "outlet": "Rio Times",
+     "region": "Latin America",
+     "title": "Trump Says He Will Sign China Chip Curbs",
+     "url": "https://www.riotimesonline.com/trump-sign-chip-export-controls-china-trade-war/",
      "via": "",
-     "published": "2026-12-23T16:16+00:00",
-     "summary": ""
+     "published": "2026-12-25T04:06+00:00",
+     "summary": "Donald Trump says he will sign the Export Controls Modernization Act, a chip curbs package aimed at China, while Beijing threatens countermeasures. The post Trump Says He Will Sign China Chip Curbs appeared first on The Rio Times ."
     },
     {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Myanmar military announces Christmas ceasefire",
-     "url": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-rdf",
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
      "via": "",
-     "published": "2026-12-23T15:46+00:00",
-     "summary": "The military-backed leader of the Buddhist-majority country said the truce would not include actions of \"self-defense.\" Factions fighting the military have yet to declare their position on the ceasefire."
+     "published": "2026-12-24T21:07+00:00",
+     "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News. “I’m not going to do a veto,” Trump added, saying that he wou"
     }
    ],
    "id": 1
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Yicai Global",
+    "Mining.com.au"
+   ],
+   "regions": [
+    "China",
+    "Oceania"
+   ],
+   "latest": "2026-12-25T03:23+00:00",
+   "earliest": "2026-12-25T00:00+00:00",
+   "items": [
+    {
+     "outlet": "Yicai Global",
+     "region": "China",
+     "title": "China’s Huayou Cobalt Is in Talks to Buy London-Listed Andrada Mining for USD322 Million",
+     "url": "https://www.yicaiglobal.com/news/chinas-huayou-cobalt-is-in-talks-to-buy-london-listed-andrada-mining-for-usd322-million",
+     "via": "",
+     "published": "2026-12-25T03:23+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Huayou Cobalt in talks to buy Andrada Mining for $497 million",
+     "url": "https://mining.com.au/huayou-cobalt-in-talks-to-buy-andrada-mining-for-497-million/",
+     "via": "",
+     "published": "2026-12-25T00:00+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 2
   },
   {
    "independent_outlets": 2,
@@ -320,7 +357,7 @@
      "summary": "The core consumer price index in Tokyo rose 3.1% in December from a year earlier."
     }
    ],
-   "id": 2
+   "id": 3
   },
   {
    "independent_outlets": 2,
@@ -355,7 +392,7 @@
      "summary": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China , heavy hints that he might veto the bill in the coming days. Why it matters: The House and Senate passed the Export Controls Modernization Act unanimously this week, after months of controversy — and administration infighting — over chip sales to China. There were more t"
     }
    ],
-   "id": 3
+   "id": 4
   },
   {
    "independent_outlets": 2,
@@ -390,42 +427,77 @@
      "summary": "The US and China have extended their trade truce by six months until July 10, but tensions persist over proposed US curbs on AI chip exports and China's reported consideration of restrictions on rare earth shipments."
     }
    ],
-   "id": 4
+   "id": 5
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Nikkei Asia",
-    "Bloomberg"
+    "The Hindu",
+    "Mining.com.au"
    ],
    "regions": [
-    "East Asia",
-    "North America"
+    "Oceania",
+    "South Asia"
    ],
-   "latest": "2026-12-24T07:40+00:00",
-   "earliest": "2026-12-24T04:17+00:00",
+   "latest": "2026-12-24T04:53+00:00",
+   "earliest": "2026-12-23T21:13+00:00",
    "items": [
     {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Japan's central bank chief flags AI as key factor in rate hike decisions",
-     "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-s-central-bank-chief-flags-ai-as-key-factor-in-rate-hike-decisions",
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Markets decline in early trade amid rate hike fears by U.S. Fed",
+     "url": "https://www.thehindu.com/business/Industry/markets-decline-in-early-trade-amid-rate-hike-fears-by-us-fed/article71851518.ece",
      "via": "",
-     "published": "2026-12-24T07:40+00:00",
+     "published": "2026-12-24T04:53+00:00",
+     "summary": "The 30-share BSE Sensex was down 259.75 points to 82,705.58 during initial deals. The 50-share NSE Nifty declined 73.65 points to 25,452.35"
+    },
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Gold price extends decline as US data bolsters rate hike bets",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KVXNpUDYwRzV1cHdIczN2YnNvUC1BVWRKb3FCSW53a0pNcXR4NWtRbHhnRDF2bTNzY3hwUVZKUWhOODdiOFpvalppRW5zUWtkSlBKUUhNODdnUUVqcnBVXzljdVJvQjB4elBMcXlUdU0?oc=5",
+     "via": "Google News",
+     "published": "2026-12-23T21:13+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 6
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Business Standard",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "South Asia"
+   ],
+   "latest": "2026-12-24T03:35+00:00",
+   "earliest": "2026-12-23T20:20+00:00",
+   "items": [
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Oil prices fall over 3% as Trump rules out immediate action against Iran",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNWpRMlk3WXhYaDJtaFhMMkVhZnE2U1g3aWIzaEg1VnBzMGViU0Q3SDIxbkJhZFBSdzVxV3lXeEx4UHg4SElDd24xUzJJNFFna3JQMDMxa1hwc0g4ZDktR093T2hvODJPV3NrSENva091bWVPRk14SXFCVV9PRzVyYS1aeWszdHYzM2FXclZQcVNBb0tjZEdfNm9qVWxBQ2dVWHN5MnNhcVgtTzU5aFpBeFljMk5CRUt1Wl9ROVBKM0JrSXlzenpmTEd5MXJWSlIzM2MyQ2gtRVBsQ1BlSnfSAeMBQVVfeXFMUHhWb1NhTXRIZXEzeTZSc3IwMno0Q2c3Y1ZVRURVbGNWSkJjY3NBeGktTW50bFRGbmhyUlEtUG16Q3R1d2wxTlB2NFFUbjZET05PU01Gdy1sMzVIMldZdmxyMGNOZ0lXZlJMeWdFRC12TlRLUTlWNU0tZGU0UHZRbm1TVksxcHIxa3VGOEpYUzRubFV3cXJTc2FtUW9SLUhBZUpuZERMTnRNSVpJTjltMzdqTEZUeVEtZWFmQUxqSGs1UjFNX1NoNkIzUTdXRmZQR3p0U2YzVk93SUpDeVNCaHFYUXc?oc=5",
+     "via": "Google News",
+     "published": "2026-12-24T03:35+00:00",
      "summary": ""
     },
     {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes",
-     "via": "",
-     "published": "2026-12-24T04:17+00:00",
-     "summary": "Bank of Japan Governor Kazuo Ueda identified the global artificial intelligence boom as a key factor in deciding the timing and pace of further rate hikes, after highlighting its impact on Japan’s economy and inflation."
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+     "via": "Google News",
+     "published": "2026-12-23T20:20+00:00",
+     "summary": ""
     }
    ],
-   "id": 5
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -438,7 +510,7 @@
     "Europe",
     "Middle East"
    ],
-   "latest": "2026-12-24T07:14+00:00",
+   "latest": "2026-12-24T02:43+00:00",
    "earliest": "2026-12-22T06:21+00:00",
    "items": [
     {
@@ -447,7 +519,7 @@
      "title": "Saudi-led coalition intercepts Houthi missile as group claims attacks on kingdom",
      "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-intercepts-houthi-missile-group-claims-attacks-kingdom-2026-12-24/",
      "via": "",
-     "published": "2026-12-24T07:14+00:00",
+     "published": "2026-12-24T02:43+00:00",
      "summary": ""
     },
     {
@@ -460,42 +532,42 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 8
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Bloomberg",
-    "Reuters"
+    "The Straits Times",
+    "Associated Press"
    ],
    "regions": [
-    "Europe",
-    "North America"
+    "North America",
+    "Southeast Asia"
    ],
-   "latest": "2026-12-24T00:06+00:00",
-   "earliest": "2026-12-23T22:00+00:00",
+   "latest": "2026-12-23T23:25+00:00",
+   "earliest": "2026-12-23T16:16+00:00",
    "items": [
     {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Myanmar leader Min Aung Hlaing declares 36-hour Christmas ceasefire",
+     "url": "https://www.straitstimes.com/asia/se-asia/myanmar-leader-min-aung-hlaing-declares-36-hour-christmas-ceasefire",
      "via": "",
-     "published": "2026-12-24T00:06+00:00",
-     "summary": "Gold climbed as lower oil prices eased some inflation concerns, even as traders anticipated further Federal Reserve interest-rate hikes."
+     "published": "2026-12-23T23:25+00:00",
+     "summary": "The ceasefire will last from 6pm on Dec 24 until 6am on Dec 26."
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
-     "url": "https://www.reuters.com/markets/stocks/traders-bet-further-fed-rate-hikes-2027-2026-12-23/",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Myanmar’s military-backed leader announces 36-hour unilateral ceasefire for Christmas",
+     "url": "https://apnews.com/article/myanmar-ceasefire-civil-war-president-c5b60b7011517c03617dc274fab1e07c",
      "via": "",
-     "published": "2026-12-23T22:00+00:00",
+     "published": "2026-12-23T16:16+00:00",
      "summary": ""
     }
    ],
-   "id": 7
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -530,42 +602,7 @@
      "summary": ""
     }
    ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Livemint / Economic Times",
-    "Associated Press"
-   ],
-   "regions": [
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-23T21:00+00:00",
-   "earliest": "2026-12-23T15:31+00:00",
-   "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Finland Shoots Down Suspect Drone or Missile in Its Airspace",
-     "url": "https://www.livemint.com/news/finland-shoots-down-suspect-drone-or-missile-in-its-airspace-11798059622218.html",
-     "via": "",
-     "published": "2026-12-23T21:00+00:00",
-     "summary": "Finland’s air force shot down a suspected drone or missile in the country’s airspace on Wednesday, the first time such an incident has occurred since the 1940s."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
-     "url": "https://apnews.com/article/finland-drone-shot-down-603278f644684531da03dd1a8e61dfe6",
-     "via": "",
-     "published": "2026-12-23T15:31+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 9
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -579,7 +616,7 @@
     "South Asia"
    ],
    "latest": "2026-12-23T02:26+00:00",
-   "earliest": "2026-12-22T10:59+00:00",
+   "earliest": "2026-12-22T23:02+00:00",
    "items": [
     {
      "outlet": "Business Standard",
@@ -596,11 +633,45 @@
      "title": "European Union and the Netherlands push back on new US chip restrictions in latest trade dispute",
      "url": "https://apnews.com/article/asml-match-act-china-chips-nvidia-semiconductor-ba1fe950c5155986810fb0067e1c94e3",
      "via": "",
-     "published": "2026-12-22T10:59+00:00",
+     "published": "2026-12-22T23:02+00:00",
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Nikkei Asia",
+    "Kyodo News"
+   ],
+   "regions": [
+    "East Asia"
+   ],
+   "latest": "2026-12-25T01:00+00:00",
+   "earliest": "2026-12-24T21:15+00:00",
+   "items": [
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Russia bars 15 Japanese from entry indefinitely over Japan sanctions",
+     "url": "https://asia.nikkei.com/politics/international-relations/russia-bars-15-japanese-from-entry-indefinitely-over-japan-sanctions",
+     "via": "",
+     "published": "2026-12-25T01:00+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Kyodo News",
+     "region": "East Asia",
+     "title": "BREAKING NEWS: Russia bars 15 Japanese from entry indefinitely over Japan sanctions",
+     "url": "https://english.kyodonews.net/articles/-/95537",
+     "via": "",
+     "published": "2026-12-24T21:15+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -634,7 +705,7 @@
      "summary": "The Water Services Authority has contacted nearly 5300 people and organisations over a potential data breach."
     }
    ],
-   "id": 11
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -668,7 +739,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -702,7 +773,41 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 15
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Associated Press",
+    "CBC News"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "latest": "2026-12-22T22:56+00:00",
+   "earliest": "2026-12-22T10:01+00:00",
+   "items": [
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+     "via": "Google News",
+     "published": "2026-12-22T22:56+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "CBC News",
+     "region": "North America",
+     "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80V1MxU05vSllyekNVTjZnTmx6VXBtZHdHejZaRjRsaEo0Y1E1ekdOb0ZzOWlJV0ViaHc4Q1FMczQ4T0g2VlNJRjNzLVltU0pBNVpKczhwRzJhQmJZLVVwRnZldmM3YnBlQzRhNHZsZHF3c3B0WGFab213bG5GUQ?oc=5",
+     "via": "Google News",
+     "published": "2026-12-22T10:01+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -736,41 +841,7 @@
      "summary": ""
     }
    ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Hindu",
-    "Business Standard"
-   ],
-   "regions": [
-    "South Asia"
-   ],
-   "latest": "2026-12-22T17:26+00:00",
-   "earliest": "2026-12-22T14:16+00:00",
-   "items": [
-    {
-     "outlet": "The Hindu",
-     "region": "South Asia",
-     "title": "Aditya Birla Group completes ₹17,200 crore Sprng Energy acquisition from Shell",
-     "url": "https://www.thehindu.com/business/Industry/aditya-birla-group-completes-17200-crore-sprng-energy-acquisition-from-shell/article71846534.ece",
-     "via": "",
-     "published": "2026-12-22T17:26+00:00",
-     "summary": "The transaction, announced on July 13, 2026, valued Sprng Energy at an enterprise value of ₹17,200 crore. Shell separately confirmed that it received $1.6 billion in cash proceeds upon completion"
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Aditya Birla Group completes ₹17,200 crore acquisition of Sprng Energy",
-     "url": "https://www.business-standard.com/companies/news/aditya-birla-group-completes-17-200-crore-acquisition-of-sprng-energy-126122201228_1.html",
-     "via": "",
-     "published": "2026-12-22T14:16+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -798,47 +869,13 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "US approves possible $12 billion missile warning system sale to Saudi Arabia",
-     "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/22/us-approves-possible-12-billion-missile-warning-system-sale-to-saudi-arabia",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeUpQYkVTU1BsajZ0bjJZTEZtb3NnTy1EVHdJaHRHQTJDMXowX0w3ek5zZ3dfRGJrdnYwWkdsRHl4blZvVVFmVG5QQWVON2tYWHg1UmhNX2dGNmdwZ1FKYWxvMXp1WDB1WnRMUTh2Zk1yNzVxRlp5MDVnMW5IWTRXQ2xYZGFXbHNzZC1fclEySlVkVlN3OE5YYjJUUHgtcGN5R1FhVTBuQTJYRHpFUC02ODJXTWJQVVhRV3RZamJveFhZTW92d1RHOGIwUm1jNEnSAdQBQVVfeXFMTUp3bDQyX0loX2xNX3NzMXpvVTJIcXB5Mmg0MjFzT1BVd05CNWlSbjY5UG1ERzNZSmhKNzRkTmZ2QzQxZ09Vei1oeENEaUpKeHU5Qll4X2pIWHREMVdmMjJoR0RGOEZLc0xYYnNUbXpSNGlzZ2I5Um1MQjF6VENBaU16RGsxVXdzQmVHSHNfUmhXcDdqS2RZeWRianJMaExVOTJCcklyTjAtZnhxM1JWeVNXZkFwWVlsUVIzTFRSYVZRYUVyZVRXWExfbEhDMmtSMms1d04?oc=5",
+     "via": "Google News",
      "published": "2026-12-22T07:50+00:00",
      "summary": ""
     }
    ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "CBC News"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "latest": "2026-12-22T10:07+00:00",
-   "earliest": "2026-12-22T10:01+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-     "url": "https://apnews.com/article/china-us-restrictions-chips-ai-nvidia-29ab5417399aa13a38c2d23db64baa0e",
-     "via": "",
-     "published": "2026-12-22T10:07+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
-     "url": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307",
-     "via": "",
-     "published": "2026-12-22T10:01+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 17
+   "id": 18
   }
  ]
 }
