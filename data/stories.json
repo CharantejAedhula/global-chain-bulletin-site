@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-26T01:14:56+00:00",
+ "fetched_at": "2026-12-26T02:49:45+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 43,
- "items_read": 549,
+ "outlets_read": 42,
+ "items_read": 523,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -47,17 +47,17 @@
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 20,
+   "items": 19,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 36,
+   "items": 35,
    "errors": []
   },
   "DigiTimes": {
@@ -92,12 +92,12 @@
   },
   "Seatrade Maritime": {
    "region": "Europe",
-   "items": 9,
+   "items": 7,
    "errors": []
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 9,
+   "items": 8,
    "errors": []
   },
   "Al Arabiya": {
@@ -107,7 +107,7 @@
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 28,
+   "items": 29,
    "errors": []
   },
   "Amwaj.media": {
@@ -154,8 +154,10 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 17,
-   "errors": []
+   "items": 10,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aabc.net.au%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Australian Financial Review": {
    "region": "Oceania",
@@ -174,8 +176,10 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 21,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ainterfax.com%20when%3A3d&hl=en-US&gl: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "PortNews": {
    "region": "Russia",
@@ -194,7 +198,7 @@
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "The Indian Express": {
@@ -211,7 +215,7 @@
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "VnExpress International": {
@@ -231,7 +235,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 1,
+   "items": 2,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,13 +246,12 @@
  },
  "clusters": [
   {
-   "independent_outlets": 6,
+   "independent_outlets": 5,
    "same_headline_groups": [],
    "outlets": [
-    "Livemint / Economic Times",
     "Reuters",
+    "Livemint / Economic Times",
     "Associated Press",
-    "Al Jazeera",
     "Deutsche Welle",
     "Al Arabiya"
    ],
@@ -258,9 +261,18 @@
     "North America",
     "South Asia"
    ],
-   "latest": "2026-12-25T21:54+00:00",
+   "latest": "2026-12-26T00:10+00:00",
    "earliest": "2026-12-25T11:56+00:00",
    "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+     "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
+     "via": "",
+     "published": "2026-12-26T00:10+00:00",
+     "summary": ""
+    },
     {
      "outlet": "Livemint / Economic Times",
      "region": "South Asia",
@@ -271,15 +283,6 @@
      "summary": "Finland said a suspected Russian military aircraft violated its airspace, shortly after saying it’s “highly likely” that Moscow was behind a missile that Finnish warplanes shot down this week."
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-     "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
-     "via": "",
-     "published": "2026-12-25T21:40+00:00",
-     "summary": ""
-    },
-    {
      "outlet": "Associated Press",
      "region": "North America",
      "title": "Finnish president says downed object was likely a Russian cruise missile",
@@ -287,15 +290,6 @@
      "via": "",
      "published": "2026-12-25T15:15+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Finland says it likely shot down an armed Russian cruise missile",
-     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-25T15:10+00:00",
-     "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted."
     },
     {
      "outlet": "Deutsche Welle",
@@ -440,6 +434,76 @@
     "Europe",
     "Middle East"
    ],
+   "latest": "2026-12-26T02:38+00:00",
+   "earliest": "2026-12-26T01:26+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "US warship spotted off Cuban coast as fears of strike grow",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-26T02:38+00:00",
+     "summary": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "US warship spotted off Cuba as fears of military strike mount",
+     "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+     "via": "",
+     "published": "2026-12-26T01:26+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 4
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Jakarta Post",
+    "South China Morning Post"
+   ],
+   "regions": [
+    "China",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-26T01:55+00:00",
+   "earliest": "2026-12-25T04:21+00:00",
+   "items": [
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "China vows to retaliate against US chip export controls",
+     "url": "https://www.thejakartapost.com/business/2026/12/26/china-vows-to-retaliate-against-us-chip-export-controls",
+     "via": "",
+     "published": "2026-12-26T01:55+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Trump signals selective China chip curbs, Beijing vows to retaliate",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits",
+     "via": "",
+     "published": "2026-12-25T04:21+00:00",
+     "summary": "Beijing warned on Friday of retaliation after US President Donald Trump signalled that his administration could enforce new US restrictions on China’s access to advanced AI chips. Trump suggested the most sophisticated semiconductors would remain off-limits while less advanced chips could still be sold globally. Speaking at a Christmas Eve event, Trump said key decisions on how the new export cont"
+    }
+   ],
+   "id": 5
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
    "latest": "2026-12-26T00:00+00:00",
    "earliest": "2026-12-25T20:18+00:00",
    "items": [
@@ -462,7 +526,7 @@
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 6
   },
   {
    "independent_outlets": 2,
@@ -497,7 +561,7 @@
      "summary": "Two tankers collided in waters off the southwestern county of Jindo, South Jeolla Province, on Friday, spilling bunker fuel into the sea. A 4,060 ton chemical tanker collided with a 7,333 ton petroleum product tanker in waters 3.7 kilometers south of Donggeocha Island in Jindo at around 4:20 a.m., authorities said. The chemical tanker was carrying 17 crew members aboard, while the product tanker h"
     }
    ],
-   "id": 5
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -532,7 +596,7 @@
      "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News. “I’m not going to do a veto,” Trump added, saying that he wou"
     }
    ],
-   "id": 6
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -567,7 +631,7 @@
      "summary": "Chinese companies are buying up mines in Brazil, one of the world’s leading mineral producers. Mineral cooperation between China and Brazil, once focused on iron ore, appears to be expanding to copper, nickel and lithium, key raw materials for advanced industries such as electric vehicles and batteries. With Brazil’s government also working to develop its ..."
     }
    ],
-   "id": 7
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -602,7 +666,7 @@
      "summary": ""
     }
    ],
-   "id": 8
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -637,7 +701,42 @@
      "summary": ""
     }
    ],
-   "id": 9
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Arabiya",
+    "MercoPress"
+   ],
+   "regions": [
+    "Latin America",
+    "Middle East"
+   ],
+   "latest": "2026-12-24T18:16+00:00",
+   "earliest": "2026-12-24T15:44+00:00",
+   "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "At Least 25 Miners Rescued from Flooded Bolivian Gold Mine",
+     "url": "https://english.alarabiya.net/webtv/media/2026/12/24/at-least-25-miners-rescued-from-flooded-bolivian-gold-mine",
+     "via": "",
+     "published": "2026-12-24T18:16+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "MercoPress",
+     "region": "Latin America",
+     "title": "Bolivia races to rescue 34 miners trapped 60 metres underground by flood",
+     "url": "https://en.mercopress.com/2026/12/24/bolivia-races-to-rescue-34-miners-trapped-60-metres-underground-by-flood?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "via": "",
+     "published": "2026-12-24T15:44+00:00",
+     "summary": "Bolivia's government is coordinating the rescue of 34 miners trapped by a flood in a gold mine in Sorata, La Paz."
+    }
+   ],
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -672,7 +771,7 @@
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -706,7 +805,7 @@
      "summary": "Ind Food and Beverage Association in a statement said it supports “clear and accurate” ingredient labelling and discourages any use of ‘No Palm Oil’ labels that misleads consumers into believing that the absence of palm oil alone makes one product superior to another"
     }
    ],
-   "id": 11
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -740,7 +839,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -774,7 +873,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -808,7 +907,7 @@
      "summary": ""
     }
    ],
-   "id": 14
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -842,7 +941,7 @@
      "summary": "The Water Services Authority has contacted nearly 5300 people and organisations over a potential data breach."
     }
    ],
-   "id": 15
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -876,7 +975,7 @@
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 19
   }
  ]
 }
