@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-26T22:26:33+00:00",
+ "fetched_at": "2026-12-26T23:00:35+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 40,
- "items_read": 390,
+ "outlets_read": 39,
+ "items_read": 384,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -47,7 +47,7 @@
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 17,
+   "items": 15,
    "errors": []
   },
   "Kyodo News": {
@@ -97,23 +97,25 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 17,
+   "items": 19,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 23,
+   "items": 25,
    "errors": []
   },
   "Amwaj.media": {
    "region": "Middle East",
    "items": 0,
-   "errors": []
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aamwaj.media%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "MEED": {
    "region": "Middle East",
@@ -122,8 +124,10 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 10,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aapnews.com%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Bloomberg": {
    "region": "North America",
@@ -149,12 +153,12 @@
   },
   "gCaptain": {
    "region": "North America",
-   "items": 2,
+   "items": 4,
    "errors": []
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 13,
+   "items": 14,
    "errors": []
   },
   "Australian Financial Review": {
@@ -242,35 +246,24 @@
  },
  "clusters": [
   {
-   "independent_outlets": 6,
+   "independent_outlets": 5,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
     "Euronews",
     "Al Arabiya",
     "ABC News (Australia)",
     "Livemint / Economic Times",
-    "Associated Press"
+    "Reuters"
    ],
    "regions": [
     "Europe",
     "Middle East",
-    "North America",
     "Oceania",
     "South Asia"
    ],
-   "latest": "2026-12-26T13:31+00:00",
-   "earliest": "2026-12-25T15:15+00:00",
+   "latest": "2026-12-26T07:46+00:00",
+   "earliest": "2026-12-25T10:58+00:00",
    "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-     "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
-     "via": "",
-     "published": "2026-12-26T13:31+00:00",
-     "summary": ""
-    },
     {
      "outlet": "Euronews",
      "region": "Europe",
@@ -295,7 +288,7 @@
      "title": "Object shot down likely a Russian cruise missile, Finland says",
      "url": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
      "via": "",
-     "published": "2026-12-26T04:40+00:00",
+     "published": "2026-12-26T04:35+00:00",
      "summary": ""
     },
     {
@@ -308,12 +301,12 @@
      "summary": "Finland said a suspected Russian military aircraft violated its airspace, shortly after saying it’s “highly likely” that Moscow was behind a missile that Finnish warplanes shot down this week."
     },
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Finnish president says downed object was likely a Russian cruise missile",
-     "url": "https://apnews.com/article/finland-russia-missile-ukraine-nato-bb36b7a2ce3ce3b6762454b486165257",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+     "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
      "via": "",
-     "published": "2026-12-25T15:15+00:00",
+     "published": "2026-12-25T10:58+00:00",
      "summary": ""
     }
    ],
@@ -403,8 +396,8 @@
     {
      "outlet": "Deutsche Welle",
      "region": "Europe",
-     "title": "Two women killed in Riyadh as Yemen fighting escalates",
-     "url": "https://www.dw.com/en/two-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
+     "title": "2 women killed in Riyadh as Yemen fighting escalates",
+     "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
      "via": "",
      "published": "2026-12-26T17:20+00:00",
      "summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz."
@@ -489,7 +482,7 @@
     "Middle East"
    ],
    "latest": "2026-12-26T19:23+00:00",
-   "earliest": "2026-12-25T07:14+00:00",
+   "earliest": "2026-12-26T12:59+00:00",
    "items": [
     {
      "outlet": "Reuters",
@@ -512,10 +505,10 @@
     {
      "outlet": "Times of Israel",
      "region": "Middle East",
-     "title": "IDF: 3 Hamas terrorists, including two who invaded on Oct. 7, killed in Gaza strikes",
-     "url": "https://www.timesofisrael.com/liveblog_entry/idf-3-hamas-terrorists-including-two-who-invaded-on-oct-7-killed-in-gaza-strikes/",
+     "title": "Top Hamas official in charge of West Bank terror among 10 said killed in Gaza strikes",
+     "url": "https://www.timesofisrael.com/4-reportedly-killed-in-gaza-idf-identifies-2-as-terror-operatives-who-crossed-yellow-line/",
      "via": "",
-     "published": "2026-12-25T07:14+00:00",
+     "published": "2026-12-26T12:59+00:00",
      "summary": ""
     }
    ],
@@ -786,6 +779,41 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
+    "Al Arabiya",
+    "The Korea Herald"
+   ],
+   "regions": [
+    "East Asia",
+    "Middle East"
+   ],
+   "latest": "2026-12-25T16:59+00:00",
+   "earliest": "2026-12-25T11:45+00:00",
+   "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Two Tankers Collide Off South Korea's Coast",
+     "url": "https://english.alarabiya.net/webtv/media/2026/12/25/two-tankers-collide-off-south-koreas-coast",
+     "via": "",
+     "published": "2026-12-25T16:59+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Korea Herald",
+     "region": "East Asia",
+     "title": "Two tankers collide off South Korea's southwestern coast, causing oil spill",
+     "url": "https://www.koreaherald.com/article/10980296",
+     "via": "",
+     "published": "2026-12-25T11:45+00:00",
+     "summary": "Two tankers collided in waters off the southwestern county of Jindo, South Jeolla Province, on Friday, spilling bunker fuel into the sea. A 4,060 ton chemical tanker collided with a 7,333 ton petroleum product tanker in waters 3.7 kilometers south of Donggeocha Island in Jindo at around 4:20 a.m., authorities said. The chemical tanker was carrying 17 crew members aboard, while the product tanker h"
+    }
+   ],
+   "id": 13
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
     "The Korea Herald",
     "South China Morning Post"
    ],
@@ -813,41 +841,6 @@
      "via": "",
      "published": "2026-12-24T21:07+00:00",
      "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months. “I think it’s a bill that can cause lots of problems, but I’m going to sign it,” Trump said while speaking to NBC News. “I’m not going to do a veto,” Trump added, saying that he wou"
-    }
-   ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Straits Times",
-    "Associated Press"
-   ],
-   "regions": [
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-25T09:11+00:00",
-   "earliest": "2026-12-25T08:27+00:00",
-   "items": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Japan approves a record $107.48 billion defence budget, ramping up drones and stealth strike",
-     "url": "https://www.straitstimes.com/asia/east-asia/japan-approves-a-record-107-48-billion-defence-budget-ramping-up-drones-and-stealth-strike",
-     "via": "",
-     "published": "2026-12-25T09:11+00:00",
-     "summary": "The draft budget for the fiscal year beginning in April jumped nearly 50% from 9 trillion yen in 2026."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
-     "url": "https://apnews.com/article/japan-defense-budget-drones-submarine-china-us-5587205315623281aa50101d5514ec9c",
-     "via": "",
-     "published": "2026-12-25T08:27+00:00",
-     "summary": ""
     }
    ],
    "id": 14
