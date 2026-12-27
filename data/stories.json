@@ -1,18 +1,18 @@
 {
- "fetched_at": "2026-12-27T05:46:18+00:00",
+ "fetched_at": "2026-12-27T18:35:56+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 39,
- "items_read": 383,
+ "outlets_read": 36,
+ "items_read": 310,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 12,
+   "items": 8,
    "errors": []
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Mining Weekly": {
@@ -22,33 +22,35 @@
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 11,
+   "items": 3,
    "errors": []
   },
   "Caixin Global": {
    "region": "China",
-   "items": 7,
+   "items": 4,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 17,
+   "items": 13,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 5,
+   "items": 3,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 21,
+   "items": 17,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 15,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com%20when%3A3d&hl=en-US: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Kyodo News": {
    "region": "East Asia",
@@ -57,17 +59,17 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 12,
+   "items": 15,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 25,
+   "items": 9,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 29,
+   "items": 26,
    "errors": []
   },
   "Financial Times": {
@@ -77,17 +79,17 @@
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 5,
+   "items": 6,
    "errors": []
   },
   "Euronews": {
    "region": "Europe",
-   "items": 11,
+   "items": 16,
    "errors": []
   },
   "Hellenic Shipping News": {
    "region": "Europe",
-   "items": 0,
+   "items": 7,
    "errors": []
   },
   "Seatrade Maritime": {
@@ -107,7 +109,7 @@
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 27,
+   "items": 35,
    "errors": []
   },
   "Amwaj.media": {
@@ -127,7 +129,7 @@
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 8,
+   "items": 7,
    "errors": []
   },
   "Axios": {
@@ -144,22 +146,22 @@
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 3,
+   "items": 0,
    "errors": []
   },
   "gCaptain": {
    "region": "North America",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 9,
+   "items": 8,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "Mining.com.au": {
@@ -174,7 +176,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 13,
+   "items": 5,
    "errors": []
   },
   "PortNews": {
@@ -184,17 +186,17 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 13,
+   "items": 8,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 13,
+   "items": 11,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 8,
+   "items": 12,
    "errors": []
   },
   "The Indian Express": {
@@ -206,32 +208,32 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 10,
+   "items": 11,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 4,
+   "items": 7,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "MercoPress": {
    "region": "Latin America",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 18,
+   "items": 0,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 1,
+   "items": 0,
    "errors": []
   },
   "Newsroom Panama": {
@@ -245,23 +247,40 @@
    "independent_outlets": 6,
    "same_headline_groups": [],
    "outlets": [
+    "Reuters",
+    "CBC News",
     "Euronews",
     "Al Arabiya",
     "ABC News (Australia)",
-    "Livemint / Economic Times",
-    "Associated Press",
-    "Reuters"
+    "Associated Press"
    ],
    "regions": [
     "Europe",
     "Middle East",
     "North America",
-    "Oceania",
-    "South Asia"
+    "Oceania"
    ],
-   "latest": "2026-12-26T07:46+00:00",
-   "earliest": "2026-12-25T10:58+00:00",
+   "latest": "2026-12-26T14:57+00:00",
+   "earliest": "2026-12-25T15:15+00:00",
    "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+     "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
+     "via": "",
+     "published": "2026-12-26T14:57+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "CBC News",
+     "region": "North America",
+     "title": "The National | Suspected Russian missile shot down in Finland",
+     "url": "https://www.cbc.ca/player/play/video/9.7474965",
+     "via": "",
+     "published": "2026-12-26T08:19+00:00",
+     "summary": ""
+    },
     {
      "outlet": "Euronews",
      "region": "Europe",
@@ -290,15 +309,6 @@
      "summary": ""
     },
     {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Finland’s Airspace Violated After It Says Dec. 23 Missile Was Russian",
-     "url": "https://www.livemint.com/news/world/finlands-airspace-violated-after-it-says-dec-23-missile-was-russian-11798235685331.html",
-     "via": "",
-     "published": "2026-12-25T21:54+00:00",
-     "summary": "Finland said a suspected Russian military aircraft violated its airspace, shortly after saying it’s “highly likely” that Moscow was behind a missile that Finnish warplanes shot down this week."
-    },
-    {
      "outlet": "Associated Press",
      "region": "North America",
      "title": "Finnish president says downed object was likely a Russian cruise missile",
@@ -306,74 +316,250 @@
      "via": "",
      "published": "2026-12-25T15:15+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-     "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
-     "via": "",
-     "published": "2026-12-25T10:58+00:00",
-     "summary": ""
     }
    ],
    "id": 1
   },
   {
-   "independent_outlets": 4,
+   "independent_outlets": 5,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
-    "Deutsche Welle",
+    "The Jakarta Post",
     "Reuters",
-    "Al Arabiya"
+    "Associated Press",
+    "South China Morning Post",
+    "Business Standard"
    ],
    "regions": [
+    "China",
     "Europe",
-    "Middle East",
-    "North America"
+    "North America",
+    "South Asia",
+    "Southeast Asia"
    ],
-   "latest": "2026-12-26T17:32+00:00",
-   "earliest": "2026-12-26T14:57+00:00",
+   "latest": "2026-12-26T01:55+00:00",
+   "earliest": "2026-12-25T01:59+00:00",
    "items": [
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-     "url": "https://apnews.com/article/saudi-riyadh-attack-houthis-yemen-missile-dc0c56ad2f4e5d4f32a0f20ad4e88818",
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "China vows to retaliate against US chip export controls",
+     "url": "https://www.thejakartapost.com/business/2026/12/26/china-vows-to-retaliate-against-us-chip-export-controls",
      "via": "",
-     "published": "2026-12-26T17:32+00:00",
+     "published": "2026-12-26T01:55+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "2 women killed in Riyadh as Yemen fighting escalates",
-     "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-26T17:20+00:00",
-     "summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz."
     },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-     "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+     "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
      "via": "",
-     "published": "2026-12-26T17:11+00:00",
+     "published": "2026-12-25T09:49+00:00",
      "summary": ""
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Two killed, 24 injured after Houthi missile intercepted over Riyadh: Saudi Civil Defense",
-     "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/26/two-killed-24-injured-after-houthi-missile-intercepted-over-riyadh-saudi-civil-defense-",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips",
+     "url": "https://apnews.com/article/trump-china-ai-chip-controls-congress-315ba62255081296ea4ecfecb404d7b1",
      "via": "",
-     "published": "2026-12-26T14:57+00:00",
+     "published": "2026-12-25T08:08+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "Trump signals selective China chip curbs, Beijing vows to retaliate",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits",
+     "via": "",
+     "published": "2026-12-25T04:21+00:00",
+     "summary": "Beijing warned on Friday of retaliation after US President Donald Trump signalled that his administration could enforce new US restrictions on China’s access to advanced AI chips. Trump suggested the most sophisticated semiconductors would remain off-limits while less advanced chips could still be sold globally. Speaking at a Christmas Eve event, Trump said key decisions on how the new export cont"
+    },
+    {
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Trump says he'll sign Bill tightening China's access to advanced AI chips",
+     "url": "https://www.business-standard.com/world-news/trump-says-he-ll-sign-bill-tightening-china-s-access-to-advanced-ai-chips-126122500053_1.html",
+     "via": "",
+     "published": "2026-12-25T01:59+00:00",
      "summary": ""
     }
    ],
    "id": 2
+  },
+  {
+   "independent_outlets": 5,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "The Korea Herald",
+    "Euronews",
+    "Deutsche Welle",
+    "Times of Israel"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-27T16:17+00:00",
+   "earliest": "2026-12-27T04:37+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Hezbollah holds funeral for commander killed in Israeli strike",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-27T16:17+00:00",
+     "summary": "Hezbollah supporters gathered for the funeral of the military chief of staff killed in an Israeli strike."
+    },
+    {
+     "outlet": "The Korea Herald",
+     "region": "East Asia",
+     "title": "Israel says it targets Hezbollah official in Lebanon",
+     "url": "https://www.koreaherald.com/article/10980862",
+     "via": "",
+     "published": "2026-12-27T12:52+00:00",
+     "summary": "BEIRUT (AP) — The Israeli military said it struck a senior member of Hezbollah ’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months. Footage circulating on social media showed smoke billowing from an apartment building in the area of Dohet al-Hoss, southeast of Beirut. Lebanon's state-run National News Agency said "
+    },
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+     "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+     "via": "",
+     "published": "2026-12-27T07:00+00:00",
+     "summary": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut, and that Israel had struck civilian homes in the town of Nabi Sheet."
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+     "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-27T06:17+00:00",
+     "summary": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday."
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Hezbollah confirms death of military chief in Israeli strike",
+     "url": "https://www.timesofisrael.com/liveblog_entry/hezbollah-confirms-death-of-military-chief-in-israeli-strike/",
+     "via": "",
+     "published": "2026-12-27T04:37+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 3
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Hellenic Shipping News",
+    "Times of Israel",
+    "Africanews"
+   ],
+   "regions": [
+    "Africa",
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-27T18:00+00:00",
+   "earliest": "2026-12-26T10:42+00:00",
+   "items": [
+    {
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "Iran says four oil tankers hit sea mines and caught fire in Strait of Hormuz",
+     "url": "https://www.hellenicshippingnews.com/iran-says-four-oil-tankers-hit-sea-mines-and-caught-fire-in-strait-of-hormuz/",
+     "via": "",
+     "published": "2026-12-27T18:00+00:00",
+     "summary": "Iran’s Revolutionary Guards also announced in the early hours of Thursday the “destruction of the fourth unmanned US vessel” in the Strait of Hormuz. Four more oil tankers in the eastern waters of the Strait of Hormuz caught fire due to “collisions with sea mines” between Wednesday evening and Thursday morning, Iran announced. Iran said ..."
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Four tankers catch fire after hitting mines in Hormuz, Iran’s military claims",
+     "url": "https://www.timesofisrael.com/liveblog_entry/four-tankers-catch-fire-after-hitting-mines-in-hormuz-irans-military-claims/",
+     "via": "",
+     "published": "2026-12-26T11:35+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Iran says more tankers caught fire after hitting mines in Hormuz Strait",
+     "url": "http://www.africanews.com/2026/12/26/iran-says-more-tankers-caught-fire-after-hitting-mines-in-hormuz-strait/",
+     "via": "",
+     "published": "2026-12-26T10:42+00:00",
+     "summary": "Two more oil tankers caught fire on Friday night after hitting mines in the waters west of the Strait of Hormuz, according to the navy of Iran's revolutionary guards."
+    }
+   ],
+   "id": 4
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [
+    [
+     "The Straits Times",
+     "Reuters"
+    ]
+   ],
+   "outlets": [
+    "The Korea Herald",
+    "The Straits Times",
+    "Reuters",
+    "DigiTimes"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-27T11:33+00:00",
+   "earliest": "2026-12-26T05:15+00:00",
+   "items": [
+    {
+     "outlet": "The Korea Herald",
+     "region": "East Asia",
+     "title": "SK hynix begins mass production of HBM4E",
+     "url": "https://www.koreaherald.com/article/10980844",
+     "via": "",
+     "published": "2026-12-27T11:33+00:00",
+     "summary": "South Korean chip giant SK hynix Inc. said Sunday that it has begun mass producing HBM4E, a next-generation high-bandwidth memory (HBM) chip, amid intensifying competition with domestic rival Samsung Electronics Co. for leadership in the next-generation HBM market. The eight-layer HBM4E chip, the first of its kind to enter mass production in the semiconductor industry, offers a capacity of 32 giga"
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+     "url": "https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
+     "via": "",
+     "published": "2026-12-27T01:23+00:00",
+     "summary": "The two companies are major suppliers of critical components for AI data centres."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+     "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+     "via": "",
+     "published": "2026-12-27T00:42+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
+     "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
+     "via": "",
+     "published": "2026-12-26T05:15+00:00",
+     "summary": "Samsung Electronics sharply narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as shipments of its HBM4 chips accelerated. Competition is shifting to HBM4E, with all three major memory suppliers, including Micron Technology, sampling the next-generation chips by December."
+    }
+   ],
+   "id": 5
   },
   {
    "independent_outlets": 3,
@@ -434,98 +620,7 @@
      "summary": "South Korea decided to launch the submarine project to bolster its naval defence against North Korea."
     }
    ],
-   "id": 3
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Straits Times",
-    "Livemint / Economic Times",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-26T07:20+00:00",
-   "earliest": "2026-12-25T16:22+00:00",
-   "items": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Illegal coal mine blast kills 8 in India: Reports",
-     "url": "https://www.straitstimes.com/asia/south-asia/illegal-coal-mine-blast-kills-eight-in-india-reports",
-     "via": "",
-     "published": "2026-12-26T07:20+00:00",
-     "summary": "The blast occurred on Dec 24 at a so-called “rat-hole” mine in Meghalaya state’s East Jaintia district."
-    },
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Meghalaya rat-hole coal mine blast: At least 8 people from Assam feared dead, several trapped | What we know so far",
-     "url": "https://www.livemint.com/news/india/meghalaya-rat-hole-coal-mine-blast-at-least-8-people-from-assam-feared-dead-several-trapped-what-we-know-so-far-11798262192807.html",
-     "via": "",
-     "published": "2026-12-26T05:34+00:00",
-     "summary": "At least eight workers from Assam are feared dead after an explosion at an illegal rat-hole coal mine in Meghalaya's East Jaintia Hills district. While Assam officials have reported casualties, Meghalaya Police say no bodies have been recovered and the death toll remains unverified."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
-     "url": "https://www.reuters.com/world/india/least-five-workers-killed-coal-mine-explosion-indias-meghalaya-local-media-2026-12-25/",
-     "via": "",
-     "published": "2026-12-25T16:22+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 4
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "gCaptain",
-    "Al Jazeera",
-    "Associated Press"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-27T01:25+00:00",
-   "earliest": "2026-12-26T23:05+00:00",
-   "items": [
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
-     "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
-     "via": "",
-     "published": "2026-12-27T01:25+00:00",
-     "summary": "By Manuela Tobias Dec 26, 2026 (Bloomberg) –The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read..."
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-     "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-27T00:00+00:00",
-     "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
-     "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4",
-     "via": "",
-     "published": "2026-12-26T23:05+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 5
+   "id": 6
   },
   {
    "independent_outlets": 2,
@@ -588,104 +683,233 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 7
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [
     [
      "The Straits Times",
-     "Nikkei Asia",
      "Reuters"
     ]
    ],
    "outlets": [
+    "Al Arabiya",
     "The Straits Times",
-    "Nikkei Asia",
-    "Reuters",
-    "DigiTimes"
+    "Reuters"
    ],
    "regions": [
-    "East Asia",
     "Europe",
+    "Middle East",
     "Southeast Asia"
    ],
-   "latest": "2026-12-27T01:23+00:00",
-   "earliest": "2026-12-26T05:15+00:00",
+   "latest": "2026-12-27T12:36+00:00",
+   "earliest": "2026-12-27T11:50+00:00",
    "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Iran prioritizes military spending as war squeezes finances",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/27/iran-prioritizes-military-spending-as-war-squeezes-finances",
+     "via": "",
+     "published": "2026-12-27T12:36+00:00",
+     "summary": ""
+    },
     {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
-     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-     "url": "https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
+     "title": "Iran prioritises military spending as war squeezes finances",
+     "url": "https://www.straitstimes.com/asia/iran-prioritises-military-spending-as-war-squeezes-finances",
      "via": "",
-     "published": "2026-12-27T01:23+00:00",
-     "summary": "The two companies are major suppliers of critical components for AI data centres."
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
-     "via": "",
-     "published": "2026-12-27T01:09+00:00",
-     "summary": ""
+     "published": "2026-12-27T11:53+00:00",
+     "summary": "The draft budget for Iran's fiscal year puts the government’s public budget at 110,162 trillion rials (S$49 billion)."
     },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-     "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+     "title": "Iran prioritises military spending as war squeezes finances",
+     "url": "https://www.reuters.com/world/middle-east/iran-prioritises-military-spending-war-squeezes-finances-2026-12-27/",
      "via": "",
-     "published": "2026-12-27T00:42+00:00",
+     "published": "2026-12-27T11:50+00:00",
      "summary": ""
-    },
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
-     "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
-     "via": "",
-     "published": "2026-12-26T05:15+00:00",
-     "summary": "Samsung Electronics sharply narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as shipments of its HBM4 chips accelerated. Competition is shifting to HBM4E, with all three major memory suppliers, including Micron Technology, sampling the next-generation chips by December."
     }
    ],
-   "id": 7
+   "id": 8
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Nikkei Asia",
-    "Reuters"
+    "Hellenic Shipping News",
+    "Bloomberg"
    ],
    "regions": [
-    "East Asia",
-    "Europe"
+    "Europe",
+    "North America"
    ],
-   "latest": "2026-12-27T03:30+00:00",
-   "earliest": "2026-12-27T02:43+00:00",
+   "latest": "2026-12-27T18:00+00:00",
+   "earliest": "2026-12-27T04:15+00:00",
    "items": [
     {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "China's industrial profit growth slows to 3-month low in November",
-     "url": "https://asia.nikkei.com/economy/china-s-industrial-profit-growth-slows-to-3-month-low-in-november",
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "China securities group urges coordinated support to stabilize stock market: report",
+     "url": "https://www.hellenicshippingnews.com/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report/",
      "via": "",
-     "published": "2026-12-27T03:30+00:00",
-     "summary": ""
+     "published": "2026-12-27T18:00+00:00",
+     "summary": "China’s securities industry association has proposed closer coordination between state-backed stock market stabilization funds and central bank liquidity facilities to contain sharp market volatility, Securities Times reported on Sunday. The Securities Association of China recommended that stabilization funds intervene during periods of market disorder or when systemic risks threaten to spread, ra"
     },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+     "via": "",
+     "published": "2026-12-27T04:15+00:00",
+     "summary": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday."
+    }
+   ],
+   "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Hellenic Shipping News",
+    "Bloomberg"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-27T18:00+00:00",
+   "earliest": "2026-12-27T02:08+00:00",
+   "items": [
+    {
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "China Industrial Profits Rise 14.8% YoY in Jan-Nov",
+     "url": "https://www.hellenicshippingnews.com/china-industrial-profits-rise-14-8-yoy-in-jan-nov/",
+     "via": "",
+     "published": "2026-12-27T18:00+00:00",
+     "summary": "China’s industrial profits rose 14.8% year-on-year to CNY 7.45 trillion in January-November 2026, slowing from 16.0% growth in the first ten-month period. High-tech, AI-related manufacturing and electronics continued to underpin gains, although subdued domestic demand weighed on some traditional industries. By ownership, profits at state-owned enterprises increased 12.1% to CNY 2.27 trillion, whil"
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "China’s Industrial Profits Rise 14.8% on Continued Demand for AI",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai",
+     "via": "",
+     "published": "2026-12-27T02:08+00:00",
+     "summary": "China’s industrial profits rose 14.8% in the first 11 months of 2026 from a year earlier, according to data released by the National Bureau of Statistics on Sunday, on sustained demand for artificial intelligence-related equipment."
+    }
+   ],
+   "id": 10
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Bloomberg"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-27T16:45+00:00",
+   "earliest": "2026-12-27T13:18+00:00",
+   "items": [
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
-     "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/",
+     "title": "Israel's central bank governor to step down early in March after eight years",
+     "url": "https://www.reuters.com/world/middle-east/israels-bank-governor-amir-yaron-resigns-statement-2026-12-27/",
      "via": "",
-     "published": "2026-12-27T02:43+00:00",
+     "published": "2026-12-27T16:45+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Bank of Israel Governor Yaron to Step Down by March",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march",
+     "via": "",
+     "published": "2026-12-27T13:18+00:00",
+     "summary": "Bank of Israel Governor Amir Yaron said he’ll step down by March, concluding an eight-year tenure in which he helped the economy weather the Covid pandemic, elections and an ongoing multi-front war."
+    }
+   ],
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "ABC News (Australia)",
+    "Times of Israel"
+   ],
+   "regions": [
+    "Middle East",
+    "Oceania"
+   ],
+   "latest": "2026-12-27T13:01+00:00",
+   "earliest": "2026-12-27T08:50+00:00",
+   "items": [
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "Lebanon condemns Israel's 'dangerous escalation' of attacks",
+     "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
+     "via": "",
+     "published": "2026-12-27T13:01+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Aoun condemns Israeli strikes in Lebanon as 'dangerous escalation,' violation of US-backed framework",
+     "url": "https://www.timesofisrael.com/liveblog_entry/aoun-condemns-israeli-strikes-in-lebanon-as-dangerous-escalation-violation-of-us-backed-framework/",
+     "via": "",
+     "published": "2026-12-27T08:50+00:00",
      "summary": ""
     }
    ],
-   "id": 8
+   "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Jakarta Post",
+    "Deutsche Welle"
+   ],
+   "regions": [
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-27T11:19+00:00",
+   "earliest": "2026-12-27T10:53+00:00",
+   "items": [
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Israel launches strikes on Lebanon after killing Hezbollah military leader - Middle East and Africa",
+     "url": "https://www.thejakartapost.com/world/2026/12/27/israel-launches-strikes-on-lebanon-after-killing-hezbollah-military-leader?utm_source",
+     "via": "",
+     "published": "2026-12-27T11:19+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-27T10:53+00:00",
+     "summary": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut."
+    }
+   ],
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -720,7 +944,7 @@
      "summary": ""
     }
    ],
-   "id": 9
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -755,7 +979,7 @@
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -790,146 +1014,75 @@
      "summary": ""
     }
    ],
-   "id": 11
+   "id": 16
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Jakarta Post",
-    "South China Morning Post"
+    "Associated Press",
+    "gCaptain"
    ],
    "regions": [
-    "China",
-    "Southeast Asia"
+    "North America"
    ],
-   "latest": "2026-12-26T01:55+00:00",
-   "earliest": "2026-12-25T04:21+00:00",
+   "latest": "2026-12-27T16:29+00:00",
+   "earliest": "2026-12-27T01:25+00:00",
    "items": [
     {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "China vows to retaliate against US chip export controls",
-     "url": "https://www.thejakartapost.com/business/2026/12/26/china-vows-to-retaliate-against-us-chip-export-controls",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+     "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4",
      "via": "",
-     "published": "2026-12-26T01:55+00:00",
+     "published": "2026-12-27T16:29+00:00",
      "summary": ""
     },
     {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Trump signals selective China chip curbs, Beijing vows to retaliate",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits",
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+     "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
      "via": "",
-     "published": "2026-12-25T04:21+00:00",
-     "summary": "Beijing warned on Friday of retaliation after US President Donald Trump signalled that his administration could enforce new US restrictions on China’s access to advanced AI chips. Trump suggested the most sophisticated semiconductors would remain off-limits while less advanced chips could still be sold globally. Speaking at a Christmas Eve event, Trump said key decisions on how the new export cont"
+     "published": "2026-12-27T01:25+00:00",
+     "summary": "By Manuela Tobias Dec 26, 2026 (Bloomberg) –The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read..."
     }
    ],
-   "id": 12
+   "id": 17
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "The Straits Times",
+    "Euronews",
     "Reuters"
    ],
    "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-25T22:50+00:00",
-   "earliest": "2026-12-25T22:15+00:00",
-   "items": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "5.5-magnitude earthquake strikes Minahasa, Sulawesi in Indonesia",
-     "url": "https://www.straitstimes.com/asia/se-asia/5-5-magnitude-earthquake-strikes-minahasa-sulawesi-in-indonesia",
-     "via": "",
-     "published": "2026-12-25T22:50+00:00",
-     "summary": "The quake was at a depth of 35km."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
-     "url": "https://www.reuters.com/business/environment/magnitude-55-earthquake-strikes-minahasa-sulawesi-indonesia-2026-12-25/",
-     "via": "",
-     "published": "2026-12-25T22:15+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia",
     "Europe"
    ],
-   "latest": "2026-12-25T09:49+00:00",
-   "earliest": "2026-12-25T05:24+00:00",
+   "latest": "2026-12-27T12:05+00:00",
+   "earliest": "2026-12-26T21:40+00:00",
    "items": [
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Prosecutors release new details after suspected Russian drone crashes in Poland",
+     "url": "https://www.euronews.com/2026/12/27/prosecutors-release-new-details-after-suspected-russian-drone-crashes-in-poland",
+     "via": "",
+     "published": "2026-12-27T12:05+00:00",
+     "summary": "\"Traces have been found indicating that an explosive may have detonated,\" the District Prosecutor's Office in Lublin announced on Sunday, adding that laboratory tests would need to be carried out before further comment."
+    },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-     "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+     "title": "Poland says Russian drone crashed on its territory",
+     "url": "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/",
      "via": "",
-     "published": "2026-12-25T09:49+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Trump to sign AI chip curbs on China; Beijing threatens retaliation",
-     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-to-sign-ai-chip-curbs-on-china-beijing-threatens-retaliation",
-     "via": "",
-     "published": "2026-12-25T05:24+00:00",
+     "published": "2026-12-26T21:40+00:00",
      "summary": ""
     }
    ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-27T03:11+00:00",
-   "earliest": "2026-12-26T21:12+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-27T03:11+00:00",
-     "summary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says."
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "IDF kills Hezbollah’s latest military chief in first Beirut strike since June",
-     "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
-     "via": "",
-     "published": "2026-12-26T21:12+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -963,75 +1116,41 @@
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 19
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Australian Financial Review",
-    "ABC News (Australia)"
-   ],
-   "regions": [
-    "Oceania"
-   ],
-   "latest": "2026-12-27T01:44+00:00",
-   "earliest": "2026-12-26T20:34+00:00",
-   "items": [
-    {
-     "outlet": "Australian Financial Review",
-     "region": "Oceania",
-     "title": "Loyal leads Sydney to Hobart into Bass Strait",
-     "url": "https://www.afr.com/politics/federal/trump-aide-says-cuba-is-losing-its-footing-20261227-p61ov5?ref=rss&utm_medium=rss&utm_source=rss_feed",
-     "via": "",
-     "published": "2026-12-27T01:44+00:00",
-     "summary": "Anthony Bell’s yacht dominates as two boats are forced to withdraw; Kiwis ram home advantage over flailing Aussies at the MCG. Follow updates."
-    },
-    {
-     "outlet": "ABC News (Australia)",
-     "region": "Oceania",
-     "title": "Lightning strike knocks out Sydney Hobart hopeful, as Tribeca Loyal leads fleet",
-     "url": "https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624",
-     "via": "",
-     "published": "2026-12-26T20:34+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 17
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Euronews",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Reuters"
    ],
    "regions": [
     "Europe"
    ],
-   "latest": "2026-12-26T13:09+00:00",
-   "earliest": "2026-12-26T09:45+00:00",
+   "latest": "2026-12-26T17:20+00:00",
+   "earliest": "2026-12-26T17:11+00:00",
    "items": [
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-     "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-     "via": "",
-     "published": "2026-12-26T13:09+00:00",
-     "summary": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded."
-    },
     {
      "outlet": "Deutsche Welle",
      "region": "Europe",
-     "title": "Boko Haram attack kills 56 Chadian soldiers, army says",
-     "url": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+     "title": "2 women killed in Riyadh as Yemen fighting escalates",
+     "url": "https://www.dw.com/en/2-women-killed-in-riyadh-as-yemen-fighting-escalates/a-80298718?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-12-26T09:45+00:00",
-     "summary": "Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers."
+     "published": "2026-12-26T17:20+00:00",
+     "summary": "In Saudi Arabia, two women were killed by falling shrapnel from an intercepted Houthi missile in Riyadh. Fighting between Houthis and government forces in Yemen has also intensified, killing seven civilians in Taiz."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+     "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+     "via": "",
+     "published": "2026-12-26T17:11+00:00",
+     "summary": ""
     }
    ],
-   "id": 18
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1044,7 +1163,7 @@
     "Middle East"
    ],
    "latest": "2026-12-26T04:57+00:00",
-   "earliest": "2026-12-25T20:04+00:00",
+   "earliest": "2026-12-25T23:46+00:00",
    "items": [
     {
      "outlet": "Al Arabiya",
@@ -1059,47 +1178,13 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
-     "url": "https://www.timesofisrael.com/liveblog_entry/powerful-iran-backed-iraqi-militia-claims-thursday-drone-attack-on-kuwait/",
+     "url": "https://www.timesofisrael.com/powerful-iran-backed-iraqi-militia-claims-thursday-drone-attack-on-kuwait/",
      "via": "",
-     "published": "2026-12-25T20:04+00:00",
+     "published": "2026-12-25T23:46+00:00",
      "summary": ""
     }
    ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Nikkei Asia",
-    "Kyodo News"
-   ],
-   "regions": [
-    "East Asia"
-   ],
-   "latest": "2026-12-25T01:00+00:00",
-   "earliest": "2026-12-24T21:15+00:00",
-   "items": [
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Russia bars 15 Japanese from entry indefinitely over Japan sanctions",
-     "url": "https://asia.nikkei.com/politics/international-relations/russia-bars-15-japanese-from-entry-indefinitely-over-japan-sanctions",
-     "via": "",
-     "published": "2026-12-25T01:00+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Kyodo News",
-     "region": "East Asia",
-     "title": "BREAKING NEWS: Russia bars 15 Japanese from entry indefinitely over Japan sanctions",
-     "url": "https://english.kyodonews.net/articles/-/95537",
-     "via": "",
-     "published": "2026-12-24T21:15+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 20
+   "id": 21
   }
  ]
 }
