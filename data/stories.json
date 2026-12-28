@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-28T02:43:38+00:00",
+ "fetched_at": "2026-12-28T06:35:46+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 37,
- "items_read": 357,
+ "items_read": 353,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -32,17 +32,17 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 14,
+   "items": 15,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 4,
+   "items": 1,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 13,
+   "items": 6,
    "errors": []
   },
   "Nikkei Asia": {
@@ -57,22 +57,22 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 11,
+   "items": 6,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 19,
+   "items": 27,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 26,
+   "items": 32,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 2,
+   "items": 4,
    "errors": []
   },
   "Deutsche Welle": {
@@ -82,7 +82,7 @@
   },
   "Euronews": {
    "region": "Europe",
-   "items": 17,
+   "items": 15,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -97,12 +97,12 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 8,
+   "items": 10,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 21,
+   "items": 22,
    "errors": []
   },
   "Times of Israel": {
@@ -122,12 +122,14 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 11,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aapnews.com%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 12,
+   "items": 11,
    "errors": []
   },
   "Axios": {
@@ -137,7 +139,7 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 3,
+   "items": 4,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
@@ -149,7 +151,7 @@
   },
   "gCaptain": {
    "region": "North America",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "ABC News (Australia)": {
@@ -164,7 +166,7 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "RNZ": {
@@ -184,7 +186,7 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "Business Standard": {
@@ -194,7 +196,7 @@
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 15,
+   "items": 14,
    "errors": []
   },
   "The Indian Express": {
@@ -206,17 +208,17 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 9,
+   "items": 11,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 5,
+   "items": 2,
    "errors": []
   },
   "MercoPress": {
@@ -231,7 +233,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 0,
+   "items": 5,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,102 +244,58 @@
  },
  "clusters": [
   {
-   "independent_outlets": 8,
+   "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
-    "Livemint / Economic Times",
     "The Straits Times",
-    "DigiTimes",
-    "Australian Financial Review",
-    "Al Jazeera",
-    "Financial Times",
-    "South China Morning Post",
-    "Axios"
+    "Reuters",
+    "Bloomberg",
+    "Kyodo News"
    ],
    "regions": [
-    "China",
     "East Asia",
     "Europe",
-    "Middle East",
     "North America",
-    "Oceania",
-    "South Asia",
     "Southeast Asia"
    ],
-   "latest": "2026-12-28T01:31+00:00",
-   "earliest": "2026-12-27T21:49+00:00",
+   "latest": "2026-12-28T05:00+00:00",
+   "earliest": "2026-12-27T23:53+00:00",
    "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Donald Trump backs out of signing chip export bill, says he will allow the 'misguided legislation' to move forward",
-     "url": "https://www.livemint.com/news/us-news/donald-trump-backs-out-of-signing-chip-export-bill-says-he-will-allow-the-misguided-legislation-to-move-forward-11798420803947.html",
-     "via": "",
-     "published": "2026-12-28T01:31+00:00",
-     "summary": "Trump said he would let the Export Controls Modernization Act become law without his signature. The bipartisan law restricts exports of advanced AI chips and semiconductor equipment. Trump warned the measures could hurt US farmers while accelerating China’s efforts to develop its own chips."
-    },
     {
      "outlet": "The Straits Times",
      "region": "Southeast Asia",
-     "title": "Trump will not sign China AI chip bill but will let it become law",
-     "url": "https://www.straitstimes.com/asia/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+     "title": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics",
+     "url": "https://www.straitstimes.com/business/economy/singapore-factory-output-up-10-8-in-november-growth-in-precision-engineering-and-electronics",
      "via": "",
-     "published": "2026-12-28T01:17+00:00",
-     "summary": "Dec 27 - US President Donald Trump said on Sunday he would allow a bill meant to curb China's access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing."
+     "published": "2026-12-28T05:00+00:00",
+     "summary": "The higher output came on the back of sustained demand for AI- and semiconductor-related products."
     },
     {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Trump drops pledge to sign chip export bill but lets it become law",
-     "url": "https://www.digitimes.com/news/a20261228VL201/sales-chips-president-donald-trump.html",
-     "via": "",
-     "published": "2026-12-28T00:56+00:00",
-     "summary": "New US limits on sales of advanced AI chips and chipmaking tools to China are set to become law within days without US President Donald Trump's signature, leaving suppliers facing tighter rules under a president who calls them misguided. Trump said on December 27 that he would not sign the Export Controls Modernization Act of 2026, three days after telling NBC News that he would."
-    },
-    {
-     "outlet": "Australian Financial Review",
-     "region": "Oceania",
-     "title": "Trump, wary of upsetting China, will ‘allow’ AI chip export curbs",
-     "url": "https://www.afr.com/world/north-america/trump-wary-of-upsetting-china-says-he-will-allow-ai-export-curbs-20261228-p61ozn?ref=rss&utm_medium=rss&utm_source=rss_feed",
-     "via": "",
-     "published": "2026-12-28T00:38+00:00",
-     "summary": "Under the US Constitution, a bill becomes law without the president’s signature if he neither signs nor vetoes it within 10 working days of receiving it."
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-28T00:09+00:00",
-     "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China."
-    },
-    {
-     "outlet": "Financial Times",
+     "outlet": "Reuters",
      "region": "Europe",
-     "title": "Trump says China export controls bill will become law without his signature",
-     "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+     "title": "Japan November factory output edges up 0.2% month-on-month",
+     "url": "https://www.reuters.com/markets/asia/japan-november-factory-output-edges-up-02-month-on-month-2026-12-28/",
      "via": "",
-     "published": "2026-12-27T23:35+00:00",
-     "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US"
+     "published": "2026-12-28T00:01+00:00",
+     "summary": ""
     },
     {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "In U-turn, Trump says he won’t sign ‘misguided’ China chip bill but will let it become law",
-     "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
-     "via": "",
-     "published": "2026-12-27T22:04+00:00",
-     "summary": "US President Donald Trump said on Sunday he would not sign the China-focused chip control legislation but would allow the “misguided legislation” to move forward, reversing his earlier commitment to put pen to paper. In a lengthy statement on social media, Trump said the legislation is “not necessary” and would do “serious damage” to US-China relations. He argued that the US already has the legal "
-    },
-    {
-     "outlet": "Axios",
+     "outlet": "Bloomberg",
      "region": "North America",
-     "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
-     "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+     "title": "Japan’s Factory Output Ekes Out Gains as AI Concerns Gather",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-factory-output-picks-up-despite-ai-mideast-uncertainty",
      "via": "",
-     "published": "2026-12-27T21:49+00:00",
-     "summary": "President Trump on Sunday said he will not sign an export control bill aimed at China, just days after saying that he would . But he did not say he plans to veto the bill, which means it would still become law. The big picture: The White House believes that the legislation could lead to World War III, according to a message recently sent on Trump's behalf and obtained by Axios . Specifically, it i"
+     "published": "2026-12-27T23:55+00:00",
+     "summary": "Japan’s factory output eked out gains in November, signaling some resilience among manufacturers despite uncertainty over the global artificial intelligence boom and tensions in the Middle East."
+    },
+    {
+     "outlet": "Kyodo News",
+     "region": "East Asia",
+     "title": "BREAKING NEWS: Japan industrial output in November up 0.2% on month",
+     "url": "https://english.kyodonews.net/articles/-/95733",
+     "via": "",
+     "published": "2026-12-27T23:53+00:00",
+     "summary": ""
     }
    ],
    "id": 1
@@ -346,18 +304,18 @@
    "independent_outlets": 4,
    "same_headline_groups": [
     [
-     "Reuters",
      "The Straits Times",
-     "Nikkei Asia"
+     "Nikkei Asia",
+     "Reuters"
     ]
    ],
    "outlets": [
-    "Reuters",
+    "DigiTimes",
     "The Korea Herald",
     "Business Standard",
     "The Straits Times",
     "Nikkei Asia",
-    "DigiTimes"
+    "Reuters"
    ],
    "regions": [
     "East Asia",
@@ -365,17 +323,17 @@
     "South Asia",
     "Southeast Asia"
    ],
-   "latest": "2026-12-28T00:34+00:00",
-   "earliest": "2026-12-26T05:15+00:00",
+   "latest": "2026-12-28T02:50+00:00",
+   "earliest": "2026-12-27T00:12+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-     "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "SK Hynix starts HBM4E production early as Samsung gains ground",
+     "url": "https://www.digitimes.com/news/a20261228VL208/sk-hynix-production-samsung-hbm-micron.html",
      "via": "",
-     "published": "2026-12-28T00:34+00:00",
-     "summary": ""
+     "published": "2026-12-28T02:50+00:00",
+     "summary": "SK Hynix said on December 27 that it had begun mass production of HBM4E, its next-generation high-bandwidth memory (HBM), ahead of schedule, prioritizing eight-layer chips as artificial intelligence (AI) accelerator developers seek to secure more HBM amid tight supplies."
     },
     {
      "outlet": "The Korea Herald",
@@ -414,43 +372,186 @@
      "summary": ""
     },
     {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
-     "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+     "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
      "via": "",
-     "published": "2026-12-26T05:15+00:00",
-     "summary": "Samsung Electronics sharply narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as shipments of its HBM4 chips accelerated. Competition is shifting to HBM4E, with all three major memory suppliers, including Micron Technology, sampling the next-generation chips by December."
+     "published": "2026-12-27T00:12+00:00",
+     "summary": ""
     }
    ],
    "id": 2
   },
   {
-   "independent_outlets": 4,
+   "independent_outlets": 3,
+   "same_headline_groups": [
+    [
+     "Reuters",
+     "The Jakarta Post"
+    ]
+   ],
+   "outlets": [
+    "DigiTimes",
+    "Reuters",
+    "The Jakarta Post",
+    "Bloomberg"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "North America",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-28T03:17+00:00",
+   "earliest": "2026-12-27T09:31+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "US-China trade truce extension masks tensions as China completes probes",
+     "url": "https://www.digitimes.com/news/a20261228PD218/2027-bloomberg-beijing-capacity-donald-trump.html?chid=10",
+     "via": "",
+     "published": "2026-12-28T03:17+00:00",
+     "summary": "China's Ministry of Commerce (MOFCOM) said on December 27 that it had completed two investigations into alleged US trade barriers and reached final conclusions, which it will release in due course."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "China completes US trade barrier probes, holds back findings",
+     "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+     "via": "",
+     "published": "2026-12-28T00:47+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "China completes US trade barrier probes, holds back findings",
+     "url": "https://www.thejakartapost.com/world/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings?utm_source",
+     "via": "",
+     "published": "2026-12-27T11:30+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "China Completes Its US Trade-Barrier Investigations",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-completes-us-trade-barrier-probes-set-to-release-findings",
+     "via": "",
+     "published": "2026-12-27T09:31+00:00",
+     "summary": "China said it has completed two sets of investigations into alleged US trade barriers and has reached final conclusions on them."
+    }
+   ],
+   "id": 3
+  },
+  {
+   "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
-    "Euronews",
-    "Al Jazeera",
-    "Deutsche Welle"
+    "Financial Times",
+    "DigiTimes",
+    "Al Jazeera"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-28T05:54+00:00",
+   "earliest": "2026-12-28T03:36+00:00",
+   "items": [
+    {
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+     "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+     "via": "",
+     "published": "2026-12-28T05:54+00:00",
+     "summary": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China"
+    },
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Singapore charges Megaspeed over transfer of Dell, Asus servers with Nvidia chips",
+     "url": "https://www.digitimes.com/news/a20261228VL212/nvidia-asia-chips-asus-digitimes.html",
+     "via": "",
+     "published": "2026-12-28T03:55+00:00",
+     "summary": "Update: This story has been updated with details of the charges and the alleged server purchases."
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-28T03:36+00:00",
+     "summary": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip smuggling scandal."
+    }
+   ],
+   "id": 4
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "CBC News",
+    "Al Arabiya"
    ],
    "regions": [
     "Europe",
     "Middle East",
     "North America"
    ],
-   "latest": "2026-12-28T00:53+00:00",
-   "earliest": "2026-12-27T20:31+00:00",
+   "latest": "2026-12-26T14:57+00:00",
+   "earliest": "2026-12-26T06:16+00:00",
    "items": [
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Serbia’s student movement says its candidate Radomir Saicic won the presidential election",
-     "url": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+     "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
      "via": "",
-     "published": "2026-12-28T00:53+00:00",
+     "published": "2026-12-26T14:57+00:00",
      "summary": ""
     },
+    {
+     "outlet": "CBC News",
+     "region": "North America",
+     "title": "The National | Suspected Russian missile shot down in Finland",
+     "url": "https://www.cbc.ca/player/play/video/9.7474965",
+     "via": "",
+     "published": "2026-12-26T08:19+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "New airspace violation in Finland, object shot down earlier likely Russian cruise missile",
+     "url": "https://english.alarabiya.net/News/world/2026/12/26/new-airspace-violation-in-finland-object-shot-down-earlier-likely-russian-cruise-missile",
+     "via": "",
+     "published": "2026-12-26T06:16+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 5
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Euronews",
+    "Al Jazeera",
+    "Deutsche Welle"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-27T21:02+00:00",
+   "earliest": "2026-12-27T20:31+00:00",
+   "items": [
     {
      "outlet": "Euronews",
      "region": "Europe",
@@ -479,34 +580,23 @@
      "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic."
     }
    ],
-   "id": 3
+   "id": 6
   },
   {
-   "independent_outlets": 4,
+   "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
     "Deutsche Welle",
     "Reuters",
     "Al Arabiya"
    ],
    "regions": [
     "Europe",
-    "Middle East",
-    "North America"
+    "Middle East"
    ],
-   "latest": "2026-12-26T17:32+00:00",
+   "latest": "2026-12-26T17:20+00:00",
    "earliest": "2026-12-26T14:57+00:00",
    "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-     "url": "https://apnews.com/article/saudi-riyadh-attack-houthis-yemen-missile-dc0c56ad2f4e5d4f32a0f20ad4e88818",
-     "via": "",
-     "published": "2026-12-26T17:32+00:00",
-     "summary": ""
-    },
     {
      "outlet": "Deutsche Welle",
      "region": "Europe",
@@ -533,153 +623,6 @@
      "via": "",
      "published": "2026-12-26T14:57+00:00",
      "summary": ""
-    }
-   ],
-   "id": 4
-  },
-  {
-   "independent_outlets": 4,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "CBC News",
-    "Al Arabiya",
-    "Associated Press"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-26T14:57+00:00",
-   "earliest": "2026-12-25T15:15+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-     "url": "https://www.reuters.com/business/aerospace-defense/finlands-president-says-object-shot-down-finland-was-russian-cruise-missile-2026-12-25/",
-     "via": "",
-     "published": "2026-12-26T14:57+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "The National | Suspected Russian missile shot down in Finland",
-     "url": "https://www.cbc.ca/player/play/video/9.7474965",
-     "via": "",
-     "published": "2026-12-26T08:19+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "New airspace violation in Finland, object shot down earlier likely Russian cruise missile",
-     "url": "https://english.alarabiya.net/News/world/2026/12/26/new-airspace-violation-in-finland-object-shot-down-earlier-likely-russian-cruise-missile",
-     "via": "",
-     "published": "2026-12-26T06:16+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Finnish president says downed object was likely a Russian cruise missile",
-     "url": "https://apnews.com/article/finland-russia-missile-ukraine-nato-bb36b7a2ce3ce3b6762454b486165257",
-     "via": "",
-     "published": "2026-12-25T15:15+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Jakarta Post",
-    "Nikkei Asia",
-    "South China Morning Post"
-   ],
-   "regions": [
-    "China",
-    "East Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-26T01:55+00:00",
-   "earliest": "2026-12-25T04:21+00:00",
-   "items": [
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "China vows to retaliate against US chip export controls",
-     "url": "https://www.thejakartapost.com/business/2026/12/26/china-vows-to-retaliate-against-us-chip-export-controls",
-     "via": "",
-     "published": "2026-12-26T01:55+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Trump to sign AI chip curbs on China; Beijing threatens retaliation",
-     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-to-sign-ai-chip-curbs-on-china-beijing-threatens-retaliation",
-     "via": "",
-     "published": "2026-12-25T05:24+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Trump signals selective China chip curbs, Beijing vows to retaliate",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits",
-     "via": "",
-     "published": "2026-12-25T04:21+00:00",
-     "summary": "Beijing warned on Friday of retaliation after US President Donald Trump signalled that his administration could enforce new US restrictions on China’s access to advanced AI chips. Trump suggested the most sophisticated semiconductors would remain off-limits while less advanced chips could still be sold globally. Speaking at a Christmas Eve event, Trump said key decisions on how the new export cont"
-    }
-   ],
-   "id": 6
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Korea Herald",
-    "Euronews",
-    "Deutsche Welle"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe"
-   ],
-   "latest": "2026-12-27T12:52+00:00",
-   "earliest": "2026-12-27T06:17+00:00",
-   "items": [
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "Israel says it targets Hezbollah official in Lebanon",
-     "url": "https://www.koreaherald.com/article/10980862",
-     "via": "",
-     "published": "2026-12-27T12:52+00:00",
-     "summary": "BEIRUT (AP) — The Israeli military said it struck a senior member of Hezbollah ’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months. Footage circulating on social media showed smoke billowing from an apartment building in the area of Dohet al-Hoss, southeast of Beirut. Lebanon's state-run National News Agency said "
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
-     "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-     "via": "",
-     "published": "2026-12-27T07:00+00:00",
-     "summary": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut, and that Israel had struck civilian homes in the town of Nabi Sheet."
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
-     "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-27T06:17+00:00",
-     "summary": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday."
     }
    ],
    "id": 7
@@ -739,16 +682,25 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Livemint / Economic Times",
-    "Reuters"
+    "Reuters",
+    "Livemint / Economic Times"
    ],
    "regions": [
     "Europe",
     "South Asia"
    ],
-   "latest": "2026-12-28T02:28+00:00",
-   "earliest": "2026-12-28T00:34+00:00",
+   "latest": "2026-12-28T03:37+00:00",
+   "earliest": "2026-12-28T02:28+00:00",
    "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+     "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/",
+     "via": "",
+     "published": "2026-12-28T03:37+00:00",
+     "summary": ""
+    },
     {
      "outlet": "Livemint / Economic Times",
      "region": "South Asia",
@@ -757,15 +709,6 @@
      "via": "",
      "published": "2026-12-28T02:28+00:00",
      "summary": "Democratic and Republican lawmakers urged the Trump administration not to launch military action against Cuba, with some calling it unjustified or warning it could start another war. Their comments come amid increased US military activity near the island and Trump’s refusal to rule out intervention."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
-     "url": "https://www.reuters.com/world/us/us-democrats-some-republicans-warn-against-trump-attack-cuba-2026-12-27/",
-     "via": "",
-     "published": "2026-12-28T00:34+00:00",
-     "summary": ""
     }
    ],
    "id": 9
@@ -774,59 +717,24 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Livemint / Economic Times",
-    "Bloomberg"
-   ],
-   "regions": [
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-28T01:24+00:00",
-   "earliest": "2026-12-27T04:15+00:00",
-   "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "China market players seek coordinated support: Report",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/china-market-players-seek-coordinated-support-report/articleshow/137094137.cms",
-     "via": "",
-     "published": "2026-12-28T01:24+00:00",
-     "summary": "China’s securities group has outlined a framework for coordinating state-backed stabilisation funds with central bank facilities during turbulent markets. It recommends reserving intervention for disorderly conditions or systemic threats, not routine price movements, and setting clearer rules on collateral, loan maturities and disclosure. As conditions improve, emergency support should be withdraw"
-    },
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
-     "via": "",
-     "published": "2026-12-27T04:15+00:00",
-     "summary": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday."
-    }
-   ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Livemint / Economic Times",
+    "Business Standard",
     "Reuters"
    ],
    "regions": [
     "Europe",
     "South Asia"
    ],
-   "latest": "2026-12-28T01:13+00:00",
+   "latest": "2026-12-28T02:20+00:00",
    "earliest": "2026-12-28T01:09+00:00",
    "items": [
     {
-     "outlet": "Livemint / Economic Times",
+     "outlet": "Business Standard",
      "region": "South Asia",
-     "title": "Global stocks hesitant as US bill to curb China's chip access casts shadow",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms",
+     "title": "Global stocks hesitant as US Bill to curb China's chip access casts shadow",
+     "url": "https://www.business-standard.com/markets/news/global-stocks-hesitant-as-us-bill-to-curb-china-s-chip-access-casts-shadow-126122800058_1.html",
      "via": "",
-     "published": "2026-12-28T01:13+00:00",
-     "summary": "Stocks stumble at the start of final week of 2026 on chip worries. No respite for AI trade as US bill raises prospect of retaliation from China * Dollar steady ahead of Fed minutes, on pace for 8%"
+     "published": "2026-12-28T02:20+00:00",
+     "summary": ""
     },
     {
      "outlet": "Reuters",
@@ -836,6 +744,41 @@
      "via": "",
      "published": "2026-12-28T01:09+00:00",
      "summary": ""
+    }
+   ],
+   "id": 10
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Livemint / Economic Times",
+    "Al Jazeera"
+   ],
+   "regions": [
+    "Middle East",
+    "South Asia"
+   ],
+   "latest": "2026-12-28T01:31+00:00",
+   "earliest": "2026-12-28T00:09+00:00",
+   "items": [
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Donald Trump backs out of signing chip export bill, says he will allow the 'misguided legislation' to move forward",
+     "url": "https://www.livemint.com/news/us-news/donald-trump-backs-out-of-signing-chip-export-bill-says-he-will-allow-the-misguided-legislation-to-move-forward-11798420803947.html",
+     "via": "",
+     "published": "2026-12-28T01:31+00:00",
+     "summary": "Trump said he would let the Export Controls Modernization Act become law without his signature. The bipartisan law restricts exports of advanced AI chips and semiconductor equipment. Trump warned the measures could hurt US farmers while accelerating China’s efforts to develop its own chips."
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-28T00:09+00:00",
+     "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China."
     }
    ],
    "id": 11
@@ -949,41 +892,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Mining.com.au",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Oceania"
-   ],
-   "latest": "2026-12-27T19:49+00:00",
-   "earliest": "2026-12-27T00:39+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Chilean court orders extension of Anglo American mine shutdown",
-     "url": "https://mining.com.au/chilean-court-orders-extension-of-anglo-american-mine-shutdown/",
-     "via": "",
-     "published": "2026-12-27T19:49+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Chilean court orders extension of shutdown at Anglo American's copper mine",
-     "url": "https://www.reuters.com/legal/litigation/chilean-court-orders-extension-shutdown-anglo-americans-copper-mine-2026-12-26/",
-     "via": "",
-     "published": "2026-12-27T00:39+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "gCaptain",
     "Al Arabiya"
    ],
@@ -992,7 +900,7 @@
     "North America"
    ],
    "latest": "2026-12-27T18:21+00:00",
-   "earliest": "2026-12-26T17:19+00:00",
+   "earliest": "2026-12-27T10:06+00:00",
    "items": [
     {
      "outlet": "gCaptain",
@@ -1006,14 +914,14 @@
     {
      "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "Footage shows Saudi-led coalition forces intercepting four ships accused",
-     "url": "https://english.alarabiya.net/webtv/media/2026/12/26/footage-shows-saudiled-coalition-forces-intercepting-four-ships-accused",
+     "title": "Saudi Arabia intercepts two Houthi drones, coalition acts against four ships",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/27/saudi-arabia-intercepts-two-houthi-drones-coalition-acts-against-four-ships",
      "via": "",
-     "published": "2026-12-26T17:19+00:00",
+     "published": "2026-12-27T10:06+00:00",
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -1048,7 +956,7 @@
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1062,7 +970,7 @@
     "Europe"
    ],
    "latest": "2026-12-27T03:30+00:00",
-   "earliest": "2026-12-27T02:43+00:00",
+   "earliest": "2026-12-27T01:39+00:00",
    "items": [
     {
      "outlet": "Nikkei Asia",
@@ -1079,11 +987,11 @@
      "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
      "url": "https://www.reuters.com/markets/asia/chinas-industrial-profits-rise-148-january-november-2026-12-27/",
      "via": "",
-     "published": "2026-12-27T02:43+00:00",
+     "published": "2026-12-27T01:39+00:00",
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1118,77 +1026,7 @@
      "summary": ""
     }
    ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-26T19:23+00:00",
-   "earliest": "2026-12-25T07:14+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
-     "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
-     "via": "",
-     "published": "2026-12-26T19:23+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "IDF: 3 Hamas terrorists, including two who invaded on Oct. 7, killed in Gaza strikes",
-     "url": "https://www.timesofisrael.com/liveblog_entry/idf-3-hamas-terrorists-including-two-who-invaded-on-oct-7-killed-in-gaza-strikes/",
-     "via": "",
-     "published": "2026-12-25T07:14+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 20
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-26T15:16+00:00",
-   "earliest": "2026-12-26T13:30+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
-     "url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/",
-     "via": "",
-     "published": "2026-12-26T15:16+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Seven people killed in strike on school in Yemen’s Taiz, sources say",
-     "url": "https://www.timesofisrael.com/liveblog_entry/seven-people-killed-in-strike-on-school-in-yemens-taiz-sources-say/",
-     "via": "",
-     "published": "2026-12-26T13:30+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 21
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1223,42 +1061,7 @@
      "summary": ""
     }
    ],
-   "id": 22
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Euronews",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-26T13:09+00:00",
-   "earliest": "2026-12-26T08:16+00:00",
-   "items": [
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Boko Haram attack killed 56 Chadian soldiers, wounded 145",
-     "url": "https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded",
-     "via": "",
-     "published": "2026-12-26T13:09+00:00",
-     "summary": "More than 200 Boko Haram fighters were killed in the clash, including four senior officers, and dozens were wounded."
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Islamist Boko Haram attack kills 56 soldiers in Chad",
-     "url": "https://www.timesofisrael.com/islamist-boko-haram-attack-kills-56-soldiers-in-chad/",
-     "via": "",
-     "published": "2026-12-26T08:16+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 23
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1293,41 +1096,75 @@
      "summary": "Two more oil tankers caught fire on Friday night after hitting mines in the waters west of the Strait of Hormuz, according to the navy of Iran's revolutionary guards."
     }
    ],
-   "id": 24
+   "id": 20
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
-    "gCaptain"
+    "Deutsche Welle",
+    "Financial Times"
    ],
    "regions": [
-    "North America"
+    "Europe"
    ],
-   "latest": "2026-12-27T17:36+00:00",
-   "earliest": "2026-12-27T01:25+00:00",
+   "latest": "2026-12-28T04:52+00:00",
+   "earliest": "2026-12-27T23:35+00:00",
    "items": [
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
-     "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4",
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "US: Trump rejects export controls bill on AI chips, but allows passage",
+     "url": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-12-27T17:36+00:00",
-     "summary": ""
+     "published": "2026-12-28T04:52+00:00",
+     "summary": "Trump said the new legislation aimed at restricting China's access to advanced microchips was \"bad and dangerous\" for the US and its national security."
     },
     {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
-     "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "Trump won’t sign China export controls bill but says it will become law",
+     "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
      "via": "",
-     "published": "2026-12-27T01:25+00:00",
-     "summary": "By Manuela Tobias Dec 26, 2026 (Bloomberg) –The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read..."
+     "published": "2026-12-27T23:35+00:00",
+     "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US"
     }
    ],
-   "id": 25
+   "id": 21
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "DigiTimes",
+    "Nikkei Asia"
+   ],
+   "regions": [
+    "East Asia"
+   ],
+   "latest": "2026-12-28T02:35+00:00",
+   "earliest": "2026-12-27T16:17+00:00",
+   "items": [
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "DeepSeek leans on Huawei chips ahead of planned US$250 billion IPO",
+     "url": "https://www.digitimes.com/news/a20261228VL209/deepseek-huawei-chips-ipo-training.html",
+     "via": "",
+     "published": "2026-12-28T02:35+00:00",
+     "summary": "DeepSeek has begun training its AI models on Huawei Technologies' chips as well as Nvidia's, a step that strengthens China's effort to work around US export restrictions. The move comes as the startup prepares a Shanghai listing that could value it at around US$250 billion."
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+     "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+     "via": "",
+     "published": "2026-12-27T16:17+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1355,13 +1192,47 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Poland says Russian drone crashed on its territory",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-     "via": "Google News",
+     "url": "https://www.reuters.com/business/aerospace-defense/poland-says-russian-drone-crashed-its-territory-2026-12-26/",
+     "via": "",
      "published": "2026-12-26T21:40+00:00",
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 23
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Euronews",
+    "Deutsche Welle"
+   ],
+   "regions": [
+    "Europe"
+   ],
+   "latest": "2026-12-27T07:00+00:00",
+   "earliest": "2026-12-27T06:17+00:00",
+   "items": [
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
+     "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+     "via": "",
+     "published": "2026-12-27T07:00+00:00",
+     "summary": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut, and that Israel had struck civilian homes in the town of Nabi Sheet."
+    },
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+     "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-27T06:17+00:00",
+     "summary": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday."
+    }
+   ],
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1395,7 +1266,7 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 25
   }
  ]
 }
