@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-29T03:14:44+00:00",
+ "fetched_at": "2026-12-29T03:43:48+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 38,
- "items_read": 541,
+ "outlets_read": 39,
+ "items_read": 562,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -42,7 +42,7 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 38,
+   "items": 40,
    "errors": []
   },
   "Nikkei Asia": {
@@ -57,7 +57,7 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 19,
+   "items": 18,
    "errors": []
   },
   "DigiTimes": {
@@ -67,12 +67,12 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 52,
+   "items": 51,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Deutsche Welle": {
@@ -107,7 +107,7 @@
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 31,
+   "items": 29,
    "errors": []
   },
   "Amwaj.media": {
@@ -122,12 +122,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 27,
+   "items": 26,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 16,
+   "items": 18,
    "errors": []
   },
   "Axios": {
@@ -137,7 +137,7 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 8,
+   "items": 9,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
@@ -154,7 +154,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 18,
+   "items": 16,
    "errors": []
   },
   "Australian Financial Review": {
@@ -164,7 +164,7 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 1,
+   "items": 2,
    "errors": []
   },
   "RNZ": {
@@ -211,7 +211,7 @@
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 6,
+   "items": 8,
    "errors": []
   },
   "VnExpress International": {
@@ -221,15 +221,13 @@
   },
   "MercoPress": {
    "region": "Latin America",
-   "items": 5,
+   "items": 7,
    "errors": []
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 0,
-   "errors": [
-    "https://news.google.com/rss/search?q=site%3Abnamericas.com%20when%3A3d&hl=en-US&: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 18,
+   "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
@@ -492,11 +490,16 @@
    "independent_outlets": 3,
    "same_headline_groups": [
     [
+     "The Jakarta Post",
+     "Reuters"
+    ],
+    [
      "Nikkei Asia",
      "The Straits Times"
     ]
    ],
    "outlets": [
+    "The Jakarta Post",
     "Nikkei Asia",
     "The Straits Times",
     "Reuters",
@@ -508,9 +511,18 @@
     "North America",
     "Southeast Asia"
    ],
-   "latest": "2026-12-28T15:43+00:00",
+   "latest": "2026-12-29T00:52+00:00",
    "earliest": "2026-12-28T13:32+00:00",
    "items": [
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "US goods trade deficit hits a record on AI-led imports surge",
+     "url": "https://www.thejakartapost.com/business/2026/12/29/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge?utm_source",
+     "via": "",
+     "published": "2026-12-29T00:52+00:00",
+     "summary": ""
+    },
     {
      "outlet": "Nikkei Asia",
      "region": "East Asia",
@@ -687,6 +699,51 @@
    "id": 8
   },
   {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Jakarta Post",
+    "Times of Israel",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-27T11:19+00:00",
+   "earliest": "2026-12-27T09:07+00:00",
+   "items": [
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Israel launches strikes on Lebanon after killing Hezbollah military leader - Middle East and Africa",
+     "url": "https://www.thejakartapost.com/world/2026/12/27/israel-launches-strikes-on-lebanon-after-killing-hezbollah-military-leader?utm_source",
+     "via": "",
+     "published": "2026-12-27T11:19+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon",
+     "url": "https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/",
+     "via": "",
+     "published": "2026-12-27T10:51+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/27/israeli-airstrikes-hit-lebanon-s-eastern-bekaa-valley",
+     "via": "",
+     "published": "2026-12-27T09:07+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 9
+  },
+  {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
@@ -717,41 +774,6 @@
      "via": "",
      "published": "2026-12-28T21:38+00:00",
      "summary": "The S&P 500 fell 11.96 points to 7,418.97, and the Nasdaq Composite slid 96.52 points to 25,090.63."
-    }
-   ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Rio Times",
-    "Mysteel"
-   ],
-   "regions": [
-    "China",
-    "Latin America"
-   ],
-   "latest": "2026-12-29T01:17+00:00",
-   "earliest": "2026-12-28T11:24+00:00",
-   "items": [
-    {
-     "outlet": "Rio Times",
-     "region": "Latin America",
-     "title": "Iron Ore Miner Vale Slips 0.1% on China Demand | Iron Ore Report, Dec 28",
-     "url": "https://www.riotimesonline.com/iron-ore-markets-latam-monday-december-28-2026/",
-     "via": "",
-     "published": "2026-12-29T01:17+00:00",
-     "summary": "Iron ore fell 0.12% to US$88.70 a tonne on 28 December, while Brazil's Vale slipped 0.1% to US$9.70 in New York as China's steel demand stays weak. The post Iron Ore Miner Vale Slips 0.1% on China Demand | Iron Ore Report, Dec 28 appeared first on The Rio Times ."
-    },
-    {
-     "outlet": "Mysteel",
-     "region": "China",
-     "title": "Mysteel Iron Ore Index (Dec 28, 202...",
-     "url": "https://www.mysteel.net/daily-prices/7296802-mysteel-iron-ore-index",
-     "via": "",
-     "published": "2026-12-28T11:24+00:00",
-     "summary": ""
     }
    ],
    "id": 10
@@ -1437,40 +1459,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-27T10:51+00:00",
-   "earliest": "2026-12-27T09:07+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon",
-     "url": "https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/",
-     "via": "",
-     "published": "2026-12-27T10:51+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/27/israeli-airstrikes-hit-lebanon-s-eastern-bekaa-valley",
-     "via": "",
-     "published": "2026-12-27T09:07+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 30
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Al Arabiya",
     "Times of Israel"
    ],
@@ -1493,13 +1481,13 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "Senior Hamas commander killed by Israeli strike in Gaza — reports",
-     "url": "https://www.timesofisrael.com/liveblog_entry/senior-hamas-commander-killed-by-israeli-strike-in-gaza-reports/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclZ0UHBoWGtSV1BXWUYzN0ZSenpvRjlmVWNWcG9zMXI3NXEzRnA1ckZ0cy13WTVPaHRvOEJFU1hobEtWSGpJcDFuN2RVLWZOQkhTVElHcl82UUhDbHEyT3RGSXhvbldxRG9nYUc0LXFlUzRIUXBqWGI0THUxOUpkdXRVa2MyeGhFdFRTY3ZyYmRKajM4bThxWEh3WG1nMkx4Q1YtemJfYXViMEJQa3c?oc=5",
+     "via": "Google News",
      "published": "2026-12-26T18:30+00:00",
      "summary": ""
     }
    ],
-   "id": 31
+   "id": 30
   }
  ]
 }
