@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-30T01:53:50+00:00",
+ "fetched_at": "2026-12-30T03:20:59+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 40,
- "items_read": 626,
+ "items_read": 638,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,20 +12,20 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 0,
-   "errors": [
-    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 7,
+   "errors": []
   },
   "Mining Weekly": {
    "region": "Africa",
-   "items": 0,
+   "items": 1,
    "errors": []
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 14,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aecofinagency.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Caixin Global": {
    "region": "China",
@@ -34,7 +34,7 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 33,
+   "items": 36,
    "errors": []
   },
   "Yicai Global": {
@@ -44,7 +44,7 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 45,
+   "items": 48,
    "errors": []
   },
   "Nikkei Asia": {
@@ -59,17 +59,17 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 34,
+   "items": 28,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 24,
+   "items": 28,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 36,
+   "items": 38,
    "errors": []
   },
   "Financial Times": {
@@ -99,7 +99,7 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 9,
+   "items": 11,
    "errors": []
   },
   "Al Arabiya": {
@@ -124,7 +124,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 25,
+   "items": 23,
    "errors": []
   },
   "Bloomberg": {
@@ -156,19 +156,17 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 7,
-   "errors": [
-    "https://news.google.com/rss/search?q=site%3Aabc.net.au%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 24,
+   "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 8,
+   "items": 6,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 9,
+   "items": 5,
    "errors": []
   },
   "RNZ": {
@@ -184,33 +182,33 @@
   "PortNews": {
    "region": "Russia",
    "items": 0,
-   "errors": [
-    "https://en.portnews.ru/news/rss/: URLError: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 17,
+   "items": 18,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 26,
+   "items": 28,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 11,
+   "items": 10,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 2,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 20,
+   "items": 21,
    "errors": []
   },
   "The Jakarta Post": {
@@ -220,7 +218,7 @@
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "MercoPress": {
@@ -235,7 +233,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 9,
+   "items": 8,
    "errors": []
   },
   "Newsroom Panama": {
@@ -373,6 +371,52 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
+    "The Straits Times",
+    "Reuters",
+    "Nikkei Asia"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-30T03:14+00:00",
+   "earliest": "2026-12-30T01:43+00:00",
+   "items": [
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "North Korea's Kim calls US Cuba strike 'barbaric' but flags 'good feelings' for Trump",
+     "url": "https://www.straitstimes.com/asia/north-koreas-kim-calls-us-cuba-strike-barbaric-but-flags-good-feelings-for-trump",
+     "via": "",
+     "published": "2026-12-30T03:14+00:00",
+     "summary": "SEOUL, Dec 30 - North Korean leader Kim Jong Un said on Tuesday the US military strike on Cuba was \\\"barbaric\\\" but also said he retained \\\"good feelings\\\" towards US President Donald Trump, state media reported on Wednesday."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "North Korea's Kim calls US strike on Cuba 'barbaric' but he has 'good feelings' toward Trump",
+     "url": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports-2026-12-29/",
+     "via": "",
+     "published": "2026-12-30T02:49+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Kim Jong Un slams US strike on Cuba but has 'good feelings' toward Trump",
+     "url": "https://asia.nikkei.com/politics/international-relations/kim-jong-un-slams-us-strike-on-cuba-but-has-good-feelings-toward-trump",
+     "via": "",
+     "published": "2026-12-30T01:43+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 3
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
     "Al Jazeera",
     "Livemint / Economic Times",
     "The Jakarta Post"
@@ -382,17 +426,17 @@
     "South Asia",
     "Southeast Asia"
    ],
-   "latest": "2026-12-29T23:44+00:00",
+   "latest": "2026-12-30T02:59+00:00",
    "earliest": "2026-12-29T02:39+00:00",
    "items": [
     {
      "outlet": "Al Jazeera",
      "region": "Middle East",
-     "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
-     "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+     "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
      "via": "",
-     "published": "2026-12-29T23:44+00:00",
-     "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack."
+     "published": "2026-12-30T02:59+00:00",
+     "summary": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms."
     },
     {
      "outlet": "Livemint / Economic Times",
@@ -413,7 +457,7 @@
      "summary": ""
     }
    ],
-   "id": 3
+   "id": 4
   },
   {
    "independent_outlets": 3,
@@ -459,7 +503,7 @@
      "summary": "The floating production facility for LNG Alliance is its first large-capacity LNG newbuild project."
     }
    ],
-   "id": 4
+   "id": 5
   },
   {
    "independent_outlets": 3,
@@ -503,52 +547,6 @@
      "via": "",
      "published": "2026-12-28T07:26+00:00",
      "summary": ""
-    }
-   ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Korea Herald",
-    "Associated Press",
-    "Deutsche Welle"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-29T13:51+00:00",
-   "earliest": "2026-12-28T19:26+00:00",
-   "items": [
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
-     "url": "https://www.koreaherald.com/article/10983005",
-     "via": "",
-     "published": "2026-12-29T13:51+00:00",
-     "summary": "Russia’s President Vladimir Putin on Monday confirmed that a Russian cruise missile crossed into Finland last week in what he called an “unintentional” incident. Putin spoke to reporters after a phone conversation with Finnish President Alexander Stubb and said the missile crossed into Finland due to a “technical malfunction\" in a rare admission for the usually defiant Russian leader. Putin promis"
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
-     "url": "https://apnews.com/article/russia-finland-putin-missile-0a3806f570d0c4b0e739ba77d751c082",
-     "via": "",
-     "published": "2026-12-29T00:07+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Putin 'apologizes' to Finland for Russian missile incursion",
-     "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-28T19:26+00:00",
-     "summary": "After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks."
     }
    ],
    "id": 6
@@ -618,8 +616,8 @@
      "outlet": "Caixin Global",
      "region": "China",
      "title": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFAtT1Y2bS1mRVR2TkZmaXFKNU9pS0YzSmpJbEZwMXZQWXpYQTkwRllnZVd1cFBJejNvS2kxVVNhcGRlVFpaSV9KRXhiaGE4STllR2FjdkpfdHN5TllsbGNNdXJjLWMxOGVfQ0lxb1JjdGFYSmRiS0hGa18zSElSYnowNWo1N0p6NF9LemZYTHJJQ1I0NTI0bjBaSVVnU09KWDh1dncwSkw1bUZFZFVuZGpHS0l3X1Y3YnJF?oc=5",
-     "via": "Google News",
+     "url": "https://www.caixinglobal.com/2026-12-29/chinas-moore-threads-unveils-new-ai-chip-100000-gpu-cluster-plan-102520232.html",
+     "via": "",
      "published": "2026-12-29T10:06+00:00",
      "summary": ""
     },
@@ -693,76 +691,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Livemint / Economic Times",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia"
-   ],
-   "latest": "2026-12-30T01:21+00:00",
-   "earliest": "2026-12-29T16:03+00:00",
-   "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "AI trade faces tougher test as Street seeks winners beyond tech",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-trade-faces-tougher-test-as-street-seeks-winners-beyond-tech/articleshow/137155400.cms",
-     "via": "",
-     "published": "2026-12-30T01:21+00:00",
-     "summary": "As investors look toward 2027, attention is shifting from AI technology vendors to businesses using the tools to lift productivity and profits. Although technology firms fueled the boom, few companies have publicly measured the payoff. Fund managers see opportunities in services and smaller industrial firms, while $1.2 trillion in hyperscaler spending looms. With beneficiaries still uncertain, inv"
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-     "url": "https://www.reuters.com/legal/transactional/ai-trade-faces-tougher-test-investors-seek-winners-beyond-tech-2027-2026-12-29/",
-     "via": "",
-     "published": "2026-12-29T16:03+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Livemint / Economic Times",
-    "Bloomberg"
-   ],
-   "regions": [
-    "North America",
-    "South Asia"
-   ],
-   "latest": "2026-12-30T00:58+00:00",
-   "earliest": "2026-12-29T22:20+00:00",
-   "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Global Market Today: Asian equities decline, Treasuries hold losses",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/articleshow/137155261.cms",
-     "via": "",
-     "published": "2026-12-30T00:58+00:00",
-     "summary": "Asian stocks fell after Wall Street’s losses, with possible US AI rules rattling technology investors. South Korea’s Kospi slipped, and Alphabet and chipmakers declined after a Google code-theft incident. Treasuries steadied following inflation concerns tied to strikes on Cuba. Markets await Federal Reserve minutes as traders anticipate rate increases next month and in April. Technology executives"
-    },
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Asian Equities Decline, Treasuries Hold Losses: Markets Wrap",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
-     "via": "",
-     "published": "2026-12-29T22:20+00:00",
-     "summary": "Asian stocks fell as the prospect of US curbs on artificial intelligence model developers to address cybersecurity risks revived doubts about the AI trade, which powered much of this year’s stock market rally."
-    }
-   ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Reuters",
     "Al Arabiya"
    ],
@@ -770,7 +698,7 @@
     "Europe",
     "Middle East"
    ],
-   "latest": "2026-12-30T00:35+00:00",
+   "latest": "2026-12-30T01:09+00:00",
    "earliest": "2026-12-28T11:46+00:00",
    "items": [
     {
@@ -779,7 +707,7 @@
      "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
      "url": "https://www.reuters.com/world/us/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-cuba-2026-12-29/",
      "via": "",
-     "published": "2026-12-30T00:35+00:00",
+     "published": "2026-12-30T01:09+00:00",
      "summary": ""
     },
     {
@@ -792,7 +720,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -827,42 +755,7 @@
      "summary": "Pix of the Day: 29 December, 2026 - Syrian FM condemns attacks on Saudi Arabia"
     }
    ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Mining.com.au"
-   ],
-   "regions": [
-    "Europe",
-    "Oceania"
-   ],
-   "latest": "2026-12-29T23:30+00:00",
-   "earliest": "2026-12-29T21:05+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
-     "url": "https://www.reuters.com/legal/transactional/sherritts-agm-tuesday-could-give-more-clarity-when-cuban-mine-might-restart-2026-12-29/",
-     "via": "",
-     "published": "2026-12-29T23:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon",
-     "url": "https://mining.com.au/sherritt-chief-hopes-us-will-lift-sanctions-on-cuba-mine-soon/",
-     "via": "",
-     "published": "2026-12-29T21:05+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 14
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -897,7 +790,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -932,42 +825,42 @@
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 13
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Financial Times",
+    "Reuters",
     "South China Morning Post"
    ],
    "regions": [
     "China",
     "Europe"
    ],
-   "latest": "2026-12-29T18:18+00:00",
-   "earliest": "2026-12-29T17:48+00:00",
+   "latest": "2026-12-29T18:28+00:00",
+   "earliest": "2026-12-29T10:00+00:00",
    "items": [
     {
-     "outlet": "Financial Times",
+     "outlet": "Reuters",
      "region": "Europe",
-     "title": "Russia and China condemn US strikes on Cuba",
-     "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
-     "via": "",
-     "published": "2026-12-29T18:18+00:00",
-     "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session"
+     "title": "Airlines suspend flights to Cuba following US military strikes",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNlJyMzdRZERIOExSak1XOExyT0dvQUwwUDloSGw2SVphUVpITmRHMXF3Tm15VUZBY0F2aXg5QWw2R2UySm1zb1Q4Wmx5Z1REaHdwcVdNTlp3VG5OdjA5Z1NFdU5aaDROcFphLVZNSnpXWjYtZ2hzcnJYS0RTSk9LeTdWNGxwMkR1N09aeGRGS3ZVd3JKR2l0UzFOT0tuQUk3ZjltY2MwanpfTGZ4eTZr?oc=5",
+     "via": "Google News",
+     "published": "2026-12-29T18:28+00:00",
+     "summary": ""
     },
     {
      "outlet": "South China Morning Post",
      "region": "China",
-     "title": "US and China clash at UN Security Council over strikes on Cuba",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
+     "title": "Air China’s Cuba flight remains on track despite US strikes. Will it take off?",
+     "url": "https://www.scmp.com/economy/policy/article/3379663/air-chinas-cuba-flight-remains-track-despite-us-strikes-will-it-take",
      "via": "",
-     "published": "2026-12-29T17:48+00:00",
-     "summary": "The two largest United Nations donors clashed at an emergency session of the UN Security Council on Tuesday, with the US accusing Cuba of hosting “some of the largest military and intelligence sites from China” and China decrying the claim as “utterly groundless”. “I also wish to stress that fabrications and smears cannot justify the US military strikes, sanctions and embargo against Cuba,” added "
+     "published": "2026-12-29T10:00+00:00",
+     "summary": "As international airlines began cancelling or suspending flights to Cuba following US air strikes on the Caribbean nation, attention turned to a Chinese carrier that had yet to alter its schedule. Air China, the only Chinese airline operating regular services to Cuba, had not announced any changes as of Tuesday afternoon, with its next departure scheduled for Wednesday. The carrier’s website still"
     }
    ],
-   "id": 17
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -1002,7 +895,7 @@
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -1037,7 +930,7 @@
      "summary": "Government officials on Dec 29 outlined plans to sign a submarine construction contract in 2027."
     }
    ],
-   "id": 19
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1072,42 +965,7 @@
      "summary": ""
     }
    ],
-   "id": 20
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Associated Press"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-29T10:30+00:00",
-   "earliest": "2026-12-28T15:11+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Gunmen kill at least 34 people in Mozambique church attack, Catholic charity says",
-     "url": "https://www.reuters.com/world/africa/gunmen-kill-least-34-people-mozambique-church-attack-catholic-charity-says-2026-12-29/",
-     "via": "",
-     "published": "2026-12-29T10:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
-     "url": "https://apnews.com/article/mozambique-attacks-market-northern-mozambique-insurgency-c58be05fefc4eb5910b33f12eee81324",
-     "via": "",
-     "published": "2026-12-28T15:11+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 21
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1142,7 +1000,7 @@
      "summary": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes..."
     }
    ],
-   "id": 22
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1192,7 +1050,7 @@
      "summary": "Goods imports rose 5.2% to a record US$373.6 billion, while exports fell 3% to US$210.9 billion."
     }
    ],
-   "id": 23
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1212,7 +1070,7 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Protests erupt after US strikes on Cuba",
-     "url": "https://www.reuters.com/pictures/protests-erupt-around-world-against-us-strikes-cuba-2026-12-29/",
+     "url": "https://www.reuters.com/pictures/protests-erupt-around-world-against-us-strikes-cuba-2026-12-29/?utm_source",
      "via": "",
      "published": "2026-12-29T00:24+00:00",
      "summary": ""
@@ -1227,42 +1085,42 @@
      "summary": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana."
     }
    ],
-   "id": 24
+   "id": 20
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
     "Associated Press",
-    "The Straits Times"
+    "Deutsche Welle"
    ],
    "regions": [
-    "North America",
-    "Southeast Asia"
+    "Europe",
+    "North America"
    ],
-   "latest": "2026-12-28T15:50+00:00",
-   "earliest": "2026-12-28T09:51+00:00",
+   "latest": "2026-12-29T00:07+00:00",
+   "earliest": "2026-12-28T19:26+00:00",
    "items": [
     {
      "outlet": "Associated Press",
      "region": "North America",
-     "title": "Thailand’s Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election",
-     "url": "https://apnews.com/article/thailand-politics-parliament-senators-election-85fe95fa68e7f0799c2844f66027fca1",
+     "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
+     "url": "https://apnews.com/article/russia-finland-putin-missile-0a3806f570d0c4b0e739ba77d751c082",
      "via": "",
-     "published": "2026-12-28T15:50+00:00",
+     "published": "2026-12-29T00:07+00:00",
      "summary": ""
     },
     {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Thai court suspends 25 senators in vote manipulation case",
-     "url": "https://www.straitstimes.com/asia/thai-court-suspends-25-senators-in-vote-manipulation-case",
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+     "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2026-12-28T09:51+00:00",
-     "summary": "BANGKOK, Dec 28 - Thailand's Supreme Court accepted a petition from the Election Commission on Monday against 77 people accused of manipulating the Senate selection process in 2024, effectively suspending 25 sitting senators from their duties, a statement from the court said."
+     "published": "2026-12-28T19:26+00:00",
+     "summary": "After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks."
     }
    ],
-   "id": 25
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1297,7 +1155,7 @@
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1332,7 +1190,7 @@
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1367,41 +1225,41 @@
      "summary": "The Israeli Defense Forces assassinated Hezbollah's top military commander in an air strike on Saturday, two Israeli officials said. Why it matters: The strike is the most significant the IDF has conducted since the new Israeli government, led by Gadi Eisenkot, took office earlier this month. Bilal Abu Issa assumed command over Hezbollah's military wing in November 2025. On Sunday morning local ti"
     }
    ],
-   "id": 28
+   "id": 24
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Ecofin Agency",
-    "Africanews"
+    "DigiTimes",
+    "Nikkei Asia"
    ],
    "regions": [
-    "Africa"
+    "East Asia"
    ],
-   "latest": "2026-12-30T01:33+00:00",
-   "earliest": "2026-12-29T11:52+00:00",
+   "latest": "2026-12-30T02:05+00:00",
+   "earliest": "2026-12-28T18:02+00:00",
    "items": [
     {
-     "outlet": "Ecofin Agency",
-     "region": "Africa",
-     "title": "African Union Calls for Restraint After US Strikes on Cuba",
-     "url": "https://www.ecofinagency.com/news/3012-62161-african-union-calls-for-restraint-after-us-strikes-on-cuba",
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "China may use critical minerals to pressure US as controlled rare earth exports to Japan fall 45%",
+     "url": "https://www.digitimes.com/news/a20261229PD227/exports-2026-asia-equipment-nikkei.html",
      "via": "",
-     "published": "2026-12-30T01:33+00:00",
-     "summary": ""
+     "published": "2026-12-30T02:05+00:00",
+     "summary": "China's dominance in rare earths is intensifying tensions with the US while weighing on Japanese industry. US President Donald Trump said on December 27, 2026, that he would neither sign nor veto the Export Controls Modernization Act of 2026 passed by Congress, allowing it to become law automatically, according to Nikkei Asia , BigGo Finance , and Asia Times ."
     },
     {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "African Union condemns US military strikes on Cuba, calls for de-escalation",
-     "url": "http://www.africanews.com/2026/12/29/african-union-condemns-us-military-strikes-on-cuba-calls-for-de-escalation/",
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs",
+     "url": "https://asia.nikkei.com/spotlight/supply-chain/china-s-rare-earth-exports-to-japan-drop-45-nearly-1-year-after-new-curbs",
      "via": "",
-     "published": "2026-12-29T11:52+00:00",
-     "summary": "US President Donald Trump said the strikes targeted what Washington described as Cuba's offensive military capabilities, while warning of further action if Havana retaliates."
+     "published": "2026-12-28T18:02+00:00",
+     "summary": ""
     }
    ],
-   "id": 29
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1435,7 +1293,7 @@
      "summary": "Following an outage owing to technical error, SBI said its digital banking services had resumed again early Tuesday"
     }
    ],
-   "id": 30
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1469,7 +1327,7 @@
      "summary": ""
     }
    ],
-   "id": 31
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1503,7 +1361,7 @@
      "summary": "Finland shares a 1,340-kilometre border with Russia and ended decades of neutrality by joining the NATO military alliance in 2023."
     }
    ],
-   "id": 32
+   "id": 28
   }
  ]
 }
