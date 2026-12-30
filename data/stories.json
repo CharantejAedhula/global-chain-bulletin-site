@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-30T01:38:58+00:00",
+ "fetched_at": "2026-12-30T01:53:50+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 40,
- "items_read": 644,
+ "items_read": 626,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,8 +12,10 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 7,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -22,7 +24,7 @@
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 13,
+   "items": 14,
    "errors": []
   },
   "Caixin Global": {
@@ -42,12 +44,12 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 43,
+   "items": 45,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 22,
+   "items": 23,
    "errors": []
   },
   "Kyodo News": {
@@ -154,8 +156,10 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 25,
-   "errors": []
+   "items": 7,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aabc.net.au%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Australian Financial Review": {
    "region": "Oceania",
@@ -180,7 +184,9 @@
   "PortNews": {
    "region": "Russia",
    "items": 0,
-   "errors": []
+   "errors": [
+    "https://en.portnews.ru/news/rss/: URLError: <urlopen error timed out>"
+   ]
   },
   "The Hindu": {
    "region": "South Asia",
@@ -189,7 +195,7 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 28,
+   "items": 26,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -199,10 +205,8 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 2,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
@@ -226,12 +230,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 27,
+   "items": 25,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 5,
+   "items": 9,
    "errors": []
   },
   "Newsroom Panama": {
@@ -614,8 +618,8 @@
      "outlet": "Caixin Global",
      "region": "China",
      "title": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan",
-     "url": "https://www.caixinglobal.com/2026-12-29/chinas-moore-threads-unveils-new-ai-chip-100000-gpu-cluster-plan-102520232.html",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFAtT1Y2bS1mRVR2TkZmaXFKNU9pS0YzSmpJbEZwMXZQWXpYQTkwRllnZVd1cFBJejNvS2kxVVNhcGRlVFpaSV9KRXhiaGE4STllR2FjdkpfdHN5TllsbGNNdXJjLWMxOGVfQ0lxb1JjdGFYSmRiS0hGa18zSElSYnowNWo1N0p6NF9LemZYTHJJQ1I0NTI0bjBaSVVnU09KWDh1dncwSkw1bUZFZFVuZGpHS0l3X1Y3YnJF?oc=5",
+     "via": "Google News",
      "published": "2026-12-29T10:06+00:00",
      "summary": ""
     },
@@ -992,8 +996,8 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR19lUGFMZXFhdHN6QUZsOVktUnBDNmx3Z0JsakRCNFlTenZHY01XWGJjMG1Hbms1QlQxWkxDU0p1ZzJnQU9kWm43SnZJdU5WYS1jX080R1psb0d1M2hhU1RuUXVOaGtsT2FmZUJXTm5LNDE3Z1NHSEJlQTYxaW1GSXJUYjIwLUdYVlVnaWo2UVNkRV9KVWpickN3MENYQ1gyTkJiR3BHM1dhRHVwa2duamlEbU1sSU9CZ1lIRVlaNWFpdw?oc=5",
-     "via": "Google News",
+     "url": "https://www.reuters.com/world/china/chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill-2026-12-29/",
+     "via": "",
      "published": "2026-12-29T08:28+00:00",
      "summary": ""
     }
@@ -1074,41 +1078,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Africanews",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Africa",
-    "Middle East"
-   ],
-   "latest": "2026-12-29T11:44+00:00",
-   "earliest": "2026-12-27T07:45+00:00",
-   "items": [
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Syria and Egypt condemn regional tensions and Israeli violations",
-     "url": "http://www.africanews.com/2026/12/29/syria-and-egypt-condemn-regional-tensions-and-israeli-violations/",
-     "via": "",
-     "published": "2026-12-29T11:44+00:00",
-     "summary": "The meeting comes amid heightened tensions following an Israeli strike on a UN peacekeeping position in southern Syria, which killed four Nepalese peacekeepers and wounded eleven others."
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Israeli military says it killed militant in strike in southern Syria",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/27/israeli-military-says-it-killed-militant-in-strike-in-southern-syria",
-     "via": "",
-     "published": "2026-12-27T07:45+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 21
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Reuters",
     "Associated Press"
    ],
@@ -1132,13 +1101,13 @@
      "outlet": "Associated Press",
      "region": "North America",
      "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHRleHljZGxyb3JPMjY1UlU4aU53R3paTEtBNjk4QVZXQ0pyQmdSSkdaUWRBaVN3RHZ1NlU1UkRpaFhjdW9ReUxsOC1xbFRvdVU3U2xucjNkSFhLMUZUaXFMNVpBY2tMVzVwQXFKRWtuWkZYd3lJM2pUNHpyTGViTFNkUVhLWktTalRodjVJUW50QjI2aFI5NHB5M284bVVzcWw2bE9OdVBCenVoS1Y3YlJEMWNfTWM?oc=5",
-     "via": "Google News",
+     "url": "https://apnews.com/article/mozambique-attacks-market-northern-mozambique-insurgency-c58be05fefc4eb5910b33f12eee81324",
+     "via": "",
      "published": "2026-12-28T15:11+00:00",
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1158,8 +1127,8 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "US military says it destroyed Iranian sea drone suspected of trying to mine Hormuz",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWE9qOWR2TUJfc1JUS05RcXlLcndHTGJoS01hNFVUTjBEVVhxQ2NLY1U5SE95aGZaMnRVYlpPNFJISS01YTlLU1RlVEpuOGE3eHJKdk5uc3I3V1BzVnpwc0NTbjM0VVZURUtRWjViYi1xY3lGMmtRZERDbDZ6a2xCR2FWQ1R1MUxGZmlzUEFCT1JqaG1zeFNNdF9OZV9oNU04T3BwYTlybTNZSG4zQ3FfaTZqVk9ndjV0Q2JVZ1RLd1JSQzFMSFI0?oc=5",
-     "via": "Google News",
+     "url": "https://www.timesofisrael.com/liveblog_entry/us-military-says-it-destroyed-iranian-sea-drone-suspected-of-trying-to-mine-hormuz/",
+     "via": "",
      "published": "2026-12-29T01:30+00:00",
      "summary": ""
     },
@@ -1173,7 +1142,7 @@
      "summary": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes..."
     }
    ],
-   "id": 23
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1199,8 +1168,8 @@
      "outlet": "The Jakarta Post",
      "region": "Southeast Asia",
      "title": "US goods trade deficit hits a record on AI-led imports surge",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcktWZGQyRXE4SDZkckZldFR6WHQtY0lHSmN3NlZfS1U2RE1CUnNObTdwa1lsbHJORjRJdXJPaGQ5WVdXdmFPNkpUVk1wVDRvLThidXBPYXhxTFdfXzhoYlBoLV9reVg5Z3VtX0x3N29pNU5hR3U4THdJcU9lZnB3UVA3LTd3bVJjczNxdHVRd0FRSTVvWkN6a2lvbTBwb2ZBVzFMWHpVT2E3d2FPcWhzeXNWdFQ0M0lWZlAyWjBqckhnZzRhZWRmWlhoMEVHckZncHEwMGFLNVhoU0hWTWVuZEwyTUNYWExRTVFZeQ?oc=5",
-     "via": "Google News",
+     "url": "https://www.thejakartapost.com/business/2026/12/29/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge?utm_source",
+     "via": "",
      "published": "2026-12-29T00:52+00:00",
      "summary": ""
     },
@@ -1223,7 +1192,7 @@
      "summary": "Goods imports rose 5.2% to a record US$373.6 billion, while exports fell 3% to US$210.9 billion."
     }
    ],
-   "id": 24
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1243,7 +1212,7 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Protests erupt after US strikes on Cuba",
-     "url": "https://www.reuters.com/pictures/protests-erupt-around-world-against-us-strikes-cuba-2026-12-29/?utm_source",
+     "url": "https://www.reuters.com/pictures/protests-erupt-around-world-against-us-strikes-cuba-2026-12-29/",
      "via": "",
      "published": "2026-12-29T00:24+00:00",
      "summary": ""
@@ -1258,7 +1227,7 @@
      "summary": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana."
     }
    ],
-   "id": 25
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1293,7 +1262,7 @@
      "summary": "BANGKOK, Dec 28 - Thailand's Supreme Court accepted a petition from the Election Commission on Monday against 77 people accused of manipulating the Senate selection process in 2024, effectively suspending 25 sitting senators from their duties, a statement from the court said."
     }
    ],
-   "id": 26
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1322,13 +1291,13 @@
      "outlet": "Nikkei Asia",
      "region": "East Asia",
      "title": "China's industrial profit growth slows to 3-month low in November",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelBldFNjT3lqM25FSjgtV0RXNi1yMmVKeTMxWEdyLTZpbDNXN28xYnJMWDZrY2RrNlQ2dlpjcUpKekZnd0U5TDFYM1RqcF9TRXJLdF82NFpfMFdheWdHV3dmbnNhRFBnM1pOODBWUnNGS2lZWmlKN095b090SFk1M1h6RlU5QWJ3cTBrUzN2bVVFWG1yMURZcFpkNVZ0QQ?oc=5",
-     "via": "Google News",
+     "url": "https://asia.nikkei.com/economy/china-s-industrial-profit-growth-slows-to-3-month-low-in-november",
+     "via": "",
      "published": "2026-12-27T03:30+00:00",
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1363,7 +1332,7 @@
      "summary": ""
     }
    ],
-   "id": 28
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1383,8 +1352,8 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Hezbollah confirms death of senior commander in Israeli strike",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbGpEWURzbURNRUhTVXV6VGV5M3M0TkpvcXhYRDM5T05ZdGV6bEJkTnVQSTdqZWdkYUZUdFhEcUpNbXd0dWJfam8xbWx5NnRzcFBBUS0tV3FTY1BQNUlDdFVhQ3cyUm5mUElwSVY3NkU0azJQR0o3WkdCWjd2VGJQQUNMNlNtdGVUWWhSVHhJbURqQ2tidHJrYkRROVZSQmtoTWZUN2VxR3B3OGhxUm9VeVJOMjRRVThuVi1JY9IBwgFBVV95cUxPMzVKVGJNWmp5RmU5a2dsSGdNY1U2N1hlU1F4S2pWWU1GaUplQjRRc1hTamFpWFFDRUlzb2daMXgwU0pkQ0tqNjFVdFJsNUJxM1ZOcjdLaEs5cFVuTWQtNFNsWlZYWFJTUW9EdVgtSnJEcnBvUGRmLTZKdGRLM1dPTFE1TkxYMFoxcmRMNTVia3dMcXZZMWxLOXRDWVM0NE1sNE1GakdEb1p0NGZSd1o1Rm1ZQlU2TjNOdFN3N0hHa1dtQQ?oc=5",
-     "via": "Google News",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/27/hezbollah-confirms-death-of-senior-commander-in-israeli-strike",
+     "via": "",
      "published": "2026-12-27T06:35+00:00",
      "summary": ""
     },
@@ -1396,6 +1365,40 @@
      "via": "",
      "published": "2026-12-27T04:22+00:00",
      "summary": "The Israeli Defense Forces assassinated Hezbollah's top military commander in an air strike on Saturday, two Israeli officials said. Why it matters: The strike is the most significant the IDF has conducted since the new Israeli government, led by Gadi Eisenkot, took office earlier this month. Bilal Abu Issa assumed command over Hezbollah's military wing in November 2025. On Sunday morning local ti"
+    }
+   ],
+   "id": 28
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Ecofin Agency",
+    "Africanews"
+   ],
+   "regions": [
+    "Africa"
+   ],
+   "latest": "2026-12-30T01:33+00:00",
+   "earliest": "2026-12-29T11:52+00:00",
+   "items": [
+    {
+     "outlet": "Ecofin Agency",
+     "region": "Africa",
+     "title": "African Union Calls for Restraint After US Strikes on Cuba",
+     "url": "https://www.ecofinagency.com/news/3012-62161-african-union-calls-for-restraint-after-us-strikes-on-cuba",
+     "via": "",
+     "published": "2026-12-30T01:33+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "African Union condemns US military strikes on Cuba, calls for de-escalation",
+     "url": "http://www.africanews.com/2026/12/29/african-union-condemns-us-military-strikes-on-cuba-calls-for-de-escalation/",
+     "via": "",
+     "published": "2026-12-29T11:52+00:00",
+     "summary": "US President Donald Trump said the strikes targeted what Washington described as Cuba's offensive military capabilities, while warning of further action if Havana retaliates."
     }
    ],
    "id": 29
@@ -1460,8 +1463,8 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcjg5clZFVmkzcTJZck13TExFRzJDVGppaXh1NFZHN0p4ZklSU1AxQzctVFd2a0dlelFrdlYtV1BDUkxOR01OWEplY1ZCUzNmRElaRmI0ejNRZGd2V0VxVWJxYmQ5S2hHcnZXZFRzVVU1WXoxRkIzeWtPWXlOM3Q5RnE2Mlg4Xy1qTE5ZMEpsSk5oN2x1LS1oZHNfYWhYcnFqeFV1U1hMS3RxQWV4eERhVlBlaFgyeUNDNmtEMHFqTGlscVJEZXlGZ1EtSDhUYUsx0gHWAUFVX3lxTFA0d05ZX0hsOXBod0d0aDg3NGlMazRlSklXWmFxUGNxYUpUaVl0VV9Ma3NtOHZaVWFORkVBdl9oTUpna1U0dW5wTGI3WW85dHNHTGx5YzBRVlNYdV9mSGRIYmk3TTNnempteGlOcjYyX2hlOEdkdVRDYnRVVjNZR1dRcllZMTlnZldJNEt4WnhWcTFialhGVm9BaEg3emlBajBKNjJxcnhIYXpKTU53ZnlyVTM0eGUwZHhBV0E3SnZ5UXNRbDlkVnNyQjZEZEhGVENEZXpOcHc?oc=5",
-     "via": "Google News",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/28/explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
+     "via": "",
      "published": "2026-12-28T06:01+00:00",
      "summary": ""
     }
@@ -1501,40 +1504,6 @@
     }
    ],
    "id": 32
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "South China Morning Post",
-    "Yicai Global"
-   ],
-   "regions": [
-    "China"
-   ],
-   "latest": "2026-12-29T07:00+00:00",
-   "earliest": "2026-12-28T06:45+00:00",
-   "items": [
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Tianqi Lithium raises Albemarle supply cap as China battles battery industry overcapacity",
-     "url": "https://www.scmp.com/business/climate-and-energy/article/3379639/tianqi-lithium-raises-albemarle-supply-cap-china-battles-battery-industry-overcapacity",
-     "via": "",
-     "published": "2026-12-29T07:00+00:00",
-     "summary": "China’s Tianqi Lithium has raised its annual sales volume cap for Albemarle Germany for the next three years as Beijing prepares to tighten capacity controls in the domestic battery industry. The world’s largest producer of mined hard-rock lithium set the projected transaction volume with Albemarle Germany – a subsidiary of US speciality chemicals and mining giant Albemarle Corporation – at no mor"
-    },
-    {
-     "outlet": "Yicai Global",
-     "region": "China",
-     "title": "China’s Industry Ministry Set Out Priorities for 2027, Calls for Capacity Controls in Solar and Lithium Battery Sectors",
-     "url": "https://www.yicaiglobal.com/news/chinas-miit-places-pv-lithium-battery-capacity-management-among-top-priorities-for-2027",
-     "via": "",
-     "published": "2026-12-28T06:45+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 33
   }
  ]
 }
