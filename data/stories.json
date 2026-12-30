@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-29T20:57:48+00:00",
+ "fetched_at": "2026-12-30T00:58:05+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 40,
- "items_read": 645,
+ "items_read": 635,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,8 +12,10 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 7,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -32,22 +34,22 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 31,
+   "items": 33,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 8,
+   "items": 7,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 44,
+   "items": 41,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 24,
+   "items": 23,
    "errors": []
   },
   "Kyodo News": {
@@ -57,17 +59,17 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 38,
+   "items": 37,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 38,
+   "items": 24,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 36,
+   "items": 37,
    "errors": []
   },
   "Financial Times": {
@@ -77,12 +79,12 @@
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 7,
+   "items": 8,
    "errors": []
   },
   "Euronews": {
    "region": "Europe",
-   "items": 13,
+   "items": 12,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -97,7 +99,7 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 13,
+   "items": 10,
    "errors": []
   },
   "Al Arabiya": {
@@ -122,12 +124,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 25,
+   "items": 24,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 16,
+   "items": 18,
    "errors": []
   },
   "Axios": {
@@ -154,17 +156,17 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 20,
+   "items": 26,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 6,
+   "items": 8,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "RNZ": {
@@ -180,7 +182,9 @@
   "PortNews": {
    "region": "Russia",
    "items": 0,
-   "errors": []
+   "errors": [
+    "https://en.portnews.ru/news/rss/: URLError: <urlopen error timed out>"
+   ]
   },
   "The Hindu": {
    "region": "South Asia",
@@ -189,34 +193,32 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 26,
+   "items": 27,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 10,
+   "items": 12,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 2,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 18,
+   "items": 20,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 15,
+   "items": 14,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 5,
+   "items": 6,
    "errors": []
   },
   "MercoPress": {
@@ -226,12 +228,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 25,
+   "items": 28,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 8,
+   "items": 4,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,11 +244,10 @@
  },
  "clusters": [
   {
-   "independent_outlets": 6,
+   "independent_outlets": 5,
    "same_headline_groups": [],
    "outlets": [
     "Africanews",
-    "The Korea Herald",
     "Al Arabiya",
     "The Jakarta Post",
     "Associated Press",
@@ -254,7 +255,6 @@
    ],
    "regions": [
     "Africa",
-    "East Asia",
     "Middle East",
     "North America",
     "Southeast Asia"
@@ -270,15 +270,6 @@
      "via": "",
      "published": "2026-12-29T15:45+00:00",
      "summary": "1975,000 Palestinian deaths. A devastating milestone in the Israel-Hamas war, according to Gaza’s Health Ministry. Despite a fragile ceasefire, Israeli military operations continue."
-    },
-    {
-     "outlet": "The Korea Herald",
-     "region": "East Asia",
-     "title": "War in Gaza death toll reaches 75,000: Health Ministry",
-     "url": "https://www.koreaherald.com/article/10982916",
-     "via": "",
-     "published": "2026-12-29T12:48+00:00",
-     "summary": "Gaza's Health Ministry announced Monday that 75,000 people have been killed in the Palestinian territory since the start of Israel's war with Hamas, triggered by the group's attack on Oct. 7, 2023. The ministry, which operates under Hamas authority, is responsible for counting deaths in the Gaza Strip, and its figures are considered reliable by the United Nations. With the death of health worker A"
     },
     {
      "outlet": "Al Arabiya",
@@ -311,8 +302,8 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "Palestinian death toll since start of Gaza war has reached 75,000, Hamas-run Health Ministry says",
-     "url": "https://www.timesofisrael.com/liveblog_entry/palestinian-death-toll-since-start-of-gaza-war-has-reached-75000-hamas-run-health-ministry-says/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYkNJNkdXby1xRGNXWEpEcko2UWFWTkhpYWZJaTh1cmp4aURBOU9RUVJBS285WWQ0Tk0zdnhYUlptNmU1ZXBzbTAtQXoxYkpPMnNxZFdmSjRkdU5oeXhSTi0yMVVyWUhPeVRmQ2NDM1R1ZkU2YWszMTRMamkyQ2JKQmNIdldLc1BzYl9UY1kzYmNFUXQ4dldwcXNic2FxUDZpTk9Xc1BVbUZJUjFKeG1zaE1ISmtGMkx5elFlbUNRR1V1TkZOT01MSHJ5aUNFRC1QWlVOdEkyTWo?oc=5",
+     "via": "Google News",
      "published": "2026-12-28T18:05+00:00",
      "summary": ""
     }
@@ -358,8 +349,8 @@
     {
      "outlet": "Nikkei Asia",
      "region": "East Asia",
-     "title": "Singapore charges Megaspeed over $161m Nvidia chip server transfers",
-     "url": "https://asia.nikkei.com/spotlight/society/crime/singapore-charges-megaspeed-over-161m-nvidia-chip-server-transfers",
+     "title": "Singapore charges Megaspeed over $161mn Nvidia chip server transfers",
+     "url": "https://asia.nikkei.com/spotlight/society/crime/singapore-charges-megaspeed-over-161mn-nvidia-chip-server-transfers",
      "via": "",
      "published": "2026-12-28T07:39+00:00",
      "summary": ""
@@ -375,6 +366,52 @@
     }
    ],
    "id": 2
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "Livemint / Economic Times",
+    "The Jakarta Post"
+   ],
+   "regions": [
+    "Middle East",
+    "South Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-29T23:44+00:00",
+   "earliest": "2026-12-29T02:39+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+     "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+     "via": "",
+     "published": "2026-12-29T23:44+00:00",
+     "summary": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack."
+    },
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Rubio Spoke to Castro Family Member After Strikes on Cuba",
+     "url": "https://www.livemint.com/news/us-news/rubio-spoke-to-castro-family-member-after-strikes-on-cuba-11798585899394.html",
+     "via": "",
+     "published": "2026-12-29T23:11+00:00",
+     "summary": "Secretary of State Marco Rubio spoke with former Cuban President Raul Castro’s grandson on Monday, reiterating that the US was interested in a political negotiation but would strike again if the government doesn’t cooperate, according to a person familiar with the matter."
+    },
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Marco Rubio a central figure in Cuba strikes",
+     "url": "https://www.thejakartapost.com/world/2026/12/29/marco-rubio-a-central-figure-in-cuba-strikes",
+     "via": "",
+     "published": "2026-12-29T02:39+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -420,7 +457,7 @@
      "summary": "The floating production facility for LNG Alliance is its first large-capacity LNG newbuild project."
     }
    ],
-   "id": 3
+   "id": 4
   },
   {
    "independent_outlets": 3,
@@ -464,52 +501,6 @@
      "via": "",
      "published": "2026-12-28T07:26+00:00",
      "summary": ""
-    }
-   ],
-   "id": 4
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "CBC News",
-    "Financial Times",
-    "South China Morning Post"
-   ],
-   "regions": [
-    "China",
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-29T19:43+00:00",
-   "earliest": "2026-12-29T17:48+00:00",
-   "items": [
-    {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "UN Security Council holds emergency session on legality of U.S. strikes on Cuba",
-     "url": "http://www.cbc.ca/player/play/video/9.7476584",
-     "via": "",
-     "published": "2026-12-29T19:43+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Financial Times",
-     "region": "Europe",
-     "title": "Russia and China condemn US strikes on Cuba",
-     "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
-     "via": "",
-     "published": "2026-12-29T18:18+00:00",
-     "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session"
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "US and China clash at UN Security Council over strikes on Cuba",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
-     "via": "",
-     "published": "2026-12-29T17:48+00:00",
-     "summary": "The two largest United Nations donors clashed at an emergency session of the UN Security Council on Tuesday, with the US accusing Cuba of hosting “some of the largest military and intelligence sites from China” and China decrying the claim as “utterly groundless”. “I also wish to stress that fabrications and smears cannot justify the US military strikes, sanctions and embargo against Cuba,” added "
     }
    ],
    "id": 5
@@ -745,57 +736,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [
     [
-     "Reuters",
-     "The Jakarta Post"
-    ]
-   ],
-   "outlets": [
-    "Al Jazeera",
-    "Reuters",
-    "The Jakarta Post"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-29T17:04+00:00",
-   "earliest": "2026-12-29T02:49+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
-     "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-29T17:04+00:00",
-     "summary": "The allegations hark back to Cold War-era accusations linking civil rights groups to communist influence, analysts say."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-     "url": "https://www.reuters.com/legal/government/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-2026-12-29/",
-     "via": "",
-     "published": "2026-12-29T16:33+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-     "url": "https://www.thejakartapost.com/world/2026/12/29/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups?utm_source",
-     "via": "",
-     "published": "2026-12-29T02:49+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [
-    [
      "The Jakarta Post",
      "Reuters"
     ],
@@ -855,7 +795,77 @@
      "summary": ""
     }
    ],
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-30T00:35+00:00",
+   "earliest": "2026-12-28T11:46+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+     "url": "https://www.reuters.com/world/us/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-cuba-2026-12-29/",
+     "via": "",
+     "published": "2026-12-30T00:35+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "US, Europe ban airlines from Cuban airspace following US strikes",
+     "url": "https://english.alarabiya.net/business/aviation-and-transport/2026/12/28/us-europe-ban-airlines-from-cuban-airspace-following-us-strikes",
+     "via": "",
+     "published": "2026-12-28T11:46+00:00",
+     "summary": ""
+    }
+   ],
    "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Mining.com.au"
+   ],
+   "regions": [
+    "Europe",
+    "Oceania"
+   ],
+   "latest": "2026-12-29T23:30+00:00",
+   "earliest": "2026-12-29T21:05+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+     "url": "https://www.reuters.com/legal/transactional/sherritts-agm-tuesday-could-give-more-clarity-when-cuban-mine-might-restart-2026-12-29/",
+     "via": "",
+     "published": "2026-12-29T23:30+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon",
+     "url": "https://mining.com.au/sherritt-chief-hopes-us-will-lift-sanctions-on-cuba-mine-soon/",
+     "via": "",
+     "published": "2026-12-29T21:05+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -890,74 +900,39 @@
      "summary": ""
     }
    ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-29T20:01+00:00",
-   "earliest": "2026-12-29T11:00+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "MSF suspends South Sudan clinics after staff attacks",
-     "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-29T20:01+00:00",
-     "summary": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "MSF temporarily closes clinics in South Sudan after armed attacks",
-     "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/msf-temporarily-closes-clinics-south-sudan-after-armed-attacks-2026-12-29/",
-     "via": "",
-     "published": "2026-12-29T11:00+00:00",
-     "summary": ""
-    }
-   ],
    "id": 14
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Associated Press",
-    "Al Jazeera"
+    "Reuters",
+    "BNamericas"
    ],
    "regions": [
-    "Middle East",
-    "North America"
+    "Europe",
+    "Latin America"
    ],
-   "latest": "2026-12-29T18:28+00:00",
-   "earliest": "2026-12-29T16:47+00:00",
+   "latest": "2026-12-29T20:01+00:00",
+   "earliest": "2026-12-29T15:46+00:00",
    "items": [
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Trump and other officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine",
-     "url": "https://apnews.com/article/trump-cuba-airstrikes-justification-d5db922ee363de2260bfedb040172641",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts",
+     "url": "https://www.reuters.com/business/energy/canadas-new-stratus-energy-secures-majority-stakes-two-venezuela-oil-contracts-2026-12-29/",
      "via": "",
-     "published": "2026-12-29T18:28+00:00",
+     "published": "2026-12-29T20:01+00:00",
      "summary": ""
     },
     {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-     "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Canada's New Stratus plots Venezuela comeback with two oil contracts",
+     "url": "https://www.bnamericas.com/en/news/canadas-new-stratus-plots-venezuela-comeback-with-two-oil-contracts",
      "via": "",
-     "published": "2026-12-29T16:47+00:00",
-     "summary": "Trump imposed the presidential policy in justifying US strikes on Cuba."
+     "published": "2026-12-29T15:46+00:00",
+     "summary": ""
     }
    ],
    "id": 15
@@ -966,33 +941,33 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Hellenic Shipping News",
-    "Al Arabiya"
+    "Financial Times",
+    "South China Morning Post"
    ],
    "regions": [
-    "Europe",
-    "Middle East"
+    "China",
+    "Europe"
    ],
-   "latest": "2026-12-29T18:00+00:00",
-   "earliest": "2026-12-29T08:13+00:00",
+   "latest": "2026-12-29T18:18+00:00",
+   "earliest": "2026-12-29T17:48+00:00",
    "items": [
     {
-     "outlet": "Hellenic Shipping News",
+     "outlet": "Financial Times",
      "region": "Europe",
-     "title": "Qatari Gas Transport company confirms tanker hit in Strait of Hormuz Monday",
-     "url": "https://www.hellenicshippingnews.com/qatari-gas-transport-company-confirms-tanker-hit-in-strait-of-hormuz-monday/",
+     "title": "Russia and China condemn US strikes on Cuba",
+     "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
      "via": "",
-     "published": "2026-12-29T18:00+00:00",
-     "summary": "A Qatari liquefied natural gas tanker was struck by multiple unidentified objects while transiting the Strait of Hormuz on Monday, Qatar Gas Transport Company (Nakilat) said in a statement. The company said the vessel, Bu Samra, sustained damage but that none of its crew members were injured. Assessments were underway to determine the extent of ..."
+     "published": "2026-12-29T18:18+00:00",
+     "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session"
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Qatari LNG carrier hit by unidentified objects in Strait of Hormuz",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/29/qatari-lng-carrier-hit-by-unidentified-objects-in-strait-of-hormuz",
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "US and China clash at UN Security Council over strikes on Cuba",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
      "via": "",
-     "published": "2026-12-29T08:13+00:00",
-     "summary": ""
+     "published": "2026-12-29T17:48+00:00",
+     "summary": "The two largest United Nations donors clashed at an emergency session of the UN Security Council on Tuesday, with the US accusing Cuba of hosting “some of the largest military and intelligence sites from China” and China decrying the claim as “utterly groundless”. “I also wish to stress that fabrications and smears cannot justify the US military strikes, sanctions and embargo against Cuba,” added "
     }
    ],
    "id": 16
@@ -1036,41 +1011,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Al Arabiya"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-29T16:29+00:00",
-   "earliest": "2026-12-28T11:46+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "FAA extends Cuba airspace ban for US airlines after military strikes",
-     "url": "https://www.reuters.com/world/us/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-cuba-2026-12-29/",
-     "via": "",
-     "published": "2026-12-29T16:29+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "US, Europe ban airlines from Cuban airspace following US strikes",
-     "url": "https://english.alarabiya.net/business/aviation-and-transport/2026/12/28/us-europe-ban-airlines-from-cuban-airspace-following-us-strikes",
-     "via": "",
-     "published": "2026-12-28T11:46+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 18
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "The Korea Herald",
     "The Straits Times"
    ],
@@ -1100,42 +1040,7 @@
      "summary": "Government officials on Dec 29 outlined plans to sign a submarine construction contract in 2027."
     }
    ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "The Jakarta Post"
-   ],
-   "regions": [
-    "Middle East",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-29T14:41+00:00",
-   "earliest": "2026-12-29T02:39+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-     "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-29T14:41+00:00",
-     "summary": "US Secretary of State's anti-communist stance, shaped by his Cuban roots, fuels his hardline strategy towards Havana."
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Marco Rubio a central figure in Cuba strikes",
-     "url": "https://www.thejakartapost.com/world/2026/12/29/marco-rubio-a-central-figure-in-cuba-strikes",
-     "via": "",
-     "published": "2026-12-29T02:39+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 20
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1170,7 +1075,7 @@
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1205,7 +1110,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1240,7 +1145,7 @@
      "summary": ""
     }
    ],
-   "id": 23
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1275,42 +1180,42 @@
      "summary": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes..."
     }
    ],
-   "id": 24
+   "id": 22
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Newsroom Panama",
-    "Axios"
+    "Reuters",
+    "Africanews"
    ],
    "regions": [
-    "Latin America",
-    "North America"
+    "Africa",
+    "Europe"
    ],
-   "latest": "2026-12-28T23:42+00:00",
-   "earliest": "2026-12-28T14:47+00:00",
+   "latest": "2026-12-29T00:24+00:00",
+   "earliest": "2026-12-28T19:10+00:00",
    "items": [
     {
-     "outlet": "Newsroom Panama",
-     "region": "Latin America",
-     "title": "The Announcement of Diplomatic and Military Measures by Miguel Díaz-Canel Appears after the United States Attack on Cuba.",
-     "url": "https://newsroompanama.com/2026/12/28/the-announcement-of-diplomatic-and-military-measures-by-miguel-diaz-canel-appears-after-the-united-states-attack-on-cuba/",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Protests erupt after US strikes on Cuba",
+     "url": "https://www.reuters.com/pictures/protests-erupt-around-world-against-us-strikes-cuba-2026-12-29/",
      "via": "",
-     "published": "2026-12-28T23:42+00:00",
-     "summary": "Cuba breaks off diplomatic relations with the United States after the military attack in Havana. The post The Announcement of Diplomatic and Military Measures by Miguel Díaz-Canel Appears after the United States Attack on Cuba. appeared first on Newsroom Panama ."
+     "published": "2026-12-29T00:24+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
-     "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response",
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+     "url": "http://www.africanews.com/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba/",
      "via": "",
-     "published": "2026-12-28T14:47+00:00",
-     "summary": "Cuba said Monday it was severing diplomatic ties with the United States after President Trump authorized airstrikes on Havana , which Cuban President Miguel Díaz-Canel called a \"completely unjustified attack.\" Why it matters: Díaz-Canel said the island country would take all legitimate measures to protect itself, but that he wanted to \"prevent a military escalation .\" What they're saying: \" This h"
+     "published": "2026-12-28T19:10+00:00",
+     "summary": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana."
     }
    ],
-   "id": 25
+   "id": 23
   },
   {
    "independent_outlets": 2,
@@ -1345,7 +1250,7 @@
      "summary": "BANGKOK, Dec 28 - Thailand's Supreme Court accepted a petition from the Election Commission on Monday against 77 people accused of manipulating the Senate selection process in 2024, effectively suspending 25 sitting senators from their duties, a statement from the court said."
     }
    ],
-   "id": 26
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1374,13 +1279,13 @@
      "outlet": "Nikkei Asia",
      "region": "East Asia",
      "title": "China's industrial profit growth slows to 3-month low in November",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelBldFNjT3lqM25FSjgtV0RXNi1yMmVKeTMxWEdyLTZpbDNXN28xYnJMWDZrY2RrNlQ2dlpjcUpKekZnd0U5TDFYM1RqcF9TRXJLdF82NFpfMFdheWdHV3dmbnNhRFBnM1pOODBWUnNGS2lZWmlKN095b090SFk1M1h6RlU5QWJ3cTBrUzN2bVVFWG1yMURZcFpkNVZ0QQ?oc=5",
-     "via": "Google News",
+     "url": "https://asia.nikkei.com/economy/china-s-industrial-profit-growth-slows-to-3-month-low-in-november",
+     "via": "",
      "published": "2026-12-27T03:30+00:00",
      "summary": ""
     }
    ],
-   "id": 27
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1413,6 +1318,75 @@
      "via": "",
      "published": "2026-12-27T03:24+00:00",
      "summary": ""
+    }
+   ],
+   "id": 26
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Arabiya",
+    "Axios"
+   ],
+   "regions": [
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2026-12-27T06:35+00:00",
+   "earliest": "2026-12-27T04:22+00:00",
+   "items": [
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Hezbollah confirms death of senior commander in Israeli strike",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/27/hezbollah-confirms-death-of-senior-commander-in-israeli-strike",
+     "via": "",
+     "published": "2026-12-27T06:35+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Hezbollah confirms its top military commander was assassinated by Israel",
+     "url": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+     "via": "",
+     "published": "2026-12-27T04:22+00:00",
+     "summary": "The Israeli Defense Forces assassinated Hezbollah's top military commander in an air strike on Saturday, two Israeli officials said. Why it matters: The strike is the most significant the IDF has conducted since the new Israeli government, led by Gadi Eisenkot, took office earlier this month. Bilal Abu Issa assumed command over Hezbollah's military wing in November 2025. On Sunday morning local ti"
+    }
+   ],
+   "id": 27
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Livemint / Economic Times",
+    "The Hindu"
+   ],
+   "regions": [
+    "South Asia"
+   ],
+   "latest": "2026-12-30T00:38+00:00",
+   "earliest": "2026-12-29T11:32+00:00",
+   "items": [
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "SBI shares fall 2% after digital banking outage",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/sbi-shares-fall-2-after-digital-banking-outage/articleshow/137155029.cms",
+     "via": "",
+     "published": "2026-12-30T00:38+00:00",
+     "summary": "SBI shares declined 2% on Tuesday after an overnight technical fault interrupted digital banking, temporarily limiting access to Yono, UPI and other online services before operations resumed. The stock opened at ₹1,105, slipped to ₹1,079 and finished at ₹1,085. As similar outages affect banks, the RBI has called for stronger IT and cybersecurity, service continuity and timely reporting of disrupti"
+    },
+    {
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "SBI digital services restored after overnight outage; shares slip over 1%",
+     "url": "https://www.thehindu.com/business/Industry/sbi-digital-services-restored-after-overnight-outage-shares-slip-over-1/article71867774.ece",
+     "via": "",
+     "published": "2026-12-29T11:32+00:00",
+     "summary": "Following an outage owing to technical error, SBI said its digital banking services had resumed again early Tuesday"
     }
    ],
    "id": 28
@@ -1455,40 +1429,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Bloomberg",
-    "Associated Press"
-   ],
-   "regions": [
-    "North America"
-   ],
-   "latest": "2026-12-29T13:41+00:00",
-   "earliest": "2026-12-28T21:28+00:00",
-   "items": [
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "S&P 500 Forms ‘Death Cross’ Signal as Stocks Slip on Cuba, Tech",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-     "via": "",
-     "published": "2026-12-29T13:41+00:00",
-     "summary": "US stocks deepened their slide on Tuesday, dragged down by worries over the impact of US military strikes on Cuba and the risk of potential Chinese retaliation over a US law that restricts its purchases of high-powered AI chips."
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
-     "url": "https://apnews.com/article/stocks-markets-ai-trump-oil-a810c9f2147ee8a8e9b1cfc45771f3fe",
-     "via": "",
-     "published": "2026-12-28T21:28+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 30
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Reuters",
     "Euronews"
    ],
@@ -1502,8 +1442,8 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Finland buys $85 million anti-drone radar system after airspace incursions",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE?oc=5",
-     "via": "Google News",
+     "url": "https://www.reuters.com/business/aerospace-defense/finland-buys-85-million-anti-drone-radar-system-after-airspace-incursions-2026-12-29/",
+     "via": "",
      "published": "2026-12-29T09:25+00:00",
      "summary": ""
     },
@@ -1517,7 +1457,7 @@
      "summary": "Finland shares a 1,340-kilometre border with Russia and ended decades of neutrality by joining the NATO military alliance in 2023."
     }
    ],
-   "id": 31
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1551,7 +1491,7 @@
      "summary": ""
     }
    ],
-   "id": 32
+   "id": 31
   }
  ]
 }
