@@ -1,18 +1,18 @@
 {
- "fetched_at": "2026-12-30T06:28:56+00:00",
+ "fetched_at": "2026-12-30T20:26:42+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 40,
- "items_read": 658,
+ "outlets_read": 39,
+ "items_read": 643,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 19,
+   "items": 22,
    "errors": []
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 8,
+   "items": 5,
    "errors": []
   },
   "Mining Weekly": {
@@ -22,57 +22,59 @@
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 15,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aecofinagency.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Caixin Global": {
    "region": "China",
-   "items": 9,
+   "items": 11,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 36,
+   "items": 40,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 10,
+   "items": 11,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 54,
+   "items": 50,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 24,
+   "items": 22,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 2,
+   "items": 3,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 14,
+   "items": 41,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 38,
+   "items": 24,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 39,
+   "items": 25,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 2,
+   "items": 3,
    "errors": []
   },
   "Deutsche Welle": {
@@ -82,12 +84,12 @@
   },
   "Euronews": {
    "region": "Europe",
-   "items": 12,
+   "items": 14,
    "errors": []
   },
   "Hellenic Shipping News": {
    "region": "Europe",
-   "items": 19,
+   "items": 17,
    "errors": []
   },
   "Seatrade Maritime": {
@@ -97,17 +99,17 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 11,
+   "items": 9,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 30,
+   "items": 33,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 27,
+   "items": 23,
    "errors": []
   },
   "Amwaj.media": {
@@ -122,7 +124,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 24,
+   "items": 18,
    "errors": []
   },
   "Bloomberg": {
@@ -137,14 +139,14 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 6,
+   "items": 7,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 5,
+   "items": 11,
    "errors": []
   },
   "gCaptain": {
@@ -154,17 +156,17 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 22,
+   "items": 14,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 6,
+   "items": 5,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 5,
+   "items": 8,
    "errors": []
   },
   "RNZ": {
@@ -174,7 +176,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 21,
+   "items": 26,
    "errors": []
   },
   "PortNews": {
@@ -184,17 +186,17 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 20,
+   "items": 27,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 27,
+   "items": 30,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 7,
+   "items": 9,
    "errors": []
   },
   "The Indian Express": {
@@ -206,7 +208,7 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 21,
+   "items": 19,
    "errors": []
   },
   "The Jakarta Post": {
@@ -226,7 +228,7 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 26,
+   "items": 23,
    "errors": []
   },
   "Rio Times": {
@@ -242,8 +244,13 @@
  },
  "clusters": [
   {
-   "independent_outlets": 5,
-   "same_headline_groups": [],
+   "independent_outlets": 4,
+   "same_headline_groups": [
+    [
+     "Africanews",
+     "Al Arabiya"
+    ]
+   ],
    "outlets": [
     "Africanews",
     "Al Arabiya",
@@ -257,16 +264,16 @@
     "North America",
     "Southeast Asia"
    ],
-   "latest": "2026-12-29T15:45+00:00",
+   "latest": "2026-12-30T10:26+00:00",
    "earliest": "2026-12-28T18:05+00:00",
    "items": [
     {
      "outlet": "Africanews",
      "region": "Africa",
-     "title": "Gaza’s death toll hits 75,000 as humanitarian crisis deepens",
-     "url": "http://www.africanews.com/2026/12/29/gazas-death-toll-hits-75000-as-humanitarian-crisis-deepens/",
+     "title": "Gaza war death toll reaches 75,000, health ministry says",
+     "url": "http://www.africanews.com/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry-says/",
      "via": "",
-     "published": "2026-12-29T15:45+00:00",
+     "published": "2026-12-30T10:26+00:00",
      "summary": "1975,000 Palestinian deaths. A devastating milestone in the Israel-Hamas war, according to Gaza’s Health Ministry. Despite a fragile ceasefire, Israeli military operations continue."
     },
     {
@@ -369,98 +376,6 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Al Jazeera",
-    "Livemint / Economic Times",
-    "The Jakarta Post"
-   ],
-   "regions": [
-    "Middle East",
-    "South Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-30T02:59+00:00",
-   "earliest": "2026-12-29T02:39+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Trump says Rubio holding daily talks with Cuba after US strikes",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-     "via": "",
-     "published": "2026-12-30T02:59+00:00",
-     "summary": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms."
-    },
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Rubio Spoke to Castro Family Member After Strikes on Cuba",
-     "url": "https://www.livemint.com/news/us-news/rubio-spoke-to-castro-family-member-after-strikes-on-cuba-11798585899394.html",
-     "via": "",
-     "published": "2026-12-29T23:11+00:00",
-     "summary": "Secretary of State Marco Rubio spoke with former Cuban President Raul Castro’s grandson on Monday, reiterating that the US was interested in a political negotiation but would strike again if the government doesn’t cooperate, according to a person familiar with the matter."
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Marco Rubio a central figure in Cuba strikes",
-     "url": "https://www.thejakartapost.com/world/2026/12/29/marco-rubio-a-central-figure-in-cuba-strikes",
-     "via": "",
-     "published": "2026-12-29T02:39+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 3
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "gCaptain",
-    "BNamericas",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Latin America",
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-29T20:28+00:00",
-   "earliest": "2026-12-29T11:02+00:00",
-   "items": [
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
-     "url": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/",
-     "via": "",
-     "published": "2026-12-29T20:28+00:00",
-     "summary": "Seatrium said on Tuesday it had secured a contract worth more than S$3 billion ($2.31 billion) from LNG Alliance for engineering, procurement, construction, installation and commissioning (EPCIC) work on the Amigo LNG project in Mexico. Seatrium will carry out the EPCIC work for two newbuild process barges, which will form the core LNG production facility of the project in the Mexican state of Son"
-    },
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Mexico's Amigo LNG awards over US$2.3bn contract to Singapore's Seatrium",
-     "url": "https://www.bnamericas.com/en/news/mexicos-amigo-lng-awards-over-us23bn-contract-to-singapores-seatrium",
-     "via": "",
-     "published": "2026-12-29T17:46+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Seatrium secures $3b contract for Mexico’s Amigo LNG project",
-     "url": "https://www.straitstimes.com/business/companies-markets/seatrium-secures-3b-contract-for-mexicos-amigo-lng-project",
-     "via": "",
-     "published": "2026-12-29T11:02+00:00",
-     "summary": "The floating production facility for LNG Alliance is its first large-capacity LNG newbuild project."
-    }
-   ],
-   "id": 4
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
     "Deutsche Welle",
     "Africanews",
     "Associated Press"
@@ -480,7 +395,7 @@
      "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf",
      "via": "",
      "published": "2026-12-29T20:04+00:00",
-     "summary": "Chemistry academic Radomir Saicic was the clear winner of Serbia's presidential election. Now, the student-led protest movement faces its first real test: government."
+     "summary": "Chemistry professor Radomir Saicic won a decisive victory in Serbia's presidential election. Now, the student-led protest movement faces its first real test: governing."
     },
     {
      "outlet": "Africanews",
@@ -501,143 +416,58 @@
      "summary": ""
     }
    ],
-   "id": 5
+   "id": 3
   },
   {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
+   "independent_outlets": 2,
+   "same_headline_groups": [
+    [
+     "Times of Israel",
+     "Reuters"
+    ]
+   ],
    "outlets": [
+    "Times of Israel",
     "The Jakarta Post",
-    "Euronews",
-    "Livemint / Economic Times"
+    "Reuters"
    ],
    "regions": [
     "Europe",
-    "South Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-29T10:01+00:00",
-   "earliest": "2026-12-29T02:35+00:00",
-   "items": [
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Cuba defiant as Trump threatens more US attacks",
-     "url": "https://www.thejakartapost.com/world/2026/12/29/cuba-defiant-as-trump-threatens-more-us-attacks",
-     "via": "",
-     "published": "2026-12-29T10:01+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Cuba defiant as Trump threatens to 'go all the way' with more US air strikes",
-     "url": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes",
-     "via": "",
-     "published": "2026-12-29T10:00+00:00",
-     "summary": "The United States said it succeeded in destroying a military facility on Monday and alleged stockpiles of drones that it deemed a threat to US national security."
-    },
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Trump claims ‘direct threat’ to justify Cuba strikes, experts say destroyed ‘offensive drones’ are $300 hobbyist copters",
-     "url": "https://www.livemint.com/news/us-news/trump-claims-direct-threat-to-justify-cuba-strikes-experts-say-destroyed-offensive-drones-are-300-hobbyist-copters-11798510612959.html",
-     "via": "",
-     "published": "2026-12-29T02:35+00:00",
-     "summary": "After US strikes on Havana, President Donald Trump said Cuba’s alleged weapons program threatened United States and warned against retaliation. Cuba cut diplomatic ties and expelled US diplomats. Skeptics challenged the evidence, including images of a drone model reportedly sold as a hobby aircraft."
-    }
-   ],
-   "id": 6
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Caixin Global",
-    "DigiTimes",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "China",
-    "East Asia"
-   ],
-   "latest": "2026-12-29T10:06+00:00",
-   "earliest": "2026-12-29T07:26+00:00",
-   "items": [
-    {
-     "outlet": "Caixin Global",
-     "region": "China",
-     "title": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan",
-     "url": "https://www.caixinglobal.com/2026-12-29/chinas-moore-threads-unveils-new-ai-chip-100000-gpu-cluster-plan-102520232.html",
-     "via": "",
-     "published": "2026-12-29T10:06+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Moore Threads estimates US-China AI compute gap at 7x, unveils new GPUs",
-     "url": "https://www.digitimes.com/news/a20261229PD229/moore-threads-gpu-2026.html",
-     "via": "",
-     "published": "2026-12-29T09:08+00:00",
-     "summary": "Zhang Jianzhong, founder, chairman and CEO of Chinese GPU maker Moore Threads, said at the MUSA Developer Conference in Beijing on December 29, 2026, that the ratio of US-China AI computing power is about 7:1 and that chips are needed to close the gap. He also expects models to need more than 5 trillion parameters to be competitive in 2027, and possibly more than 10 trillion to rank among the worl"
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "China's Moore Threads unveil new chips for AI model training",
-     "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
-     "via": "",
-     "published": "2026-12-29T07:26+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Jakarta Post",
-    "Times of Israel",
-    "Al Arabiya"
-   ],
-   "regions": [
     "Middle East",
     "Southeast Asia"
    ],
-   "latest": "2026-12-27T11:19+00:00",
-   "earliest": "2026-12-27T09:07+00:00",
+   "latest": "2026-12-30T06:34+00:00",
+   "earliest": "2026-12-30T03:17+00:00",
    "items": [
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Israel launches strikes on Lebanon after killing Hezbollah military leader - Middle East and Africa",
-     "url": "https://www.thejakartapost.com/world/2026/12/27/israel-launches-strikes-on-lebanon-after-killing-hezbollah-military-leader?utm_source",
-     "via": "",
-     "published": "2026-12-27T11:19+00:00",
-     "summary": ""
-    },
     {
      "outlet": "Times of Israel",
      "region": "Middle East",
-     "title": "Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon",
-     "url": "https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/",
+     "title": "Over 100 international law experts say US attack on Cuba was ‘manifestly unlawful’",
+     "url": "https://www.timesofisrael.com/over-100-international-law-experts-say-us-attack-on-cuba-was-manifestly-unlawful/",
      "via": "",
-     "published": "2026-12-27T10:51+00:00",
+     "published": "2026-12-30T06:34+00:00",
      "summary": ""
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Israel launches wave of strikes on eastern Lebanon in escalating attacks on Hezbollah",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/27/israeli-airstrikes-hit-lebanon-s-eastern-bekaa-valley",
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Americas",
+     "url": "https://www.thejakartapost.com/world/2026/12/30/over-100-international-law-experts-say-us-attack-on-cuba-was-manifestly-unlawful",
      "via": "",
-     "published": "2026-12-27T09:07+00:00",
+     "published": "2026-12-30T06:32+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful'",
+     "url": "https://www.reuters.com/legal/government/more-than-100-law-experts-say-letter-us-attack-cuba-was-manifestly-unlawful-2026-12-29/",
+     "via": "",
+     "published": "2026-12-30T03:17+00:00",
      "summary": ""
     }
    ],
-   "id": 8
+   "id": 4
   },
   {
    "independent_outlets": 2,
@@ -688,43 +518,272 @@
      "summary": ""
     }
    ],
-   "id": 9
+   "id": 5
   },
   {
    "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "Reuters",
-     "The Jakarta Post"
-    ]
+   "same_headline_groups": [],
+   "outlets": [
+    "Hellenic Shipping News",
+    "Times of Israel"
    ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-30T18:00+00:00",
+   "earliest": "2026-12-29T06:17+00:00",
+   "items": [
+    {
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "Yemen’s Houthis say Saudi airstrikes kill 26 in Red Sea port city",
+     "url": "https://www.hellenicshippingnews.com/yemens-houthis-say-saudi-airstrikes-kill-26-in-red-sea-port-city/",
+     "via": "",
+     "published": "2026-12-30T18:00+00:00",
+     "summary": "Yemen’s Houthis said Tuesday that Saudi airstrikes killed at least 26 people, including children, in the Red Sea port city of Mocha in the southwestern province of Taiz. The Houthi-run Saba news agency said the strikes targeted workers and rescuers along the city’s coastline on Monday, adding that the death toll was preliminary. A local ..."
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Saudi strike on market in southwest Yemen kills 12, Iran-backed Houthis claim",
+     "url": "https://www.timesofisrael.com/saudi-strike-on-market-in-southwest-yemen-kills-12-iran-backed-houthis-claim/",
+     "via": "",
+     "published": "2026-12-29T06:17+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 6
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
    "outlets": [
     "Reuters",
-    "The Jakarta Post",
     "Al Arabiya"
    ],
    "regions": [
     "Europe",
-    "Middle East",
-    "Southeast Asia"
+    "Middle East"
    ],
-   "latest": "2026-12-30T02:56+00:00",
-   "earliest": "2026-12-28T11:46+00:00",
+   "latest": "2026-12-30T17:00+00:00",
+   "earliest": "2026-12-30T06:34+00:00",
    "items": [
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
-     "via": "Google News",
-     "published": "2026-12-30T02:56+00:00",
+     "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
+     "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
+     "via": "",
+     "published": "2026-12-30T17:00+00:00",
      "summary": ""
     },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Trump vows ‘free Cuba’ as he defends attack at summit of Latin American allies",
+     "url": "https://english.alarabiya.net/News/world/2026/12/30/trump-vows-free-cuba-as-he-defends-attack-at-summit-of-latin-american-allies",
+     "via": "",
+     "published": "2026-12-30T06:34+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 7
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Mining.com.au",
+    "MINING.COM"
+   ],
+   "regions": [
+    "North America",
+    "Oceania"
+   ],
+   "latest": "2026-12-30T16:36+00:00",
+   "earliest": "2026-12-30T15:40+00:00",
+   "items": [
+    {
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Anglo American pledges $154.45 million in relief over Chile mine spills",
+     "url": "https://mining.com.au/anglo-american-pledges-relief-chile-mine-spills/",
+     "via": "",
+     "published": "2026-12-30T16:36+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Anglo American commits $100 million to urgent Chile relief",
+     "url": "https://www.mining.com/anglo-american-commits-100-million-to-urgent-chile-relief/",
+     "via": "",
+     "published": "2026-12-30T15:40+00:00",
+     "summary": "The funding comes as spills from Anglo’s Los Bronces copper mine have impacted water supply in Chile."
+    }
+   ],
+   "id": 8
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "DigiTimes"
+   ],
+   "regions": [
+    "East Asia",
+    "Europe"
+   ],
+   "latest": "2026-12-30T13:31+00:00",
+   "earliest": "2026-12-30T05:49+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+     "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+     "via": "",
+     "published": "2026-12-30T13:31+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "DigiTimes",
+     "region": "East Asia",
+     "title": "Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips",
+     "url": "https://www.digitimes.com/news/a20261230VL214/broadcom-oracle-openai-chips-financing.html",
+     "via": "",
+     "published": "2026-12-30T05:49+00:00",
+     "summary": "Broadcom has agreed to lend Oracle up to US$15.7 billion to purchase OpenAI's custom artificial intelligence (AI) chips, marking the first financing deal for the ChatGPT developer's own processors, The Information reported, citing people familiar with the matter."
+    }
+   ],
+   "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Deutsche Welle",
+    "Africanews"
+   ],
+   "regions": [
+    "Africa",
+    "Europe"
+   ],
+   "latest": "2026-12-30T13:29+00:00",
+   "earliest": "2026-12-29T11:52+00:00",
+   "items": [
+    {
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "African states condemn US strikes on Cuba",
+     "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-all-1573-rdf",
+     "via": "",
+     "published": "2026-12-30T13:29+00:00",
+     "summary": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to shape the continent."
+    },
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "African Union condemns US military strikes on Cuba, calls for de-escalation",
+     "url": "http://www.africanews.com/2026/12/29/african-union-condemns-us-military-strikes-on-cuba-calls-for-de-escalation/",
+     "via": "",
+     "published": "2026-12-29T11:52+00:00",
+     "summary": "US President Donald Trump said the strikes targeted what Washington described as Cuba's offensive military capabilities, while warning of further action if Havana retaliates."
+    }
+   ],
+   "id": 10
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Euronews",
+    "ABC News (Australia)"
+   ],
+   "regions": [
+    "Europe",
+    "Oceania"
+   ],
+   "latest": "2026-12-30T11:46+00:00",
+   "earliest": "2026-12-29T20:31+00:00",
+   "items": [
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
+     "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
+     "via": "",
+     "published": "2026-12-30T11:46+00:00",
+     "summary": "China and North Korea have condemned Washington’s military action against Cuba, while US allies Japan, South Korea and the Philippines have stopped short of directly criticising the strikes."
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "US allies criticise Cuba strike as America points finger at Iran",
+     "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
+     "via": "",
+     "published": "2026-12-29T20:31+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Hellenic Shipping News",
+    "gCaptain"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-30T11:00+00:00",
+   "earliest": "2026-12-29T09:07+00:00",
+   "items": [
+    {
+     "outlet": "Hellenic Shipping News",
+     "region": "Europe",
+     "title": "EU to ban Russian LNG imports from January 2027",
+     "url": "https://www.hellenicshippingnews.com/eu-to-ban-russian-lng-imports-from-january-2027/",
+     "via": "",
+     "published": "2026-12-30T11:00+00:00",
+     "summary": "The European Union (EU) will ban all imports of Russian liquefied natural gas (LNG) from January 1, 2027, including shipments under long-term contracts, as part of its strategy to end dependence on Russian energy. The measure follows the formal adoption of EU regulations on January 26, 2026. Restrictions on Russian pipeline gas imports under long-term ..."
+    },
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms",
+     "url": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/",
+     "via": "",
+     "published": "2026-12-29T09:07+00:00",
+     "summary": "Russia is sending a liquefied natural gas tanker east along the Northern Sea Route in the depths of winter, nearly four years after the last comparable voyages."
+    }
+   ],
+   "id": 12
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "The Jakarta Post",
+    "Al Arabiya"
+   ],
+   "regions": [
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-30T02:42+00:00",
+   "earliest": "2026-12-28T11:46+00:00",
+   "items": [
     {
      "outlet": "The Jakarta Post",
      "region": "Southeast Asia",
      "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
-     "url": "https://www.thejakartapost.com/business/2026/12/30/faa-eases-cuba-airspace-restrictions-for-us-airlines-after-military-strikes?utm_source",
+     "url": "https://www.thejakartapost.com/business/2026/12/30/faa-eases-cuba-airspace-restrictions-for-us-airlines-after-military-strikes",
      "via": "",
      "published": "2026-12-30T02:42+00:00",
      "summary": ""
@@ -739,147 +798,77 @@
      "summary": ""
     }
    ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "DigiTimes",
-    "Reuters"
-   ],
-   "regions": [
-    "East Asia",
-    "Europe"
-   ],
-   "latest": "2026-12-30T05:49+00:00",
-   "earliest": "2026-12-30T03:48+00:00",
-   "items": [
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "Broadcom reportedly agrees to lend Oracle up to US$15.7 billion for OpenAI chips",
-     "url": "https://www.digitimes.com/news/a20261230VL214/broadcom-oracle-openai-chips-financing.html",
-     "via": "",
-     "published": "2026-12-30T05:49+00:00",
-     "summary": "Broadcom has agreed to lend Oracle up to US$15.7 billion to purchase OpenAI's custom artificial intelligence (AI) chips, marking the first financing deal for the ChatGPT developer's own processors, The Information reported, citing people familiar with the matter."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
-     "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
-     "via": "",
-     "published": "2026-12-30T03:48+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "VnExpress International",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-30T04:19+00:00",
-   "earliest": "2026-12-30T04:13+00:00",
-   "items": [
-    {
-     "outlet": "VnExpress International",
-     "region": "Southeast Asia",
-     "title": "Gold prices fall to 15-month low",
-     "url": "https://e.vnexpress.net/news/business/markets/gold-prices-fall-to-15-month-low-5161764.html",
-     "via": "",
-     "published": "2026-12-30T04:19+00:00",
-     "summary": "Vietnam's gold prices dropped to their lowest in more than 15 months on Wednesday as bullion hovered at a one-month trough on global markets."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Gold hovers near more than one-month low ahead of Fed minutes",
-     "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-minutes-rate-clues-2026-12-30/",
-     "via": "",
-     "published": "2026-12-30T04:13+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Bloomberg",
-    "South China Morning Post"
-   ],
-   "regions": [
-    "China",
-    "North America"
-   ],
-   "latest": "2026-12-30T03:41+00:00",
-   "earliest": "2026-12-30T02:27+00:00",
-   "items": [
-    {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
-     "via": "",
-     "published": "2026-12-30T03:41+00:00",
-     "summary": "Two Chinese chip suppliers capped Hong Kong’s biggest year for initial public offerings since 2010 with blockbuster trading debuts."
-    },
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "Mainland Chinese chip firms CVA and XTX surge on debut as Hong Kong wraps up IPO calendar",
-     "url": "https://www.scmp.com/business/markets/article/3379745/mainland-chinese-chip-firms-cva-and-xtx-surge-debut-hong-kong-wraps-ipo-calendar",
-     "via": "",
-     "published": "2026-12-30T02:27+00:00",
-     "summary": "Two Chinese chip companies made strong Hong Kong debuts on Wednesday, closing out the city’s initial public offering (IPO) calendar for the year after two other firms postponed their listings at the last minute. Fabless chipmaker CVA Innovation, which raised HK$450 million (US$57.4 million), topped Hong Kong’s IPO demand rankings for the second half of 2026, with its retail tranche oversubscribed "
-    }
-   ],
    "id": 13
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Australian Financial Review",
+    "Reuters",
+    "Africanews"
+   ],
+   "regions": [
+    "Africa",
+    "Europe"
+   ],
+   "latest": "2026-12-29T23:40+00:00",
+   "earliest": "2026-12-29T14:19+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+     "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia-2026-12-29/",
+     "via": "",
+     "published": "2026-12-29T23:40+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Pix of the Day: 29 December, 2026 - Syrian FM condemns attacks on Saudi Arabia",
+     "url": "http://www.africanews.com/2026/12/29/pix-of-the-day-29-december-2026-syrian-fm-condemns-attacks-on-saudi-arabia/",
+     "via": "",
+     "published": "2026-12-29T14:19+00:00",
+     "summary": "Pix of the Day: 29 December, 2026 - Syrian FM condemns attacks on Saudi Arabia"
+    }
+   ],
+   "id": 14
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Livemint / Economic Times",
     "The Jakarta Post"
    ],
    "regions": [
-    "Oceania",
+    "South Asia",
     "Southeast Asia"
    ],
-   "latest": "2026-12-29T23:04+00:00",
-   "earliest": "2026-12-29T02:08+00:00",
+   "latest": "2026-12-29T23:11+00:00",
+   "earliest": "2026-12-29T02:39+00:00",
    "items": [
     {
-     "outlet": "Australian Financial Review",
-     "region": "Oceania",
-     "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
-     "url": "https://www.afr.com/world/north-america/democrats-have-limited-options-to-quickly-halt-trump-s-cuba-campaign-20261230-p61pbl?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Rubio Spoke to Castro Family Member After Strikes on Cuba",
+     "url": "https://www.livemint.com/news/us-news/rubio-spoke-to-castro-family-member-after-strikes-on-cuba-11798585899394.html",
      "via": "",
-     "published": "2026-12-29T23:04+00:00",
-     "summary": "While Congress wields the power to declare and fund a war, there is no fast way for it to force the president’s hand without mustering a “super” majority."
+     "published": "2026-12-29T23:11+00:00",
+     "summary": "Secretary of State Marco Rubio spoke with former Cuban President Raul Castro’s grandson on Monday, reiterating that the US was interested in a political negotiation but would strike again if the government doesn’t cooperate, according to a person familiar with the matter."
     },
     {
      "outlet": "The Jakarta Post",
      "region": "Southeast Asia",
-     "title": "Cuba strikes spur Democrats to seek limits on Trump's war powers",
-     "url": "https://www.thejakartapost.com/world/2026/12/29/cuba-strikes-spur-democrats-to-seek-limits-on-trumps-war-powers?utm_source",
+     "title": "Marco Rubio a central figure in Cuba strikes",
+     "url": "https://www.thejakartapost.com/world/2026/12/29/marco-rubio-a-central-figure-in-cuba-strikes",
      "via": "",
-     "published": "2026-12-29T02:08+00:00",
+     "published": "2026-12-29T02:39+00:00",
      "summary": ""
     }
    ],
-   "id": 14
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -908,44 +897,9 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNek9RREVzZ2FINFZMdVdZTzZYMmlvMno3NFRIM1docHZPZFM5Vk04SlV3NXJ6VS1mbm14MzJNbDFLZHJ3VFpPS3ExMEh4bmtUVjlkX0xwVjhvVWdsN1FzanJpbUlQcjAyT2VZUGZOREJDTEExVmhqQVJscDl1YnE5Mk5HcGo1VkFXTHRYTkNIdWxNZ19VbXY2QzhRVlRLQnB5N2VSaFl3SXI1VVY3RjRsQV9hV3BSU0EybWZ1ckhxeEpSN3lWckk1Uw?oc=5",
-     "via": "Google News",
+     "url": "https://www.reuters.com/business/energy/two-lng-tankers-change-course-away-florida-straits-after-us-strikes-cuba-data-2026-12-29/",
+     "via": "",
      "published": "2026-12-29T18:57+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "BNamericas"
-   ],
-   "regions": [
-    "Europe",
-    "Latin America"
-   ],
-   "latest": "2026-12-29T20:01+00:00",
-   "earliest": "2026-12-29T15:46+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts",
-     "url": "https://www.reuters.com/business/energy/canadas-new-stratus-energy-secures-majority-stakes-two-venezuela-oil-contracts-2026-12-29/",
-     "via": "",
-     "published": "2026-12-29T20:01+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Canada's New Stratus plots Venezuela comeback with two oil contracts",
-     "url": "https://www.bnamericas.com/en/news/canadas-new-stratus-plots-venezuela-comeback-with-two-oil-contracts",
-     "via": "",
-     "published": "2026-12-29T15:46+00:00",
      "summary": ""
     }
    ],
@@ -955,33 +909,33 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Deutsche Welle",
-    "CBC News"
+    "gCaptain",
+    "The Straits Times"
    ],
    "regions": [
-    "Europe",
-    "North America"
+    "North America",
+    "Southeast Asia"
    ],
-   "latest": "2026-12-29T11:51+00:00",
-   "earliest": "2026-12-28T21:05+00:00",
+   "latest": "2026-12-29T20:28+00:00",
+   "earliest": "2026-12-29T11:02+00:00",
    "items": [
     {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Fact check: Old videos falsely linked to US attack on Cuba",
-     "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-all-1573-rdf",
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
+     "url": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/",
      "via": "",
-     "published": "2026-12-29T11:51+00:00",
-     "summary": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere."
+     "published": "2026-12-29T20:28+00:00",
+     "summary": "Seatrium said on Tuesday it had secured a contract worth more than S$3 billion ($2.31 billion) from LNG Alliance for engineering, procurement, construction, installation and commissioning (EPCIC) work on the Amigo LNG project in Mexico. Seatrium will carry out the EPCIC work for two newbuild process barges, which will form the core LNG production facility of the project in the Mexican state of Son"
     },
     {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "Fact check: Old video does not show U.S. strikes on Cuba",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90dEpwT3d2NWhXaHVEUkdNRWY2SjVVd25YNGZnMXhTRzZrZENYY0tUUy1vZkwtYTlKNVQ0Y0xDUjY5MTZSN0FucEp4MFBYUXpwdzk1d2lWd3gtUQ?oc=5",
-     "via": "Google News",
-     "published": "2026-12-28T21:05+00:00",
-     "summary": ""
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "Seatrium secures $3b contract for Mexico’s Amigo LNG project",
+     "url": "https://www.straitstimes.com/business/companies-markets/seatrium-secures-3b-contract-for-mexicos-amigo-lng-project",
+     "via": "",
+     "published": "2026-12-29T11:02+00:00",
+     "summary": "The floating production facility for LNG Alliance is its first large-capacity LNG newbuild project."
     }
    ],
    "id": 17
@@ -990,32 +944,32 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Africanews",
-    "Al Arabiya"
+    "Caixin Global",
+    "Nikkei Asia"
    ],
    "regions": [
-    "Africa",
-    "Middle East"
+    "China",
+    "East Asia"
    ],
-   "latest": "2026-12-29T11:44+00:00",
-   "earliest": "2026-12-27T07:45+00:00",
+   "latest": "2026-12-29T10:06+00:00",
+   "earliest": "2026-12-29T07:26+00:00",
    "items": [
     {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Syria and Egypt condemn regional tensions and Israeli violations",
-     "url": "http://www.africanews.com/2026/12/29/syria-and-egypt-condemn-regional-tensions-and-israeli-violations/",
+     "outlet": "Caixin Global",
+     "region": "China",
+     "title": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan",
+     "url": "https://www.caixinglobal.com/2026-12-29/chinas-moore-threads-unveils-new-ai-chip-100000-gpu-cluster-plan-102520232.html",
      "via": "",
-     "published": "2026-12-29T11:44+00:00",
-     "summary": "The meeting comes amid heightened tensions following an Israeli strike on a UN peacekeeping position in southern Syria, which killed four Nepalese peacekeepers and wounded eleven others."
+     "published": "2026-12-29T10:06+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Israeli military says it killed militant in strike in southern Syria",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaWk4SzZpYWdZcnNWLXZOeGlhclR0a21FYzA2ekZpcUlQcHJkSlo0aWQ0cTZZRTFfNVJSYzdjOWZCc2l0YTVMdzVwbkpqWjRHc1lyYTBfd0pnX0h0d3FfTktCelVkc09NOGRyQ19GRG80SENUZkpfVU9FbklzbHdfWEFQOG1fZTdxY1RfZVhFQ2NrQUFfU1hhTmwxWXdLTEpBRFoyTEF1RzBTR3o4Z2ZwZzJuYXlQaWs5dzZ3QVg5cGw2aFFv0gHKAUFVX3lxTE9HbnN0c24tdHdYcVR2bE5PSy1pUTJqaG1jMVItaXBBRWdrX1hQSVQ1V2JORWlYTWZpLXlXTlF4VzZ1YUMwLUl5UkNteGhEY3UyZTZKRmdoU1B0TE9hLS1oSjU1clo2cnZjbFpxN2tOem9VZUZqV1ZPY19hcGxRT2hRdkFqM01jU1c2eDdGdXFGQUVzMGxkcmFfejN3WWwwZllQODVUSzJnT1ZpdkJMTGdoVm03czhnNUNMS09CTFZFajhyZENNWVJhY1E?oc=5",
-     "via": "Google News",
-     "published": "2026-12-27T07:45+00:00",
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "China's Moore Threads unveil new chips for AI model training",
+     "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
+     "via": "",
+     "published": "2026-12-29T07:26+00:00",
      "summary": ""
     }
    ],
@@ -1025,91 +979,15 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Associated Press"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-29T10:30+00:00",
-   "earliest": "2026-12-28T15:11+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Gunmen kill at least 34 people in Mozambique church attack, Catholic charity says",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX1dKNEJtSjAzNDQ5SDAyUkotZEMwdWlYeV9DdGdnRlJYTUFQYi1hMTlyV280dVQ5Qm5rNFBSY1F4RmZYTkx3dUtlUVVKTkdyaFdwbmFvdkxlT0MwcjB0VDVkZWhqSDFuRHdHZWJDR1gxRjYxSVEzQlZxSF8tMDctNFhnN3FraWxWcVA4b2hKOUUxcEJyTHBZYVh5SDFMb09IN1NoaEREYVVPbTg0eWpoNUl5cFZ3NGhybEhVQjBCeWs?oc=5",
-     "via": "Google News",
-     "published": "2026-12-29T10:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHRleHljZGxyb3JPMjY1UlU4aU53R3paTEtBNjk4QVZXQ0pyQmdSSkdaUWRBaVN3RHZ1NlU1UkRpaFhjdW9ReUxsOC1xbFRvdVU3U2xucjNkSFhLMUZUaXFMNVpBY2tMVzVwQXFKRWtuWkZYd3lJM2pUNHpyTGViTFNkUVhLWktTalRodjVJUW50QjI2aFI5NHB5M284bVVzcWw2bE9OdVBCenVoS1Y3YlJEMWNfTWM?oc=5",
-     "via": "Google News",
-     "published": "2026-12-28T15:11+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "gCaptain"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2026-12-29T01:30+00:00",
-   "earliest": "2026-12-28T23:51+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "US military says it destroyed Iranian sea drone suspected of trying to mine Hormuz",
-     "url": "https://www.timesofisrael.com/liveblog_entry/us-military-says-it-destroyed-iranian-sea-drone-suspected-of-trying-to-mine-hormuz/",
-     "via": "",
-     "published": "2026-12-29T01:30+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
-     "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
-     "via": "",
-     "published": "2026-12-28T23:51+00:00",
-     "summary": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes..."
-    }
-   ],
-   "id": 20
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "Nikkei Asia",
-     "The Straits Times"
-    ]
-   ],
-   "outlets": [
     "The Jakarta Post",
-    "Nikkei Asia",
-    "The Straits Times"
+    "Nikkei Asia"
    ],
    "regions": [
     "East Asia",
     "Southeast Asia"
    ],
    "latest": "2026-12-29T00:52+00:00",
-   "earliest": "2026-12-28T15:40+00:00",
+   "earliest": "2026-12-28T15:43+00:00",
    "items": [
     {
      "outlet": "The Jakarta Post",
@@ -1128,15 +1006,75 @@
      "via": "",
      "published": "2026-12-28T15:43+00:00",
      "summary": ""
+    }
+   ],
+   "id": 19
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "South China Morning Post",
+    "Axios"
+   ],
+   "regions": [
+    "China",
+    "North America"
+   ],
+   "latest": "2026-12-27T22:04+00:00",
+   "earliest": "2026-12-27T21:49+00:00",
+   "items": [
+    {
+     "outlet": "South China Morning Post",
+     "region": "China",
+     "title": "In U-turn, Trump says he won’t sign ‘misguided’ China chip bill but will let it become law",
+     "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+     "via": "",
+     "published": "2026-12-27T22:04+00:00",
+     "summary": "US President Donald Trump said on Sunday he would not sign the China-focused chip control legislation but would allow the “misguided legislation” to move forward, reversing his earlier commitment to put pen to paper. In a lengthy statement on social media, Trump said the legislation is “not necessary” and would do “serious damage” to US-China relations. He argued that the US already has the legal "
     },
     {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "US goods trade deficit hits record on AI-led imports surge",
-     "url": "https://www.straitstimes.com/business/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge",
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+     "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
      "via": "",
-     "published": "2026-12-28T15:40+00:00",
-     "summary": "Goods imports rose 5.2% to a record US$373.6 billion, while exports fell 3% to US$210.9 billion."
+     "published": "2026-12-27T21:49+00:00",
+     "summary": "President Trump on Sunday said he will not sign an export control bill aimed at China, just days after saying that he would . But he did not say he plans to veto the bill, which means it would still become law. The big picture: The White House believes that the legislation could lead to World War III, according to a message recently sent on Trump's behalf and obtained by Axios . Specifically, it i"
+    }
+   ],
+   "id": 20
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "gCaptain",
+    "Bloomberg"
+   ],
+   "regions": [
+    "North America"
+   ],
+   "latest": "2026-12-30T17:47+00:00",
+   "earliest": "2026-12-30T16:05+00:00",
+   "items": [
+    {
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+     "url": "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/",
+     "via": "",
+     "published": "2026-12-30T17:47+00:00",
+     "summary": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Covert Oil Transfers Shift South as Iran Raises Gulf Tanker Risk",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
+     "via": "",
+     "published": "2026-12-30T16:05+00:00",
+     "summary": "Covert cargo transfers for Middle Eastern oil are finding homes further across the region, as the crucial operation to keep barrels moving expands despite some of the heaviest Iranian attacks on tankers this month."
     }
    ],
    "id": 21
@@ -1145,140 +1083,35 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Africanews"
+    "The Hindu",
+    "Business Standard"
    ],
    "regions": [
-    "Africa",
-    "Europe"
+    "South Asia"
    ],
-   "latest": "2026-12-29T00:24+00:00",
-   "earliest": "2026-12-28T19:10+00:00",
+   "latest": "2026-12-30T04:56+00:00",
+   "earliest": "2026-12-29T04:57+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Protests erupt after US strikes on Cuba",
-     "url": "https://www.reuters.com/pictures/protests-erupt-around-world-against-us-strikes-cuba-2026-12-29/?utm_source",
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Rupee dips 2 paise to 93.65 against U.S. dollar in early trade",
+     "url": "https://www.thehindu.com/business/markets/rupee-dips-2-paise-to-9365-against-us-dollar-in-early-trade/article71871326.ece",
      "via": "",
-     "published": "2026-12-29T00:24+00:00",
-     "summary": ""
+     "published": "2026-12-30T04:56+00:00",
+     "summary": "Meanwhile, the dollar index, which gauges the greenback's strength against a basket of six currencies, was trading at 106.8, up 0.01%"
     },
     {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
-     "url": "http://www.africanews.com/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba/",
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Rupee falls 5 paise to 93.63 against US dollar during early trade",
+     "url": "https://www.business-standard.com/finance/news/rupee-falls-5-paise-to-93-63-against-us-dollar-during-early-trade-126122900204_1.html",
      "via": "",
-     "published": "2026-12-28T19:10+00:00",
-     "summary": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana."
+     "published": "2026-12-29T04:57+00:00",
+     "summary": ""
     }
    ],
    "id": 22
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "Deutsche Welle"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-29T00:07+00:00",
-   "earliest": "2026-12-28T19:26+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Putin admits Russian missile crossed into Finland last week in an ‘unintentional’ incident",
-     "url": "https://apnews.com/article/russia-finland-putin-missile-0a3806f570d0c4b0e739ba77d751c082",
-     "via": "",
-     "published": "2026-12-29T00:07+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Deutsche Welle",
-     "region": "Europe",
-     "title": "Putin 'apologizes' to Finland for Russian missile incursion",
-     "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
-     "via": "",
-     "published": "2026-12-28T19:26+00:00",
-     "summary": "After apologizing for a Russian missile incursion into Finnish air space, Russian President Vladimir Putin hosted Slovak PM Robert Fico in Moscow. Fico criticized EU sanctions on Russia and called for talks."
-    }
-   ],
-   "id": 23
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Associated Press",
-    "The Straits Times"
-   ],
-   "regions": [
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-28T15:50+00:00",
-   "earliest": "2026-12-28T09:51+00:00",
-   "items": [
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Thailand’s Supreme Court suspends 25 senators over alleged vote-rigging in 2024 Senate election",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbTVHMzJCS09FUUNYTEN3WFppZkRYWGdZeDJIeWY2NlYwZUxQMkJ2Y0k1RXo0NFFmQThFeDZFUklPZjZieXI0cDh5eXJHSEhjYkxuUEctNjBNRU96bXlNbFMwLXlWYXBNNTJYRnpmRENQYTRhWG5vWmdnWkVRUXJ3dEhwZ21WN2VMX2tTMlpxQ3RKblBhOVFjNmFJaTAxLTBGUkE0Z0EtOGtkUQ?oc=5",
-     "via": "Google News",
-     "published": "2026-12-28T15:50+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Thai court suspends 25 senators in vote manipulation case",
-     "url": "https://www.straitstimes.com/asia/thai-court-suspends-25-senators-in-vote-manipulation-case",
-     "via": "",
-     "published": "2026-12-28T09:51+00:00",
-     "summary": "BANGKOK, Dec 28 - Thailand's Supreme Court accepted a petition from the Election Commission on Monday against 77 people accused of manipulating the Senate selection process in 2024, effectively suspending 25 sitting senators from their duties, a statement from the court said."
-    }
-   ],
-   "id": 24
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "DigiTimes",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia"
-   ],
-   "latest": "2026-12-30T02:05+00:00",
-   "earliest": "2026-12-28T18:02+00:00",
-   "items": [
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "China may use critical minerals to pressure US as controlled rare earth exports to Japan fall 45%",
-     "url": "https://www.digitimes.com/news/a20261229PD227/exports-2026-asia-equipment-nikkei.html",
-     "via": "",
-     "published": "2026-12-30T02:05+00:00",
-     "summary": "China's dominance in rare earths is intensifying tensions with the US while weighing on Japanese industry. US President Donald Trump said on December 27, 2026, that he would neither sign nor veto the Export Controls Modernization Act of 2026 passed by Congress, allowing it to become law automatically, according to Nikkei Asia , BigGo Finance , and Asia Times ."
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTVU2TlJKcmdrRUFVVDhmWktpNEdFNW9sY1RGN3ZuYzBxLXNtQnZkMnhhMDBnZXFaX1Q5a0hDVWt3OXdiWFVEREZOcUh6NkRrbDdTMzEyRHhIMzFEXzRrdjhQa3Jqa1I2N1Q0WEMzQVAtdzFZOFEySFVrZFpRVi02aXR2WUJBVGh6VHRQdlY5YnhQVUVaUWZmZVFzaXN4ZVpKeEZGRTQ1c21lUzNzcFBGVmpmSWduLWtqbjY3aA?oc=5",
-     "via": "Google News",
-     "published": "2026-12-28T18:02+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1312,41 +1145,7 @@
      "summary": ""
     }
    ],
-   "id": 26
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Euronews"
-   ],
-   "regions": [
-    "Europe"
-   ],
-   "latest": "2026-12-29T09:25+00:00",
-   "earliest": "2026-12-29T09:19+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Finland buys $85 million anti-drone radar system after airspace incursions",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbFJVTmJzMFhvc0N5WktfN0U2dWZSdnNQRFdVM0ItbVFka180bGs5NlZqcERmZ1hxcUFHT1cxUFRwUEZmbkJqM0lwMndWa3V3UzdHZ0JDN0ZrYjFGMUhyTXl6MlpXaTVyZ1pxaGtoeGc1MHBUUUVHZU1ILTQ4Qnh1TFJ3RjJDRE5SUVlzUFh4ekZOQmFNY3JOY2JBUmMzV01mR1VUczBEMmY2U1dWQThweEtWXzhTVlljWndYNlJzcllSNXkxV1BmSXJLTFhUa0ZaLUE?oc=5",
-     "via": "Google News",
-     "published": "2026-12-29T09:25+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Euronews",
-     "region": "Europe",
-     "title": "Finland to buy €80mn anti-drone radar after Russian missile strays across border",
-     "url": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border",
-     "via": "",
-     "published": "2026-12-29T09:19+00:00",
-     "summary": "Finland shares a 1,340-kilometre border with Russia and ended decades of neutrality by joining the NATO military alliance in 2023."
-    }
-   ],
-   "id": 27
+   "id": 23
   }
  ]
 }
