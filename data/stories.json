@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-30T00:58:05+00:00",
+ "fetched_at": "2026-12-30T01:38:58+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 40,
- "items_read": 635,
+ "items_read": 644,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,10 +12,8 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 0,
-   "errors": [
-    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 7,
+   "errors": []
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -24,12 +22,12 @@
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 12,
+   "items": 13,
    "errors": []
   },
   "Caixin Global": {
    "region": "China",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "South China Morning Post": {
@@ -44,12 +42,12 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 41,
+   "items": 43,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 23,
+   "items": 22,
    "errors": []
   },
   "Kyodo News": {
@@ -59,7 +57,7 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 37,
+   "items": 34,
    "errors": []
   },
   "DigiTimes": {
@@ -69,7 +67,7 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 37,
+   "items": 36,
    "errors": []
   },
   "Financial Times": {
@@ -99,7 +97,7 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 10,
+   "items": 9,
    "errors": []
   },
   "Al Arabiya": {
@@ -109,7 +107,7 @@
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 26,
+   "items": 27,
    "errors": []
   },
   "Amwaj.media": {
@@ -124,7 +122,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 24,
+   "items": 25,
    "errors": []
   },
   "Bloomberg": {
@@ -156,7 +154,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 26,
+   "items": 25,
    "errors": []
   },
   "Australian Financial Review": {
@@ -182,9 +180,7 @@
   "PortNews": {
    "region": "Russia",
    "items": 0,
-   "errors": [
-    "https://en.portnews.ru/news/rss/: URLError: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   "The Hindu": {
    "region": "South Asia",
@@ -193,18 +189,20 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 27,
+   "items": 28,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 12,
+   "items": 11,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 2,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   "The Straits Times": {
    "region": "Southeast Asia",
@@ -228,12 +226,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 28,
+   "items": 27,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 4,
+   "items": 5,
    "errors": []
   },
   "Newsroom Panama": {
@@ -302,8 +300,8 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "Palestinian death toll since start of Gaza war has reached 75,000, Hamas-run Health Ministry says",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYkNJNkdXby1xRGNXWEpEcko2UWFWTkhpYWZJaTh1cmp4aURBOU9RUVJBS285WWQ0Tk0zdnhYUlptNmU1ZXBzbTAtQXoxYkpPMnNxZFdmSjRkdU5oeXhSTi0yMVVyWUhPeVRmQ2NDM1R1ZkU2YWszMTRMamkyQ2JKQmNIdldLc1BzYl9UY1kzYmNFUXQ4dldwcXNic2FxUDZpTk9Xc1BVbUZJUjFKeG1zaE1ISmtGMkx5elFlbUNRR1V1TkZOT01MSHJ5aUNFRC1QWlVOdEkyTWo?oc=5",
-     "via": "Google News",
+     "url": "https://www.timesofisrael.com/liveblog_entry/palestinian-death-toll-since-start-of-gaza-war-has-reached-75000-hamas-run-health-ministry-says/",
+     "via": "",
      "published": "2026-12-28T18:05+00:00",
      "summary": ""
     }
@@ -646,51 +644,6 @@
    "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "DigiTimes",
-    "Business Standard",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia",
-    "South Asia"
-   ],
-   "latest": "2026-12-29T03:55+00:00",
-   "earliest": "2026-12-27T01:09+00:00",
-   "items": [
-    {
-     "outlet": "DigiTimes",
-     "region": "East Asia",
-     "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
-     "url": "https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html",
-     "via": "",
-     "published": "2026-12-29T03:55+00:00",
-     "summary": "AI continues to drive demand for HBM, but South Korea's memory industry may struggle to sustain its long-term competitiveness if it relies solely on its existing mass-production advantages. A new study by the Chey Institute for Advanced Studies urges Samsung Electronics and SK Hynix to co-develop products with customers from the early stages of AI chip design and explore a new \"memory foundry\" bus"
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "SK Hynix starts HBM4E chip production as Samsung competition intensifies",
-     "url": "https://www.business-standard.com/world-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-competition-intensifies-126122700106_1.html",
-     "via": "",
-     "published": "2026-12-27T03:42+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-     "url": "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
-     "via": "",
-     "published": "2026-12-27T01:09+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
     "The Jakarta Post",
     "Times of Israel",
     "Al Arabiya"
@@ -730,69 +683,74 @@
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 9
   },
   {
    "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "The Jakarta Post",
-     "Reuters"
-    ],
-    [
-     "Nikkei Asia",
-     "The Straits Times"
-    ]
-   ],
+   "same_headline_groups": [],
    "outlets": [
-    "The Jakarta Post",
-    "Nikkei Asia",
-    "The Straits Times",
+    "Livemint / Economic Times",
     "Reuters"
    ],
    "regions": [
-    "East Asia",
     "Europe",
-    "Southeast Asia"
+    "South Asia"
    ],
-   "latest": "2026-12-29T00:52+00:00",
-   "earliest": "2026-12-28T15:13+00:00",
+   "latest": "2026-12-30T01:21+00:00",
+   "earliest": "2026-12-29T16:03+00:00",
    "items": [
     {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "US goods trade deficit hits a record on AI-led imports surge",
-     "url": "https://www.thejakartapost.com/business/2026/12/29/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge?utm_source",
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "AI trade faces tougher test as Street seeks winners beyond tech",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-trade-faces-tougher-test-as-street-seeks-winners-beyond-tech/articleshow/137155400.cms",
      "via": "",
-     "published": "2026-12-29T00:52+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "US goods trade deficit hits record on AI-led imports surge",
-     "url": "https://asia.nikkei.com/economy/us-goods-trade-deficit-hits-record-on-ai-led-imports-surge",
-     "via": "",
-     "published": "2026-12-28T15:43+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "US goods trade deficit hits record on AI-led imports surge",
-     "url": "https://www.straitstimes.com/business/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge",
-     "via": "",
-     "published": "2026-12-28T15:40+00:00",
-     "summary": "Goods imports rose 5.2% to a record US$373.6 billion, while exports fell 3% to US$210.9 billion."
+     "published": "2026-12-30T01:21+00:00",
+     "summary": "As investors look toward 2027, attention is shifting from AI technology vendors to businesses using the tools to lift productivity and profits. Although technology firms fueled the boom, few companies have publicly measured the payoff. Fund managers see opportunities in services and smaller industrial firms, while $1.2 trillion in hyperscaler spending looms. With beneficiaries still uncertain, inv"
     },
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "US goods trade deficit hits a record on AI-led imports surge",
-     "url": "https://www.reuters.com/business/us-goods-trade-deficit-hits-record-ai-led-imports-surge-2026-12-28/",
+     "title": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
+     "url": "https://www.reuters.com/legal/transactional/ai-trade-faces-tougher-test-investors-seek-winners-beyond-tech-2027-2026-12-29/",
      "via": "",
-     "published": "2026-12-28T15:13+00:00",
+     "published": "2026-12-29T16:03+00:00",
      "summary": ""
+    }
+   ],
+   "id": 10
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Livemint / Economic Times",
+    "Bloomberg"
+   ],
+   "regions": [
+    "North America",
+    "South Asia"
+   ],
+   "latest": "2026-12-30T00:58+00:00",
+   "earliest": "2026-12-29T22:20+00:00",
+   "items": [
+    {
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Global Market Today: Asian equities decline, Treasuries hold losses",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/articleshow/137155261.cms",
+     "via": "",
+     "published": "2026-12-30T00:58+00:00",
+     "summary": "Asian stocks fell after Wall Street’s losses, with possible US AI rules rattling technology investors. South Korea’s Kospi slipped, and Alphabet and chipmakers declined after a Google code-theft incident. Treasuries steadied following inflation concerns tied to strikes on Cuba. Markets await Federal Reserve minutes as traders anticipate rate increases next month and in April. Technology executives"
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Asian Equities Decline, Treasuries Hold Losses: Markets Wrap",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+     "via": "",
+     "published": "2026-12-29T22:20+00:00",
+     "summary": "Asian stocks fell as the prospect of US curbs on artificial intelligence model developers to address cybersecurity risks revived doubts about the AI trade, which powered much of this year’s stock market rally."
     }
    ],
    "id": 11
@@ -837,6 +795,41 @@
    "same_headline_groups": [],
    "outlets": [
     "Reuters",
+    "Africanews"
+   ],
+   "regions": [
+    "Africa",
+    "Europe"
+   ],
+   "latest": "2026-12-29T23:40+00:00",
+   "earliest": "2026-12-29T14:19+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+     "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia-2026-12-29/",
+     "via": "",
+     "published": "2026-12-29T23:40+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Pix of the Day: 29 December, 2026 - Syrian FM condemns attacks on Saudi Arabia",
+     "url": "http://www.africanews.com/2026/12/29/pix-of-the-day-29-december-2026-syrian-fm-condemns-attacks-on-saudi-arabia/",
+     "via": "",
+     "published": "2026-12-29T14:19+00:00",
+     "summary": "Pix of the Day: 29 December, 2026 - Syrian FM condemns attacks on Saudi Arabia"
+    }
+   ],
+   "id": 13
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
     "Mining.com.au"
    ],
    "regions": [
@@ -865,7 +858,7 @@
      "summary": ""
     }
    ],
-   "id": 13
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -900,7 +893,7 @@
      "summary": ""
     }
    ],
-   "id": 14
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -935,7 +928,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -970,7 +963,7 @@
      "summary": "The two largest United Nations donors clashed at an emergency session of the UN Security Council on Tuesday, with the US accusing Cuba of hosting “some of the largest military and intelligence sites from China” and China decrying the claim as “utterly groundless”. “I also wish to stress that fabrications and smears cannot justify the US military strikes, sanctions and embargo against Cuba,” added "
     }
    ],
-   "id": 16
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -999,13 +992,13 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target",
-     "url": "https://www.reuters.com/world/china/chinese-state-buyers-snap-up-us-soybeans-despite-concerns-about-ai-chip-bill-2026-12-29/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR19lUGFMZXFhdHN6QUZsOVktUnBDNmx3Z0JsakRCNFlTenZHY01XWGJjMG1Hbms1QlQxWkxDU0p1ZzJnQU9kWm43SnZJdU5WYS1jX080R1psb0d1M2hhU1RuUXVOaGtsT2FmZUJXTm5LNDE3Z1NHSEJlQTYxaW1GSXJUYjIwLUdYVlVnaWo2UVNkRV9KVWpickN3MENYQ1gyTkJiR3BHM1dhRHVwa2duamlEbU1sSU9CZ1lIRVlaNWFpdw?oc=5",
+     "via": "Google News",
      "published": "2026-12-29T08:28+00:00",
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1040,7 +1033,7 @@
      "summary": "Government officials on Dec 29 outlined plans to sign a submarine construction contract in 2027."
     }
    ],
-   "id": 18
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1075,7 +1068,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1110,7 +1103,7 @@
      "summary": ""
     }
    ],
-   "id": 20
+   "id": 21
   },
   {
    "independent_outlets": 2,
@@ -1139,13 +1132,13 @@
      "outlet": "Associated Press",
      "region": "North America",
      "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
-     "url": "https://apnews.com/article/mozambique-attacks-market-northern-mozambique-insurgency-c58be05fefc4eb5910b33f12eee81324",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHRleHljZGxyb3JPMjY1UlU4aU53R3paTEtBNjk4QVZXQ0pyQmdSSkdaUWRBaVN3RHZ1NlU1UkRpaFhjdW9ReUxsOC1xbFRvdVU3U2xucjNkSFhLMUZUaXFMNVpBY2tMVzVwQXFKRWtuWkZYd3lJM2pUNHpyTGViTFNkUVhLWktTalRodjVJUW50QjI2aFI5NHB5M284bVVzcWw2bE9OdVBCenVoS1Y3YlJEMWNfTWM?oc=5",
+     "via": "Google News",
      "published": "2026-12-28T15:11+00:00",
      "summary": ""
     }
    ],
-   "id": 21
+   "id": 22
   },
   {
    "independent_outlets": 2,
@@ -1165,8 +1158,8 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "US military says it destroyed Iranian sea drone suspected of trying to mine Hormuz",
-     "url": "https://www.timesofisrael.com/liveblog_entry/us-military-says-it-destroyed-iranian-sea-drone-suspected-of-trying-to-mine-hormuz/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWE9qOWR2TUJfc1JUS05RcXlLcndHTGJoS01hNFVUTjBEVVhxQ2NLY1U5SE95aGZaMnRVYlpPNFJISS01YTlLU1RlVEpuOGE3eHJKdk5uc3I3V1BzVnpwc0NTbjM0VVZURUtRWjViYi1xY3lGMmtRZERDbDZ6a2xCR2FWQ1R1MUxGZmlzUEFCT1JqaG1zeFNNdF9OZV9oNU04T3BwYTlybTNZSG4zQ3FfaTZqVk9ndjV0Q2JVZ1RLd1JSQzFMSFI0?oc=5",
+     "via": "Google News",
      "published": "2026-12-29T01:30+00:00",
      "summary": ""
     },
@@ -1180,7 +1173,57 @@
      "summary": "U.S. forces destroyed another suspected Iranian mine-laying drone in the Strait of Hormuz on Monday, just four days after Treasury Secretary Scott Bessent dismissed Iranian claims of naval mine strikes..."
     }
    ],
-   "id": 22
+   "id": 23
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [
+    [
+     "Nikkei Asia",
+     "The Straits Times"
+    ]
+   ],
+   "outlets": [
+    "The Jakarta Post",
+    "Nikkei Asia",
+    "The Straits Times"
+   ],
+   "regions": [
+    "East Asia",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-29T00:52+00:00",
+   "earliest": "2026-12-28T15:40+00:00",
+   "items": [
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "US goods trade deficit hits a record on AI-led imports surge",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcktWZGQyRXE4SDZkckZldFR6WHQtY0lHSmN3NlZfS1U2RE1CUnNObTdwa1lsbHJORjRJdXJPaGQ5WVdXdmFPNkpUVk1wVDRvLThidXBPYXhxTFdfXzhoYlBoLV9reVg5Z3VtX0x3N29pNU5hR3U4THdJcU9lZnB3UVA3LTd3bVJjczNxdHVRd0FRSTVvWkN6a2lvbTBwb2ZBVzFMWHpVT2E3d2FPcWhzeXNWdFQ0M0lWZlAyWjBqckhnZzRhZWRmWlhoMEVHckZncHEwMGFLNVhoU0hWTWVuZEwyTUNYWExRTVFZeQ?oc=5",
+     "via": "Google News",
+     "published": "2026-12-29T00:52+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "US goods trade deficit hits record on AI-led imports surge",
+     "url": "https://asia.nikkei.com/economy/us-goods-trade-deficit-hits-record-on-ai-led-imports-surge",
+     "via": "",
+     "published": "2026-12-28T15:43+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "US goods trade deficit hits record on AI-led imports surge",
+     "url": "https://www.straitstimes.com/business/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge",
+     "via": "",
+     "published": "2026-12-28T15:40+00:00",
+     "summary": "Goods imports rose 5.2% to a record US$373.6 billion, while exports fell 3% to US$210.9 billion."
+    }
+   ],
+   "id": 24
   },
   {
    "independent_outlets": 2,
@@ -1200,7 +1243,7 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Protests erupt after US strikes on Cuba",
-     "url": "https://www.reuters.com/pictures/protests-erupt-around-world-against-us-strikes-cuba-2026-12-29/",
+     "url": "https://www.reuters.com/pictures/protests-erupt-around-world-against-us-strikes-cuba-2026-12-29/?utm_source",
      "via": "",
      "published": "2026-12-29T00:24+00:00",
      "summary": ""
@@ -1215,7 +1258,7 @@
      "summary": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana."
     }
    ],
-   "id": 23
+   "id": 25
   },
   {
    "independent_outlets": 2,
@@ -1250,7 +1293,7 @@
      "summary": "BANGKOK, Dec 28 - Thailand's Supreme Court accepted a petition from the Election Commission on Monday against 77 people accused of manipulating the Senate selection process in 2024, effectively suspending 25 sitting senators from their duties, a statement from the court said."
     }
    ],
-   "id": 24
+   "id": 26
   },
   {
    "independent_outlets": 2,
@@ -1279,13 +1322,13 @@
      "outlet": "Nikkei Asia",
      "region": "East Asia",
      "title": "China's industrial profit growth slows to 3-month low in November",
-     "url": "https://asia.nikkei.com/economy/china-s-industrial-profit-growth-slows-to-3-month-low-in-november",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelBldFNjT3lqM25FSjgtV0RXNi1yMmVKeTMxWEdyLTZpbDNXN28xYnJMWDZrY2RrNlQ2dlpjcUpKekZnd0U5TDFYM1RqcF9TRXJLdF82NFpfMFdheWdHV3dmbnNhRFBnM1pOODBWUnNGS2lZWmlKN095b090SFk1M1h6RlU5QWJ3cTBrUzN2bVVFWG1yMURZcFpkNVZ0QQ?oc=5",
+     "via": "Google News",
      "published": "2026-12-27T03:30+00:00",
      "summary": ""
     }
    ],
-   "id": 25
+   "id": 27
   },
   {
    "independent_outlets": 2,
@@ -1320,7 +1363,7 @@
      "summary": ""
     }
    ],
-   "id": 26
+   "id": 28
   },
   {
    "independent_outlets": 2,
@@ -1340,8 +1383,8 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Hezbollah confirms death of senior commander in Israeli strike",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/27/hezbollah-confirms-death-of-senior-commander-in-israeli-strike",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbGpEWURzbURNRUhTVXV6VGV5M3M0TkpvcXhYRDM5T05ZdGV6bEJkTnVQSTdqZWdkYUZUdFhEcUpNbXd0dWJfam8xbWx5NnRzcFBBUS0tV3FTY1BQNUlDdFVhQ3cyUm5mUElwSVY3NkU0azJQR0o3WkdCWjd2VGJQQUNMNlNtdGVUWWhSVHhJbURqQ2tidHJrYkRROVZSQmtoTWZUN2VxR3B3OGhxUm9VeVJOMjRRVThuVi1JY9IBwgFBVV95cUxPMzVKVGJNWmp5RmU5a2dsSGdNY1U2N1hlU1F4S2pWWU1GaUplQjRRc1hTamFpWFFDRUlzb2daMXgwU0pkQ0tqNjFVdFJsNUJxM1ZOcjdLaEs5cFVuTWQtNFNsWlZYWFJTUW9EdVgtSnJEcnBvUGRmLTZKdGRLM1dPTFE1TkxYMFoxcmRMNTVia3dMcXZZMWxLOXRDWVM0NE1sNE1GakdEb1p0NGZSd1o1Rm1ZQlU2TjNOdFN3N0hHa1dtQQ?oc=5",
+     "via": "Google News",
      "published": "2026-12-27T06:35+00:00",
      "summary": ""
     },
@@ -1355,7 +1398,7 @@
      "summary": "The Israeli Defense Forces assassinated Hezbollah's top military commander in an air strike on Saturday, two Israeli officials said. Why it matters: The strike is the most significant the IDF has conducted since the new Israeli government, led by Gadi Eisenkot, took office earlier this month. Bilal Abu Issa assumed command over Hezbollah's military wing in November 2025. On Sunday morning local ti"
     }
    ],
-   "id": 27
+   "id": 29
   },
   {
    "independent_outlets": 2,
@@ -1389,7 +1432,7 @@
      "summary": "Following an outage owing to technical error, SBI said its digital banking services had resumed again early Tuesday"
     }
    ],
-   "id": 28
+   "id": 30
   },
   {
    "independent_outlets": 2,
@@ -1417,13 +1460,13 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/28/explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcjg5clZFVmkzcTJZck13TExFRzJDVGppaXh1NFZHN0p4ZklSU1AxQzctVFd2a0dlelFrdlYtV1BDUkxOR01OWEplY1ZCUzNmRElaRmI0ejNRZGd2V0VxVWJxYmQ5S2hHcnZXZFRzVVU1WXoxRkIzeWtPWXlOM3Q5RnE2Mlg4Xy1qTE5ZMEpsSk5oN2x1LS1oZHNfYWhYcnFqeFV1U1hMS3RxQWV4eERhVlBlaFgyeUNDNmtEMHFqTGlscVJEZXlGZ1EtSDhUYUsx0gHWAUFVX3lxTFA0d05ZX0hsOXBod0d0aDg3NGlMazRlSklXWmFxUGNxYUpUaVl0VV9Ma3NtOHZaVWFORkVBdl9oTUpna1U0dW5wTGI3WW85dHNHTGx5YzBRVlNYdV9mSGRIYmk3TTNnempteGlOcjYyX2hlOEdkdVRDYnRVVjNZR1dRcllZMTlnZldJNEt4WnhWcTFialhGVm9BaEg3emlBajBKNjJxcnhIYXpKTU53ZnlyVTM0eGUwZHhBV0E3SnZ5UXNRbDlkVnNyQjZEZEhGVENEZXpOcHc?oc=5",
+     "via": "Google News",
      "published": "2026-12-28T06:01+00:00",
      "summary": ""
     }
    ],
-   "id": 29
+   "id": 31
   },
   {
    "independent_outlets": 2,
@@ -1457,7 +1500,7 @@
      "summary": "Finland shares a 1,340-kilometre border with Russia and ended decades of neutrality by joining the NATO military alliance in 2023."
     }
    ],
-   "id": 30
+   "id": 32
   },
   {
    "independent_outlets": 2,
@@ -1491,7 +1534,7 @@
      "summary": ""
     }
    ],
-   "id": 31
+   "id": 33
   }
  ]
 }
