@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-31T01:20:06+00:00",
+ "fetched_at": "2026-12-31T01:44:09+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 40,
- "items_read": 650,
+ "items_read": 671,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -42,17 +42,17 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 50,
+   "items": 49,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 19,
+   "items": 20,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 2,
+   "items": 3,
    "errors": []
   },
   "The Korea Herald": {
@@ -67,7 +67,7 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 21,
+   "items": 23,
    "errors": []
   },
   "Financial Times": {
@@ -77,7 +77,7 @@
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "Euronews": {
@@ -122,12 +122,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 21,
+   "items": 20,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 17,
+   "items": 19,
    "errors": []
   },
   "Axios": {
@@ -154,10 +154,8 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 6,
-   "errors": [
-    "https://news.google.com/rss/search?q=site%3Aabc.net.au%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 17,
+   "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
@@ -166,7 +164,7 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 11,
+   "items": 12,
    "errors": []
   },
   "RNZ": {
@@ -176,7 +174,7 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 26,
+   "items": 25,
    "errors": []
   },
   "PortNews": {
@@ -191,12 +189,12 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 28,
+   "items": 30,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 8,
+   "items": 9,
    "errors": []
   },
   "The Indian Express": {
@@ -208,12 +206,12 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 19,
+   "items": 18,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 17,
+   "items": 16,
    "errors": []
   },
   "VnExpress International": {
@@ -233,7 +231,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 4,
+   "items": 9,
    "errors": []
   },
   "Newsroom Panama": {
@@ -316,15 +314,17 @@
    "id": 1
   },
   {
-   "independent_outlets": 3,
+   "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
     "Business Standard",
     "Caixin Global",
+    "Nikkei Asia",
     "Associated Press"
    ],
    "regions": [
     "China",
+    "East Asia",
     "North America",
     "South Asia"
    ],
@@ -350,6 +350,15 @@
      "summary": ""
     },
     {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "Singapore charges Megaspeed over $161mn Nvidia chip server transfers",
+     "url": "https://asia.nikkei.com/spotlight/society/crime/singapore-charges-megaspeed-over-161mn-nvidia-chip-server-transfers",
+     "via": "",
+     "published": "2026-12-28T07:39+00:00",
+     "summary": ""
+    },
+    {
      "outlet": "Associated Press",
      "region": "North America",
      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
@@ -360,6 +369,52 @@
     }
    ],
    "id": 2
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Al Arabiya",
+    "MercoPress"
+   ],
+   "regions": [
+    "Europe",
+    "Latin America",
+    "Middle East"
+   ],
+   "latest": "2026-12-30T22:33+00:00",
+   "earliest": "2026-12-30T05:48+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
+     "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
+     "via": "",
+     "published": "2026-12-30T22:33+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Arabiya",
+     "region": "Middle East",
+     "title": "Trump vows ‘free Cuba’ as he defends attack at summit of Latin American allies",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU0dVRkxaQUdZMkRoelFaSWxPN1BkN1FQNDg2UHVLSEdVUXd4MDlSOE5Wb2xHT21nOVRZdTlxckV0anpkX3NzNE5kNzlRa202eDFSTV9rRElxa2VmcV9rWEdpWmRzZlozeG9fSVpUc0tLZmprdzdqcmQxMnZHdmhLVExzdFZQZjdBUjZQc1VHaE5Qd1A0UE1wazB3REdDSWpERkVyQnYyZHpSMVJBbFZLSVhUemZsaFFKUmdXZ0p5RG9LOGE2blRR0gHMAUFVX3lxTE5ZTFpmOXV0WXJlWnE4MVlET1Z1al9pZ1NMbXlJX3Y2UUE1M1Qxekg4b0R6SWk2V1cxaHZGOFpxR1BFZWJvVWJybDN4TWVmOGxLTzdNZGdDZS1aV3ZqMHdnaFh3U1RFel9JNUhoRmR0WTVTbG84RVhYajJSZ0dSVks2dHJpQWNidnVLQzRtM2Exd2hDanBwWGFPRHpncXZJQTVXaDJfdEYtVXB1TUFxR2xQTUV1djltYWF6eHBua29nODRsUTRjbUU3MFZndw?oc=5",
+     "via": "Google News",
+     "published": "2026-12-30T06:34+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "MercoPress",
+     "region": "Latin America",
+     "title": "Trump tells Shield of the Americas allies US will do 'whatever is necessary' on Cuba",
+     "url": "https://en.mercopress.com/2026/12/30/trump-tells-shield-of-the-americas-allies-us-will-do-whatever-is-necessary-on-cuba?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "via": "",
+     "published": "2026-12-30T05:48+00:00",
+     "summary": "US President Donald Trump on Tuesday defended the air strike on Havana before the leaders of the Shield of the Americas, the regional security alliance promoted by Washington, and warned the Cuban government: \"We will do whatever is necessary.\" Among those attending the dinner at his Mar-a-Lago residence in Florida, Argentine President Javier Milei backed the operation."
+    }
+   ],
+   "id": 3
   },
   {
    "independent_outlets": 2,
@@ -386,8 +441,8 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "Over 100 international law experts say US attack on Cuba was ‘manifestly unlawful’",
-     "url": "https://www.timesofisrael.com/over-100-international-law-experts-say-us-attack-on-cuba-was-manifestly-unlawful/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZVk0UkVTWkFYdlNpRGwyeGJma21TSlJFZHdCVVlyYkVyaUpqZVJUZkppc01NOWpwMmFHWmc3aWd5VlB3ZjRsaWNSQ3g3dExjVEtpanY1SldYV1FuYkRSUHRhNjRtREFiUDdNbTNIYkg2TUZKcFpRZmxJWmw3NnNKeTJaem5rcWhiTkdGcE5KczBHVGtQSDVlb0tqNlpYRS1yRXIyXy1XUFdiQkF0ZWZwWdIBtgFBVV95cUxOTWJuRHVXWEdZYUVpYjRuVWl6eE1uMjB1QWVtMjFNWkhHdXA0RUNpUHVZR0UzcjVqWEZQMndGNl9oSE1xcElvVjZCYnVtZVAwU0FpbGVsaFBXd1F4M1FXek1ZSnp0OXpraUgxWmtLcG9vOWlBY3M3RVllaWQ4ZVpsV1BEcTIyRDFCMDdPSTRMSXdHMGFBT0dyWmI5SnBnMkxBd0ZFVS1Hb1ZveVRLXzZKRTNqb2JQUQ?oc=5",
+     "via": "Google News",
      "published": "2026-12-30T06:34+00:00",
      "summary": ""
     },
@@ -404,13 +459,13 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful'",
-     "url": "https://www.reuters.com/legal/government/more-than-100-law-experts-say-letter-us-attack-cuba-was-manifestly-unlawful-2026-12-29/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
+     "via": "Google News",
      "published": "2026-12-30T03:17+00:00",
      "summary": ""
     }
    ],
-   "id": 3
+   "id": 4
   },
   {
    "independent_outlets": 2,
@@ -461,42 +516,42 @@
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 5
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Al Arabiya"
+    "Rio Times",
+    "Mysteel"
    ],
    "regions": [
-    "Europe",
-    "Middle East"
+    "China",
+    "Latin America"
    ],
-   "latest": "2026-12-30T22:33+00:00",
-   "earliest": "2026-12-30T06:34+00:00",
+   "latest": "2026-12-31T01:16+00:00",
+   "earliest": "2026-12-29T14:32+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
-     "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
+     "outlet": "Rio Times",
+     "region": "Latin America",
+     "title": "Brazil’s Vale Falls 1.76%, Near One-Year Low | Iron Ore, Dec 30",
+     "url": "https://www.riotimesonline.com/iron-ore-markets-latam-wednesday-december-30-2026/",
      "via": "",
-     "published": "2026-12-30T22:33+00:00",
-     "summary": ""
+     "published": "2026-12-31T01:16+00:00",
+     "summary": "Brazilian miner Vale slid for a fourth session to US$9.47, near its one-year low, as China's weak steel demand and a coming ore surplus weigh on iron ore. The post Brazil’s Vale Falls 1.76%, Near One-Year Low | Iron Ore, Dec 30 appeared first on The Rio Times ."
     },
     {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Trump vows ‘free Cuba’ as he defends attack at summit of Latin American allies",
-     "url": "https://english.alarabiya.net/News/world/2026/12/30/trump-vows-free-cuba-as-he-defends-attack-at-summit-of-latin-american-allies",
+     "outlet": "Mysteel",
+     "region": "China",
+     "title": "Imported iron ore prices: China's m...",
+     "url": "https://www.mysteel.net/price-summary/529968-imported-iron-ore-prices-chinas-major-cities",
      "via": "",
-     "published": "2026-12-30T06:34+00:00",
+     "published": "2026-12-29T14:32+00:00",
      "summary": ""
     }
    ],
-   "id": 5
+   "id": 6
   },
   {
    "independent_outlets": 2,
@@ -509,7 +564,7 @@
     "Europe",
     "Middle East"
    ],
-   "latest": "2026-12-30T21:55+00:00",
+   "latest": "2026-12-31T00:05+00:00",
    "earliest": "2026-12-30T16:01+00:00",
    "items": [
     {
@@ -518,7 +573,7 @@
      "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
      "url": "https://www.reuters.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-jazan-after-houthi-threats-2026-12-30/",
      "via": "",
-     "published": "2026-12-30T21:55+00:00",
+     "published": "2026-12-31T00:05+00:00",
      "summary": ""
     },
     {
@@ -531,7 +586,7 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -566,7 +621,7 @@
      "summary": "Three days after the US bombed the naval shipyard in Havana, President Díaz-Canel says Cuba will not \"kneel before the empire\" while Trump says both sides have had \"extremely good\" talks."
     }
    ],
-   "id": 7
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -601,7 +656,7 @@
      "summary": ""
     }
    ],
-   "id": 8
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -636,7 +691,42 @@
      "summary": "The funding comes as spills from Anglo’s Los Bronces copper mine have impacted water supply in Chile."
     }
    ],
-   "id": 9
+   "id": 10
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Euronews",
+    "ABC News (Australia)"
+   ],
+   "regions": [
+    "Europe",
+    "Oceania"
+   ],
+   "latest": "2026-12-30T11:46+00:00",
+   "earliest": "2026-12-29T20:31+00:00",
+   "items": [
+    {
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
+     "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
+     "via": "",
+     "published": "2026-12-30T11:46+00:00",
+     "summary": "China and North Korea have condemned Washington’s military action against Cuba, while US allies Japan, South Korea and the Philippines have stopped short of directly criticising the strikes."
+    },
+    {
+     "outlet": "ABC News (Australia)",
+     "region": "Oceania",
+     "title": "US allies criticise Cuba strike as America points finger at Iran",
+     "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
+     "via": "",
+     "published": "2026-12-29T20:31+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -671,7 +761,7 @@
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -706,7 +796,7 @@
      "summary": ""
     }
    ],
-   "id": 11
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -741,7 +831,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -776,7 +866,7 @@
      "summary": "The floating production facility for LNG Alliance is its first large-capacity LNG newbuild project."
     }
    ],
-   "id": 13
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -796,8 +886,8 @@
      "outlet": "Caixin Global",
      "region": "China",
      "title": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFAtT1Y2bS1mRVR2TkZmaXFKNU9pS0YzSmpJbEZwMXZQWXpYQTkwRllnZVd1cFBJejNvS2kxVVNhcGRlVFpaSV9KRXhiaGE4STllR2FjdkpfdHN5TllsbGNNdXJjLWMxOGVfQ0lxb1JjdGFYSmRiS0hGa18zSElSYnowNWo1N0p6NF9LemZYTHJJQ1I0NTI0bjBaSVVnU09KWDh1dncwSkw1bUZFZFVuZGpHS0l3X1Y3YnJF?oc=5",
-     "via": "Google News",
+     "url": "https://www.caixinglobal.com/2026-12-29/chinas-moore-threads-unveils-new-ai-chip-100000-gpu-cluster-plan-102520232.html",
+     "via": "",
      "published": "2026-12-29T10:06+00:00",
      "summary": ""
     },
@@ -811,7 +901,7 @@
      "summary": ""
     }
    ],
-   "id": 14
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -846,7 +936,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -880,7 +970,7 @@
      "summary": "Samsung SDI said Wednesday it would acquire Stellantis' 49 percent stake in their US battery joint venture, StarPlus Energy, for 1 trillion won ($751 million), gaining full control of a manufacturing base increasingly geared toward energy storage. Launched in 2022, StarPlus Energy was established in Kokomo, Indiana, to meet growing demand for electric vehicle batteries and develop a local battery "
     }
    ],
-   "id": 16
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -914,7 +1004,7 @@
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -948,7 +1038,7 @@
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -982,7 +1072,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 21
   }
  ]
 }
