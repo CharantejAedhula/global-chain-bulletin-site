@@ -1,76 +1,92 @@
 {
- "fetched_at": "2027-01-01T06:55:56+00:00",
+ "fetched_at": "2027-01-01T21:01:14+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 39,
- "items_read": 612,
+ "outlets_read": 24,
+ "items_read": 303,
  "feeds": {
   "Africanews": {
    "region": "Africa",
-   "items": 24,
+   "items": 19,
    "errors": []
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
    "items": 0,
-   "errors": []
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aminingweekly.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 18,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aecofinagency.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Caixin Global": {
    "region": "China",
    "items": 0,
    "errors": [
-    "https://news.google.com/rss/search?q=site%3Acaixinglobal.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 429: Too Many Requests"
+    "https://news.google.com/rss/search?q=site%3Acaixinglobal.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 503: Service Unavailable"
    ]
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 39,
+   "items": 31,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 13,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ayicaiglobal.com%20when%3A3d&hl=en-US: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Mysteel": {
    "region": "China",
-   "items": 57,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Amysteel.net%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 12,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aasia.nikkei.com%20when%3A3d&hl=en-US: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 3,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aenglish.kyodonews.net%20when%3A3d&hl: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 32,
+   "items": 38,
    "errors": []
   },
   "DigiTimes": {
    "region": "East Asia",
-   "items": 28,
+   "items": 24,
    "errors": []
   },
   "Reuters": {
    "region": "Europe",
-   "items": 29,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Areuters.com%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Financial Times": {
    "region": "Europe",
@@ -79,12 +95,12 @@
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 7,
+   "items": 8,
    "errors": []
   },
   "Euronews": {
    "region": "Europe",
-   "items": 14,
+   "items": 11,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -104,49 +120,60 @@
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 29,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aenglish.alarabiya.net%20when%3A3d&hl: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 26,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Atimesofisrael.com%20when%3A3d&hl=en-: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Amwaj.media": {
    "region": "Middle East",
    "items": 0,
-   "errors": []
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aamwaj.media%20when%3A3d&hl=en-US&gl=: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "MEED": {
    "region": "Middle East",
-   "items": 1,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ameed.com%20when%3A3d&hl=en-US&gl=US&: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Associated Press": {
    "region": "North America",
-   "items": 14,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aapnews.com%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 17,
+   "items": 12,
    "errors": []
   },
   "Axios": {
    "region": "North America",
-   "items": 11,
+   "items": 10,
    "errors": []
   },
   "CBC News": {
    "region": "North America",
-   "items": 5,
+   "items": 0,
    "errors": [
-    "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
+    "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out",
+    "https://news.google.com/rss/search?q=site%3Acbc.ca%20when%3A3d&hl=en-US&gl=US&ce: HTTPError: HTTP Error 503: Service Unavailable"
    ]
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 14,
+   "items": 13,
    "errors": []
   },
   "gCaptain": {
@@ -156,8 +183,10 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 14,
-   "errors": []
+   "items": 4,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Aabc.net.au%20when%3A3d&hl=en-US&gl=U: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Australian Financial Review": {
    "region": "Oceania",
@@ -166,8 +195,10 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 8,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Amining.com.au%20when%3A3d&hl=en-US&g: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "RNZ": {
    "region": "Oceania",
@@ -176,8 +207,10 @@
   },
   "Interfax": {
    "region": "Russia",
-   "items": 17,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Ainterfax.com%20when%3A3d&hl=en-US&gl: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "PortNews": {
    "region": "Russia",
@@ -186,25 +219,25 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 27,
+   "items": 31,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 19,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Abusiness-standard.com%20when%3A3d&hl: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 11,
+   "items": 14,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 3,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
@@ -213,8 +246,10 @@
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 10,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Athejakartapost.com%20when%3A3d&hl=en: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "VnExpress International": {
    "region": "Southeast Asia",
@@ -223,17 +258,19 @@
   },
   "MercoPress": {
    "region": "Latin America",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 31,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Abnamericas.com%20when%3A3d&hl=en-US&: HTTPError: HTTP Error 503: Service Unavailable"
+   ]
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 0,
+   "items": 6,
    "errors": []
   },
   "Newsroom Panama": {
@@ -244,40 +281,38 @@
  },
  "clusters": [
   {
-   "independent_outlets": 4,
+   "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Associated Press",
-    "VnExpress International",
-    "Al Jazeera"
+    "Bloomberg",
+    "Deutsche Welle",
+    "VnExpress International"
    ],
    "regions": [
     "Europe",
-    "Middle East",
     "North America",
     "Southeast Asia"
    ],
-   "latest": "2027-01-01T03:02+00:00",
-   "earliest": "2027-01-01T00:17+00:00",
+   "latest": "2027-01-01T16:30+00:00",
+   "earliest": "2027-01-01T01:37+00:00",
    "items": [
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "US raises tariff on Canadian autos, intensifying trade war",
-     "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney",
      "via": "",
-     "published": "2027-01-01T03:02+00:00",
-     "summary": ""
+     "published": "2027-01-01T16:30+00:00",
+     "summary": "Canadian Prime Minister Mark Carney faces another decision about whether he should retaliate against US tariffs after the White House opened up a new front in the trade battle between the two countries."
     },
     {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-     "url": "https://apnews.com/article/trump-autos-canada-tariffs-19cc3ebc5afa68049d39ff267957380b",
+     "outlet": "Deutsche Welle",
+     "region": "Europe",
+     "title": "US raises tariffs on Canadian vehicles, auto parts",
+     "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
      "via": "",
-     "published": "2027-01-01T02:26+00:00",
-     "summary": ""
+     "published": "2027-01-01T08:37+00:00",
+     "summary": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement."
     },
     {
      "outlet": "VnExpress International",
@@ -287,550 +322,112 @@
      "via": "",
      "published": "2027-01-01T01:37+00:00",
      "summary": "U.S. President Donald Trump on Thursday raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said."
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-     "via": "",
-     "published": "2027-01-01T00:17+00:00",
-     "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour."
     }
    ],
    "id": 1
   },
   {
-   "independent_outlets": 4,
+   "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Financial Times",
     "Al Jazeera",
-    "Business Standard"
+    "Euronews"
    ],
    "regions": [
     "Europe",
-    "Middle East",
-    "South Asia"
+    "Middle East"
    ],
-   "latest": "2027-01-01T02:59+00:00",
-   "earliest": "2026-12-31T03:27+00:00",
+   "latest": "2027-01-01T15:30+00:00",
+   "earliest": "2027-01-01T09:03+00:00",
    "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-     "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
-     "via": "",
-     "published": "2027-01-01T02:59+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Financial Times",
-     "region": "Europe",
-     "title": "Trump says ‘nothing imminent’ on Iran",
-     "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
-     "via": "",
-     "published": "2027-01-01T02:55+00:00",
-     "summary": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes"
-    },
     {
      "outlet": "Al Jazeera",
      "region": "Middle East",
-     "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
-     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+     "title": "Cuba’s Castro makes first address since US attack",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
      "via": "",
-     "published": "2027-01-01T00:16+00:00",
-     "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran."
+     "published": "2027-01-01T15:30+00:00",
+     "summary": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere."
     },
     {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Trump weighs fresh major strikes on Iran amid stalled diplomatic efforts",
-     "url": "https://www.business-standard.com/world-news/trump-weighs-fresh-major-strikes-on-iran-amid-stalled-diplomatic-efforts-126123100112_1.html",
+     "outlet": "Euronews",
+     "region": "Europe",
+     "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
+     "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
      "via": "",
-     "published": "2026-12-31T03:27+00:00",
-     "summary": ""
+     "published": "2027-01-01T09:03+00:00",
+     "summary": "Castro, who stepped down as president in 2018, remains influential on the island his family ruled for nearly six decades after the 1959 revolution, whose anniversary is marked every New Year's Day."
     }
    ],
    "id": 2
   },
   {
-   "independent_outlets": 3,
+   "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Al Jazeera",
-    "Reuters",
-    "Axios"
+    "The Hindu",
+    "Livemint / Economic Times"
    ],
    "regions": [
-    "Europe",
-    "Middle East",
-    "North America"
+    "South Asia"
    ],
-   "latest": "2027-01-01T02:18+00:00",
-   "earliest": "2026-12-31T23:44+00:00",
+   "latest": "2027-01-01T12:03+00:00",
+   "earliest": "2027-01-01T08:10+00:00",
    "items": [
     {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "Gross GST collections grew 24% to ₹2.16 lakh crore in December",
+     "url": "https://www.thehindu.com/business/Economy/gst-collections-december-data/article71879452.ece",
      "via": "",
-     "published": "2027-01-01T02:18+00:00",
-     "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act."
+     "published": "2027-01-01T12:03+00:00",
+     "summary": "While some tax experts said that revenue from imports outpacing domestic revenue was a concern, others said that domestic revenue itself showcases economic strength"
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-     "url": "https://www.reuters.com/world/us/trump-urges-use-cold-war-era-law-probe-those-accused-ties-cuban-government-2026-12-31/",
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "GST collections rise 15.8% in April-December, December mop-up jumps 24%",
+     "url": "https://www.livemint.com/news/gst-collections-december-gst-revenue-april-december-collections-import-revenue-domestic-gst-finance-ministry-11798787947291.html",
      "via": "",
-     "published": "2027-01-01T02:16+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
-     "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
-     "via": "",
-     "published": "2026-12-31T23:44+00:00",
-     "summary": "President Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare -era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his attacks on Cuba to escalate his campaign against domestic political opponents, resurrecting a McCarthy-era law that sought to outlaw the Communi"
+     "published": "2027-01-01T08:10+00:00",
+     "summary": "Gross GST collections reached ₹19.1 trillion in April-December, with December revenue rising 24% to ₹2.16 trillion on strong import-related receipts."
     }
    ],
    "id": 3
   },
   {
-   "independent_outlets": 3,
+   "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Times of Israel",
-    "Reuters",
-    "Al Arabiya"
+    "The Hindu",
+    "Livemint / Economic Times"
    ],
    "regions": [
-    "Europe",
-    "Middle East"
+    "South Asia"
    ],
-   "latest": "2026-12-31T15:06+00:00",
-   "earliest": "2026-12-31T14:03+00:00",
+   "latest": "2027-01-01T07:46+00:00",
+   "earliest": "2027-01-01T01:55+00:00",
    "items": [
     {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Saudi-led coalition says Houthis have begun laying naval mines in southern Red Sea",
-     "url": "https://www.timesofisrael.com/liveblog_entry/saudi-led-coalition-says-houthis-have-begun-laying-naval-mines-in-southern-red-sea/",
+     "outlet": "The Hindu",
+     "region": "South Asia",
+     "title": "ATF prices cut ₹19.68/litre; petrol, diesel and LPG remain unchanged",
+     "url": "https://www.thehindu.com/business/Economy/atf-price-cut-no-change-in-lpg-rates/article71878892.ece",
      "via": "",
-     "published": "2026-12-31T15:06+00:00",
-     "summary": ""
+     "published": "2027-01-01T07:46+00:00",
+     "summary": "This is the second straight monthly reduction, with rates being cut by ₹23.5 a litre on December 1, 2026."
     },
     {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea",
-     "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-southern-2026-12-31/",
+     "outlet": "Livemint / Economic Times",
+     "region": "South Asia",
+     "title": "Petrol, Diesel prices January 1, 2027: Check rates in Delhi, Mumbai, Kolkata, Noida, Gurgaon, Bengaluru, other cities",
+     "url": "https://www.livemint.com/news/india/petrol-diesel-prices-january-1-2027-check-rates-in-delhi-mumbai-kolkata-noida-gurgaon-bengaluru-other-cities-11798767797054.html",
      "via": "",
-     "published": "2026-12-31T14:32+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Houthis deploying drifting naval mines indiscriminately in southern Red Sea: Coalition",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/31/houthis-deploying-drifting-naval-mines-indiscriminately-in-southern-red-sea-coalition",
-     "via": "",
-     "published": "2026-12-31T14:03+00:00",
-     "summary": ""
+     "published": "2027-01-01T01:55+00:00",
+     "summary": "In Noida, petrol is retailing at ₹101.96 per litre, while diesel costs ₹95.44 per litre. Both rates remained unchanged from the previous day."
     }
    ],
    "id": 4
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2027-01-01T02:47+00:00",
-   "earliest": "2026-12-31T23:38+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
-     "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
-     "via": "",
-     "published": "2027-01-01T02:47+00:00",
-     "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "North Korean leader Kim Jong Un visits munitions factory, KCNA reports",
-     "url": "https://www.reuters.com/business/aerospace-defense/north-korean-leader-kim-jong-un-visits-munitions-factory-kcna-reports-2026-12-31/",
-     "via": "",
-     "published": "2026-12-31T23:38+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2027-01-01T01:34+00:00",
-   "earliest": "2026-12-31T21:43+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Nigeria recalls UN ambassador over Cuba remarks",
-     "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-     "via": "",
-     "published": "2027-01-01T01:34+00:00",
-     "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba",
-     "url": "https://www.reuters.com/world/africa/nigeria-recalls-un-ambassador-over-reported-remarks-us-strikes-cuba-2026-12-31/",
-     "via": "",
-     "published": "2026-12-31T21:43+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 6
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "MINING.COM"
-   ],
-   "regions": [
-    "North America",
-    "Oceania"
-   ],
-   "latest": "2026-12-31T22:06+00:00",
-   "earliest": "2026-12-30T14:28+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "ABx Group eyes rare earths deals as customers ask for more",
-     "url": "https://mining.com.au/abx-group-eyes-rare-earths-deals-as-customers-ask-for-more/",
-     "via": "",
-     "published": "2026-12-31T22:06+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "From dusty lists to $40 billion in deals: Most popular rare earth and critical minerals stories of 2026",
-     "url": "https://www.mining.com/rare-earth-critical-minerals-most-popular-stories-2026/",
-     "via": "",
-     "published": "2026-12-30T14:28+00:00",
-     "summary": "Washington went shopping, Beijing tightened its grip and Japan dug six kilometers under the sea. The year in rare earths and other critical minerals."
-    }
-   ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Associated Press"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-31T21:46+00:00",
-   "earliest": "2026-12-31T20:17+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Cuba releases dissident detained shortly after US attack, activist group says",
-     "url": "https://www.reuters.com/world/americas/cuba-releases-dissident-detained-shortly-after-us-attack-activist-group-says-2026-12-31/",
-     "via": "",
-     "published": "2026-12-31T21:46+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Cuba releases opposition activist detained after US strike but places him under house arrest",
-     "url": "https://apnews.com/article/cuba-detention-dissident-manuel-cuesta-morua-2b000dc8097efe2d6ff90db816fbc5bc",
-     "via": "",
-     "published": "2026-12-31T20:17+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 8
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Oceania"
-   ],
-   "latest": "2026-12-31T21:11+00:00",
-   "earliest": "2026-12-31T20:21+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Oil leads 2026 commodity gains as precious metals tumble",
-     "url": "https://mining.com.au/oil-leads-2026-commodity-gains-as-precious-metals-tumble/",
-     "via": "",
-     "published": "2026-12-31T21:11+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-     "url": "https://www.reuters.com/business/energy/oil-top-gainer-among-commodities-2026-precious-metals-take-beating-2026-12-31/",
-     "via": "",
-     "published": "2026-12-31T20:21+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Axios",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-31T20:41+00:00",
-   "earliest": "2026-12-31T20:09+00:00",
-   "items": [
-    {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "Virginia is the 5th state this month to declare a cyber emergency",
-     "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
-     "via": "",
-     "published": "2026-12-31T20:41+00:00",
-     "summary": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke emergency powers as AI supercharges hacking around the world. Why it matters : State and federal agencies have found themselves on the front lines of a December surge in cyberattacks that experts warn could foreshadow an even more disruptive 2027. "
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
-     "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/",
-     "via": "",
-     "published": "2026-12-31T20:09+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Australian Financial Review",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East",
-    "Oceania"
-   ],
-   "latest": "2026-12-31T19:30+00:00",
-   "earliest": "2026-12-31T09:06+00:00",
-   "items": [
-    {
-     "outlet": "Australian Financial Review",
-     "region": "Oceania",
-     "title": "Mideast war risk spikes on speculation over new Iran strikes",
-     "url": "https://www.afr.com/world/middle-east/mideast-war-risk-spikes-on-speculation-over-new-iran-strikes-20270101-p61ple?ref=rss&utm_medium=rss&utm_source=rss_feed",
-     "via": "",
-     "published": "2026-12-31T19:30+00:00",
-     "summary": "The Israel Defence Forces, which continues to operate at an elevated level of readiness, is working on a list of possible Iranian targets if the US decides to strike."
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Amid speculation about new US strikes, Iranian FM says country more ready for war than ever",
-     "url": "https://www.timesofisrael.com/liveblog_entry/amid-speculation-about-new-us-strikes-iranian-fm-says-country-more-ready-for-war-than-ever/",
-     "via": "",
-     "published": "2026-12-31T09:06+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "The Straits Times"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-31T19:20+00:00",
-   "earliest": "2026-12-30T21:32+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-     "url": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/",
-     "via": "",
-     "published": "2026-12-31T19:20+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "US Fed minutes show strong lean to more rate hikes, heightened inflation concern",
-     "url": "https://www.straitstimes.com/business/economy/us-fed-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
-     "via": "",
-     "published": "2026-12-30T21:32+00:00",
-     "summary": "Investors expect the Fed to raise interest rates again at their upcoming Jan 26-27 meeting."
-    }
-   ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Africanews"
-   ],
-   "regions": [
-    "Africa",
-    "Europe"
-   ],
-   "latest": "2026-12-31T15:05+00:00",
-   "earliest": "2026-12-31T09:43+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Trump removes South Africa, Rwanda from duty-free trade program",
-     "url": "https://www.reuters.com/world/africa/trump-ends-rwanda-south-africas-beneficiary-trade-status-january-1-2026-12-31/",
-     "via": "",
-     "published": "2026-12-31T15:05+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "South Africa and Rwanda brace for loss of access to US free-trade deal",
-     "url": "http://www.africanews.com/2026/12/31/south-africa-and-rwanda-brace-for-loss-of-access-to-us-free-trade-deal/",
-     "via": "",
-     "published": "2026-12-31T09:43+00:00",
-     "summary": "For more than two decades, the African Growth and Opportunity Act has given eligible sub-Saharan African nations duty-free access to the US market. The act has been a boon for manufacturing, agriculture and the automotive industry. But come January 1, South Africa and Rwanda will be excluded."
-    }
-   ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Times of Israel",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-31T07:23+00:00",
-   "earliest": "2026-12-31T05:32+00:00",
-   "items": [
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "US intel does not back Trump’s claim Cuba building missiles, sources say",
-     "url": "https://www.timesofisrael.com/us-intel-does-not-back-trumps-claim-cuba-building-missiles-sources-say/",
-     "via": "",
-     "published": "2026-12-31T07:23+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-     "url": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
-     "via": "",
-     "published": "2026-12-31T05:32+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Jakarta Post",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-30T06:32+00:00",
-   "earliest": "2026-12-30T06:18+00:00",
-   "items": [
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Americas",
-     "url": "https://www.thejakartapost.com/world/2026/12/30/over-100-international-law-experts-say-us-attack-on-cuba-was-manifestly-unlawful",
-     "via": "",
-     "published": "2026-12-30T06:32+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Over 100 international law experts say US attack on Cuba was ‘manifestly unlawful’",
-     "url": "https://www.timesofisrael.com/over-100-international-law-experts-say-us-attack-on-cuba-was-manifestly-unlawful/",
-     "via": "",
-     "published": "2026-12-30T06:18+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -864,41 +461,7 @@
      "summary": "President Trump met with his national security team Wednesday evening to discuss his next move in Iran, two U.S. officials said. Why it matters: Trump is weighing whether to resume major combat operations in Iran in the coming days, sources say. Driving the news: On Tuesday, a U.S. team led by Vice President Vance met an Israeli team led by Prime Minister Gadi Eisenkot's national security adviser,"
     }
    ],
-   "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2026-12-30T17:23+00:00",
-   "earliest": "2026-12-30T17:16+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Strike Hits Bus in Northern Lebanon",
-     "url": "https://english.alarabiya.net/webtv/media/2026/12/30/strike-hits-bus-in-northern-lebanon",
-     "via": "",
-     "published": "2026-12-30T17:23+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Israel strikes bus in northern Lebanon that it says contained Hezbollah arms shipment",
-     "url": "https://www.timesofisrael.com/israel-strikes-bus-in-northern-lebanon-that-it-says-contained-hezbollah-arms-shipment/",
-     "via": "",
-     "published": "2026-12-30T17:16+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 17
+   "id": 5
   }
  ]
 }
