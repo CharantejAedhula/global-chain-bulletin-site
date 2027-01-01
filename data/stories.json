@@ -1,9 +1,9 @@
 {
- "fetched_at": "2027-01-01T00:56:34+00:00",
+ "fetched_at": "2027-01-01T01:40:28+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 39,
- "items_read": 636,
+ "items_read": 638,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,10 +12,8 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 0,
-   "errors": [
-    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 4,
+   "errors": []
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -49,7 +47,7 @@
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 14,
+   "items": 12,
    "errors": []
   },
   "Kyodo News": {
@@ -69,12 +67,12 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 29,
+   "items": 28,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Deutsche Welle": {
@@ -99,7 +97,7 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 7,
+   "items": 8,
    "errors": []
   },
   "Al Arabiya": {
@@ -109,7 +107,7 @@
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 27,
+   "items": 26,
    "errors": []
   },
   "Amwaj.media": {
@@ -124,7 +122,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 14,
+   "items": 15,
    "errors": []
   },
   "Bloomberg": {
@@ -146,7 +144,7 @@
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 11,
+   "items": 14,
    "errors": []
   },
   "gCaptain": {
@@ -201,8 +199,10 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   "The Straits Times": {
    "region": "Southeast Asia",
@@ -231,7 +231,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "Newsroom Panama": {
@@ -253,7 +253,7 @@
     "Europe",
     "North America"
    ],
-   "latest": "2026-12-31T21:13+00:00",
+   "latest": "2026-12-31T23:26+00:00",
    "earliest": "2026-12-31T03:11+00:00",
    "items": [
     {
@@ -262,7 +262,7 @@
      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
      "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
      "via": "",
-     "published": "2026-12-31T21:13+00:00",
+     "published": "2026-12-31T23:26+00:00",
      "summary": ""
     },
     {
@@ -387,6 +387,41 @@
    "same_headline_groups": [],
    "outlets": [
     "Reuters",
+    "Axios"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2027-01-01T00:47+00:00",
+   "earliest": "2026-12-31T23:44+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+     "url": "https://www.reuters.com/world/us/trump-urges-use-cold-war-era-law-probe-those-accused-ties-cuban-government-2026-12-31/",
+     "via": "",
+     "published": "2027-01-01T00:47+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
+     "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
+     "via": "",
+     "published": "2026-12-31T23:44+00:00",
+     "summary": "President Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare -era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his attacks on Cuba to escalate his campaign against domestic political opponents, resurrecting a McCarthy-era law that sought to outlaw the Communi"
+    }
+   ],
+   "id": 4
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
     "Al Jazeera"
    ],
    "regions": [
@@ -413,41 +448,6 @@
      "via": "",
      "published": "2027-01-01T00:17+00:00",
      "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour."
-    }
-   ],
-   "id": 4
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Axios",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2026-12-31T23:44+00:00",
-   "earliest": "2026-12-31T23:28+00:00",
-   "items": [
-    {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
-     "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
-     "via": "",
-     "published": "2026-12-31T23:44+00:00",
-     "summary": "President Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare -era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his attacks on Cuba to escalate his campaign against domestic political opponents, resurrecting a McCarthy-era law that sought to outlaw the Communi"
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-     "url": "https://www.reuters.com/world/us/trump-urges-use-cold-war-era-law-probe-those-accused-ties-cuban-government-2026-12-31/",
-     "via": "",
-     "published": "2026-12-31T23:28+00:00",
-     "summary": ""
     }
    ],
    "id": 5
@@ -499,7 +499,7 @@
     "North America"
    ],
    "latest": "2026-12-31T21:46+00:00",
-   "earliest": "2026-12-31T20:17+00:00",
+   "earliest": "2026-12-31T21:03+00:00",
    "items": [
     {
      "outlet": "Reuters",
@@ -516,7 +516,7 @@
      "title": "Cuba releases opposition activist detained after US strike but places him under house arrest",
      "url": "https://apnews.com/article/cuba-detention-dissident-manuel-cuesta-morua-2b000dc8097efe2d6ff90db816fbc5bc",
      "via": "",
-     "published": "2026-12-31T20:17+00:00",
+     "published": "2026-12-31T21:03+00:00",
      "summary": ""
     }
    ],
@@ -811,16 +811,16 @@
    "regions": [
     "Middle East"
    ],
-   "latest": "2026-12-30T18:18+00:00",
+   "latest": "2026-12-30T17:23+00:00",
    "earliest": "2026-12-30T17:16+00:00",
    "items": [
     {
      "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "Israel Releases Video of Strike on Hezbollah Arms Shipment",
-     "url": "https://english.alarabiya.net/webtv/media/2026/12/30/israel-releases-video-of-strike-on-hezbollah-arms-shipment",
+     "title": "Strike Hits Bus in Northern Lebanon",
+     "url": "https://english.alarabiya.net/webtv/media/2026/12/30/strike-hits-bus-in-northern-lebanon",
      "via": "",
-     "published": "2026-12-30T18:18+00:00",
+     "published": "2026-12-30T17:23+00:00",
      "summary": ""
     },
     {
@@ -868,6 +868,40 @@
     }
    ],
    "id": 17
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "BNamericas",
+    "MercoPress"
+   ],
+   "regions": [
+    "Latin America"
+   ],
+   "latest": "2026-12-29T09:50+00:00",
+   "earliest": "2026-12-29T03:39+00:00",
+   "items": [
+    {
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "Daily headlines: US strike on Cuba divides Latin America",
+     "url": "https://www.bnamericas.com/en/news/daily-headlines-us-strike-on-cuba-divides-latin-america",
+     "via": "",
+     "published": "2026-12-29T09:50+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "MercoPress",
+     "region": "Latin America",
+     "title": "Cuba strike: Argentina and Colombia back it, Brazil and Mexico condemn it",
+     "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+     "via": "",
+     "published": "2026-12-29T03:39+00:00",
+     "summary": "The US air strike on facilities in Havana has divided Latin American governments. Argentina and Colombia backed the operation, while Brazil and Mexico condemned it as a violation of international law. Chile called for dialogue, Peru avoided condemning it and Venezuela remained silent."
+    }
+   ],
+   "id": 18
   }
  ]
 }
