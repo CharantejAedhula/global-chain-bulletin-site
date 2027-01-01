@@ -1,9 +1,9 @@
 {
- "fetched_at": "2027-01-01T01:55:41+00:00",
+ "fetched_at": "2027-01-01T03:38:13+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 39,
- "items_read": 633,
+ "outlets_read": 40,
+ "items_read": 639,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -32,17 +32,17 @@
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 41,
+   "items": 39,
    "errors": []
   },
   "Yicai Global": {
    "region": "China",
-   "items": 14,
+   "items": 15,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 52,
+   "items": 55,
    "errors": []
   },
   "Nikkei Asia": {
@@ -52,7 +52,7 @@
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 3,
+   "items": 2,
    "errors": []
   },
   "The Korea Herald": {
@@ -67,12 +67,12 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 28,
+   "items": 30,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 3,
+   "items": 4,
    "errors": []
   },
   "Deutsche Welle": {
@@ -97,7 +97,7 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 9,
+   "items": 11,
    "errors": []
   },
   "Al Arabiya": {
@@ -117,17 +117,17 @@
   },
   "MEED": {
    "region": "Middle East",
-   "items": 0,
+   "items": 1,
    "errors": []
   },
   "Associated Press": {
    "region": "North America",
-   "items": 14,
+   "items": 13,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 17,
+   "items": 18,
    "errors": []
   },
   "Axios": {
@@ -164,7 +164,7 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 12,
+   "items": 10,
    "errors": []
   },
   "RNZ": {
@@ -184,12 +184,12 @@
   },
   "The Hindu": {
    "region": "South Asia",
-   "items": 28,
+   "items": 27,
    "errors": []
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 21,
+   "items": 19,
    "errors": []
   },
   "Livemint / Economic Times": {
@@ -211,12 +211,12 @@
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 18,
+   "items": 12,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 9,
+   "items": 10,
    "errors": []
   },
   "MercoPress": {
@@ -226,12 +226,12 @@
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 30,
+   "items": 29,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 3,
+   "items": 10,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,28 +242,49 @@
  },
  "clusters": [
   {
-   "independent_outlets": 3,
+   "independent_outlets": 5,
    "same_headline_groups": [],
    "outlets": [
     "Reuters",
+    "Financial Times",
+    "Al Jazeera",
     "gCaptain",
     "Axios"
    ],
    "regions": [
     "Europe",
+    "Middle East",
     "North America"
    ],
-   "latest": "2026-12-31T23:26+00:00",
+   "latest": "2027-01-01T02:59+00:00",
    "earliest": "2026-12-31T03:11+00:00",
    "items": [
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
      "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
      "via": "",
-     "published": "2026-12-31T23:26+00:00",
+     "published": "2027-01-01T02:59+00:00",
      "summary": ""
+    },
+    {
+     "outlet": "Financial Times",
+     "region": "Europe",
+     "title": "Trump says ‘nothing imminent’ on Iran",
+     "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+     "via": "",
+     "published": "2027-01-01T02:55+00:00",
+     "summary": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+     "via": "",
+     "published": "2027-01-01T00:16+00:00",
+     "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran."
     },
     {
      "outlet": "gCaptain",
@@ -285,6 +306,98 @@
     }
    ],
    "id": 1
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Rio Times",
+    "VnExpress International",
+    "Al Jazeera"
+   ],
+   "regions": [
+    "Latin America",
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "latest": "2027-01-01T02:19+00:00",
+   "earliest": "2027-01-01T00:17+00:00",
+   "items": [
+    {
+     "outlet": "Rio Times",
+     "region": "Latin America",
+     "title": "Trump Raises Tariff on Canada’s Cars to 35%",
+     "url": "https://www.riotimesonline.com/trump-raises-tariff-canada-cars-35-percent-mexico/",
+     "via": "",
+     "published": "2027-01-01T02:19+00:00",
+     "summary": "A new US order puts a 35% tariff on Canadian cars and car parts. Canada calls it a breach of the North American trade pact, which also includes Mexico. The post Trump Raises Tariff on Canada’s Cars to 35% appeared first on The Rio Times ."
+    },
+    {
+     "outlet": "VnExpress International",
+     "region": "Southeast Asia",
+     "title": "US raises tariff on Canadian autos to 35% from 25%",
+     "url": "https://e.vnexpress.net/news/business/economy/us-raises-tariff-on-canadian-autos-to-35-from-25-5162538.html",
+     "via": "",
+     "published": "2027-01-01T01:37+00:00",
+     "summary": "U.S. President Donald Trump on Thursday raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said."
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+     "via": "",
+     "published": "2027-01-01T00:17+00:00",
+     "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour."
+    }
+   ],
+   "id": 2
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "Reuters",
+    "Axios"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "North America"
+   ],
+   "latest": "2027-01-01T02:18+00:00",
+   "earliest": "2026-12-31T23:44+00:00",
+   "items": [
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+     "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+     "via": "",
+     "published": "2027-01-01T02:18+00:00",
+     "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+     "url": "https://www.reuters.com/world/us/trump-urges-use-cold-war-era-law-probe-those-accused-ties-cuban-government-2026-12-31/",
+     "via": "",
+     "published": "2027-01-01T02:16+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
+     "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
+     "via": "",
+     "published": "2026-12-31T23:44+00:00",
+     "summary": "President Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare -era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his attacks on Cuba to escalate his campaign against domestic political opponents, resurrecting a McCarthy-era law that sought to outlaw the Communi"
+    }
+   ],
+   "id": 3
   },
   {
    "independent_outlets": 3,
@@ -329,128 +442,77 @@
      "summary": ""
     }
    ],
-   "id": 2
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [
-    [
-     "Africanews",
-     "Al Arabiya"
-    ]
-   ],
-   "outlets": [
-    "Africanews",
-    "Al Arabiya",
-    "The Jakarta Post"
-   ],
-   "regions": [
-    "Africa",
-    "Middle East",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-30T10:26+00:00",
-   "earliest": "2026-12-29T02:17+00:00",
-   "items": [
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Gaza war death toll reaches 75,000, health ministry says",
-     "url": "http://www.africanews.com/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry-says/",
-     "via": "",
-     "published": "2026-12-30T10:26+00:00",
-     "summary": "1975,000 Palestinian deaths. A devastating milestone in the Israel-Hamas war, according to Gaza’s Health Ministry. Despite a fragile ceasefire, Israeli military operations continue."
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Gaza war death toll reaches 75,000, health ministry says",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry-says",
-     "via": "",
-     "published": "2026-12-29T08:00+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Gaza war death toll reaches 75,000: health ministry",
-     "url": "https://www.thejakartapost.com/world/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry?utm_source",
-     "via": "",
-     "published": "2026-12-29T02:17+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 3
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Axios"
-   ],
-   "regions": [
-    "Europe",
-    "North America"
-   ],
-   "latest": "2027-01-01T00:47+00:00",
-   "earliest": "2026-12-31T23:44+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-     "url": "https://www.reuters.com/world/us/trump-urges-use-cold-war-era-law-probe-those-accused-ties-cuban-government-2026-12-31/",
-     "via": "",
-     "published": "2027-01-01T00:47+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
-     "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
-     "via": "",
-     "published": "2026-12-31T23:44+00:00",
-     "summary": "President Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare -era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his attacks on Cuba to escalate his campaign against domestic political opponents, resurrecting a McCarthy-era law that sought to outlaw the Communi"
-    }
-   ],
    "id": 4
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Al Jazeera"
+    "Newsroom Panama",
+    "Bloomberg"
+   ],
+   "regions": [
+    "Latin America",
+    "North America"
+   ],
+   "latest": "2027-01-01T03:06+00:00",
+   "earliest": "2027-01-01T01:23+00:00",
+   "items": [
+    {
+     "outlet": "Newsroom Panama",
+     "region": "Latin America",
+     "title": "The Odebrecht Case: Ricardo Martinelli and 10 Others Sentenced in Panama.",
+     "url": "https://newsroompanama.com/2026/12/31/the-odebrecht-case-ricardo-martinelli-and-10-others-sentenced-in-panama/",
+     "via": "",
+     "published": "2027-01-01T03:06+00:00",
+     "summary": "The First Criminal Court issued a mixed ruling in the Odebrecht case in Panama, finding... The post The Odebrecht Case: Ricardo Martinelli and 10 Others Sentenced in Panama. appeared first on Newsroom Panama ."
+    },
+    {
+     "outlet": "Bloomberg",
+     "region": "North America",
+     "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+     "via": "",
+     "published": "2027-01-01T01:23+00:00",
+     "summary": "A criminal court in Panama convicted former President Ricardo Martinelli of money laundering in a corruption case centered on a decade-old bribery scandal involving Brazilian construction company Odebrecht."
+    }
+   ],
+   "id": 5
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Al Jazeera",
+    "Reuters"
    ],
    "regions": [
     "Europe",
     "Middle East"
    ],
-   "latest": "2027-01-01T00:31+00:00",
-   "earliest": "2027-01-01T00:17+00:00",
+   "latest": "2027-01-01T01:34+00:00",
+   "earliest": "2026-12-31T21:43+00:00",
    "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "US raises tariff on Canadian autos, intensifying trade war",
-     "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
-     "via": "",
-     "published": "2027-01-01T00:31+00:00",
-     "summary": ""
-    },
     {
      "outlet": "Al Jazeera",
      "region": "Middle East",
-     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+     "title": "Nigeria recalls UN ambassador over Cuba remarks",
+     "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
      "via": "",
-     "published": "2027-01-01T00:17+00:00",
-     "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour."
+     "published": "2027-01-01T01:34+00:00",
+     "summary": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba",
+     "url": "https://www.reuters.com/world/africa/nigeria-recalls-un-ambassador-over-reported-remarks-us-strikes-cuba-2026-12-31/",
+     "via": "",
+     "published": "2026-12-31T21:43+00:00",
+     "summary": ""
     }
    ],
-   "id": 5
+   "id": 6
   },
   {
    "independent_outlets": 2,
@@ -485,7 +547,7 @@
      "summary": ""
     }
    ],
-   "id": 6
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -520,7 +582,7 @@
      "summary": "Washington went shopping, Beijing tightened its grip and Japan dug six kilometers under the sea. The year in rare earths and other critical minerals."
     }
    ],
-   "id": 7
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -534,7 +596,7 @@
     "North America"
    ],
    "latest": "2026-12-31T21:46+00:00",
-   "earliest": "2026-12-31T21:03+00:00",
+   "earliest": "2026-12-31T20:17+00:00",
    "items": [
     {
      "outlet": "Reuters",
@@ -551,11 +613,11 @@
      "title": "Cuba releases opposition activist detained after US strike but places him under house arrest",
      "url": "https://apnews.com/article/cuba-detention-dissident-manuel-cuesta-morua-2b000dc8097efe2d6ff90db816fbc5bc",
      "via": "",
-     "published": "2026-12-31T21:03+00:00",
+     "published": "2026-12-31T20:17+00:00",
      "summary": ""
     }
    ],
-   "id": 8
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -590,7 +652,7 @@
      "summary": ""
     }
    ],
-   "id": 9
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -625,7 +687,42 @@
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 11
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Australian Financial Review",
+    "Times of Israel"
+   ],
+   "regions": [
+    "Middle East",
+    "Oceania"
+   ],
+   "latest": "2026-12-31T19:30+00:00",
+   "earliest": "2026-12-31T09:06+00:00",
+   "items": [
+    {
+     "outlet": "Australian Financial Review",
+     "region": "Oceania",
+     "title": "Mideast war risk spikes on speculation over new Iran strikes",
+     "url": "https://www.afr.com/world/middle-east/mideast-war-risk-spikes-on-speculation-over-new-iran-strikes-20270101-p61ple?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "via": "",
+     "published": "2026-12-31T19:30+00:00",
+     "summary": "The Israel Defence Forces, which continues to operate at an elevated level of readiness, is working on a list of possible Iranian targets if the US decides to strike."
+    },
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "Amid speculation about new US strikes, Iranian FM says country more ready for war than ever",
+     "url": "https://www.timesofisrael.com/liveblog_entry/amid-speculation-about-new-us-strikes-iranian-fm-says-country-more-ready-for-war-than-ever/",
+     "via": "",
+     "published": "2026-12-31T09:06+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -660,7 +757,7 @@
      "summary": "Investors expect the Fed to raise interest rates again at their upcoming Jan 26-27 meeting."
     }
    ],
-   "id": 11
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -695,7 +792,7 @@
      "summary": "For more than two decades, the African Growth and Opportunity Act has given eligible sub-Saharan African nations duty-free access to the US market. The act has been a boon for manufacturing, agriculture and the automotive industry. But come January 1, South Africa and Rwanda will be excluded."
     }
    ],
-   "id": 12
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -730,42 +827,7 @@
      "summary": ""
     }
    ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "South China Morning Post",
-    "Times of Israel"
-   ],
-   "regions": [
-    "China",
-    "Middle East"
-   ],
-   "latest": "2026-12-29T17:48+00:00",
-   "earliest": "2026-12-29T02:57+00:00",
-   "items": [
-    {
-     "outlet": "South China Morning Post",
-     "region": "China",
-     "title": "US and China clash at UN Security Council over strikes on Cuba",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379725/world-powers-urge-us-halt-cuba-strikes-emergency-un-security-council-session",
-     "via": "",
-     "published": "2026-12-29T17:48+00:00",
-     "summary": "The two largest United Nations donors clashed at an emergency session of the UN Security Council on Tuesday, with the US accusing Cuba of hosting “some of the largest military and intelligence sites from China” and China decrying the claim as “utterly groundless”. “I also wish to stress that fabrications and smears cannot justify the US military strikes, sanctions and embargo against Cuba,” added "
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Cuba’s leader accuses US of ‘genocide’ as UN Security Council to convene over strikes",
-     "url": "https://www.timesofisrael.com/cubas-leader-accuses-us-of-genocide-as-un-security-council-to-convene-over-strikes/",
-     "via": "",
-     "published": "2026-12-29T02:57+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 14
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -800,7 +862,7 @@
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -834,7 +896,7 @@
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -846,29 +908,29 @@
    "regions": [
     "Middle East"
    ],
-   "latest": "2026-12-30T18:18+00:00",
+   "latest": "2026-12-30T17:23+00:00",
    "earliest": "2026-12-30T17:16+00:00",
    "items": [
     {
      "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "Israel Releases Video of Strike on Hezbollah Arms Shipment",
-     "url": "https://english.alarabiya.net/webtv/media/2026/12/30/israel-releases-video-of-strike-on-hezbollah-arms-shipment",
+     "title": "Strike Hits Bus in Northern Lebanon",
+     "url": "https://english.alarabiya.net/webtv/media/2026/12/30/strike-hits-bus-in-northern-lebanon",
      "via": "",
-     "published": "2026-12-30T18:18+00:00",
+     "published": "2026-12-30T17:23+00:00",
      "summary": ""
     },
     {
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "Israel strikes bus in northern Lebanon that it says contained Hezbollah arms shipment",
-     "url": "https://www.timesofisrael.com/israel-strikes-bus-in-northern-lebanon-that-it-says-contained-hezbollah-arms-shipment/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEpNMElFTl9PdkRYdEFIZkV2bjltWGtPOUhDYnh4dUR4ZjZDOU1TbG5mQzVVRVJCVjkzeVNFNTVMX284NWVNcldoX25Ma2RqNm9MQVd5WU10aU16bV96QmVBRTItVXJsX1A4YkV3RVg2MVR2djB1VUFLZ01YeG0zaEN1Y0RPMlA0SWp3bF84bjRIMGYxSmVLNTdHQ1ZzREFnaUFRUEFpQ0FmbHpSdTVjNE55cjBib2vSAbwBQVVfeXFMTmdpVkhqXzhQZmRGTXlld3pIaFpqWVhfMDQyTl9JUlFUdWNINEFtejV3OHlBTHhWbHJrSXVJWDhOYVBfcnZleDhhakE3aGduZmhXbk1VVjVOLV9WZmpnSnR1MlNFSmlfTHh3UVE1U0dGZ241T1VtQWFqZHF4WmxZcHVFVVJIVFQyUXJscHd4bmZVWFQtdVB2cVg0M1VzWVBWRTlVMENOTEZ1dWc3NG5wN0xRZndYSUJtVGlrcFg?oc=5",
+     "via": "Google News",
      "published": "2026-12-30T17:16+00:00",
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -902,7 +964,7 @@
      "summary": "US President Donald Trump said the strikes targeted what Washington described as Cuba's offensive military capabilities, while warning of further action if Havana retaliates."
     }
    ],
-   "id": 18
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -936,7 +998,7 @@
      "summary": "The US air strike on facilities in Havana has divided Latin American governments. Argentina and Colombia backed the operation, while Brazil and Mexico condemned it as a violation of international law. Chile called for dialogue, Peru avoided condemning it and Venezuela remained silent."
     }
    ],
-   "id": 19
+   "id": 20
   }
  ]
 }
