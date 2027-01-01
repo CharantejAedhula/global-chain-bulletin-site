@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-31T20:41:48+00:00",
+ "fetched_at": "2027-01-01T00:56:34+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
  "outlets_read": 39,
- "items_read": 647,
+ "items_read": 636,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,8 +12,10 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 4,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -27,12 +29,12 @@
   },
   "Caixin Global": {
    "region": "China",
-   "items": 10,
+   "items": 9,
    "errors": []
   },
   "South China Morning Post": {
    "region": "China",
-   "items": 40,
+   "items": 41,
    "errors": []
   },
   "Yicai Global": {
@@ -42,17 +44,17 @@
   },
   "Mysteel": {
    "region": "China",
-   "items": 50,
+   "items": 51,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 15,
+   "items": 14,
    "errors": []
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 2,
+   "items": 3,
    "errors": []
   },
   "The Korea Herald": {
@@ -67,12 +69,12 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 28,
+   "items": 29,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 5,
+   "items": 4,
    "errors": []
   },
   "Deutsche Welle": {
@@ -97,17 +99,17 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 8,
+   "items": 7,
    "errors": []
   },
   "Al Arabiya": {
    "region": "Middle East",
-   "items": 28,
+   "items": 29,
    "errors": []
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 24,
+   "items": 27,
    "errors": []
   },
   "Amwaj.media": {
@@ -122,12 +124,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 19,
+   "items": 14,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 18,
+   "items": 17,
    "errors": []
   },
   "Axios": {
@@ -137,14 +139,14 @@
   },
   "CBC News": {
    "region": "North America",
-   "items": 8,
+   "items": 5,
    "errors": [
     "https://www.cbc.ca/webfeed/rss/rss-business: TimeoutError: The read operation timed out"
    ]
   },
   "MINING.COM": {
    "region": "North America",
-   "items": 12,
+   "items": 11,
    "errors": []
   },
   "gCaptain": {
@@ -154,17 +156,17 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 12,
+   "items": 13,
    "errors": []
   },
   "Australian Financial Review": {
    "region": "Oceania",
-   "items": 7,
+   "items": 6,
    "errors": []
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 14,
+   "items": 13,
    "errors": []
   },
   "RNZ": {
@@ -189,29 +191,27 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 20,
+   "items": 21,
    "errors": []
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 11,
+   "items": 10,
    "errors": []
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 0,
-   "errors": [
-    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
-   ]
+   "items": 4,
+   "errors": []
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 21,
+   "items": 20,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 19,
+   "items": 18,
    "errors": []
   },
   "VnExpress International": {
@@ -231,7 +231,7 @@
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,21 +242,19 @@
  },
  "clusters": [
   {
-   "independent_outlets": 4,
+   "independent_outlets": 3,
    "same_headline_groups": [],
    "outlets": [
     "Reuters",
     "gCaptain",
-    "Axios",
-    "Australian Financial Review"
+    "Axios"
    ],
    "regions": [
     "Europe",
-    "North America",
-    "Oceania"
+    "North America"
    ],
-   "latest": "2026-12-31T18:49+00:00",
-   "earliest": "2026-12-31T02:26+00:00",
+   "latest": "2026-12-31T21:13+00:00",
+   "earliest": "2026-12-31T03:11+00:00",
    "items": [
     {
      "outlet": "Reuters",
@@ -264,7 +262,7 @@
      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
      "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
      "via": "",
-     "published": "2026-12-31T18:49+00:00",
+     "published": "2026-12-31T21:13+00:00",
      "summary": ""
     },
     {
@@ -284,80 +282,9 @@
      "via": "",
      "published": "2026-12-31T03:11+00:00",
      "summary": "President Trump met with his national security team Wednesday evening to discuss his next move in Iran, two U.S. officials said. Why it matters: Trump is weighing whether to resume major combat operations in Iran in the coming days, sources say. Driving the news: On Tuesday, a U.S. team led by Vice President Vance met an Israeli team led by Prime Minister Gadi Eisenkot's national security adviser,"
-    },
-    {
-     "outlet": "Australian Financial Review",
-     "region": "Oceania",
-     "title": "Trump considers new round of strikes against Iran",
-     "url": "https://www.afr.com/world/north-america/trump-considers-new-round-of-strikes-against-iran-20261231-p61pij?ref=rss&utm_medium=rss&utm_source=rss_feed",
-     "via": "",
-     "published": "2026-12-31T02:26+00:00",
-     "summary": "Top White House officials met on Thursday (AEDT) at Mar-a-Lago, the president’s Florida residence, to discuss options."
     }
    ],
    "id": 1
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [
-    [
-     "Africanews",
-     "Al Arabiya"
-    ]
-   ],
-   "outlets": [
-    "Africanews",
-    "Al Arabiya",
-    "The Jakarta Post",
-    "Associated Press"
-   ],
-   "regions": [
-    "Africa",
-    "Middle East",
-    "North America",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-30T10:26+00:00",
-   "earliest": "2026-12-28T20:50+00:00",
-   "items": [
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Gaza war death toll reaches 75,000, health ministry says",
-     "url": "http://www.africanews.com/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry-says/",
-     "via": "",
-     "published": "2026-12-30T10:26+00:00",
-     "summary": "1975,000 Palestinian deaths. A devastating milestone in the Israel-Hamas war, according to Gaza’s Health Ministry. Despite a fragile ceasefire, Israeli military operations continue."
-    },
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Gaza war death toll reaches 75,000, health ministry says",
-     "url": "https://english.alarabiya.net/News/middle-east/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry-says",
-     "via": "",
-     "published": "2026-12-29T08:00+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Jakarta Post",
-     "region": "Southeast Asia",
-     "title": "Gaza war death toll reaches 75,000: health ministry",
-     "url": "https://www.thejakartapost.com/world/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry?utm_source",
-     "via": "",
-     "published": "2026-12-29T02:17+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Associated Press",
-     "region": "North America",
-     "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
-     "url": "https://apnews.com/article/israel-palestinians-hamas-war-death-toll-caae1c4f5e21e59d72c222e2c4868425",
-     "via": "",
-     "published": "2026-12-28T20:50+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 2
   },
   {
    "independent_outlets": 3,
@@ -402,55 +329,90 @@
      "summary": ""
     }
    ],
-   "id": 3
+   "id": 2
   },
   {
    "independent_outlets": 2,
    "same_headline_groups": [
     [
-     "Australian Financial Review",
-     "Bloomberg"
+     "Africanews",
+     "Al Arabiya"
     ]
    ],
    "outlets": [
-    "Australian Financial Review",
-    "Bloomberg",
-    "Times of Israel"
+    "Africanews",
+    "Al Arabiya",
+    "The Jakarta Post"
    ],
    "regions": [
+    "Africa",
     "Middle East",
-    "North America",
-    "Oceania"
+    "Southeast Asia"
    ],
-   "latest": "2026-12-31T19:30+00:00",
-   "earliest": "2026-12-31T09:06+00:00",
+   "latest": "2026-12-30T10:26+00:00",
+   "earliest": "2026-12-29T02:17+00:00",
    "items": [
     {
-     "outlet": "Australian Financial Review",
-     "region": "Oceania",
-     "title": "Mideast war risk spikes on speculation over new Iran strikes",
-     "url": "https://www.afr.com/world/middle-east/mideast-war-risk-spikes-on-speculation-over-new-iran-strikes-20270101-p61ple?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Gaza war death toll reaches 75,000, health ministry says",
+     "url": "http://www.africanews.com/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry-says/",
      "via": "",
-     "published": "2026-12-31T19:30+00:00",
-     "summary": "The Israel Defence Forces, which continues to operate at an elevated level of readiness, is working on a list of possible Iranian targets if the US decides to strike."
+     "published": "2026-12-30T10:26+00:00",
+     "summary": "1975,000 Palestinian deaths. A devastating milestone in the Israel-Hamas war, according to Gaza’s Health Ministry. Despite a fragile ceasefire, Israeli military operations continue."
     },
     {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
-     "via": "",
-     "published": "2026-12-31T17:52+00:00",
-     "summary": "The Middle East is facing the risk of renewed war, with the US reported to be weighing fresh strikes on Iran, Israel convening its top security officials and Tehran vowing to retaliate against any new attack. Israeli Prime Minister Gadi Eisenkot chaired a security cabinet meeting on Thursday following the return of his National Security Council chief Nitzan Alon from the US, an Israeli official fa"
-    },
-    {
-     "outlet": "Times of Israel",
+     "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "Amid speculation about new US strikes, Iranian FM says country more ready for war than ever",
-     "url": "https://www.timesofisrael.com/liveblog_entry/amid-speculation-about-new-us-strikes-iranian-fm-says-country-more-ready-for-war-than-ever/",
+     "title": "Gaza war death toll reaches 75,000, health ministry says",
+     "url": "https://english.alarabiya.net/News/middle-east/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry-says",
      "via": "",
-     "published": "2026-12-31T09:06+00:00",
+     "published": "2026-12-29T08:00+00:00",
      "summary": ""
+    },
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Gaza war death toll reaches 75,000: health ministry",
+     "url": "https://www.thejakartapost.com/world/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry?utm_source",
+     "via": "",
+     "published": "2026-12-29T02:17+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 3
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Al Jazeera"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2027-01-01T00:31+00:00",
+   "earliest": "2027-01-01T00:17+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "US raises tariff on Canadian autos, intensifying trade war",
+     "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+     "via": "",
+     "published": "2027-01-01T00:31+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+     "via": "",
+     "published": "2027-01-01T00:17+00:00",
+     "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour."
     }
    ],
    "id": 4
@@ -459,33 +421,33 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Al Jazeera",
-    "Rio Times"
+    "Axios",
+    "Reuters"
    ],
    "regions": [
-    "Latin America",
-    "Middle East"
+    "Europe",
+    "North America"
    ],
-   "latest": "2026-12-31T20:34+00:00",
-   "earliest": "2026-12-31T18:18+00:00",
+   "latest": "2026-12-31T23:44+00:00",
+   "earliest": "2026-12-31T23:28+00:00",
    "items": [
     {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-     "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
+     "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
      "via": "",
-     "published": "2026-12-31T20:34+00:00",
-     "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group."
+     "published": "2026-12-31T23:44+00:00",
+     "summary": "President Trump on Thursday directed the Justice Department to revive enforcement of a largely dormant Red Scare -era law against people and organizations with alleged ties to Cuba's communist government. Why it matters: Trump is using the response to his attacks on Cuba to escalate his campaign against domestic political opponents, resurrecting a McCarthy-era law that sought to outlaw the Communi"
     },
     {
-     "outlet": "Rio Times",
-     "region": "Latin America",
-     "title": "Drone Attack Kills Two Colombian Soldiers",
-     "url": "https://www.riotimesonline.com/colombia-drone-attack-kills-two-soldiers-antioquia/",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+     "url": "https://www.reuters.com/world/us/trump-urges-use-cold-war-era-law-probe-those-accused-ties-cuban-government-2026-12-31/",
      "via": "",
-     "published": "2026-12-31T18:18+00:00",
-     "summary": "Two Colombian soldiers died and two were wounded by drone-dropped explosives on 31 December; the president ordered a stronger offensive against FARC dissidents. The post Drone Attack Kills Two Colombian Soldiers appeared first on The Rio Times ."
+     "published": "2026-12-31T23:28+00:00",
+     "summary": ""
     }
    ],
    "id": 5
@@ -501,7 +463,7 @@
     "Europe",
     "Middle East"
    ],
-   "latest": "2026-12-31T19:19+00:00",
+   "latest": "2026-12-31T22:09+00:00",
    "earliest": "2026-12-31T10:31+00:00",
    "items": [
     {
@@ -510,7 +472,7 @@
      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
      "url": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
      "via": "",
-     "published": "2026-12-31T19:19+00:00",
+     "published": "2026-12-31T22:09+00:00",
      "summary": ""
     },
     {
@@ -530,31 +492,31 @@
    "same_headline_groups": [],
    "outlets": [
     "Reuters",
-    "Mining.com.au"
+    "Associated Press"
    ],
    "regions": [
     "Europe",
-    "Oceania"
+    "North America"
    ],
-   "latest": "2026-12-31T16:41+00:00",
-   "earliest": "2026-12-31T15:01+00:00",
+   "latest": "2026-12-31T21:46+00:00",
+   "earliest": "2026-12-31T20:17+00:00",
    "items": [
     {
      "outlet": "Reuters",
      "region": "Europe",
-     "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-     "url": "https://www.reuters.com/business/energy/oil-top-gainer-among-commodities-2026-precious-metals-take-beating-2026-12-31/",
+     "title": "Cuba releases dissident detained shortly after US attack, activist group says",
+     "url": "https://www.reuters.com/world/americas/cuba-releases-dissident-detained-shortly-after-us-attack-activist-group-says-2026-12-31/",
      "via": "",
-     "published": "2026-12-31T16:41+00:00",
+     "published": "2026-12-31T21:46+00:00",
      "summary": ""
     },
     {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Oil leads 2026 commodity gains as precious metals tumble",
-     "url": "https://mining.com.au/oil-leads-2026-commodity-gains-as-precious-metals-tumble/",
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Cuba releases opposition activist detained after US strike but places him under house arrest",
+     "url": "https://apnews.com/article/cuba-detention-dissident-manuel-cuesta-morua-2b000dc8097efe2d6ff90db816fbc5bc",
      "via": "",
-     "published": "2026-12-31T15:01+00:00",
+     "published": "2026-12-31T20:17+00:00",
      "summary": ""
     }
    ],
@@ -564,36 +526,106 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "BNamericas",
-    "Livemint / Economic Times"
+    "Mining.com.au",
+    "Reuters"
    ],
    "regions": [
-    "Latin America",
-    "South Asia"
+    "Europe",
+    "Oceania"
    ],
-   "latest": "2026-12-31T16:16+00:00",
-   "earliest": "2026-12-31T05:29+00:00",
+   "latest": "2026-12-31T21:11+00:00",
+   "earliest": "2026-12-31T20:21+00:00",
    "items": [
     {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "US' Trump tariff on refined copper sends prices soaring",
-     "url": "https://www.bnamericas.com/en/news/us-trump-tariff-on-refined-copper-sends-prices-soaring",
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Oil leads 2026 commodity gains as precious metals tumble",
+     "url": "https://mining.com.au/oil-leads-2026-commodity-gains-as-precious-metals-tumble/",
      "via": "",
-     "published": "2026-12-31T16:16+00:00",
+     "published": "2026-12-31T21:11+00:00",
      "summary": ""
     },
     {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Polycab shares jump 10% as Trump's tariff move sends copper price soaring",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/news/polycab-shares-jump-10-as-trumps-tariff-move-sends-copper-price-soaring/articleshow/137189086.cms",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+     "url": "https://www.reuters.com/business/energy/oil-top-gainer-among-commodities-2026-precious-metals-take-beating-2026-12-31/",
      "via": "",
-     "published": "2026-12-31T05:29+00:00",
-     "summary": "Polycab India shares rallied around 10% to an intraday high of Rs 7,393.30 on Thursday, a day after falling 5.37%, as copper prices surged on Donald Trump's 15% tariff on refined copper imports. The tariff takes effect on January 1, 2027 and doubles to 30% a year later."
+     "published": "2026-12-31T20:21+00:00",
+     "summary": ""
     }
    ],
    "id": 8
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Axios",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "North America"
+   ],
+   "latest": "2026-12-31T20:41+00:00",
+   "earliest": "2026-12-31T20:09+00:00",
+   "items": [
+    {
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Virginia is the 5th state this month to declare a cyber emergency",
+     "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+     "via": "",
+     "published": "2026-12-31T20:41+00:00",
+     "summary": "Virginia Gov. Abigail Spanberger declared a cyber emergency after a series of attacks on state agencies, making it the fifth state this month to invoke emergency powers as AI supercharges hacking around the world. Why it matters : State and federal agencies have found themselves on the front lines of a December surge in cyberattacks that experts warn could foreshadow an even more disruptive 2027. "
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+     "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/",
+     "via": "",
+     "published": "2026-12-31T20:09+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 9
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "The Straits Times"
+   ],
+   "regions": [
+    "Europe",
+    "Southeast Asia"
+   ],
+   "latest": "2026-12-31T19:20+00:00",
+   "earliest": "2026-12-30T21:32+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+     "url": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/",
+     "via": "",
+     "published": "2026-12-31T19:20+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Straits Times",
+     "region": "Southeast Asia",
+     "title": "US Fed minutes show strong lean to more rate hikes, heightened inflation concern",
+     "url": "https://www.straitstimes.com/business/economy/us-fed-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
+     "via": "",
+     "published": "2026-12-30T21:32+00:00",
+     "summary": "Investors expect the Fed to raise interest rates again at their upcoming Jan 26-27 meeting."
+    }
+   ],
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -628,147 +660,7 @@
      "summary": "For more than two decades, the African Growth and Opportunity Act has given eligible sub-Saharan African nations duty-free access to the US market. The act has been a boon for manufacturing, agriculture and the automotive industry. But come January 1, South Africa and Rwanda will be excluded."
     }
    ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Arabiya",
-    "Africanews"
-   ],
-   "regions": [
-    "Africa",
-    "Middle East"
-   ],
-   "latest": "2026-12-31T11:56+00:00",
-   "earliest": "2026-12-29T11:44+00:00",
-   "items": [
-    {
-     "outlet": "Al Arabiya",
-     "region": "Middle East",
-     "title": "Saudi Arabia strongly condemns Israeli attacks on southern Syria",
-     "url": "https://english.alarabiya.net/News/saudi-arabia/2026/12/31/saudi-arabia-strongly-condemns-israeli-attacks-on-southern-syria",
-     "via": "",
-     "published": "2026-12-31T11:56+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Syria and Egypt condemn regional tensions and Israeli violations",
-     "url": "http://www.africanews.com/2026/12/29/syria-and-egypt-condemn-regional-tensions-and-israeli-violations/",
-     "via": "",
-     "published": "2026-12-29T11:44+00:00",
-     "summary": "The meeting comes amid heightened tensions following an Israeli strike on a UN peacekeeping position in southern Syria, which killed four Nepalese peacekeepers and wounded eleven others."
-    }
-   ],
-   "id": 10
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Straits Times",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-31T03:50+00:00",
-   "earliest": "2026-12-31T03:12+00:00",
-   "items": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "Magnitude 6.1 earthquake strikes off Java island",
-     "url": "https://www.straitstimes.com/asia/se-asia/magnitude-6-1-earthquake-strikes-off-java-island",
-     "via": "",
-     "published": "2026-12-31T03:50+00:00",
-     "summary": "The epicentre was about 146km south of Boyolangu, East Java, at a depth of 72km, according to the US Geological Survey."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Earthquake of magnitude 6.1 strikes south of Indonesia's Java, GFZ says",
-     "url": "https://www.reuters.com/business/environment/earthquake-magnitude-61-strikes-south-indonesias-java-gfz-says-2026-12-31/",
-     "via": "",
-     "published": "2026-12-31T03:12+00:00",
-     "summary": ""
-    }
-   ],
    "id": 11
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Straits Times",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-30T21:32+00:00",
-   "earliest": "2026-12-30T20:50+00:00",
-   "items": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "US Fed minutes show strong lean to more rate hikes, heightened inflation concern",
-     "url": "https://www.straitstimes.com/business/economy/us-fed-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
-     "via": "",
-     "published": "2026-12-30T21:32+00:00",
-     "summary": "Investors expect the Fed to raise interest rates again at their upcoming Jan 26-27 meeting."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-     "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
-     "via": "",
-     "published": "2026-12-30T20:50+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 12
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Mining.com.au",
-    "MINING.COM"
-   ],
-   "regions": [
-    "North America",
-    "Oceania"
-   ],
-   "latest": "2026-12-30T16:36+00:00",
-   "earliest": "2026-12-30T15:40+00:00",
-   "items": [
-    {
-     "outlet": "Mining.com.au",
-     "region": "Oceania",
-     "title": "Anglo American pledges $154.45 million in relief over Chile mine spills",
-     "url": "https://mining.com.au/anglo-american-pledges-relief-chile-mine-spills/",
-     "via": "",
-     "published": "2026-12-30T16:36+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MINING.COM",
-     "region": "North America",
-     "title": "Anglo American commits $100 million to urgent Chile relief",
-     "url": "https://www.mining.com/anglo-american-commits-100-million-to-urgent-chile-relief/",
-     "via": "",
-     "published": "2026-12-30T15:40+00:00",
-     "summary": "The funding comes as spills from Anglo’s Los Bronces copper mine have impacted water supply in Chile."
-    }
-   ],
-   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -803,42 +695,7 @@
      "summary": ""
     }
    ],
-   "id": 14
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "The Straits Times",
-    "Nikkei Asia"
-   ],
-   "regions": [
-    "East Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2026-12-30T03:14+00:00",
-   "earliest": "2026-12-30T01:43+00:00",
-   "items": [
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump",
-     "url": "https://www.straitstimes.com/asia/north-koreas-kim-calls-us-cuba-strike-barbaric-but-flags-good-feelings-for-trump",
-     "via": "",
-     "published": "2026-12-30T03:14+00:00",
-     "summary": "SEOUL, Dec 30 - North Korean leader Kim Jong Un said on Tuesday the US military strike on Cuba was \\\"barbaric\\\" but also said he retained \\\"good feelings\\\" towards US President Donald Trump, state media reported on Wednesday."
-    },
-    {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "Kim Jong Un slams US strike on Cuba but has 'good feelings' toward Trump",
-     "url": "https://asia.nikkei.com/politics/international-relations/kim-jong-un-slams-us-strike-on-cuba-but-has-good-feelings-toward-trump",
-     "via": "",
-     "published": "2026-12-30T01:43+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 15
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -873,7 +730,7 @@
      "summary": ""
     }
    ],
-   "id": 16
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -908,7 +765,7 @@
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -942,7 +799,7 @@
      "summary": ""
     }
    ],
-   "id": 18
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -976,7 +833,7 @@
      "summary": ""
     }
    ],
-   "id": 19
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1010,41 +867,7 @@
      "summary": "US President Donald Trump said the strikes targeted what Washington described as Cuba's offensive military capabilities, while warning of further action if Havana retaliates."
     }
    ],
-   "id": 20
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "BNamericas",
-    "MercoPress"
-   ],
-   "regions": [
-    "Latin America"
-   ],
-   "latest": "2026-12-29T09:50+00:00",
-   "earliest": "2026-12-29T03:39+00:00",
-   "items": [
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Daily headlines: US strike on Cuba divides Latin America",
-     "url": "https://www.bnamericas.com/en/news/daily-headlines-us-strike-on-cuba-divides-latin-america",
-     "via": "",
-     "published": "2026-12-29T09:50+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MercoPress",
-     "region": "Latin America",
-     "title": "Cuba strike: Argentina and Colombia back it, Brazil and Mexico condemn it",
-     "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "via": "",
-     "published": "2026-12-29T03:39+00:00",
-     "summary": "The US air strike on facilities in Havana has divided Latin American governments. Argentina and Colombia backed the operation, while Brazil and Mexico condemned it as a violation of international law. Chile called for dialogue, Peru avoided condemning it and Venezuela remained silent."
-    }
-   ],
-   "id": 21
+   "id": 17
   }
  ]
 }
