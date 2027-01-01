@@ -1,9 +1,9 @@
 {
- "fetched_at": "2027-01-01T03:38:13+00:00",
+ "fetched_at": "2027-01-01T06:55:56+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 40,
- "items_read": 639,
+ "outlets_read": 39,
+ "items_read": 612,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -27,8 +27,10 @@
   },
   "Caixin Global": {
    "region": "China",
-   "items": 9,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Acaixinglobal.com%20when%3A3d&hl=en-U: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "South China Morning Post": {
    "region": "China",
@@ -37,12 +39,12 @@
   },
   "Yicai Global": {
    "region": "China",
-   "items": 15,
+   "items": 13,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 55,
+   "items": 57,
    "errors": []
   },
   "Nikkei Asia": {
@@ -52,12 +54,12 @@
   },
   "Kyodo News": {
    "region": "East Asia",
-   "items": 2,
+   "items": 3,
    "errors": []
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 34,
+   "items": 32,
    "errors": []
   },
   "DigiTimes": {
@@ -67,22 +69,22 @@
   },
   "Reuters": {
    "region": "Europe",
-   "items": 30,
+   "items": 29,
    "errors": []
   },
   "Financial Times": {
    "region": "Europe",
-   "items": 4,
+   "items": 3,
    "errors": []
   },
   "Deutsche Welle": {
    "region": "Europe",
-   "items": 6,
+   "items": 7,
    "errors": []
   },
   "Euronews": {
    "region": "Europe",
-   "items": 12,
+   "items": 14,
    "errors": []
   },
   "Hellenic Shipping News": {
@@ -97,7 +99,7 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 11,
+   "items": 9,
    "errors": []
   },
   "Al Arabiya": {
@@ -122,12 +124,12 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 13,
+   "items": 14,
    "errors": []
   },
   "Bloomberg": {
    "region": "North America",
-   "items": 18,
+   "items": 17,
    "errors": []
   },
   "Axios": {
@@ -154,7 +156,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 13,
+   "items": 14,
    "errors": []
   },
   "Australian Financial Review": {
@@ -164,12 +166,12 @@
   },
   "Mining.com.au": {
    "region": "Oceania",
-   "items": 10,
+   "items": 8,
    "errors": []
   },
   "RNZ": {
    "region": "Oceania",
-   "items": 0,
+   "items": 1,
    "errors": []
   },
   "Interfax": {
@@ -194,7 +196,7 @@
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
-   "items": 10,
+   "items": 11,
    "errors": []
   },
   "The Indian Express": {
@@ -206,32 +208,32 @@
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 20,
+   "items": 18,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 12,
+   "items": 10,
    "errors": []
   },
   "VnExpress International": {
    "region": "Southeast Asia",
-   "items": 10,
+   "items": 8,
    "errors": []
   },
   "MercoPress": {
    "region": "Latin America",
-   "items": 7,
+   "items": 5,
    "errors": []
   },
   "BNamericas": {
    "region": "Latin America",
-   "items": 29,
+   "items": 31,
    "errors": []
   },
   "Rio Times": {
    "region": "Latin America",
-   "items": 10,
+   "items": 0,
    "errors": []
   },
   "Newsroom Panama": {
@@ -242,22 +244,78 @@
  },
  "clusters": [
   {
-   "independent_outlets": 5,
+   "independent_outlets": 4,
+   "same_headline_groups": [],
+   "outlets": [
+    "Reuters",
+    "Associated Press",
+    "VnExpress International",
+    "Al Jazeera"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East",
+    "North America",
+    "Southeast Asia"
+   ],
+   "latest": "2027-01-01T03:02+00:00",
+   "earliest": "2027-01-01T00:17+00:00",
+   "items": [
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "US raises tariff on Canadian autos, intensifying trade war",
+     "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+     "via": "",
+     "published": "2027-01-01T03:02+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Associated Press",
+     "region": "North America",
+     "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+     "url": "https://apnews.com/article/trump-autos-canada-tariffs-19cc3ebc5afa68049d39ff267957380b",
+     "via": "",
+     "published": "2027-01-01T02:26+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "VnExpress International",
+     "region": "Southeast Asia",
+     "title": "US raises tariff on Canadian autos to 35% from 25%",
+     "url": "https://e.vnexpress.net/news/business/economy/us-raises-tariff-on-canadian-autos-to-35-from-25-5162538.html",
+     "via": "",
+     "published": "2027-01-01T01:37+00:00",
+     "summary": "U.S. President Donald Trump on Thursday raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said."
+    },
+    {
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+     "via": "",
+     "published": "2027-01-01T00:17+00:00",
+     "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour."
+    }
+   ],
+   "id": 1
+  },
+  {
+   "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
     "Reuters",
     "Financial Times",
     "Al Jazeera",
-    "gCaptain",
-    "Axios"
+    "Business Standard"
    ],
    "regions": [
     "Europe",
     "Middle East",
-    "North America"
+    "South Asia"
    ],
    "latest": "2027-01-01T02:59+00:00",
-   "earliest": "2026-12-31T03:11+00:00",
+   "earliest": "2026-12-31T03:27+00:00",
    "items": [
     {
      "outlet": "Reuters",
@@ -280,75 +338,20 @@
     {
      "outlet": "Al Jazeera",
      "region": "Middle East",
-     "title": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
+     "title": "Trump signals no imminent Iran strikes as Tehran says it is ‘ready for war’",
      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
      "via": "",
      "published": "2027-01-01T00:16+00:00",
      "summary": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran."
     },
     {
-     "outlet": "gCaptain",
-     "region": "North America",
-     "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
-     "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
+     "outlet": "Business Standard",
+     "region": "South Asia",
+     "title": "Trump weighs fresh major strikes on Iran amid stalled diplomatic efforts",
+     "url": "https://www.business-standard.com/world-news/trump-weighs-fresh-major-strikes-on-iran-amid-stalled-diplomatic-efforts-126123100112_1.html",
      "via": "",
-     "published": "2026-12-31T12:50+00:00",
-     "summary": "Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action."
-    },
-    {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "Trump meets with national security team to weigh fresh strikes on Iran",
-     "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
-     "via": "",
-     "published": "2026-12-31T03:11+00:00",
-     "summary": "President Trump met with his national security team Wednesday evening to discuss his next move in Iran, two U.S. officials said. Why it matters: Trump is weighing whether to resume major combat operations in Iran in the coming days, sources say. Driving the news: On Tuesday, a U.S. team led by Vice President Vance met an Israeli team led by Prime Minister Gadi Eisenkot's national security adviser,"
-    }
-   ],
-   "id": 1
-  },
-  {
-   "independent_outlets": 3,
-   "same_headline_groups": [],
-   "outlets": [
-    "Rio Times",
-    "VnExpress International",
-    "Al Jazeera"
-   ],
-   "regions": [
-    "Latin America",
-    "Middle East",
-    "Southeast Asia"
-   ],
-   "latest": "2027-01-01T02:19+00:00",
-   "earliest": "2027-01-01T00:17+00:00",
-   "items": [
-    {
-     "outlet": "Rio Times",
-     "region": "Latin America",
-     "title": "Trump Raises Tariff on Canada’s Cars to 35%",
-     "url": "https://www.riotimesonline.com/trump-raises-tariff-canada-cars-35-percent-mexico/",
-     "via": "",
-     "published": "2027-01-01T02:19+00:00",
-     "summary": "A new US order puts a 35% tariff on Canadian cars and car parts. Canada calls it a breach of the North American trade pact, which also includes Mexico. The post Trump Raises Tariff on Canada’s Cars to 35% appeared first on The Rio Times ."
-    },
-    {
-     "outlet": "VnExpress International",
-     "region": "Southeast Asia",
-     "title": "US raises tariff on Canadian autos to 35% from 25%",
-     "url": "https://e.vnexpress.net/news/business/economy/us-raises-tariff-on-canadian-autos-to-35-from-25-5162538.html",
-     "via": "",
-     "published": "2027-01-01T01:37+00:00",
-     "summary": "U.S. President Donald Trump on Thursday raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said."
-    },
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-     "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-     "via": "",
-     "published": "2027-01-01T00:17+00:00",
-     "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour."
+     "published": "2026-12-31T03:27+00:00",
+     "summary": ""
     }
    ],
    "id": 2
@@ -448,33 +451,33 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Newsroom Panama",
-    "Bloomberg"
+    "Al Jazeera",
+    "Reuters"
    ],
    "regions": [
-    "Latin America",
-    "North America"
+    "Europe",
+    "Middle East"
    ],
-   "latest": "2027-01-01T03:06+00:00",
-   "earliest": "2027-01-01T01:23+00:00",
+   "latest": "2027-01-01T02:47+00:00",
+   "earliest": "2026-12-31T23:38+00:00",
    "items": [
     {
-     "outlet": "Newsroom Panama",
-     "region": "Latin America",
-     "title": "The Odebrecht Case: Ricardo Martinelli and 10 Others Sentenced in Panama.",
-     "url": "https://newsroompanama.com/2026/12/31/the-odebrecht-case-ricardo-martinelli-and-10-others-sentenced-in-panama/",
+     "outlet": "Al Jazeera",
+     "region": "Middle East",
+     "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+     "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
      "via": "",
-     "published": "2027-01-01T03:06+00:00",
-     "summary": "The First Criminal Court issued a mixed ruling in the Odebrecht case in Panama, finding... The post The Odebrecht Case: Ricardo Martinelli and 10 Others Sentenced in Panama. appeared first on Newsroom Panama ."
+     "published": "2027-01-01T02:47+00:00",
+     "summary": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities."
     },
     {
-     "outlet": "Bloomberg",
-     "region": "North America",
-     "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
-     "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "North Korean leader Kim Jong Un visits munitions factory, KCNA reports",
+     "url": "https://www.reuters.com/business/aerospace-defense/north-korean-leader-kim-jong-un-visits-munitions-factory-kcna-reports-2026-12-31/",
      "via": "",
-     "published": "2027-01-01T01:23+00:00",
-     "summary": "A criminal court in Panama convicted former President Ricardo Martinelli of money laundering in a corruption case centered on a decade-old bribery scandal involving Brazilian construction company Odebrecht."
+     "published": "2026-12-31T23:38+00:00",
+     "summary": ""
     }
    ],
    "id": 5
@@ -518,41 +521,6 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Reuters",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Europe",
-    "Middle East"
-   ],
-   "latest": "2026-12-31T22:09+00:00",
-   "earliest": "2026-12-31T10:31+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-     "url": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
-     "via": "",
-     "published": "2026-12-31T22:09+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "US intel does not back Trump’s claim Cuba building missiles, sources say",
-     "url": "https://www.timesofisrael.com/us-intel-does-not-back-trumps-claim-cuba-building-missiles-sources-say/",
-     "via": "",
-     "published": "2026-12-31T10:31+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
     "Mining.com.au",
     "MINING.COM"
    ],
@@ -582,7 +550,7 @@
      "summary": "Washington went shopping, Beijing tightened its grip and Japan dug six kilometers under the sea. The year in rare earths and other critical minerals."
     }
    ],
-   "id": 8
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -617,7 +585,7 @@
      "summary": ""
     }
    ],
-   "id": 9
+   "id": 8
   },
   {
    "independent_outlets": 2,
@@ -652,7 +620,7 @@
      "summary": ""
     }
    ],
-   "id": 10
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -687,7 +655,7 @@
      "summary": ""
     }
    ],
-   "id": 11
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -722,7 +690,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -757,7 +725,7 @@
      "summary": "Investors expect the Fed to raise interest rates again at their upcoming Jan 26-27 meeting."
     }
    ],
-   "id": 13
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -790,6 +758,41 @@
      "via": "",
      "published": "2026-12-31T09:43+00:00",
      "summary": "For more than two decades, the African Growth and Opportunity Act has given eligible sub-Saharan African nations duty-free access to the US market. The act has been a boon for manufacturing, agriculture and the automotive industry. But come January 1, South Africa and Rwanda will be excluded."
+    }
+   ],
+   "id": 13
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Times of Israel",
+    "Reuters"
+   ],
+   "regions": [
+    "Europe",
+    "Middle East"
+   ],
+   "latest": "2026-12-31T07:23+00:00",
+   "earliest": "2026-12-31T05:32+00:00",
+   "items": [
+    {
+     "outlet": "Times of Israel",
+     "region": "Middle East",
+     "title": "US intel does not back Trump’s claim Cuba building missiles, sources say",
+     "url": "https://www.timesofisrael.com/us-intel-does-not-back-trumps-claim-cuba-building-missiles-sources-say/",
+     "via": "",
+     "published": "2026-12-31T07:23+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+     "url": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
+     "via": "",
+     "published": "2026-12-31T05:32+00:00",
+     "summary": ""
     }
    ],
    "id": 14
@@ -833,70 +836,35 @@
    "independent_outlets": 2,
    "same_headline_groups": [],
    "outlets": [
-    "Caixin Global",
-    "Nikkei Asia"
+    "gCaptain",
+    "Axios"
    ],
    "regions": [
-    "China",
-    "East Asia"
+    "North America"
    ],
-   "latest": "2026-12-29T10:06+00:00",
-   "earliest": "2026-12-29T07:26+00:00",
+   "latest": "2026-12-31T12:50+00:00",
+   "earliest": "2026-12-31T03:11+00:00",
    "items": [
     {
-     "outlet": "Caixin Global",
-     "region": "China",
-     "title": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan",
-     "url": "https://www.caixinglobal.com/2026-12-29/chinas-moore-threads-unveils-new-ai-chip-100000-gpu-cluster-plan-102520232.html",
+     "outlet": "gCaptain",
+     "region": "North America",
+     "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
+     "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/",
      "via": "",
-     "published": "2026-12-29T10:06+00:00",
-     "summary": ""
+     "published": "2026-12-31T12:50+00:00",
+     "summary": "Iran said on Thursday that it was ready for a return to open warfare after US President Donald Trump reportedly met top security officials to discuss next steps in the conflict including a possible resumption of military action."
     },
     {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "China's Moore Threads unveil new chips for AI model training",
-     "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
+     "outlet": "Axios",
+     "region": "North America",
+     "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+     "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
      "via": "",
-     "published": "2026-12-29T07:26+00:00",
-     "summary": ""
+     "published": "2026-12-31T03:11+00:00",
+     "summary": "President Trump met with his national security team Wednesday evening to discuss his next move in Iran, two U.S. officials said. Why it matters: Trump is weighing whether to resume major combat operations in Iran in the coming days, sources say. Driving the news: On Tuesday, a U.S. team led by Vice President Vance met an Israeli team led by Prime Minister Gadi Eisenkot's national security adviser,"
     }
    ],
    "id": 16
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Yicai Global",
-    "Caixin Global"
-   ],
-   "regions": [
-    "China"
-   ],
-   "latest": "2026-12-31T05:33+00:00",
-   "earliest": "2026-12-30T16:28+00:00",
-   "items": [
-    {
-     "outlet": "Yicai Global",
-     "region": "China",
-     "title": "China’s Lygend to Buy 84% Stake in Large Nickel Project in Tanzania for USD831 Million",
-     "url": "https://www.yicaiglobal.com/news/chinas-lygend-to-buy-84-stake-in-large-nickel-project-in-tanzania-for-usd831-million",
-     "via": "",
-     "published": "2026-12-31T05:33+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Caixin Global",
-     "region": "China",
-     "title": "China’s Lygend Proposes Buying Tanzania Nickel Stake for $831 Million",
-     "url": "https://www.caixinglobal.com/2026-12-31/chinas-lygend-proposes-buying-tanzania-nickel-stake-for-831-million-102520760.html",
-     "via": "",
-     "published": "2026-12-30T16:28+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -924,81 +892,13 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "Israel strikes bus in northern Lebanon that it says contained Hezbollah arms shipment",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbEpNMElFTl9PdkRYdEFIZkV2bjltWGtPOUhDYnh4dUR4ZjZDOU1TbG5mQzVVRVJCVjkzeVNFNTVMX284NWVNcldoX25Ma2RqNm9MQVd5WU10aU16bV96QmVBRTItVXJsX1A4YkV3RVg2MVR2djB1VUFLZ01YeG0zaEN1Y0RPMlA0SWp3bF84bjRIMGYxSmVLNTdHQ1ZzREFnaUFRUEFpQ0FmbHpSdTVjNE55cjBib2vSAbwBQVVfeXFMTmdpVkhqXzhQZmRGTXlld3pIaFpqWVhfMDQyTl9JUlFUdWNINEFtejV3OHlBTHhWbHJrSXVJWDhOYVBfcnZleDhhakE3aGduZmhXbk1VVjVOLV9WZmpnSnR1MlNFSmlfTHh3UVE1U0dGZ241T1VtQWFqZHF4WmxZcHVFVVJIVFQyUXJscHd4bmZVWFQtdVB2cVg0M1VzWVBWRTlVMENOTEZ1dWc3NG5wN0xRZndYSUJtVGlrcFg?oc=5",
-     "via": "Google News",
+     "url": "https://www.timesofisrael.com/israel-strikes-bus-in-northern-lebanon-that-it-says-contained-hezbollah-arms-shipment/",
+     "via": "",
      "published": "2026-12-30T17:16+00:00",
      "summary": ""
     }
    ],
-   "id": 18
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Ecofin Agency",
-    "Africanews"
-   ],
-   "regions": [
-    "Africa"
-   ],
-   "latest": "2026-12-30T01:33+00:00",
-   "earliest": "2026-12-29T11:52+00:00",
-   "items": [
-    {
-     "outlet": "Ecofin Agency",
-     "region": "Africa",
-     "title": "African Union Calls for Restraint After US Strikes on Cuba",
-     "url": "https://www.ecofinagency.com/news/3012-62161-african-union-calls-for-restraint-after-us-strikes-on-cuba",
-     "via": "",
-     "published": "2026-12-30T01:33+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "African Union condemns US military strikes on Cuba, calls for de-escalation",
-     "url": "http://www.africanews.com/2026/12/29/african-union-condemns-us-military-strikes-on-cuba-calls-for-de-escalation/",
-     "via": "",
-     "published": "2026-12-29T11:52+00:00",
-     "summary": "US President Donald Trump said the strikes targeted what Washington described as Cuba's offensive military capabilities, while warning of further action if Havana retaliates."
-    }
-   ],
-   "id": 19
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "BNamericas",
-    "MercoPress"
-   ],
-   "regions": [
-    "Latin America"
-   ],
-   "latest": "2026-12-29T09:50+00:00",
-   "earliest": "2026-12-29T03:39+00:00",
-   "items": [
-    {
-     "outlet": "BNamericas",
-     "region": "Latin America",
-     "title": "Daily headlines: US strike on Cuba divides Latin America",
-     "url": "https://www.bnamericas.com/en/news/daily-headlines-us-strike-on-cuba-divides-latin-america",
-     "via": "",
-     "published": "2026-12-29T09:50+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "MercoPress",
-     "region": "Latin America",
-     "title": "Cuba strike: Argentina and Colombia back it, Brazil and Mexico condemn it",
-     "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-     "via": "",
-     "published": "2026-12-29T03:39+00:00",
-     "summary": "The US air strike on facilities in Havana has divided Latin American governments. Argentina and Colombia backed the operation, while Brazil and Mexico condemned it as a violation of international law. Chile called for dialogue, Peru avoided condemning it and Venezuela remained silent."
-    }
-   ],
-   "id": 20
+   "id": 17
   }
  ]
 }
