@@ -1,9 +1,9 @@
 {
- "fetched_at": "2027-01-02T01:42:26+00:00",
+ "fetched_at": "2027-01-02T01:59:43+00:00",
  "window_hours": 72,
  "note": "Events reported by two or more different pinned outlets in the last 72 hours, grouped by headline words. Outlets listed together in same_headline_groups ran a word-for-word identical headline (usually the same wire copy) and count once in independent_outlets. Grouping is automatic: confirm each outlet reported the same event, and that a copy is not just another outlet's wire story, before citing it. 'url' is the outlet's own article; an item still marked via: Google News could not be resolved and links to a Google News redirect, so find the outlet's own URL before citing it.",
- "outlets_read": 41,
- "items_read": 574,
+ "outlets_read": 40,
+ "items_read": 545,
  "feeds": {
   "Africanews": {
    "region": "Africa",
@@ -12,10 +12,8 @@
   },
   "The Africa Report": {
    "region": "Africa",
-   "items": 0,
-   "errors": [
-    "https://www.theafricareport.com/feed/: HTTPError: HTTP Error 429: Too Many Requests"
-   ]
+   "items": 4,
+   "errors": []
   },
   "Mining Weekly": {
    "region": "Africa",
@@ -24,7 +22,7 @@
   },
   "Ecofin Agency": {
    "region": "Africa",
-   "items": 12,
+   "items": 11,
    "errors": []
   },
   "Caixin Global": {
@@ -39,17 +37,17 @@
   },
   "Yicai Global": {
    "region": "China",
-   "items": 12,
+   "items": 11,
    "errors": []
   },
   "Mysteel": {
    "region": "China",
-   "items": 28,
+   "items": 26,
    "errors": []
   },
   "Nikkei Asia": {
    "region": "East Asia",
-   "items": 12,
+   "items": 11,
    "errors": []
   },
   "Kyodo News": {
@@ -59,7 +57,7 @@
   },
   "The Korea Herald": {
    "region": "East Asia",
-   "items": 38,
+   "items": 37,
    "errors": []
   },
   "DigiTimes": {
@@ -99,7 +97,7 @@
   },
   "Al Jazeera": {
    "region": "Middle East",
-   "items": 11,
+   "items": 10,
    "errors": []
   },
   "Al Arabiya": {
@@ -109,7 +107,7 @@
   },
   "Times of Israel": {
    "region": "Middle East",
-   "items": 39,
+   "items": 38,
    "errors": []
   },
   "Amwaj.media": {
@@ -124,7 +122,7 @@
   },
   "Associated Press": {
    "region": "North America",
-   "items": 16,
+   "items": 15,
    "errors": []
   },
   "Bloomberg": {
@@ -156,7 +154,7 @@
   },
   "ABC News (Australia)": {
    "region": "Oceania",
-   "items": 14,
+   "items": 13,
    "errors": []
   },
   "Australian Financial Review": {
@@ -182,9 +180,7 @@
   "PortNews": {
    "region": "Russia",
    "items": 0,
-   "errors": [
-    "https://en.portnews.ru/news/rss/: URLError: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   "The Hindu": {
    "region": "South Asia",
@@ -193,8 +189,10 @@
   },
   "Business Standard": {
    "region": "South Asia",
-   "items": 20,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://news.google.com/rss/search?q=site%3Abusiness-standard.com%20when%3A3d&hl: HTTPError: HTTP Error 429: Too Many Requests"
+   ]
   },
   "Livemint / Economic Times": {
    "region": "South Asia",
@@ -203,17 +201,19 @@
   },
   "The Indian Express": {
    "region": "South Asia",
-   "items": 3,
-   "errors": []
+   "items": 0,
+   "errors": [
+    "https://indianexpress.com/section/business/feed/: HTTPError: HTTP Error 403: Forbidden"
+   ]
   },
   "The Straits Times": {
    "region": "Southeast Asia",
-   "items": 17,
+   "items": 16,
    "errors": []
   },
   "The Jakarta Post": {
    "region": "Southeast Asia",
-   "items": 10,
+   "items": 9,
    "errors": []
   },
   "VnExpress International": {
@@ -301,8 +301,8 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "US raises tariff on Canadian autos, intensifying trade war",
-     "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
+     "via": "Google News",
      "published": "2026-12-31T21:47+00:00",
      "summary": ""
     }
@@ -310,46 +310,57 @@
    "id": 1
   },
   {
-   "independent_outlets": 3,
+   "independent_outlets": 4,
    "same_headline_groups": [],
    "outlets": [
-    "CBC News",
-    "Australian Financial Review",
-    "Nikkei Asia"
+    "Mining.com.au",
+    "BNamericas",
+    "MINING.COM",
+    "The Jakarta Post"
    ],
    "regions": [
-    "East Asia",
+    "Latin America",
     "North America",
-    "Oceania"
+    "Oceania",
+    "Southeast Asia"
    ],
-   "latest": "2027-01-02T00:32+00:00",
-   "earliest": "2027-01-02T00:02+00:00",
+   "latest": "2026-12-31T23:04+00:00",
+   "earliest": "2026-12-31T04:14+00:00",
    "items": [
     {
-     "outlet": "CBC News",
-     "region": "North America",
-     "title": "U.S., Israel launch joint strikes against Iran after months-long lull in conflict",
-     "url": "https://www.cbc.ca/news/world/livestory/us-israel-strikes-iran-conflict-9.7479106",
-     "via": "",
-     "published": "2027-01-02T00:32+00:00",
+     "outlet": "Mining.com.au",
+     "region": "Oceania",
+     "title": "Copper price surges on Trump tariffs as more metal due to move to US",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWI2bmhERVc5dTB0emcyc096VndFNjhiQnJTaVpRdzQxQ2Z5c0pqVnhnZEVaZC1qQ182c2JmVjZFYzc0YXpqYW1mNUNLUjY3enN0NEhSOTIzQlBjT0FjR0xyNk9JRzFzajB1d2U5TzFWWDBwNFU5ZmZGUnJXTnYwaDZ5UXQ?oc=5",
+     "via": "Google News",
+     "published": "2026-12-31T23:04+00:00",
      "summary": ""
     },
     {
-     "outlet": "Australian Financial Review",
-     "region": "Oceania",
-     "title": "US, Israel strike Iran in new year campaign",
-     "url": "https://www.afr.com/world/middle-east/us-israel-strike-iran-in-new-year-campaign-20270102-p61pq9?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "outlet": "BNamericas",
+     "region": "Latin America",
+     "title": "US' Trump tariff on refined copper sends prices soaring",
+     "url": "https://www.bnamericas.com/en/news/us-trump-tariff-on-refined-copper-sends-prices-soaring",
      "via": "",
-     "published": "2027-01-02T00:07+00:00",
-     "summary": "The US and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict."
+     "published": "2026-12-31T16:16+00:00",
+     "summary": ""
     },
     {
-     "outlet": "Nikkei Asia",
-     "region": "East Asia",
-     "title": "US and Israel resume strikes on Iran after months-long lull",
-     "url": "https://asia.nikkei.com/spotlight/iran-tensions/iran-war/us-and-israel-resume-strikes-on-iran-after-months-long-lull",
+     "outlet": "MINING.COM",
+     "region": "North America",
+     "title": "Copper price soars in New York as Trump imposes tariff on refined metal",
+     "url": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
      "via": "",
-     "published": "2027-01-02T00:02+00:00",
+     "published": "2026-12-31T15:18+00:00",
+     "summary": "Freeport-McMoRan and Southern Copper surge as Washington also sets the duty to double to 30% in 2028, with a year’s supply of copper already in the US."
+    },
+    {
+     "outlet": "The Jakarta Post",
+     "region": "Southeast Asia",
+     "title": "Trump imposes 15 percent tariff on refined copper imports from Jan. 1",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTJ0N3p4MTlTcXhucXNTYjBXQnIwVjNQbjNITjNDVkdkVnhncjI0S2tlaFhmU2NFZ3NoaXFVemtQLXFsMkU3UEc5NXYwNHYtaDhIeHNobEE4SVFVcVlDbWl3NVVCYy1PNkJISzZwbkxPUzdXdEVmYkk3aGFSdzIycVl3UnpWdEFSMHF1YlJHY014R1JwTlcxalc2RUk2MXdvNlpjOV85dmRUVjVmdUhrcVNyZFVWRFJXdW9Z?oc=5",
+     "via": "Google News",
+     "published": "2026-12-31T04:14+00:00",
      "summary": ""
     }
    ],
@@ -375,8 +386,8 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Trump turns to Cold War-era law to pursue supporters of Cuba’s government",
-     "url": "https://english.alarabiya.net/News/united-states/2027/01/01/trump-turns-to-cold-warera-law-to-pursue-supporters-of-cuba-s-government",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVHhCeE1uQzZMUmgwb09MUjktSk5seEYtT1lHZHViUmZyNGhlLW1iZXZ2ZU5WaXFlV1NBYXoya2dpWURXMmx4UGt4VFV5bUNYcDFFTE1fRjFiM2xKMEV5SXBtam5qZ245Ty1LNk9mRUM3cFMtOU9HY0lxZ0Z4VjU3NnNvTWNUQndRVWphYkwzbXZGclpwdHBnVjBDTE02UnQ3a21HbTkwWDNtRVhEUnlnWmVlcXlpaGdfRWxsVDVrR3VGeVk5dWhLaGtabEfSAdIBQVVfeXFMT2JDLUJEY1FhbmVzLWpiTUZhRWt0ajdYbG0wQ29Fbk1YdW96XzBBZEI3Z1djaHFJY1JIenRuOFkzWC15STA1R0M0LTEwb0pkYVBDSU9rS3h1MHVwQ0RyTFBtR013QTNSV2JfTkJxTVV2ZGFsdTlQVzNqSUhaX0x0YmtXVjJFRDl1RE5ZdU5zelNOOTJIX2FhaTFnZlpMUHp4aWhjaktEMzdvQjBDZlVZT21Bdl96Nnd1NVZpcHJHTWZTMUVpSVhodEZUd2ZUeHh1NGVn?oc=5",
+     "via": "Google News",
      "published": "2027-01-01T07:49+00:00",
      "summary": ""
     },
@@ -393,13 +404,58 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-     "url": "https://www.reuters.com/world/us/trump-urges-use-cold-war-era-law-probe-those-accused-ties-cuban-government-2026-12-31/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+     "via": "Google News",
      "published": "2026-12-31T22:22+00:00",
      "summary": ""
     }
    ],
    "id": 3
+  },
+  {
+   "independent_outlets": 3,
+   "same_headline_groups": [],
+   "outlets": [
+    "Africanews",
+    "Reuters",
+    "The Africa Report"
+   ],
+   "regions": [
+    "Africa",
+    "Europe"
+   ],
+   "latest": "2027-01-01T17:53+00:00",
+   "earliest": "2026-12-31T08:18+00:00",
+   "items": [
+    {
+     "outlet": "Africanews",
+     "region": "Africa",
+     "title": "Pope Leo XIV calls for religious freedom after deadly attack on Christians in Mozambique",
+     "url": "http://www.africanews.com/2027/01/01/pope-leo-xiv-calls-for-religious-freedom-after-deadly-attack-on-christians-in-mozambique/",
+     "via": "",
+     "published": "2027-01-01T17:53+00:00",
+     "summary": "He also praised initiatives promoting peace, dialogue and reconciliation, expressing gratitude to diplomats and international organisations working to end conflicts through negotiations."
+    },
+    {
+     "outlet": "Reuters",
+     "region": "Europe",
+     "title": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc?oc=5",
+     "via": "Google News",
+     "published": "2027-01-01T12:01+00:00",
+     "summary": ""
+    },
+    {
+     "outlet": "The Africa Report",
+     "region": "Africa",
+     "title": "International outcry after deadly Mozambique attacks on Christians",
+     "url": "https://www.theafricareport.com/440868/international-outcry-after-deadly-mozambique-attacks-on-christians/",
+     "via": "",
+     "published": "2026-12-31T08:18+00:00",
+     "summary": "Suspected jihadist raids on Christian communities in northern Mozambique draw international condemnation after reports that dozens of people were killed, including 34 men who were beheaded."
+    }
+   ],
+   "id": 4
   },
   {
    "independent_outlets": 3,
@@ -429,8 +485,8 @@
      "outlet": "Al Arabiya",
      "region": "Middle East",
      "title": "Trump says no attacks imminent but Iran is ‘misbehaving’",
-     "url": "https://english.alarabiya.net/News/middle-east/2027/01/01/trump-says-no-attacks-imminent-but-iran-is-misbehaving-",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLWF5aDVKVHlhQnczeXlteTlqOVMtOGh4Zk14NkhkcXBBNmwzeWhwZURpV0toZVBrMVczdjFSNWNEcUktRkhLbk95RkUzak40cDRrTGhKOVJ4Z0VCek9vUGczN05KVl9IWHhud1lqRWVRVC1mbm4yNGhKMW5qMm01dy1ZYlJFSGtuLW5HSTlNWE1FUWhpY1pMN3JKUzhzYlpHbVY2NlAzQlVSQWEtV2tMcEhWUdIBuAFBVV95cUxQejlnUnV3T0psRWhQSlNvXzhJODJONEJhdE1OaGJZQVpsQnlOZEQ3QVFuZHF0cm9pYUc2dVg0NkU5OEpSV282ajVEVmg1TGtZUjdyN1RTSTFRWGxReUFBMjhwbEZ6TzRaUm44NFFhVXI4dFRJQmhWdmc1LTZ1TkRBWTI4aTJjZW43WHE1SzVYU2kyY0dhWWpJRzdSTGhOU1Z6S3lWWmx3M1V1MnkxQjcwQThCTDhIT293?oc=5",
+     "via": "Google News",
      "published": "2027-01-01T07:15+00:00",
      "summary": ""
     },
@@ -438,13 +494,48 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-     "url": "https://www.reuters.com/world/middle-east/iran-says-new-us-attack-would-threaten-whole-region-2026-12-31/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+     "via": "Google News",
      "published": "2026-12-31T08:52+00:00",
      "summary": ""
     }
    ],
-   "id": 4
+   "id": 5
+  },
+  {
+   "independent_outlets": 2,
+   "same_headline_groups": [],
+   "outlets": [
+    "Australian Financial Review",
+    "Nikkei Asia"
+   ],
+   "regions": [
+    "East Asia",
+    "Oceania"
+   ],
+   "latest": "2027-01-02T01:47+00:00",
+   "earliest": "2027-01-02T00:02+00:00",
+   "items": [
+    {
+     "outlet": "Australian Financial Review",
+     "region": "Oceania",
+     "title": "US and Israel resume strikes on Iran in new year campaign",
+     "url": "https://www.afr.com/world/middle-east/us-israel-strike-iran-in-new-year-campaign-20270102-p61pq9?ref=rss&utm_medium=rss&utm_source=rss_feed",
+     "via": "",
+     "published": "2027-01-02T01:47+00:00",
+     "summary": "The US and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict."
+    },
+    {
+     "outlet": "Nikkei Asia",
+     "region": "East Asia",
+     "title": "US and Israel resume strikes on Iran after months-long lull",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYnd4X0NERkdRcXNFXzJPZ3BEOUQ0Nks5TDBXVkRfbTlDQjF0SW94cU1RZm5OdkRVbG9TYm40UVZFZUs0ZGhUUWdLVVZfdVZUcWYyNVJGNDBORC14c3B2bUxGWFFJNGptb2huY0gzZGNmZDhfWE1OakNacTc1NlFoT0tiOXZENnRYZUo3TmhpWUZtYm01MTNNR3R5UmU1eE5xNDNuVERodlJXSnBHMmhialRhVlMwMkU?oc=5",
+     "via": "Google News",
+     "published": "2027-01-02T00:02+00:00",
+     "summary": ""
+    }
+   ],
+   "id": 6
   },
   {
    "independent_outlets": 2,
@@ -473,48 +564,13 @@
      "outlet": "Times of Israel",
      "region": "Middle East",
      "title": "Israel and US reportedly conducting joint strikes against multiple targets in Iran",
-     "url": "https://www.timesofisrael.com/liveblog_entry/israel-and-us-reportedly-conducting-joint-strikes-against-multiple-targets-in-iran/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWlBkN09IVnJZSFhqbGZGajEwYzItUU5OSU9tSG1vNmIxLVBYSkp0VjBFT25hOHJQd0R1dGtpbEFUZ0V0Ukc0ZndhOV92VTBQV2FuS0t3cFhsZUxfajdmU25SZDJSTUVxMVRnMF9GQmdfcWNFRkhTdHllY3AzRTVvZnFYMWJQX29xTGZKdy1GNGFfaFBiUnRTckpEckhPS2pjaHY1Y0VLRm41STl5N0lENTNwRHM4eXJhQkoyOTdUU2d5MHJPVUxZ?oc=5",
+     "via": "Google News",
      "published": "2027-01-01T23:15+00:00",
      "summary": ""
     }
    ],
-   "id": 5
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Al Jazeera",
-    "Axios"
-   ],
-   "regions": [
-    "Middle East",
-    "North America"
-   ],
-   "latest": "2027-01-02T01:30+00:00",
-   "earliest": "2027-01-01T23:06+00:00",
-   "items": [
-    {
-     "outlet": "Al Jazeera",
-     "region": "Middle East",
-     "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-     "via": "",
-     "published": "2027-01-02T01:30+00:00",
-     "summary": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader."
-    },
-    {
-     "outlet": "Axios",
-     "region": "North America",
-     "title": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
-     "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
-     "via": "",
-     "published": "2027-01-01T23:06+00:00",
-     "summary": "Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in the northeastern Iranian city of Mashhad, according to three sources briefed on the issue. Why it matters: The assassination attempt is a major escalation in the Iran war. It's the second attempt in less than a year to take out Iran's supreme leader — the first, at the outset of the war, killed Khamenei's father. The assass"
-    }
-   ],
-   "id": 6
+   "id": 7
   },
   {
    "independent_outlets": 2,
@@ -543,118 +599,13 @@
      "outlet": "Reuters",
      "region": "Europe",
      "title": "Trump says US struck Iran in missile, aerial and drone attack",
-     "url": "https://www.reuters.com/world/middle-east/trump-says-us-struck-iran-missile-aerial-drone-attack-2027-01-01/",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+     "via": "Google News",
      "published": "2027-01-01T23:31+00:00",
      "summary": ""
     }
    ],
-   "id": 7
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Africanews",
-    "Reuters"
-   ],
-   "regions": [
-    "Africa",
-    "Europe"
-   ],
-   "latest": "2027-01-01T17:53+00:00",
-   "earliest": "2027-01-01T12:01+00:00",
-   "items": [
-    {
-     "outlet": "Africanews",
-     "region": "Africa",
-     "title": "Pope Leo XIV calls for religious freedom after deadly attack on Christians in Mozambique",
-     "url": "http://www.africanews.com/2027/01/01/pope-leo-xiv-calls-for-religious-freedom-after-deadly-attack-on-christians-in-mozambique/",
-     "via": "",
-     "published": "2027-01-01T17:53+00:00",
-     "summary": "He also praised initiatives promoting peace, dialogue and reconciliation, expressing gratitude to diplomats and international organisations working to end conflicts through negotiations."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
-     "url": "https://www.reuters.com/world/africa/pope-leo-urges-mozambique-protect-christians-after-deadly-attacks-2027-01-01/",
-     "via": "",
-     "published": "2027-01-01T12:01+00:00",
-     "summary": ""
-    }
-   ],
    "id": 8
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Livemint / Economic Times",
-    "Reuters"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia"
-   ],
-   "latest": "2027-01-01T14:41+00:00",
-   "earliest": "2027-01-01T12:07+00:00",
-   "items": [
-    {
-     "outlet": "Livemint / Economic Times",
-     "region": "South Asia",
-     "title": "Govt cuts windfall tax on diesel exports to zero as oil prices ease",
-     "url": "https://www.livemint.com/news/govt-cuts-windfall-tax-on-diesel-exports-to-zero-11798811071979.html",
-     "via": "",
-     "published": "2027-01-01T14:41+00:00",
-     "summary": "The special additional excise duty on diesel exports has been reduced to zero with immediate effect. The levy on petrol and aviation turbine fuel is already zero."
-    },
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "India cuts windfall tax on diesel exports to zero",
-     "url": "https://www.reuters.com/world/india/india-cuts-windfall-tax-diesel-exports-zero-2027-01-01/",
-     "via": "",
-     "published": "2027-01-01T12:07+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 9
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Business Standard",
-    "The Straits Times"
-   ],
-   "regions": [
-    "South Asia",
-    "Southeast Asia"
-   ],
-   "latest": "2027-01-01T04:22+00:00",
-   "earliest": "2026-12-31T03:00+00:00",
-   "items": [
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "China's chip industry remains reliant on foreign equipment as US curbs loom",
-     "url": "https://www.business-standard.com/world-news/china-s-chip-industry-remains-reliant-on-foreign-equipment-as-us-curbs-loom-127010100163_1.html",
-     "via": "",
-     "published": "2027-01-01T04:22+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "The Straits Times",
-     "region": "Southeast Asia",
-     "title": "China reliant on foreign chipmaking gear as US curbs loom, records show",
-     "url": "https://www.straitstimes.com/asia/east-asia/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show",
-     "via": "",
-     "published": "2026-12-31T03:00+00:00",
-     "summary": "It exposes a vulnerability in Beijing’s semiconductor self-sufficiency drive."
-    }
-   ],
-   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -689,7 +640,7 @@
      "summary": "Washington went shopping, Beijing tightened its grip and Japan dug six kilometers under the sea. The year in rare earths and other critical minerals."
     }
    ],
-   "id": 11
+   "id": 9
   },
   {
    "independent_outlets": 2,
@@ -724,7 +675,7 @@
      "summary": ""
     }
    ],
-   "id": 12
+   "id": 10
   },
   {
    "independent_outlets": 2,
@@ -759,42 +710,7 @@
      "summary": ""
     }
    ],
-   "id": 13
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Reuters",
-    "Business Standard"
-   ],
-   "regions": [
-    "Europe",
-    "South Asia"
-   ],
-   "latest": "2026-12-31T19:20+00:00",
-   "earliest": "2026-12-31T03:54+00:00",
-   "items": [
-    {
-     "outlet": "Reuters",
-     "region": "Europe",
-     "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-     "url": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/",
-     "via": "",
-     "published": "2026-12-31T19:20+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Business Standard",
-     "region": "South Asia",
-     "title": "Fed December minutes signal more rate hikes in 2027 amid inflation concern",
-     "url": "https://www.business-standard.com/world-news/fed-december-minutes-signal-more-rate-hikes-in-2027-amid-inflation-concern-126123100141_1.html",
-     "via": "",
-     "published": "2026-12-31T03:54+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 14
+   "id": 11
   },
   {
    "independent_outlets": 2,
@@ -823,13 +739,13 @@
      "outlet": "Associated Press",
      "region": "North America",
      "title": "Uganda to begin pumping crude oil exports in January, president says",
-     "url": "https://apnews.com/article/uganda-crude-oil-production-museveni-9c2a76a8a11e639dfd5cd800bcb4c0b0",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVZ4VTF4TV9BTFBPRVphWnd2alIwZUpEeHhFYnVLN2FXR3RPNU9pV0tqLWhJOUw0dzNHVG5KSzJpVjVRQmMtX0xfY2prNWtONVdaUlltMW1NUGs3M0NJVEluSENQV0pqYVhhY2JGT29GWmlaSlVLMGdwNTlKc0pISFctRXp4cHQxQmt1STg1ZUR4emdQdVNpYjhPWXU?oc=5",
+     "via": "Google News",
      "published": "2026-12-30T20:43+00:00",
      "summary": ""
     }
    ],
-   "id": 15
+   "id": 12
   },
   {
    "independent_outlets": 2,
@@ -864,7 +780,7 @@
      "summary": "The funding comes as spills from Anglo’s Los Bronces copper mine have impacted water supply in Chile."
     }
    ],
-   "id": 16
+   "id": 13
   },
   {
    "independent_outlets": 2,
@@ -899,7 +815,7 @@
      "summary": ""
     }
    ],
-   "id": 17
+   "id": 14
   },
   {
    "independent_outlets": 2,
@@ -933,41 +849,7 @@
      "summary": ""
     }
    ],
-   "id": 18
-  },
-  {
-   "independent_outlets": 2,
-   "same_headline_groups": [],
-   "outlets": [
-    "Amwaj.media",
-    "Times of Israel"
-   ],
-   "regions": [
-    "Middle East"
-   ],
-   "latest": "2027-01-01T16:58+00:00",
-   "earliest": "2026-12-31T21:16+00:00",
-   "items": [
-    {
-     "outlet": "Amwaj.media",
-     "region": "Middle East",
-     "title": "Inside story: Iran to host regional powers as Trump weighs new strikes",
-     "url": "https://amwaj.media/en/article/inside-story-iran-to-host-regional-powers-as-trump-weighs-new-strikes",
-     "via": "",
-     "published": "2027-01-01T16:58+00:00",
-     "summary": ""
-    },
-    {
-     "outlet": "Times of Israel",
-     "region": "Middle East",
-     "title": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees as Trump threatens to attack",
-     "url": "https://www.timesofisrael.com/liveblog_entry/iran-to-host-regional-summit-with-egypt-saudi-arabia-among-expected-attendees-as-trump-threatens-to-attack/",
-     "via": "",
-     "published": "2026-12-31T21:16+00:00",
-     "summary": ""
-    }
-   ],
-   "id": 19
+   "id": 15
   },
   {
    "independent_outlets": 2,
@@ -1001,7 +883,7 @@
      "summary": "Gross GST collections reached ₹19.1 trillion in April-December, with December revenue rising 24% to ₹2.16 trillion on strong import-related receipts."
     }
    ],
-   "id": 20
+   "id": 16
   },
   {
    "independent_outlets": 2,
@@ -1035,7 +917,7 @@
      "summary": "In Noida, petrol is retailing at ₹101.96 per litre, while diesel costs ₹95.44 per litre. Both rates remained unchanged from the previous day."
     }
    ],
-   "id": 21
+   "id": 17
   },
   {
    "independent_outlets": 2,
@@ -1069,7 +951,7 @@
      "summary": ""
     }
    ],
-   "id": 22
+   "id": 18
   },
   {
    "independent_outlets": 2,
@@ -1103,7 +985,7 @@
      "summary": "President Trump met with his national security team Wednesday evening to discuss his next move in Iran, two U.S. officials said. Why it matters: Trump is weighing whether to resume major combat operations in Iran in the coming days, sources say. Driving the news: On Tuesday, a U.S. team led by Vice President Vance met an Israeli team led by Prime Minister Gadi Eisenkot's national security adviser,"
     }
    ],
-   "id": 23
+   "id": 19
   },
   {
    "independent_outlets": 2,
@@ -1122,8 +1004,8 @@
      "outlet": "Yicai Global",
      "region": "China",
      "title": "China’s Lygend to Buy 84% Stake in Large Nickel Project in Tanzania for USD831 Million",
-     "url": "https://www.yicaiglobal.com/news/chinas-lygend-to-buy-84-stake-in-large-nickel-project-in-tanzania-for-usd831-million",
-     "via": "",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3FHOTNRUkprWFVpSWIyR1k3RzlnWFZBSjQyWVpBUl9wMDlTemlRMWZPZGhORVgtQ0FOVjBTUERSNHlZXzlTbklYc244M3lyVXpWNUZhbG9YVWY1ZkdYUnZzbE16RWU2cjNMWkpyRExER1hyMkx3cElFZHlnNW9ZX3MwdGY5R1pqejFWejNGRHNDQU95V04ybzVXUXBSMHFlNm80LU5XaVdTVzJiVE5NMzB1Y3dGdTVM?oc=5",
+     "via": "Google News",
      "published": "2026-12-31T05:33+00:00",
      "summary": ""
     },
@@ -1137,7 +1019,7 @@
      "summary": ""
     }
    ],
-   "id": 24
+   "id": 20
   },
   {
    "independent_outlets": 2,
@@ -1149,16 +1031,16 @@
    "regions": [
     "Middle East"
    ],
-   "latest": "2026-12-30T18:18+00:00",
+   "latest": "2026-12-30T17:23+00:00",
    "earliest": "2026-12-30T17:16+00:00",
    "items": [
     {
      "outlet": "Al Arabiya",
      "region": "Middle East",
-     "title": "Israel Releases Video of Strike on Hezbollah Arms Shipment",
-     "url": "https://english.alarabiya.net/webtv/media/2026/12/30/israel-releases-video-of-strike-on-hezbollah-arms-shipment",
+     "title": "Strike Hits Bus in Northern Lebanon",
+     "url": "https://english.alarabiya.net/webtv/media/2026/12/30/strike-hits-bus-in-northern-lebanon",
      "via": "",
-     "published": "2026-12-30T18:18+00:00",
+     "published": "2026-12-30T17:23+00:00",
      "summary": ""
     },
     {
@@ -1171,7 +1053,7 @@
      "summary": ""
     }
    ],
-   "id": 25
+   "id": 21
   }
  ]
 }
